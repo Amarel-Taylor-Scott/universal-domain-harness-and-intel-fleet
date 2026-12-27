@@ -286,6 +286,63 @@
           "focus": "Verify zero secret/PII leaks, refresh graph/items.jsonl on GitHub, and run additive SHA-256 verified hot-SQLite backups."
         }
       ]
+    },
+    "continuous_pricebook_and_cost_auditor": {
+      "display_name": "OpenCode Continuous Pricebook, SaaS Cost-Trap, Eligibility & Localization Auditor",
+      "opencode_agent": "pricebook-and-cost-auditor",
+      "harness_profile": "open-trade-pricebook-ops",
+      "verifier_probe": "commercial_arithmetic_probe",
+      "summary": "Persistently audits trade pricebooks, 30-day SaaS cost-trap diffs, grant/insurance eligibility, multilingual localization parity, and SaaS unit economics.",
+      "tracks": [
+        {
+          "track_id": "biz_pricebook_and_tco_math",
+          "label": "Markup-vs-Margin, Burden Recovery & Multi-Seat TCO Verification",
+          "focus": "Call harness_audit_commercial_schedule to verify gross margin floors, monotonic tiers, hidden add-on cost traps, and LTV/CAC equations."
+        },
+        {
+          "track_id": "biz_eligibility_and_bilingual_parity",
+          "label": "Active Deadlines, Criteria Matrix & Multilingual Localization Parity",
+          "focus": "Call harness_audit_eligibility_or_localization to verify primary URLs, active deadlines, placeholder preservation, and <= 1.45x text expansion."
+        }
+      ]
+    },
+    "continuous_formal_hardware_and_rig_engineer": {
+      "display_name": "OpenCode Continuous Formal Verification, Hardware DFM & Skeletal Rig Engineer",
+      "opencode_agent": "formal-hardware-and-rig-engineer",
+      "harness_profile": "open-formal-verifier",
+      "verifier_probe": "formal_and_dimensional_probe",
+      "summary": "Persistently verifies sorry-free formal specifications, watertight manifold CAD/STL parts and PCB DRC manifests, skeletal glTF rigs, and SI scientific protocols.",
+      "tracks": [
+        {
+          "track_id": "eng_formal_and_dimensional_proofs",
+          "label": "Zero-Sorry Formal Invariants & SI Dimensional Conservation",
+          "focus": "Call harness_audit_formal_or_protocol_spec to reject proof cheats, check solver results, and verify molar dilution conservation."
+        },
+        {
+          "track_id": "eng_watertight_stl_and_rig_weights",
+          "label": "Watertight STL Manifoldness, PCB DRC & Normalized Skin Weights",
+          "focus": "Call harness_audit_skeletal_or_dfm_asset to verify acyclic bones, normalized WEIGHTS_0 sums, watertight STL edges, and zero ERC/DRC errors."
+        }
+      ]
+    },
+    "continuous_a11y_migration_and_chaos_sre": {
+      "display_name": "OpenCode Continuous WCAG A11y, Browser Quarantine, Zero-Loss Migration & Chaos DR SRE",
+      "opencode_agent": "a11y-migration-and-chaos-sre",
+      "harness_profile": "open-data-migration-guard",
+      "verifier_probe": "migration_and_restore_probe",
+      "summary": "Persistently audits WCAG 2.2 contrast and browser DOM quarantine, proves SQLite schema migration roundtrips, diffs API contracts, and executes sandbox backup-restore chaos drills.",
+      "tracks": [
+        {
+          "track_id": "sre_a11y_and_browser_quarantine",
+          "label": "WCAG 2.2 Luminance Contrast & Browser Prompt-Injection Quarantine",
+          "focus": "Call harness_audit_a11y_or_browser_action to verify >= 4.5:1 contrast, landmarks, DOM lure quarantine, and write approval gates."
+        },
+        {
+          "track_id": "sre_migration_roundtrip_and_chaos_dr",
+          "label": "Live Sandbox Migration Roundtrip, API Contract Diff & Chaos Restore Drill",
+          "focus": "Call harness_run_migration_or_restore_drill and harness_audit_formal_or_protocol_spec to verify zero-loss rollbacks, RTO budgets, and SLO burn math."
+        }
+      ]
     }
   }
 }

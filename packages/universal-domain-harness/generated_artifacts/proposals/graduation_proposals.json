@@ -1,115 +1,115 @@
 {
  "schema_id": "universal.queue_graduation_proposals.v1",
- "generated_at": "2026-12-27T05:23:13Z",
+ "generated_at": "2026-12-27T05:45:37Z",
  "provenance_tag": "recorded",
  "proposals_count": 12,
  "proposals": [
   {
-   "job_id": 24,
-   "job_kind": "integrate_local_project",
-   "label": "claim-consistency-auditor",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 25,
-   "job_kind": "integrate_local_project",
-   "label": "cloud-ask",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 26,
-   "job_kind": "integrate_local_project",
-   "label": "cloud-drive-atlas",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 27,
-   "job_kind": "integrate_local_project",
-   "label": "colab-24d-massive-arena",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 28,
-   "job_kind": "integrate_local_project",
-   "label": "colab-nano-ensemble-arena",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 29,
-   "job_kind": "integrate_local_project",
-   "label": "colab-whitebox-scaling",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 30,
-   "job_kind": "integrate_local_project",
-   "label": "content-remix-studio",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 35,
-   "job_kind": "integrate_directory_entry",
-   "label": "Context Loss & Preloading",
-   "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
-   "priority": 1.0,
-   "url": "https://medium.com/@mattdesl/non-intrusive-webgl-cebd176c281d#.gyc6h9mr5",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 36,
-   "job_kind": "integrate_directory_entry",
-   "label": "WebGL Off the Main Thread",
-   "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
-   "priority": 1.0,
-   "url": "https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 37,
-   "job_kind": "integrate_directory_entry",
-   "label": "Optimizing Scenes for Better WebGL Performance",
-   "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
-   "priority": 1.0,
-   "url": "https://www.soft8soft.com/docs/manual/en/introduction/Optimizing-WebGL-performance.html",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 38,
-   "job_kind": "integrate_directory_entry",
-   "label": "First steps in WebGL",
-   "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
-   "priority": 1.0,
-   "url": "https://dev.to/aralroca/first-steps-in-webgl-385c",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 39,
-   "job_kind": "integrate_lateral_discovery",
-   "label": "lateral_repo:similar:furox-art/quantum-reasoning-skill",
+   "job_id": 279,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:pcvelz/superpowers",
    "recommended_action": "promote_to_target_pack",
-   "priority": 1.0,
-   "url": "https://github.com/Furox-Art/quantum-reasoning-skill",
+   "priority": 1330.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 280,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:lucianghinda/rubypowers",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 446.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 273,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:karasukaigan/skills-zh",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 300.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 281,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:repozy/superpowers-optimized",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 150.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 282,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:qqhard/superpowers-ml",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 136.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 283,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:bryanhoo/superpowers-ccg",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 103.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 284,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:fryga-io/superpowers-rails",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 76.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 245,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:intgworld/claude-code-flow",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 61.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 251,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:abel533/claude-code",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 52.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 274,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:utarn/engineer-skills",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 50.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 275,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:ninehills/mattpocock-skills",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 48.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 276,
+   "job_kind": "integrate_active_fork",
+   "label": "active_fork:timothyvang/grill-me",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 43.0,
+   "url": "",
    "provenance_tag": "recorded"
   }
  ]

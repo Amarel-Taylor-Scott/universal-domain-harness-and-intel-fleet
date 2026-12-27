@@ -2,7 +2,7 @@
  "schema_id": "universal.search_engine_catalog_grid.v1",
  "version": "1.0.0",
  "updated_at": "2026-12-27",
- "total_engines": 220,
+ "total_engines": 240,
  "live_executable_adapters": 48,
  "investigation_strategies": [
   {
@@ -3443,6 +3443,226 @@
    "needs_key": false,
    "response_type": "html",
    "domains": ["agents", "browser", "playwright", "automation"]
+  },
+  {
+   "engine_id": "stagehand_browserbase_agent",
+   "name": "Stagehand AI Browser Automation Framework",
+   "category": "computer_use",
+   "endpoint": "https://github.com/browserbase/stagehand",
+   "query_template": "https://github.com/browserbase/stagehand",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["agents", "browser", "playwright"]
+  },
+  {
+   "engine_id": "skyvern_vision_browser_agent",
+   "name": "Skyvern Vision + LLM Browser Workflow Engine",
+   "category": "computer_use",
+   "endpoint": "https://github.com/Skyvern-AI/skyvern",
+   "query_template": "https://github.com/Skyvern-AI/skyvern",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["agents", "browser", "automation"]
+  },
+  {
+   "engine_id": "steel_browser_sandbox",
+   "name": "Steel Open-Source Browser Sandbox API for AI Agents",
+   "category": "computer_use",
+   "endpoint": "https://github.com/steel-dev/steel-browser",
+   "query_template": "https://github.com/steel-dev/steel-browser",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["agents", "browser", "sandbox"]
+  },
+  {
+   "engine_id": "vrm_avatar_specification",
+   "name": "VRM Consortium 3D Humanoid Avatar Standard",
+   "category": "rigging_and_mocap",
+   "endpoint": "https://github.com/vrm-c/vrm-specification",
+   "query_template": "https://github.com/vrm-c/vrm-specification",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["rigging", "avatars", "gltf", "3d"]
+  },
+  {
+   "engine_id": "mediapipe_pose_holistic",
+   "name": "Google MediaPipe Holistic Pose & Face Mocap",
+   "category": "rigging_and_mocap",
+   "endpoint": "https://github.com/google-ai-edge/mediapipe",
+   "query_template": "https://github.com/google-ai-edge/mediapipe",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["mocap", "rigging", "vision"]
+  },
+  {
+   "engine_id": "mmpose_openmmlab_mocap",
+   "name": "OpenMMLab MMPose 2D/3D Human Pose Estimation",
+   "category": "rigging_and_mocap",
+   "endpoint": "https://github.com/open-mmlab/mmpose",
+   "query_template": "https://github.com/open-mmlab/mmpose",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["mocap", "rigging", "3d"]
+  },
+  {
+   "engine_id": "sverchok_parametric_blender",
+   "name": "Sverchok Parametric Geometry Node Add-On for Blender",
+   "category": "code_3d_cad",
+   "endpoint": "https://github.com/nortikin/sverchok",
+   "query_template": "https://github.com/nortikin/sverchok",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["3d", "parametric", "code-3d"]
+  },
+  {
+   "engine_id": "cad_sketcher_constraint_addon",
+   "name": "CAD Sketcher Constraint-Based Parametric 3D Add-On",
+   "category": "code_3d_cad",
+   "endpoint": "https://github.com/hlorus/CAD_Sketcher",
+   "query_template": "https://github.com/hlorus/CAD_Sketcher",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["cad", "3d", "parametric"]
+  },
+  {
+   "engine_id": "z3_smt_theorem_prover",
+   "name": "Microsoft Z3 SMT Theorem Prover",
+   "category": "formal_verification",
+   "endpoint": "https://github.com/Z3Prover/z3",
+   "query_template": "https://github.com/Z3Prover/z3",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["formal-verification", "smt", "proofs"]
+  },
+  {
+   "engine_id": "mathlib4_lean_library",
+   "name": "Lean 4 Mathlib4 Formalized Mathematics Library",
+   "category": "formal_verification",
+   "endpoint": "https://github.com/leanprover-community/mathlib4",
+   "query_template": "https://github.com/leanprover-community/mathlib4",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["formal-verification", "lean4", "proofs"]
+  },
+  {
+   "engine_id": "dafny_verification_aware_lang",
+   "name": "Dafny Verification-Aware Programming Language",
+   "category": "formal_verification",
+   "endpoint": "https://github.com/dafny-lang/dafny",
+   "query_template": "https://github.com/dafny-lang/dafny",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["formal-verification", "specs", "proofs"]
+  },
+  {
+   "engine_id": "kicad_open_eda_suite",
+   "name": "KiCad Open-Source Schematic & PCB EDA Suite",
+   "category": "hardware_dfm",
+   "endpoint": "https://gitlab.com/kicad/code/kicad",
+   "query_template": "https://gitlab.com/kicad/code/kicad",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["hardware", "pcb", "dfm", "eda"]
+  },
+  {
+   "engine_id": "printables_stl_model_catalog",
+   "name": "Printables 3D Printable Parametric STL Catalog",
+   "category": "hardware_dfm",
+   "endpoint": "https://www.printables.com/",
+   "query_template": "https://www.printables.com/search/models?q={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["hardware", "3d-printing", "stl", "dfm"]
+  },
+  {
+   "engine_id": "axe_core_wcag_engine",
+   "name": "Deque axe-core Automated WCAG 2.2 Accessibility Engine",
+   "category": "web_accessibility",
+   "endpoint": "https://github.com/dequelabs/axe-core",
+   "query_template": "https://github.com/dequelabs/axe-core",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["accessibility", "wcag", "web"]
+  },
+  {
+   "engine_id": "lighthouse_core_web_vitals",
+   "name": "Google Lighthouse Core Web Vitals & Accessibility Auditor",
+   "category": "web_accessibility",
+   "endpoint": "https://github.com/GoogleChrome/lighthouse",
+   "query_template": "https://github.com/GoogleChrome/lighthouse",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["web-perf", "accessibility", "vitals"]
+  },
+  {
+   "engine_id": "litestream_sqlite_streaming_dr",
+   "name": "Litestream Continuous SQLite WAL Replication & DR",
+   "category": "migrations_and_dr",
+   "endpoint": "https://github.com/benbjohnson/litestream",
+   "query_template": "https://github.com/benbjohnson/litestream",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["sqlite", "disaster-recovery", "backups"]
+  },
+  {
+   "engine_id": "atlas_declarative_schema_migrations",
+   "name": "Atlas Declarative Database Schema Migration Engine",
+   "category": "migrations_and_dr",
+   "endpoint": "https://github.com/ariga/atlas",
+   "query_template": "https://github.com/ariga/atlas",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["migrations", "databases", "sql"]
+  },
+  {
+   "engine_id": "schemathesis_openapi_fuzzer",
+   "name": "Schemathesis OpenAPI & GraphQL Property-Based Contract Tester",
+   "category": "api_contracts",
+   "endpoint": "https://github.com/schemathesis/schemathesis",
+   "query_template": "https://github.com/schemathesis/schemathesis",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["api-contracts", "openapi", "testing"]
+  },
+  {
+   "engine_id": "grants_gov_federal_opportunities",
+   "name": "Grants.gov Federal Grant Opportunities Directory",
+   "category": "grants_and_compliance",
+   "endpoint": "https://www.grants.gov/",
+   "query_template": "https://www.grants.gov/search-grants",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["grants", "eligibility", "government"]
+  },
+  {
+   "engine_id": "weblate_continuous_localization",
+   "name": "Weblate Open-Source Continuous Localization Platform",
+   "category": "localization",
+   "endpoint": "https://github.com/WeblateOrg/weblate",
+   "query_template": "https://github.com/WeblateOrg/weblate",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["localization", "i18n", "bilingual"]
   }
  ]
 }

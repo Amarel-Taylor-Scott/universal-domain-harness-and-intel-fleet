@@ -1,0 +1,163 @@
+{
+ "schema_id": "universal.frontier_probes_e2e_proof.v1",
+ "generated_at": "2026-12-27T05:43:50.243295+00:00",
+ "provenance_tag": "recorded",
+ "total_harnesses_proved": 11,
+ "all_passed": true,
+ "scores": {
+  "open-trade-pricebook-ops": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "commercial_arithmetic_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-cost-trap-auditor": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "commercial_arithmetic_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-rig-mocap-studio": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "skeletal_and_dfm_asset_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "mesh_asset_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-hardware-dfm-forge": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "skeletal_and_dfm_asset_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-web-perf-a11y": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "accessibility_and_action_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "web_visual_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-computer-use-agent": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "accessibility_and_action_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-data-migration-guard": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "migration_and_restore_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-formal-verifier": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "formal_and_dimensional_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-sre-incident-replay": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "formal_and_dimensional_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-grants-and-compliance": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "eligibility_and_localization_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  },
+  "open-bilingual-localization": {
+   "passed": true,
+   "verification_score": 100,
+   "probes": {
+    "eligibility_and_localization_probe": {
+     "passed": true,
+     "score": 100
+    },
+    "policy_and_code_probe": {
+     "passed": true,
+     "score": 100
+    }
+   }
+  }
+ }
+}

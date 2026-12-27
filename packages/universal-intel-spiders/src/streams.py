@@ -1080,6 +1080,7 @@ from .continuous_release_and_backup_stream import run_continuous_release_and_bac
 from .directory_catalog_spider import run_directory_and_catalog_stream
 from .federated_investigator import run_federated_search_stream
 from .fork_scout_stream import run_repository_fork_scout_stream
+from .frontier_restore_and_readiness_stream import run_frontier_restore_and_readiness_stream
 from .grid_autotuner import run_grid_autotuner_stream
 from .lateral_relation_spider import run_lateral_relation_explorer_stream
 from .meta_governance_auditor import run_meta_governance_auditor_stream
@@ -1104,4 +1105,5 @@ STREAM_HANDLERS = {
     "meta_governance_auditor_stream": run_meta_governance_auditor_stream,
     "meta_learning_factory_stream": run_meta_learning_factory_stream,
     "continuous_release_and_backup_stream": run_continuous_release_and_backup_stream,
+    "frontier_restore_and_readiness_stream": run_frontier_restore_and_readiness_stream,
 }

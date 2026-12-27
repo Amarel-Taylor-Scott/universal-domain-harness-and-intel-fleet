@@ -1,0 +1,24 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_37",
+  "pack_label": "Small Business Software 30-Day Price Rechecks, Cost Traps, Trade Pricebooks & Equipment Rentals",
+  "domains": ["pricing", "smb-ops", "trades", "cost-traps", "rentals"],
+  "browser_and_sitemap_urls": [
+    "https://getjobber.com/pricing/",
+    "https://www.housecallpro.com/pricing/",
+    "https://gusto.com/product/pricing",
+    "https://quickbooks.intuit.com/pricing/",
+    "https://www.xero.com/us/pricing-plans/",
+    "https://www.shopify.com/pricing",
+    "https://www.hubspot.com/pricing/marketing",
+    "https://squareup.com/us/en/pricing",
+    "https://www.supplyhouse.com/",
+    "https://www.unitedrentals.com/",
+    "https://www.sunbeltrentals.com/"
+  ],
+  "investigation_queries": [
+    "small business field service payroll bookkeeping software pricing hidden add-on fees 2026",
+    "wholesale HVAC plumbing electrical supply pricing portals contractors",
+    "commercial van truck heavy equipment daily weekly rental rates compared"
+  ]
+}

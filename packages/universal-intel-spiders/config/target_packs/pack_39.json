@@ -1,0 +1,20 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_39",
+  "pack_label": "Free Avatar Rigging, Motion Capture & Blender Code-Driven 3D Add-Ons",
+  "domains": ["rigging", "mocap", "3d", "avatars", "code-3d"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/IfcOpenShell/IfcOpenShell",
+    "https://github.com/nortikin/sverchok",
+    "https://github.com/hlorus/CAD_Sketcher",
+    "https://github.com/domlysz/BlenderGIS",
+    "https://github.com/ahujasid/blender-mcp",
+    "https://github.com/vrm-c/vrm-specification",
+    "https://github.com/google-ai-edge/mediapipe",
+    "https://github.com/open-mmlab/mmpose"
+  ],
+  "investigation_queries": [
+    "free open source avatar rigging VRM Mixamo motion capture MediaPipe MMPose",
+    "Blender Python bpy procedural 3D add-ons Sverchok CAD Sketcher Bonsai IfcOpenShell"
+  ]
+}

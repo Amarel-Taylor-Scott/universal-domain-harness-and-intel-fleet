@@ -1,0 +1,57 @@
+{
+ "schema_id": "universal.frontier_restore_drill_receipt.v1",
+ "generated_at": "2026-12-27T05:45:35Z",
+ "lane_id": "stream_18_frontier_domain_and_restore_drill",
+ "provenance_tag": "recorded",
+ "all_passed": true,
+ "profiles_audited": 70,
+ "verifiers_registered": 22,
+ "verifiers_used_by_profiles": 22,
+ "missing_probe_links": [],
+ "restore_drills": [
+  {
+   "database": "spider_fleet.sqlite",
+   "passed": true,
+   "score": 100,
+   "metrics": {
+    "mode": "chaos_restore_drill",
+    "rows_recovered": 1744,
+    "rto_ms": 77.2833,
+    "backup_sha256": "fee507e6190b18a99c2cac7de45532df2c03fb149d140ae6b91a7aab3b7fd80d"
+   }
+  },
+  {
+   "database": "durable_queue.sqlite",
+   "passed": true,
+   "score": 100,
+   "metrics": {
+    "mode": "chaos_restore_drill",
+    "rows_recovered": 179,
+    "rto_ms": 1.8059,
+    "backup_sha256": "a5c0745d749fcc30f6b907dbd25665aeba8c28fe01f2bf210e79177e63ac501f"
+   }
+  },
+  {
+   "database": "hybrid_rag_graph.sqlite",
+   "passed": true,
+   "score": 100,
+   "metrics": {
+    "mode": "chaos_restore_drill",
+    "rows_recovered": 2525,
+    "rto_ms": 93.323,
+    "backup_sha256": "ab636e7d8cefffdace0d81c38268dbc845effbdc503a5a41d351b2ba0d62c599"
+   }
+  },
+  {
+   "database": "fox_improvement_ledger.sqlite",
+   "passed": true,
+   "score": 100,
+   "metrics": {
+    "mode": "chaos_restore_drill",
+    "rows_recovered": 12,
+    "rto_ms": 1.4609,
+    "backup_sha256": "52890e203633c5c5071965a348f5c02bc51797d7ed45d300493ccf0ddc078eb9"
+   }
+  }
+ ]
+}

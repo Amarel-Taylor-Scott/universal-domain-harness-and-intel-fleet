@@ -2,7 +2,7 @@
 
 Active scheduled autonomous spider streams.
 
-Total indexed entries: `17`
+Total indexed entries: `18`
 
 - **[Stream 01 Static Pricing Diff](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Monitors official static public pricing, fee, and quota pages across business software, cloud infrastructure, APIs, and commercial services.
 - **[Stream 02 Public Regulatory Api](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Polls official primary government and security JSON APIs for active exploited vulnerabilities, federal rules affecting businesses, and safety/enforcement recalls.
@@ -21,3 +21,4 @@ Total indexed entries: `17`
 - **[Stream 15 Meta Governance Auditor](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Continuously audits SQLite WAL RAG+Graph integrity, durable queue health, multi-tier hierarchy DAG validity, and AST/naming/PII/em-dash rule enforcement across all governed packages.
 - **[Stream 16 Meta Learning And Skill Factory](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Periodically mines live spider fleet telemetry, refusal feedback, durable job queues, Hybrid RAG + Graph, and continuous improver rollback ledgers to distill meta-learnings, incrementally evolve verified SKILL.md packages, and forge primary-source field guides and Intel drafts.
 - **[Stream 17 Continuous Github And Drive Sync](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Continuously exports verified zero-PII bits into graph/items.jsonl, syncs public GitHub repository for daily Intel feed ingestion, and uploads crash-consistent hot SQLite + SHA-256 verified backups to Google Drive.
+- **[Stream 18 Frontier Domain And Restore Drill](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Runs live non-destructive sandbox chaos restore drills (hot SQLite snapshot, SHA-256 check, stale WAL recovery, PRAGMA integrity_check, RTO timing) across all operational databases and audits harness-to-probe coverage.

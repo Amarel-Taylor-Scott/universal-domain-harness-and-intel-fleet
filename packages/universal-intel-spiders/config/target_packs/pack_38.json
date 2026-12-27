@@ -1,0 +1,19 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_38",
+  "pack_label": "Computer-Use, Browser Automation Agents & DOM Quarantine Benchmarks",
+  "domains": ["agents", "browser", "computer-use", "playwright", "security"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/browserbase/stagehand",
+    "https://github.com/Skyvern-AI/skyvern",
+    "https://github.com/magnitudedev/magnitude",
+    "https://github.com/steel-dev/steel-browser",
+    "https://github.com/AmberSahdev/Open-Interface",
+    "https://github.com/OS-Copilot/OS-Copilot",
+    "https://github.com/browser-use/browser-use"
+  ],
+  "investigation_queries": [
+    "open source browser automation computer use agent Playwright Stagehand Skyvern",
+    "DOM prompt injection stealth defense quarantine benchmarks for computer use agents"
+  ]
+}

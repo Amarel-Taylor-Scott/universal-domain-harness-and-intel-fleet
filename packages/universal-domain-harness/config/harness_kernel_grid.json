@@ -710,6 +710,258 @@
       "active": 4,
       "high": 4
     },
+    "vector_xyz_components": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 3,
+      "high": 3
+    },
+    "pair_divisor": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 2,
+      "high": 2
+    },
+    "metric_round_digits": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 4,
+      "high": 6
+    },
+    "hex_rgb_short_chars": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 3,
+      "high": 3
+    },
+    "hex_rgb_long_chars": {
+      "type": "integer_range",
+      "low": 6,
+      "active": 6,
+      "high": 6
+    },
+    "commercial_math_tolerance": {
+      "type": "float_range",
+      "low": 0.0001,
+      "active": 0.005,
+      "high": 0.05
+    },
+    "commercial_currency_tolerance": {
+      "type": "float_range",
+      "low": 0.01,
+      "active": 0.5,
+      "high": 5.0
+    },
+    "commercial_min_gross_margin": {
+      "type": "float_range",
+      "low": 0.15,
+      "active": 0.35,
+      "high": 0.85
+    },
+    "commercial_max_billable_hours_week": {
+      "type": "float_range",
+      "low": 20.0,
+      "active": 32.0,
+      "high": 40.0
+    },
+    "commercial_min_ltv_cac_ratio": {
+      "type": "float_range",
+      "low": 1.5,
+      "active": 3.0,
+      "high": 10.0
+    },
+    "pricing_max_age_days": {
+      "type": "integer_range",
+      "low": 7,
+      "active": 30,
+      "high": 90
+    },
+    "rig_weight_sum_tolerance": {
+      "type": "float_range",
+      "low": 0.001,
+      "active": 0.02,
+      "high": 0.1
+    },
+    "rig_matrix_elements": {
+      "type": "integer_range",
+      "low": 16,
+      "active": 16,
+      "high": 16
+    },
+    "stl_header_bytes": {
+      "type": "integer_range",
+      "low": 80,
+      "active": 80,
+      "high": 80
+    },
+    "stl_count_bytes": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 4,
+      "high": 4
+    },
+    "stl_triangle_record_bytes": {
+      "type": "integer_range",
+      "low": 50,
+      "active": 50,
+      "high": 50
+    },
+    "stl_vertex_bytes": {
+      "type": "integer_range",
+      "low": 12,
+      "active": 12,
+      "high": 12
+    },
+    "stl_volume_divisor": {
+      "type": "float_range",
+      "low": 6.0,
+      "active": 6.0,
+      "high": 6.0
+    },
+    "dfm_min_part_mm": {
+      "type": "float_range",
+      "low": 0.5,
+      "active": 1.0,
+      "high": 10.0
+    },
+    "dfm_max_build_volume_mm": {
+      "type": "float_range",
+      "low": 100.0,
+      "active": 400.0,
+      "high": 2000.0
+    },
+    "dfm_min_wall_thickness_mm": {
+      "type": "float_range",
+      "low": 0.4,
+      "active": 1.2,
+      "high": 5.0
+    },
+    "wcag_min_contrast_normal": {
+      "type": "float_range",
+      "low": 3.0,
+      "active": 4.5,
+      "high": 7.0
+    },
+    "wcag_luminance_offset": {
+      "type": "float_range",
+      "low": 0.05,
+      "active": 0.05,
+      "high": 0.05
+    },
+    "wcag_srgb_linear_cutoff": {
+      "type": "float_range",
+      "low": 0.03928,
+      "active": 0.03928,
+      "high": 0.04045
+    },
+    "wcag_srgb_linear_slope": {
+      "type": "float_range",
+      "low": 12.92,
+      "active": 12.92,
+      "high": 12.92
+    },
+    "wcag_srgb_gamma_offset": {
+      "type": "float_range",
+      "low": 0.055,
+      "active": 0.055,
+      "high": 0.055
+    },
+    "wcag_srgb_gamma_scale": {
+      "type": "float_range",
+      "low": 1.055,
+      "active": 1.055,
+      "high": 1.055
+    },
+    "wcag_srgb_gamma_exp": {
+      "type": "float_range",
+      "low": 2.4,
+      "active": 2.4,
+      "high": 2.4
+    },
+    "wcag_weight_red": {
+      "type": "float_range",
+      "low": 0.2126,
+      "active": 0.2126,
+      "high": 0.2126
+    },
+    "wcag_weight_green": {
+      "type": "float_range",
+      "low": 0.7152,
+      "active": 0.7152,
+      "high": 0.7152
+    },
+    "wcag_weight_blue": {
+      "type": "float_range",
+      "low": 0.0722,
+      "active": 0.0722,
+      "high": 0.0722
+    },
+    "a11y_max_inline_html_bytes": {
+      "type": "integer_range",
+      "low": 50000,
+      "active": 500000,
+      "high": 2000000
+    },
+    "action_max_quarantine_risk": {
+      "type": "integer_range",
+      "low": 10,
+      "active": 25,
+      "high": 60
+    },
+    "action_lure_penalty_points": {
+      "type": "integer_range",
+      "low": 20,
+      "active": 40,
+      "high": 80
+    },
+    "dr_max_rto_ms": {
+      "type": "integer_range",
+      "low": 250,
+      "active": 5000,
+      "high": 60000
+    },
+    "formal_min_obligations": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 2,
+      "high": 100
+    },
+    "protocol_min_temp_c": {
+      "type": "float_range",
+      "low": -196.0,
+      "active": -80.0,
+      "high": 0.0
+    },
+    "protocol_max_temp_c": {
+      "type": "float_range",
+      "low": 60.0,
+      "active": 125.0,
+      "high": 300.0
+    },
+    "protocol_max_ph": {
+      "type": "float_range",
+      "low": 14.0,
+      "active": 14.0,
+      "high": 14.0
+    },
+    "protocol_dilution_tolerance": {
+      "type": "float_range",
+      "low": 0.0001,
+      "active": 0.01,
+      "high": 0.1
+    },
+    "localization_max_expansion_ratio": {
+      "type": "float_range",
+      "low": 1.15,
+      "active": 1.45,
+      "high": 2.0
+    },
+    "sre_slo_math_tolerance": {
+      "type": "float_range",
+      "low": 0.001,
+      "active": 0.02,
+      "high": 0.1
+    },
     "allowed_spdx_licences": {
       "type": "choice",
       "values": [

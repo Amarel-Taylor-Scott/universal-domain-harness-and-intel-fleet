@@ -1602,6 +1602,15 @@ def run_media_to_spatial_probe(target: Path, output_dir: Path, grid: NodeGrid) -
     }
 
 
+from .domain_verification_probes import (
+    run_accessibility_and_action_probe,
+    run_commercial_arithmetic_probe,
+    run_eligibility_and_localization_probe,
+    run_formal_and_dimensional_probe,
+    run_migration_and_restore_probe,
+    run_skeletal_and_dfm_asset_probe,
+)
+
 VERIFIER_REGISTRY = {
     "web_visual_probe": run_web_visual_probe,
     "state_graph_probe": run_state_graph_probe,
@@ -1619,4 +1628,10 @@ VERIFIER_REGISTRY = {
     "database_and_governance_probe": run_database_and_governance_probe,
     "meta_artifact_and_skill_probe": run_meta_artifact_and_skill_probe,
     "media_to_spatial_probe": run_media_to_spatial_probe,
+    "commercial_arithmetic_probe": run_commercial_arithmetic_probe,
+    "skeletal_and_dfm_asset_probe": run_skeletal_and_dfm_asset_probe,
+    "accessibility_and_action_probe": run_accessibility_and_action_probe,
+    "migration_and_restore_probe": run_migration_and_restore_probe,
+    "formal_and_dimensional_probe": run_formal_and_dimensional_probe,
+    "eligibility_and_localization_probe": run_eligibility_and_localization_probe,
 }

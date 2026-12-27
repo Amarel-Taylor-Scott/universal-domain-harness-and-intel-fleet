@@ -2,7 +2,7 @@
 
 Cataloged public search engines, APIs, registries, and directories.
 
-Total indexed entries: `220`
+Total indexed entries: `240`
 
 - **[Hacker News Algolia Search](https://hn.algolia.com/api/v1/search)** (engine, tech community, recorded, conf 85/100): Public tech community index (hn_algolia, json) covering software, cloud, ai, startups, tools, pricing.
 - **[npm Registry Search API](https://registry.npmjs.org/-/v1/search)** (engine, package registry, recorded, conf 85/100): Public package registry index (npm_search, json) covering software, 3d, webgl, games, web, motion, tools.
@@ -224,3 +224,23 @@ Total indexed entries: `220`
 - **[Rerun Rust High-Performance 3D Spatial & Vision Viewer](https://github.com/rerun-io/rerun)** (engine, video to 3d, recorded, conf 85/100): Public video to 3d index (catalog_only, html) covering 3d, robotics, vision, rust.
 - **[Viser Python Web-Based 3D & 3DGS Visualization Server](https://github.com/nerfstudio-project/viser)** (engine, video to 3d, recorded, conf 85/100): Public video to 3d index (catalog_only, html) covering 3d, gaussian-splatting, python.
 - **[Browser-Use Playwright Computer-Use Agent Framework](https://github.com/browser-use/browser-use)** (engine, computer use, recorded, conf 85/100): Public computer use index (catalog_only, html) covering agents, browser, playwright, automation.
+- **[Stagehand AI Browser Automation Framework](https://github.com/browserbase/stagehand)** (engine, computer use, recorded, conf 85/100): Public computer use index (catalog_only, html) covering agents, browser, playwright.
+- **[Skyvern Vision + LLM Browser Workflow Engine](https://github.com/Skyvern-AI/skyvern)** (engine, computer use, recorded, conf 85/100): Public computer use index (catalog_only, html) covering agents, browser, automation.
+- **[Steel Open-Source Browser Sandbox API for AI Agents](https://github.com/steel-dev/steel-browser)** (engine, computer use, recorded, conf 85/100): Public computer use index (catalog_only, html) covering agents, browser, sandbox.
+- **[VRM Consortium 3D Humanoid Avatar Standard](https://github.com/vrm-c/vrm-specification)** (engine, rigging and mocap, recorded, conf 85/100): Public rigging and mocap index (catalog_only, html) covering rigging, avatars, gltf, 3d.
+- **[Google MediaPipe Holistic Pose & Face Mocap](https://github.com/google-ai-edge/mediapipe)** (engine, rigging and mocap, recorded, conf 85/100): Public rigging and mocap index (catalog_only, html) covering mocap, rigging, vision.
+- **[OpenMMLab MMPose 2D/3D Human Pose Estimation](https://github.com/open-mmlab/mmpose)** (engine, rigging and mocap, recorded, conf 85/100): Public rigging and mocap index (catalog_only, html) covering mocap, rigging, 3d.
+- **[Sverchok Parametric Geometry Node Add-On for Blender](https://github.com/nortikin/sverchok)** (engine, code 3d cad, recorded, conf 85/100): Public code 3d cad index (catalog_only, html) covering 3d, parametric, code-3d.
+- **[CAD Sketcher Constraint-Based Parametric 3D Add-On](https://github.com/hlorus/CAD_Sketcher)** (engine, code 3d cad, recorded, conf 85/100): Public code 3d cad index (catalog_only, html) covering cad, 3d, parametric.
+- **[Microsoft Z3 SMT Theorem Prover](https://github.com/Z3Prover/z3)** (engine, formal verification, recorded, conf 85/100): Public formal verification index (catalog_only, html) covering formal-verification, smt, proofs.
+- **[Lean 4 Mathlib4 Formalized Mathematics Library](https://github.com/leanprover-community/mathlib4)** (engine, formal verification, recorded, conf 85/100): Public formal verification index (catalog_only, html) covering formal-verification, lean4, proofs.
+- **[Dafny Verification-Aware Programming Language](https://github.com/dafny-lang/dafny)** (engine, formal verification, recorded, conf 85/100): Public formal verification index (catalog_only, html) covering formal-verification, specs, proofs.
+- **[KiCad Open-Source Schematic & PCB EDA Suite](https://gitlab.com/kicad/code/kicad)** (engine, hardware dfm, recorded, conf 85/100): Public hardware dfm index (catalog_only, html) covering hardware, pcb, dfm, eda.
+- **[Printables 3D Printable Parametric STL Catalog](https://www.printables.com/)** (engine, hardware dfm, recorded, conf 85/100): Public hardware dfm index (catalog_only, html) covering hardware, 3d-printing, stl, dfm.
+- **[Deque axe-core Automated WCAG 2.2 Accessibility Engine](https://github.com/dequelabs/axe-core)** (engine, web accessibility, recorded, conf 85/100): Public web accessibility index (catalog_only, html) covering accessibility, wcag, web.
+- **[Google Lighthouse Core Web Vitals & Accessibility Auditor](https://github.com/GoogleChrome/lighthouse)** (engine, web accessibility, recorded, conf 85/100): Public web accessibility index (catalog_only, html) covering web-perf, accessibility, vitals.
+- **[Litestream Continuous SQLite WAL Replication & DR](https://github.com/benbjohnson/litestream)** (engine, migrations and dr, recorded, conf 85/100): Public migrations and dr index (catalog_only, html) covering sqlite, disaster-recovery, backups.
+- **[Atlas Declarative Database Schema Migration Engine](https://github.com/ariga/atlas)** (engine, migrations and dr, recorded, conf 85/100): Public migrations and dr index (catalog_only, html) covering migrations, databases, sql.
+- **[Schemathesis OpenAPI & GraphQL Property-Based Contract Tester](https://github.com/schemathesis/schemathesis)** (engine, api contracts, recorded, conf 85/100): Public api contracts index (catalog_only, html) covering api-contracts, openapi, testing.
+- **[Grants.gov Federal Grant Opportunities Directory](https://www.grants.gov/)** (engine, grants and compliance, recorded, conf 85/100): Public grants and compliance index (catalog_only, html) covering grants, eligibility, government.
+- **[Weblate Open-Source Continuous Localization Platform](https://github.com/WeblateOrg/weblate)** (engine, localization, recorded, conf 85/100): Public localization index (catalog_only, html) covering localization, i18n, bilingual.

@@ -2,9 +2,9 @@
 
 *Combining lexical FTS5, deterministic vectors, typed supersession edges, and analytical Parquet stores*
 
-- **Generated (UTC):** `2026-12-27T05:23:13Z`
+- **Generated (UTC):** `2026-12-27T05:45:37Z`
 - **Provenance:** `recorded`
-- **Source Telemetry SHA-256:** `e45d21ce1bed2cd4739aa4d3311224941bae2f9ccf92fa6055cef39553400007`
+- **Source Telemetry SHA-256:** `4b8c71f3ecef3412d5a8c62a6ab8b0f500ff02b09863fd44dc30f2ee9b430245`
 
 ## Core Operating Principles
 
@@ -15,10 +15,10 @@
 
 ## Recorded Local Evidence
 
-- Spider fleet tracked sources: `489` with `273` live verified submissions and `66` enrichments.
-- Hybrid RAG + Graph store: `410` nodes and `709` typed edges across `6` isolated scopes.
+- Spider fleet tracked sources: `581` with `307` live verified submissions and `78` enrichments.
+- Hybrid RAG + Graph store: `411` nodes and `722` typed edges across `6` isolated scopes.
 - Continuous improver runs: `4` kept passes and `1` automatic git rollbacks.
-- Durable discovery queue: `100` queued candidates ready for graduation.
+- Durable discovery queue: `143` queued candidates ready for graduation.
 
 ## Distilled Meta-Learning Rules Applied
 

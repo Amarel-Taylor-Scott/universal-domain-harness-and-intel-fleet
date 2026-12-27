@@ -1,18 +1,18 @@
 {
  "schema_id": "universal.meta_learning_report.v1",
  "report_kind": "meta_learning_ledger",
- "generated_at": "2026-12-27T05:23:13Z",
+ "generated_at": "2026-12-27T05:45:37Z",
  "provenance_tag": "recorded",
  "stores_mined": {
   "fleet": {
    "available": true,
    "db_path": "packages/universal-intel-spiders/state/spider_fleet.sqlite",
-   "tracked_sources": 489,
-   "total_submissions": 273,
+   "tracked_sources": 581,
+   "total_submissions": 307,
    "submitted_states": {
     "refused": 1,
     "shown": 79,
-    "waiting": 193
+    "waiting": 227
    },
    "lane_yields": [
     {
@@ -26,11 +26,11 @@
     },
     {
      "lane_id": "stream_01_static_pricing_diff",
-     "total_attempts": 79,
-     "submitted": 68,
+     "total_attempts": 84,
+     "submitted": 72,
      "shown": 15,
-     "refused_or_precheck_failed": 11,
-     "avg_check_score": 92.7,
+     "refused_or_precheck_failed": 12,
+     "avg_check_score": 92.8,
      "acceptance_rate_0_100": 86
     },
     {
@@ -44,12 +44,30 @@
     },
     {
      "lane_id": "stream_13_directory_and_catalog_spider",
-     "total_attempts": 33,
-     "submitted": 12,
+     "total_attempts": 48,
+     "submitted": 17,
      "shown": 12,
-     "refused_or_precheck_failed": 21,
-     "avg_check_score": 64.0,
-     "acceptance_rate_0_100": 36
+     "refused_or_precheck_failed": 31,
+     "avg_check_score": 64.4,
+     "acceptance_rate_0_100": 35
+    },
+    {
+     "lane_id": "stream_18_frontier_domain_and_restore_drill",
+     "total_attempts": 19,
+     "submitted": 15,
+     "shown": 0,
+     "refused_or_precheck_failed": 4,
+     "avg_check_score": 64.1,
+     "acceptance_rate_0_100": 79
+    },
+    {
+     "lane_id": "stream_04_iterated_exemplar_miner",
+     "total_attempts": 39,
+     "submitted": 11,
+     "shown": 6,
+     "refused_or_precheck_failed": 28,
+     "avg_check_score": 62.0,
+     "acceptance_rate_0_100": 28
     },
     {
      "lane_id": "stream_09_federated_search_investigator",
@@ -61,13 +79,13 @@
      "acceptance_rate_0_100": 60
     },
     {
-     "lane_id": "stream_04_iterated_exemplar_miner",
-     "total_attempts": 30,
-     "submitted": 6,
-     "shown": 6,
-     "refused_or_precheck_failed": 24,
-     "avg_check_score": 62.0,
-     "acceptance_rate_0_100": 20
+     "lane_id": "stream_12_harness_fork_scout",
+     "total_attempts": 8,
+     "submitted": 8,
+     "shown": 3,
+     "refused_or_precheck_failed": 0,
+     "avg_check_score": 67.6,
+     "acceptance_rate_0_100": 100
     },
     {
      "lane_id": "stream_03_release_and_breaking_changes",
@@ -97,15 +115,6 @@
      "acceptance_rate_0_100": 80
     },
     {
-     "lane_id": "stream_12_harness_fork_scout",
-     "total_attempts": 3,
-     "submitted": 3,
-     "shown": 3,
-     "refused_or_precheck_failed": 0,
-     "avg_check_score": 71.7,
-     "acceptance_rate_0_100": 100
-    },
-    {
      "lane_id": "stream_08_browser_and_sitemap_investigator",
      "total_attempts": 12,
      "submitted": 2,
@@ -113,21 +122,12 @@
      "refused_or_precheck_failed": 10,
      "avg_check_score": 96.5,
      "acceptance_rate_0_100": 17
-    },
-    {
-     "lane_id": "operational_routine_pack",
-     "total_attempts": 6,
-     "submitted": 1,
-     "shown": 1,
-     "refused_or_precheck_failed": 5,
-     "avg_check_score": 73.0,
-     "acceptance_rate_0_100": 17
     }
    ],
    "refusal_reasons": [
     {
      "reason": "low_score",
-     "count": 115
+     "count": 126
     },
     {
      "reason": "[{'field': 'connections 1', 'why': 'it does not have the shape that work.txt describes'}]",
@@ -151,6 +151,10 @@
     },
     {
      "reason": "[{'field': 'example', 'why': \"it gives orders to a reader's AI\"}]",
+     "count": 9
+    },
+    {
+     "reason": "[{'field': 'example', 'why': 'markup is in it'}]",
      "count": 8
     },
     {
@@ -164,10 +168,6 @@
     {
      "reason": "this is already on the site",
      "count": 5
-    },
-    {
-     "reason": "[{'field': 'example', 'why': 'markup is in it'}]",
-     "count": 4
     },
     {
      "reason": "an address is in the text; the only link belongs in link",
@@ -370,20 +370,25 @@
      "existing_bits": 0
     }
    ],
-   "total_enrichments": 66
+   "total_enrichments": 78
   },
   "durable_queue": {
    "available": true,
    "db_path": "packages/universal-intel-spiders/state/durable_queue.sqlite",
    "status_counts": {
     "done": 36,
-    "queued": 100
+    "queued": 143
    },
    "kind_status_counts": [
     {
      "job_kind": "integrate_lateral_discovery",
      "status": "queued",
      "count": 56
+    },
+    {
+     "job_kind": "integrate_active_fork",
+     "status": "queued",
+     "count": 42
     },
     {
      "job_kind": "integrate_local_project",
@@ -396,14 +401,14 @@
      "count": 24
     },
     {
-     "job_kind": "integrate_local_project",
-     "status": "done",
+     "job_kind": "integrate_directory_entry",
+     "status": "queued",
      "count": 8
     },
     {
-     "job_kind": "integrate_directory_entry",
-     "status": "queued",
-     "count": 7
+     "job_kind": "integrate_local_project",
+     "status": "done",
+     "count": 8
     },
     {
      "job_kind": "integrate_active_fork",
@@ -413,126 +418,126 @@
    ],
    "graduation_candidates": [
     {
-     "job_id": 24,
-     "job_kind": "integrate_local_project",
-     "priority": 1.0,
-     "label": "claim-consistency-auditor",
+     "job_id": 279,
+     "job_kind": "integrate_active_fork",
+     "priority": 1330.0,
+     "label": "active_fork:pcvelz/superpowers",
      "url": "",
-     "origin": "local_workspace",
-     "created_at": "2026-12-26T20:30:09Z"
-    },
-    {
-     "job_id": 25,
-     "job_kind": "integrate_local_project",
-     "priority": 1.0,
-     "label": "cloud-ask",
-     "url": "",
-     "origin": "local_workspace",
-     "created_at": "2026-12-26T20:30:09Z"
-    },
-    {
-     "job_id": 26,
-     "job_kind": "integrate_local_project",
-     "priority": 1.0,
-     "label": "cloud-drive-atlas",
-     "url": "",
-     "origin": "local_workspace",
-     "created_at": "2026-12-26T20:30:09Z"
-    },
-    {
-     "job_id": 27,
-     "job_kind": "integrate_local_project",
-     "priority": 1.0,
-     "label": "colab-24d-massive-arena",
-     "url": "",
-     "origin": "local_workspace",
-     "created_at": "2026-12-26T20:30:09Z"
-    },
-    {
-     "job_id": 28,
-     "job_kind": "integrate_local_project",
-     "priority": 1.0,
-     "label": "colab-nano-ensemble-arena",
-     "url": "",
-     "origin": "local_workspace",
-     "created_at": "2026-12-26T20:30:09Z"
-    },
-    {
-     "job_id": 29,
-     "job_kind": "integrate_local_project",
-     "priority": 1.0,
-     "label": "colab-whitebox-scaling",
-     "url": "",
-     "origin": "local_workspace",
-     "created_at": "2026-12-26T20:30:09Z"
-    },
-    {
-     "job_id": 30,
-     "job_kind": "integrate_local_project",
-     "priority": 1.0,
-     "label": "content-remix-studio",
-     "url": "",
-     "origin": "local_workspace",
-     "created_at": "2026-12-26T20:30:09Z"
-    },
-    {
-     "job_id": 35,
-     "job_kind": "integrate_directory_entry",
-     "priority": 1.0,
-     "label": "Context Loss & Preloading",
-     "url": "https://medium.com/@mattdesl/non-intrusive-webgl-cebd176c281d#.gyc6h9mr5",
      "origin": "",
-     "created_at": "2026-12-26T20:43:09Z"
+     "created_at": "2026-12-27T05:43:38Z"
     },
     {
-     "job_id": 36,
-     "job_kind": "integrate_directory_entry",
-     "priority": 1.0,
-     "label": "WebGL Off the Main Thread",
-     "url": "https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/",
+     "job_id": 280,
+     "job_kind": "integrate_active_fork",
+     "priority": 446.0,
+     "label": "active_fork:lucianghinda/rubypowers",
+     "url": "",
      "origin": "",
-     "created_at": "2026-12-26T20:43:11Z"
+     "created_at": "2026-12-27T05:43:39Z"
     },
     {
-     "job_id": 37,
-     "job_kind": "integrate_directory_entry",
-     "priority": 1.0,
-     "label": "Optimizing Scenes for Better WebGL Performance",
-     "url": "https://www.soft8soft.com/docs/manual/en/introduction/Optimizing-WebGL-performance.html",
+     "job_id": 273,
+     "job_kind": "integrate_active_fork",
+     "priority": 300.0,
+     "label": "active_fork:karasukaigan/skills-zh",
+     "url": "",
      "origin": "",
-     "created_at": "2026-12-26T20:43:15Z"
+     "created_at": "2026-12-27T05:43:27Z"
     },
     {
-     "job_id": 38,
-     "job_kind": "integrate_directory_entry",
-     "priority": 1.0,
-     "label": "First steps in WebGL",
-     "url": "https://dev.to/aralroca/first-steps-in-webgl-385c",
+     "job_id": 281,
+     "job_kind": "integrate_active_fork",
+     "priority": 150.0,
+     "label": "active_fork:repozy/superpowers-optimized",
+     "url": "",
      "origin": "",
-     "created_at": "2026-12-26T20:43:19Z"
+     "created_at": "2026-12-27T05:43:40Z"
     },
     {
-     "job_id": 39,
-     "job_kind": "integrate_lateral_discovery",
-     "priority": 1.0,
-     "label": "lateral_repo:similar:furox-art/quantum-reasoning-skill",
-     "url": "https://github.com/Furox-Art/quantum-reasoning-skill",
+     "job_id": 282,
+     "job_kind": "integrate_active_fork",
+     "priority": 136.0,
+     "label": "active_fork:qqhard/superpowers-ml",
+     "url": "",
      "origin": "",
-     "created_at": "2026-12-26T20:54:58Z"
+     "created_at": "2026-12-27T05:43:42Z"
+    },
+    {
+     "job_id": 283,
+     "job_kind": "integrate_active_fork",
+     "priority": 103.0,
+     "label": "active_fork:bryanhoo/superpowers-ccg",
+     "url": "",
+     "origin": "",
+     "created_at": "2026-12-27T05:43:44Z"
+    },
+    {
+     "job_id": 284,
+     "job_kind": "integrate_active_fork",
+     "priority": 76.0,
+     "label": "active_fork:fryga-io/superpowers-rails",
+     "url": "",
+     "origin": "",
+     "created_at": "2026-12-27T05:43:45Z"
+    },
+    {
+     "job_id": 245,
+     "job_kind": "integrate_active_fork",
+     "priority": 61.0,
+     "label": "active_fork:intgworld/claude-code-flow",
+     "url": "",
+     "origin": "",
+     "created_at": "2026-12-27T05:42:22Z"
+    },
+    {
+     "job_id": 251,
+     "job_kind": "integrate_active_fork",
+     "priority": 52.0,
+     "label": "active_fork:abel533/claude-code",
+     "url": "",
+     "origin": "",
+     "created_at": "2026-12-27T05:42:46Z"
+    },
+    {
+     "job_id": 274,
+     "job_kind": "integrate_active_fork",
+     "priority": 50.0,
+     "label": "active_fork:utarn/engineer-skills",
+     "url": "",
+     "origin": "",
+     "created_at": "2026-12-27T05:43:27Z"
+    },
+    {
+     "job_id": 275,
+     "job_kind": "integrate_active_fork",
+     "priority": 48.0,
+     "label": "active_fork:ninehills/mattpocock-skills",
+     "url": "",
+     "origin": "",
+     "created_at": "2026-12-27T05:43:29Z"
+    },
+    {
+     "job_id": 276,
+     "job_kind": "integrate_active_fork",
+     "priority": 43.0,
+     "label": "active_fork:timothyvang/grill-me",
+     "url": "",
+     "origin": "",
+     "created_at": "2026-12-27T05:43:31Z"
     }
    ]
   },
   "hybrid_rag_graph": {
    "available": true,
    "db_path": "packages/universal-domain-harness/state/hybrid_rag_graph.sqlite",
-   "total_nodes": 410,
-   "total_edges": 709,
+   "total_nodes": 411,
+   "total_edges": 722,
    "scopes": {
     "relation_atlas": 297,
     "live_harness_forks": 50,
     "jagged_frontier_memory": 25,
     "live_foia_rag": 19,
-    "meta_learning_memory": 17,
+    "meta_learning_memory": 18,
     "demo_foia_audit": 2
    },
    "edge_kinds": {
@@ -541,13 +546,13 @@
     "measured_by": 87,
     "tangential_to": 75,
     "opposite_of": 68,
+    "derived_from": 59,
     "adjacent_to": 50,
     "conceptualizes": 49,
-    "derived_from": 47,
     "complements": 47,
     "built_on": 44,
     "belongs_to": 42,
-    "newer_than": 4,
+    "newer_than": 5,
     "transforms_to": 2,
     "replaces_cheaper": 2,
     "organizes": 2,
@@ -727,8 +732,8 @@
    "source_store": "spider_fleet.sqlite",
    "provenance_tag": "recorded",
    "confidence_0_100": 99,
-   "observed_occurrences": 273,
-   "summary": "Live fleet recorded 273 submissions across 489 sources (79 shown, 1 refused, 66 enrichments).",
+   "observed_occurrences": 307,
+   "summary": "Live fleet recorded 307 submissions across 581 sources (79 shown, 1 refused, 78 enrichments).",
    "rule_action": "Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.",
    "evidence_refs": [
     "packages/universal-intel-spiders/state/spider_fleet.sqlite",
@@ -784,8 +789,8 @@
    "source_store": "hybrid_rag_graph.sqlite",
    "provenance_tag": "recorded",
    "confidence_0_100": 85,
-   "observed_occurrences": 410,
-   "summary": "Hybrid RAG + Graph holds 410 nodes and 709 typed edges across 6 isolated scopes (feedback events: 0).",
+   "observed_occurrences": 411,
+   "summary": "Hybrid RAG + Graph holds 411 nodes and 722 typed edges across 6 isolated scopes (feedback events: 0).",
    "rule_action": "Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.",
    "evidence_refs": [
     "packages/universal-domain-harness/state/hybrid_rag_graph.sqlite",
@@ -799,8 +804,8 @@
    "source_store": "durable_queue.sqlite",
    "provenance_tag": "recorded",
    "confidence_0_100": 85,
-   "observed_occurrences": 100,
-   "summary": "Durable queue holds 100 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.",
+   "observed_occurrences": 143,
+   "summary": "Durable queue holds 143 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.",
    "rule_action": "Drain highest-priority queued discoveries into declarative target packs, Relation Atlas entries, or verified skill blueprints on each Stream 16 cycle.",
    "evidence_refs": [
     "packages/universal-intel-spiders/state/durable_queue.sqlite",
@@ -812,12 +817,12 @@
   "learnings_count": 12,
   "rag_nodes_written": 13,
   "rag_edges_written": 13,
-  "tracked_sources": 489,
-  "total_submissions": 273,
-  "queued_graduations": 100,
+  "tracked_sources": 581,
+  "total_submissions": 307,
+  "queued_graduations": 143,
   "kept_improver_passes": 4,
   "reverted_improver_passes": 1
  },
- "sha256": "e45d21ce1bed2cd4739aa4d3311224941bae2f9ccf92fa6055cef39553400007",
+ "sha256": "4b8c71f3ecef3412d5a8c62a6ab8b0f500ff02b09863fd44dc30f2ee9b430245",
  "passed": true
 }

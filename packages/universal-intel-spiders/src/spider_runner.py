@@ -56,7 +56,15 @@ def run_lane(
         dispatcher = IntelDispatcher(grid, ledger, dry_run=dry_run)
         dispatcher.ensure_sender_key()
 
-        if not dry_run and handler_name not in ("demand_and_freshness_stream", "grid_autotuner_stream", "ecosystem_integrator_stream"):
+        if not dry_run and handler_name not in (
+            "demand_and_freshness_stream",
+            "grid_autotuner_stream",
+            "ecosystem_integrator_stream",
+            "meta_governance_auditor_stream",
+            "meta_learning_factory_stream",
+            "continuous_release_and_backup_stream",
+            "frontier_restore_and_readiness_stream",
+        ):
             cap_ok, cap_info = dispatcher.has_queue_capacity()
             if not cap_ok:
                 stats = {

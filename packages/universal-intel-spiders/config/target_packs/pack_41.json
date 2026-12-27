@@ -1,0 +1,19 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_41",
+  "pack_label": "WCAG Accessibility, Core Web Vitals, Zero-Loss Schema Migrations & DR Chaos Drills",
+  "domains": ["accessibility", "web-perf", "migrations", "disaster-recovery", "sre"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/dequelabs/axe-core",
+    "https://github.com/GoogleChrome/lighthouse",
+    "https://github.com/benbjohnson/litestream",
+    "https://github.com/sqlalchemy/alembic",
+    "https://github.com/ariga/atlas",
+    "https://github.com/schemathesis/schemathesis",
+    "https://github.com/open-telemetry/opentelemetry-collector"
+  ],
+  "investigation_queries": [
+    "axe-core Lighthouse WCAG 2.2 automated accessibility contrast CI",
+    "Litestream Alembic Atlas zero downtime SQLite Postgres migration rollback chaos DR"
+  ]
+}

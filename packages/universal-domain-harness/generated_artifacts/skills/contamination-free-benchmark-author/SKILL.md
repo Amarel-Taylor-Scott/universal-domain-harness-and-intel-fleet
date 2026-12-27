@@ -1,9 +1,9 @@
 ---
 name: contamination-free-benchmark-author
 description: Design, de-contaminate, and audit deterministic evaluation suites with SHA-256 public_dev vs sealed_heldout split isolation, benign twins, objective oracles, and zero answer leaks.
-version: 1.5.0
+version: 1.6.0
 provenance_tag: recorded
-generated_at: 2026-12-27T05:23:13Z
+generated_at: 2026-12-27T05:45:37Z
 grounded_learnings_count: 1
 ---
 
@@ -11,7 +11,7 @@ grounded_learnings_count: 1
 
 Design, de-contaminate, and audit deterministic evaluation suites with SHA-256 public_dev vs sealed_heldout split isolation, benign twins, objective oracles, and zero answer leaks.
 
-Grounded against live local telemetry on 2026-12-27: 273 fleet submissions, 410 RAG graph nodes, 4 kept / 1 reverted improver passes, 100 queued graduation jobs.
+Grounded against live local telemetry on 2026-12-27: 307 fleet submissions, 411 RAG graph nodes, 4 kept / 1 reverted improver passes, 143 queued graduation jobs.
 
 ## When To Use
 
@@ -44,3 +44,4 @@ python3 packages/universal-domain-harness/src/harness_cli.py verify --profile op
 - `2026-12-27` (v3): Synthesized/updated from `bea277afe56a` with 1 empirical anti-patterns (recorded).
 - `2026-12-27` (v4): Synthesized/updated from `dcdc6fec6bc6` with 1 empirical anti-patterns (recorded).
 - `2026-12-27` (v5): Synthesized/updated from `e45d21ce1bed` with 1 empirical anti-patterns (recorded).
+- `2026-12-27` (v6): Synthesized/updated from `4b8c71f3ecef` with 1 empirical anti-patterns (recorded).

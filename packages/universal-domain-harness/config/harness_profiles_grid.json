@@ -1345,6 +1345,357 @@
         "allow_private_tenant_leak": false,
         "default_topic": "release-and-backup-ops"
       }
+    },
+    "profile_service_pricing_ops": {
+      "alias": "open-trade-pricebook-ops",
+      "display_name": "OpenTradePricebookOps Markup, Margin & Flat-Rate Estimating Harness",
+      "summary": "Field-service and trade-shop pricing harness enforcing exact markup-vs-margin math, realistic billable-hour recovery (<= 32 hrs/week), labor burden multipliers, Good/Better/Best flat-rate monotonicity, and change-order profit protection.",
+      "preflight_queries": [
+        "hourly labor rates job pricing benchmarks home service trades",
+        "wholesale building materials HVAC equipment supplier pricing",
+        "flat rate menu book markup vs margin labor burden",
+        "software pricing cleaning home service businesses"
+      ],
+      "ask_template": "audit or construct trade pricebook and flat-rate tiers for {task} verifying markup vs margin math burden recovery and tier monotonicity",
+      "verifiers": ["commercial_arithmetic_probe", "policy_and_code_probe"],
+      "required_deliverables": ["pricebook_schedule_json", "margin_audit_receipt_json"],
+      "synthesis_rules": [
+        "Always distinguish markup ((price - cost)/cost) from gross margin ((price - cost)/price) and verify every line item mechanically.",
+        "Model realistic weekly billable hours (<= 32 hrs/wk) and full labor burden multiplier (> 1.0) before quoting flat-rate tiers."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "trade-pricebooks-and-estimating"
+      }
+    },
+    "profile_pricing_diff_auditor": {
+      "alias": "open-cost-trap-auditor",
+      "display_name": "OpenCostTrapAuditor SaaS TCO, 30-Day Recheck & Renewal Diff Harness",
+      "summary": "Audits small-business software, payroll, bookkeeping, and cloud API pricing against primary pages, verifying exact multi-seat TCO math, hidden SMS/payment/annual-lock cost traps, <= 30-day freshness, and newer_than price diffs.",
+      "preflight_queries": [
+        "rechecks small business software prices older than 30 days cost traps",
+        "payroll software pricing per employee small businesses compared",
+        "receipt scanning bookkeeping automation pricing small businesses",
+        "automated weekly competitor price review monitoring SMBs"
+      ],
+      "ask_template": "audit current software pricing and hidden cost traps for {task} verifying multi-seat TCO math and 30-day freshness",
+      "verifiers": ["commercial_arithmetic_probe", "policy_and_code_probe"],
+      "required_deliverables": ["pricing_diff_audit_json", "tco_comparison_receipt"],
+      "synthesis_rules": [
+        "Compute exact monthly TCO at realistic team sizes (1, 5, 25 seats) including mandatory add-ons, payment processing surcharges, and annual billing locks.",
+        "Flag any pricing snapshot older than 30 days as stale and record newer_than supersession edges when vendor prices change."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "saas-pricing-and-cost-traps"
+      }
+    },
+    "profile_browser_action_agent": {
+      "alias": "open-computer-use-agent",
+      "display_name": "OpenComputerUseAgent Quarantine-Gated Browser & Desktop Execution Harness",
+      "summary": "Safe browser and GUI automation harness (Playwright, Stagehand, Browser-Use, Skyvern) enforcing pre-action invisible-Unicode and DOM prompt-injection quarantine, read-vs-write confirmation tiers, and before/after DOM postcondition hashes.",
+      "preflight_queries": [
+        "agents that use a computer or a browser",
+        "Playwright Stagehand browser-use DOM automation",
+        "prompt injection DOM stealth defense quarantine",
+        "GUI agent postcondition verification benchmark OSWorld"
+      ],
+      "ask_template": "design or execute a quarantine-gated browser or desktop automation workflow for {task} verifying DOM safety and postconditions",
+      "verifiers": ["accessibility_and_action_probe", "policy_and_code_probe"],
+      "required_deliverables": ["browser_action_receipt_json", "postcondition_diff_log"],
+      "synthesis_rules": [
+        "Scan every untrusted DOM excerpt for invisible Unicode Cf characters and prompt-injection lures before clicking or typing.",
+        "Require explicit owner approval before any write, payment, or destructive action and never attempt CAPTCHA or access-control bypasses."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "browser-and-computer-use-agents"
+      }
+    },
+    "profile_skeletal_rigging_mocap": {
+      "alias": "open-rig-mocap-studio",
+      "display_name": "OpenRigMocapStudio 3D Character Rigging, Retargeting & Mocap Harness",
+      "summary": "Skeletal character rigging, VRM/Mixamo/Godot Skeleton3D retargeting, Blender Rigify/bpy code-rigging, and video motion-capture harness mechanically verifying acyclic bone hierarchies, inverse bind matrices, and normalized skin weights (sum == 1.0).",
+      "preflight_queries": [
+        "free avatar rigging and motion capture tools creators",
+        "Blender add-ons scripts making 3D with code Rigify",
+        "glTF 2.0 skins inverseBindMatrices WEIGHTS_0 normalization",
+        "MediaPipe Holistic Rokoko Mixamo VRM retargeting"
+      ],
+      "ask_template": "build or audit a 3D skeletal character rig or motion-capture pipeline for {task} verifying acyclic bones and normalized skin weights",
+      "verifiers": ["skeletal_and_dfm_asset_probe", "mesh_asset_probe"],
+      "required_deliverables": ["rigged_character_gltf", "skeletal_audit_receipt_json"],
+      "synthesis_rules": [
+        "Guarantee an acyclic bone hierarchy, exact joint-to-inverseBindMatrices parity, and normalized vertex skin weights summing to 1.0 within 0.02.",
+        "Keep humanoid bone naming aligned with glTF/VRM/Mixamo retargeting conventions and verify animation targets mechanically."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "rigging-and-motion-capture"
+      }
+    },
+    "profile_formal_spec_verifier": {
+      "alias": "open-formal-verifier",
+      "display_name": "OpenFormalVerifier Proof Obligations, SMT & Spec-Driven Verification Harness",
+      "summary": "Formal verification harness covering Lean 4, Verus, Kani, TLA+, and Z3/SMT-LIB specifications, mechanically rejecting proof cheats (sorry, admit, assume_unchecked), counting verified proof obligations, and checking solver satisfaction.",
+      "preflight_queries": [
+        "Lean 4 Verus Kani formal verification Rust theorem proving",
+        "Z3 SMT-LIB solver unsatisfiability invariant proofs",
+        "TLA+ temporal logic distributed state machine model checking",
+        "zero sorry proof verification formal methods benchmark"
+      ],
+      "ask_template": "author and mechanically audit formal verification invariants or proofs for {task} with zero sorry or cheat tokens",
+      "verifiers": ["formal_and_dimensional_probe", "policy_and_code_probe"],
+      "required_deliverables": ["formal_spec_file", "formal_verification_receipt_json"],
+      "synthesis_rules": [
+        "Fail closed on any sorry, admit, assume_unchecked, or vacuous axiom shortcut.",
+        "Encode concrete safety invariants and verify zero counterexamples via Z3, Lean, Verus, Kani, or TLA+."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "formal-verification"
+      }
+    },
+    "profile_hardware_manufacturing_forge": {
+      "alias": "open-hardware-dfm-forge",
+      "display_name": "OpenHardwareDFMForge Watertight CAD, PCB ERC/DRC & Embedded Forge Harness",
+      "summary": "Parametric hardware, 3D-printing/CNC DFM, and PCB engineering harness (OpenSCAD, CadQuery, build123d, KiCad) mechanically verifying watertight manifold STL edges, positive outward volume, build-plate tolerances, wall thickness, and zero ERC/DRC violations.",
+      "preflight_queries": [
+        "CadQuery build123d OpenSCAD parametric watertight STL CAD",
+        "KiCad CLI schematic ERC PCB DRC manufacturing rules",
+        "3D printing CNC DFM wall thickness tolerance overhang rules",
+        "open source embedded Rust firmware hardware BOM"
+      ],
+      "ask_template": "design and mechanically verify a manufacturable CAD part or PCB layout for {task} checking watertight manifoldness and DFM bounds",
+      "verifiers": ["skeletal_and_dfm_asset_probe", "policy_and_code_probe"],
+      "required_deliverables": ["watertight_part_stl", "manufacturing_dfm_audit_json"],
+      "synthesis_rules": [
+        "Verify every STL export is strictly watertight (every directed edge paired with its reverse twin) with positive outward volume and safe wall thickness.",
+        "Require zero KiCad ERC and DRC violations and primary-source BOM part numbers before manufacturing sign-off."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "hardware-cad-and-dfm"
+      }
+    },
+    "profile_frontend_perf_accessibility": {
+      "alias": "open-web-perf-a11y",
+      "display_name": "OpenWebPerfA11y WCAG 2.2 Contrast, Landmarks & Core Web Vitals Harness",
+      "summary": "Web accessibility and performance engineering harness auditing exact WCAG 2.2 luminance contrast (>= 4.5:1), semantic landmarks, image alt coverage, responsive viewport configuration, payload budgets, and headless browser vitals.",
+      "preflight_queries": [
+        "WCAG 2.2 color contrast luminance ratio 4.5 accessibility",
+        "Core Web Vitals LCP CLS INP performance optimization",
+        "axe-core Lighthouse headless accessibility audit",
+        "semantic HTML keyboard navigation focus visibility"
+      ],
+      "ask_template": "audit and optimize web accessibility and performance for {task} enforcing WCAG 2.2 contrast landmarks and payload budgets",
+      "verifiers": ["accessibility_and_action_probe", "web_visual_probe"],
+      "threshold_overrides": {
+        "min_visual_entropy_bits": 2.0,
+        "min_visual_edge_density": 0.02,
+        "min_visual_dynamic_range": 60,
+        "max_highlight_clip_ratio": 0.65
+      },
+      "required_deliverables": ["verified_accessible_html", "wcag_audit_receipt_json"],
+      "synthesis_rules": [
+        "Verify WCAG 2.2 text-to-background luminance contrast >= 4.5:1 mathematically rather than guessing visually.",
+        "Require lang attribute, responsive viewport meta, main/h1 landmarks, complete img alt text, and tight payload budgets."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "web-accessibility-and-perf"
+      }
+    },
+    "profile_data_pipeline_migration": {
+      "alias": "open-data-migration-guard",
+      "display_name": "OpenDataMigrationGuard Zero-Loss Forward, Idempotent & Rollback ETL Harness",
+      "summary": "Database migration and ETL reliability harness executing LIVE isolated SQLite sandbox roundtrips (seed -> forward migration -> integrity & row conservation -> idempotency re-run -> rollback verification) before touching production data.",
+      "preflight_queries": [
+        "SQLite Postgres DuckDB zero downtime schema migration rollback",
+        "idempotent database migrations row count checksum verification",
+        "Alembic Atlas Sqitch Litestream database migration guard",
+        "Parquet ETL schema evolution backward compatibility"
+      ],
+      "ask_template": "author and sandbox-verify a zero-loss idempotent schema migration or ETL pipeline for {task}",
+      "verifiers": ["migration_and_restore_probe", "policy_and_code_probe"],
+      "required_deliverables": ["schema_migration_plan_json", "sandbox_roundtrip_receipt_json"],
+      "synthesis_rules": [
+        "Never run unverified schema DDL on production; always prove forward row conservation, idempotency, and clean rollback in an isolated sandbox first.",
+        "Check PRAGMA integrity_check and foreign key constraints after both forward and rollback phases."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "database-migrations-and-etl"
+      }
+    },
+    "profile_eligibility_and_compliance": {
+      "alias": "open-grants-and-compliance",
+      "display_name": "OpenGrantsAndCompliance Cloud Credits, Fellowships & Insurance Eligibility Harness",
+      "summary": "Audits AI startup cloud credits, research grants/fellowships, business liability/auto insurance benchmarks, and municipal permits against primary URLs, active deadlines, and structured boolean eligibility matrices.",
+      "preflight_queries": [
+        "cloud credits and grants for young AI companies",
+        "open fellowships and grants for AI safety research",
+        "business general liability commercial auto insurance cost benchmarks",
+        "SBA SBIR federal small business grants eligibility"
+      ],
+      "ask_template": "audit grant, cloud credit, fellowship, or insurance eligibility for {task} verifying primary URLs active deadlines and boolean criteria",
+      "verifiers": ["eligibility_and_localization_probe", "policy_and_code_probe"],
+      "required_deliverables": ["eligibility_audit_json", "deadline_calendar_receipt"],
+      "synthesis_rules": [
+        "Reject expired deadlines automatically and require primary https:// program pages for every listed benefit or coverage limit.",
+        "Evaluate every qualifying criterion as an explicit boolean so eligibility verdicts are 100% reproducible."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "grants-credits-and-insurance"
+      }
+    },
+    "profile_multilingual_localization": {
+      "alias": "open-bilingual-localization",
+      "display_name": "OpenBilingualLocalization Parity, Glossary & UI Expansion-Budget Harness",
+      "summary": "Bilingual and multi-market localization harness (English/Spanish trade SOPs, Spanish prompt marketplaces, cross-border remittance guides) verifying 100% key parity, placeholder preservation, numeric fidelity, glossary compliance, and UI expansion budgets.",
+      "preflight_queries": [
+        "Spanish language prompt product pricing marketplaces",
+        "remittance fee comparisons Philippines transfers",
+        "bilingual English Spanish truck SOP checklists trades",
+        "i18n localization placeholder validation UI expansion budget"
+      ],
+      "ask_template": "localize and mechanically verify multilingual content or UI bundles for {task} enforcing placeholder numeric and expansion parity",
+      "verifiers": ["eligibility_and_localization_probe", "policy_and_code_probe"],
+      "required_deliverables": ["localization_bundle_json", "parity_audit_receipt_json"],
+      "synthesis_rules": [
+        "Verify every format placeholder ({var}) and numeric/currency value is preserved identically across all target locales.",
+        "Enforce text-expansion ceilings (<= 1.45x) and domain glossary consistency so captions and buttons never clip."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "multilingual-localization"
+      }
+    },
+    "profile_resilience_chaos_drill": {
+      "alias": "open-chaos-dr-drill",
+      "display_name": "OpenChaosDRDrill Sandbox Backup-Restore, Fault-Injection & RTO Harness",
+      "summary": "Continuous disaster-recovery and chaos-testing harness that takes real backup artifacts, restores them inside disposable sandboxes, injects controlled faults (stale WAL sidecars, SHA-256 checks), and measures actual RTO/RPO without touching live production.",
+      "preflight_queries": [
+        "SQLite WAL backup restore chaos testing integrity_check",
+        "disaster recovery RTO RPO drill automation",
+        "Litestream rclone checksum verified restore drill",
+        "chaos engineering fault injection safe sandbox"
+      ],
+      "ask_template": "execute a non-destructive sandbox backup-restore and chaos fault drill for {task} measuring integrity and RTO",
+      "verifiers": ["migration_and_restore_probe", "database_and_governance_probe"],
+      "required_deliverables": ["restore_drill_spec_json", "chaos_rto_receipt_json"],
+      "synthesis_rules": [
+        "Treat any backup as unverified until a real sandbox restore passes SHA-256 parity, PRAGMA integrity_check, and RTO budget checks.",
+        "Confine every chaos fault strictly to disposable sandbox copies; never inject faults into live production files."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "disaster-recovery-and-chaos"
+      }
+    },
+    "profile_scientific_protocol_verifier": {
+      "alias": "open-bio-protocol-verifier",
+      "display_name": "OpenBioProtocolVerifier SI Dimensional, Dilution & Citation Audit Harness",
+      "summary": "Lawful educational and research protocol verification harness checking SI/molar dilution conservation (C1*V1 == C2*V2), temperature and pH physical safety ranges, and primary DOI/PubMed/ClinicalTrials.gov citations.",
+      "preflight_queries": [
+        "PyLabRobot open wet-lab protocol reproducibility",
+        "molarity dilution conservation SI units verification",
+        "PubMed ClinicalTrials.gov primary citation API",
+        "reproducible scientific protocol dimensional audit"
+      ],
+      "ask_template": "verify SI units, dilution conservation, physical bounds, and primary literature citations for research protocol {task}",
+      "verifiers": ["formal_and_dimensional_probe", "policy_and_code_probe"],
+      "required_deliverables": ["scientific_protocol_json", "dimensional_audit_receipt_json"],
+      "synthesis_rules": [
+        "Verify exact molar/volumetric conservation (C1*V1 == C2*V2) and physical temperature/pH bounds deterministically.",
+        "Attach primary DOI or official registry citations to every empirical parameter."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "scientific-protocol-verification"
+      }
+    },
+    "profile_network_api_contract_tester": {
+      "alias": "open-api-contract-verifier",
+      "display_name": "OpenAPIContractVerifier Schema Diff & Backward-Compatibility Harness",
+      "summary": "Deterministic REST, GraphQL, and MCP tool-schema contract harness diffing baseline vs candidate endpoints to catch removed routes, dropped response fields, and unversioned new required request parameters before release.",
+      "preflight_queries": [
+        "OpenAPI breaking change diff backward compatibility",
+        "Model Context Protocol JSON-RPC schema contract testing",
+        "GraphQL schema compatibility check CI gate",
+        "Schemathesis contract fuzzing REST API"
+      ],
+      "ask_template": "audit API or MCP schema evolution for {task} catching breaking removals or unversioned required parameters",
+      "verifiers": ["formal_and_dimensional_probe", "policy_and_code_probe"],
+      "required_deliverables": ["api_contract_diff_json", "compatibility_receipt_json"],
+      "synthesis_rules": [
+        "Fail closed on any removed endpoint, dropped response field, or newly required request parameter unless major_version_bumped is explicitly true.",
+        "Verify zero PII or live tokens inside example request/response fixtures."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "api-contract-verification"
+      }
+    },
+    "profile_observability_incident_sre": {
+      "alias": "open-sre-incident-replay",
+      "display_name": "OpenSREIncidentReplay SLO Burn-Rate & Deterministic Postmortem Harness",
+      "summary": "Site reliability and incident postmortem harness verifying exact SLO error-budget minutes, multi-window burn-rate arithmetic, chronological timeline ordering, and tracked remediation actions.",
+      "preflight_queries": [
+        "Google SRE error budget burn rate alerting math",
+        "OpenTelemetry structured logging tracing correlation",
+        "blameless incident postmortem timeline verification",
+        "Prometheus Grafana SLO alert threshold formulas"
+      ],
+      "ask_template": "audit SLO error-budget burn rate and incident postmortem timeline for {task}",
+      "verifiers": ["formal_and_dimensional_probe", "policy_and_code_probe"],
+      "required_deliverables": ["sre_incident_replay_json", "slo_burn_receipt_json"],
+      "synthesis_rules": [
+        "Compute error-budget minutes (window * (1 - SLO)) and burn rate (observed_bad / (1 - SLO)) mechanically to prevent misconfigured alerts.",
+        "Require monotonically ordered UTC timeline events and concrete remediation owners/actions."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "sre-observability-and-slo"
+      }
+    },
+    "profile_unit_economics_planner": {
+      "alias": "open-unit-economics-auditor",
+      "display_name": "OpenUnitEconomicsAuditor Deterministic CAC, LTV, Payback & Burn Harness",
+      "summary": "Financial modeling and SaaS/AI-ops unit-economics harness verifying exact LTV = (ARPU * GrossMargin) / Churn, CAC payback months, LTV:CAC floors (>= 3.0), and inference/cloud burn ceilings with zero spreadsheet-formula drift.",
+      "preflight_queries": [
+        "SaaS unit economics LTV CAC payback formula benchmarks",
+        "AI inference token cost gross margin optimization",
+        "small business cash flow break even sensitivity analysis",
+        "cloud compute burn ceiling monitoring"
+      ],
+      "ask_template": "audit SaaS or operational unit economics model for {task} verifying LTV, CAC payback, and gross-margin equations",
+      "verifiers": ["commercial_arithmetic_probe", "numeric_kernel_probe"],
+      "required_deliverables": ["unit_economics_model_json", "economics_verification_receipt"],
+      "synthesis_rules": [
+        "Label every assumption recorded, benchmark, or modeled and verify LTV and payback equations mechanically.",
+        "Flag any model where LTV:CAC drops below floor or gross margin omits compute/API variable costs."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "unit-economics-and-finance"
+      }
     }
   }
 }

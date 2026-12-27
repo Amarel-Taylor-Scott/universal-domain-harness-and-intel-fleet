@@ -6,9 +6,9 @@ A zero-paid-model, retrieval-first, headless-verified autonomous engineering, in
 
 | Package | Purpose | Key Verified Scale (Recorded) |
 |---|---|---|
-| `packages/universal-domain-harness` | Retrieval-first 6-stage domain harness kernel, variation compiler, local Hybrid RAG + Typed Graph (SQLite WAL), 8-lens Relation Atlas, 4-tier DB + Governance stack, Meta-Learning & Skill Factory, Jagged-Frontier Rubric Engine, Audio-as-Code Synthesis, and Stream-Clipping / Video-to-3D / Video-to-Three.js Engine | `55` specialized harnesses, `52,800` variations (`12` languages x `10` styles x `8` prompt packs), `23` stdio MCP tools, `16` headless verification probes, `796` searchable Directory Atlas cards |
-| `packages/universal-intel-spiders` | Polite, robots-aware, `flock`-guarded persistent spider fleet with SQLite WAL deduplication, durable job queue, local grounding gate, closed-loop meta-governance + meta-learning streams, and automated GitHub/Drive sync | `17` persistent spider lanes, `18` `systemd --user` timers, `36` target packs, `220` cataloged public search engines & API hubs, `273` live verified submissions to `intel.teleionlabs.com` |
-| `packages/opencode-continuous-improver` | Native OpenCode fork overlay + verified upstream `agent.ts` patch providing git-checkpointed, monotonic headless-verified continuous improvement with automatic rollback and adaptive track pivoting | `12` native primary OpenCode agents (`surface-polisher`, `continuous-investigator`, `continuous-improver`, `lateral-ideator`, `benchmark-architect`, `peer-reviewer`, `db-rag-architect`, `rule-hierarchy-enforcer`, `meta-skill-synthesizer`, `jagged-frontier-pusher`, `media-to-3d-reconstructor`, `audio-code-and-release-ops`), `12` declarative track profiles |
+| `packages/universal-domain-harness` | Retrieval-first 6-stage domain harness kernel, variation compiler, local Hybrid RAG + Typed Graph (SQLite WAL), 8-lens Relation Atlas, 4-tier DB + Governance stack, Meta-Learning & Skill Factory, Jagged-Frontier Rubric Engine, Audio-as-Code Synthesis, Stream-Clipping / Video-to-3D / Video-to-Three.js Engine, and 6 Frontier Domain Verification Probes (commercial math, skeletal/DFM STL, WCAG/browser quarantine, live SQLite migration/restore drills, formal/SI/API/SLO checks, eligibility/localization parity) | `70` specialized harnesses, `67,200` variations (`12` languages x `10` styles x `8` prompt packs), `29` stdio MCP tools, `22` headless verification probes, `800+` searchable Directory Atlas cards |
+| `packages/universal-intel-spiders` | Polite, robots-aware, `flock`-guarded persistent spider fleet with SQLite WAL deduplication, durable job queue, local grounding gate, closed-loop meta-governance + meta-learning streams, automated GitHub/Drive sync, and live sandbox chaos restore drills | `18` persistent spider lanes, `19` `systemd --user` timers, `42` target packs, `240` cataloged public search engines & API hubs, `290+` live verified submissions to `intel.teleionlabs.com` |
+| `packages/opencode-continuous-improver` | Native OpenCode fork overlay + verified upstream `agent.ts` patch providing git-checkpointed, monotonic headless-verified continuous improvement with automatic rollback and adaptive track pivoting | `15` native primary OpenCode agents (`surface-polisher`, `continuous-investigator`, `continuous-improver`, `lateral-ideator`, `benchmark-architect`, `peer-reviewer`, `db-rag-architect`, `rule-hierarchy-enforcer`, `meta-skill-synthesizer`, `jagged-frontier-pusher`, `media-to-3d-reconstructor`, `audio-code-and-release-ops`, `pricebook-and-cost-auditor`, `formal-hardware-and-rig-engineer`, `a11y-migration-and-chaos-sre`), `15` declarative track profiles |
 
 ## Core Engineering Invariants (Mechanically Enforced)
 
@@ -21,12 +21,12 @@ A zero-paid-model, retrieval-first, headless-verified autonomous engineering, in
 ## Quickstart & Verification
 
 ```bash
-# Run all 24 conformance & unit tests across all 3 packages
+# Run all 25 conformance & unit tests across all 3 packages
 python3 -m unittest discover -s packages/universal-domain-harness/tests -v
 python3 -m unittest discover -s packages/universal-intel-spiders/tests -v
 python3 -m unittest discover -s packages/opencode-continuous-improver/tests -v
 
-# List all 55 specialized harnesses and 52,800 variation axes
+# List all 70 specialized harnesses and 67,200 variation axes
 python3 packages/universal-domain-harness/src/harness_cli.py list-profiles
 python3 packages/universal-domain-harness/src/harness_cli.py list-axes
 
@@ -42,7 +42,7 @@ python3 packages/universal-domain-harness/src/harness_cli.py push-jagged-frontie
 python3 packages/universal-domain-harness/src/harness_cli.py clip-stream --target input.mp4 --out /tmp/clips
 python3 packages/universal-domain-harness/src/harness_cli.py video-to-3d --target input.mp4 --out /tmp/spatial_3d
 
-# Start the 23-tool JSON-RPC 2.0 stdio MCP server
+# Start the 29-tool JSON-RPC 2.0 stdio MCP server
 python3 packages/universal-domain-harness/src/mcp_server.py
 ```
 
@@ -53,8 +53,8 @@ python3 packages/universal-domain-harness/src/mcp_server.py
 - **6 Synthesized Executable `SKILL.md` Packages:** `packages/universal-domain-harness/generated_artifacts/skills/`
 - **4 Grounded Technical Field Guides:** `packages/universal-domain-harness/generated_artifacts/field_guides/`
 - **Jagged Frontier Rubric Report, Playbook & 16-Task Benchmark Suite v2:** `packages/universal-domain-harness/generated_artifacts/jagged_frontier/`
-- **55 Ready-to-Use Drop-In Agent Kits (`AGENTS.md`, `CLAUDE.md`, `SKILL.md`, `cursor_rule.mdc`, `mcp_config.json`):** `packages/universal-domain-harness/exports/`
-- **796-Card Browsable Directory Atlas:** `packages/universal-domain-harness/directories/INDEX.md` and `index.html`
+- **70 Ready-to-Use Drop-In Agent Kits (`AGENTS.md`, `CLAUDE.md`, `SKILL.md`, `cursor_rule.mdc`, `mcp_config.json`):** `packages/universal-domain-harness/exports/`
+- **800+ Card Browsable Directory Atlas:** `packages/universal-domain-harness/directories/INDEX.md` and `index.html`
 
 ## License
 

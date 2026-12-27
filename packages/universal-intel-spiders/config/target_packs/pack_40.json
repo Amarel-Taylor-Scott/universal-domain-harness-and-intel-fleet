@@ -1,0 +1,19 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_40",
+  "pack_label": "Formal Verification, SMT Solvers, Parametric CAD & PCB Manufacturing DFM",
+  "domains": ["formal-verification", "smt", "cad", "pcb", "hardware-dfm"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/Z3Prover/z3",
+    "https://github.com/CadQuery/cadquery",
+    "https://github.com/gumyr/build123d",
+    "https://github.com/openscad/openscad",
+    "https://gitlab.com/kicad/code/kicad",
+    "https://github.com/leanprover-community/mathlib4",
+    "https://github.com/dafny-lang/dafny"
+  ],
+  "investigation_queries": [
+    "Z3 Lean4 Verus Kani Dafny formal proof verification benchmarks",
+    "CadQuery build123d OpenSCAD KiCad CLI parametric watertight STL PCB DRC"
+  ]
+}

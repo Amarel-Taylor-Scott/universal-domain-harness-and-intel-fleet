@@ -16,6 +16,14 @@ PKG_ROOT = Path(__file__).resolve().parent.parent
 if str(PKG_ROOT) not in sys.path:
     sys.path.insert(0, str(PKG_ROOT))
 
+from src.domain_verification_probes import (
+    run_accessibility_and_action_probe,
+    run_commercial_arithmetic_probe,
+    run_eligibility_and_localization_probe,
+    run_formal_and_dimensional_probe,
+    run_migration_and_restore_probe,
+    run_skeletal_and_dfm_asset_probe,
+)
 from src.dropin_generator import emit_profile_dropins
 from src.fork_scout import scout_harnesses_and_forks
 from src.governance_and_db_stack import (
@@ -307,6 +315,78 @@ TOOLS_MANIFEST: list[dict[str, Any]] = [
             "required": ["video_path"],
         },
     },
+    {
+        "name": "harness_audit_commercial_schedule",
+        "description": "Verify pricebook markup-vs-margin math, Good/Better/Best tier monotonicity, SaaS multi-seat TCO and 30-day freshness, or SaaS LTV/CAC unit economics.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_skeletal_or_dfm_asset",
+        "description": "Audit a rigged glTF character (acyclic bones, inverseBindMatrices, normalized skin weights == 1.0) or watertight manifold STL / hardware DFM manifest.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_a11y_or_browser_action",
+        "description": "Verify HTML WCAG 2.2 luminance contrast (>= 4.5:1) and semantic landmarks, or audit a browser/computer-use action receipt for DOM prompt-injection quarantine and postconditions.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_run_migration_or_restore_drill",
+        "description": "Run a live isolated SQLite forward/idempotent/rollback schema migration roundtrip OR a non-destructive sandbox backup-restore and chaos RTO drill.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_formal_or_protocol_spec",
+        "description": "Verify formal proof files (sorry-free + optional Z3), scientific molar dilution conservation, OpenAPI/MCP breaking-change diffs, or SRE SLO error-budget burn math.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_eligibility_or_localization",
+        "description": "Audit grants, cloud credits, fellowships, or insurance deadlines/criteria OR multilingual localization key/placeholder/numeric/expansion parity.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
 ]
 
 
@@ -549,6 +629,24 @@ class HarnessMcpServer:
                 self.spatial_cfg,
                 o_dir,
             )
+        if name == "harness_audit_commercial_schedule":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_commercial_arithmetic_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_skeletal_or_dfm_asset":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_skeletal_and_dfm_asset_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_a11y_or_browser_action":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_accessibility_and_action_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_run_migration_or_restore_drill":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_migration_and_restore_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_formal_or_protocol_spec":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_formal_and_dimensional_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_eligibility_or_localization":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_eligibility_and_localization_probe(Path(str(args["target_path"])), o_dir, self.grid)
         raise KeyError(f"Unknown tool: {name}")
 
     def serve_stdio(self) -> int:

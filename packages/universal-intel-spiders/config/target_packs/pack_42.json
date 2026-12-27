@@ -1,0 +1,20 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_42",
+  "pack_label": "Startup Grants, Cloud Credits, Business Insurance, Multilingual Localization & Scientific Protocols",
+  "domains": ["grants", "insurance", "localization", "bilingual", "scientific-protocols"],
+  "browser_and_sitemap_urls": [
+    "https://www.grants.gov/",
+    "https://www.sbir.gov/",
+    "https://cloud.google.com/startup",
+    "https://www.microsoft.com/en-us/startups",
+    "https://www.nextinsurance.com/",
+    "https://github.com/WeblateOrg/weblate",
+    "https://github.com/PyLabRobot/pylabrobot"
+  ],
+  "investigation_queries": [
+    "AI startup cloud credits grants fellowships eligibility deadlines 2026",
+    "small business general liability commercial auto insurance cost benchmarks",
+    "Spanish language prompt marketplaces multilingual localization parity Weblate"
+  ]
+}

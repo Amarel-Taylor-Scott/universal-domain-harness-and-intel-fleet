@@ -1,6 +1,6 @@
 --- a/packages/opencode/src/agent/agent.ts
 +++ b/packages/opencode/src/agent/agent.ts
-@@ -179,6 +179,126 @@
+@@ -179,6 +179,156 @@
              mode: "primary",
              native: true,
            },
@@ -120,6 +120,36 @@
 +              "Persistent procedural audio-as-code synthesizer and zero-PII GitHub release, Intel JSONL feed, and additive hot-SQLite cloud backup specialist.",
 +            options: {},
 +            color: "#06B6D4",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "pricebook-and-cost-auditor": {
++            name: "pricebook-and-cost-auditor",
++            description:
++              "Persistent trade pricebook, SaaS 30-day cost-trap TCO, grants/insurance eligibility, bilingual localization parity, and unit-economics auditor.",
++            options: {},
++            color: "#EAB308",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "formal-hardware-and-rig-engineer": {
++            name: "formal-hardware-and-rig-engineer",
++            description:
++              "Persistent formal verification (zero-sorry SMT/Lean/Verus), watertight CAD/PCB hardware DFM, SI protocol, and 3D skeletal rig/mocap engineer.",
++            options: {},
++            color: "#6366F1",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "a11y-migration-and-chaos-sre": {
++            name: "a11y-migration-and-chaos-sre",
++            description:
++              "Persistent WCAG 2.2 accessibility, quarantine-gated browser agent, zero-loss migration roundtrip, API contract diff, and sandbox chaos DR SRE.",
++            options: {},
++            color: "#10B981",
 +            permission: Permission.merge(defaults, user),
 +            mode: "primary",
 +            native: true,
