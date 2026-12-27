@@ -1696,6 +1696,466 @@
         "allow_private_tenant_leak": false,
         "default_topic": "unit-economics-and-finance"
       }
+    },
+    "profile_dependency_sbom_guard": {
+      "alias": "open-supply-chain-sbom-guard",
+      "display_name": "OpenSupplyChainSBOMGuard Exact Dependency Pin, SPDX & CVE Harness",
+      "summary": "Software supply-chain security harness auditing CycloneDX/SPDX SBOM manifests for exact version pinning (zero latest/caret drift), permissive SPDX license hygiene, SHA-256 checksums, and zero critical CVEs.",
+      "preflight_queries": [
+        "Syft Grype Trivy OSV-Scanner SBOM dependency vulnerability audit",
+        "SPDX license compatibility MIT Apache copyleft check",
+        "lockfile SHA-256 pinning software supply chain security",
+        "SLSA provenance reproducible artifact attestation"
+      ],
+      "ask_template": "audit software supply chain dependencies and SBOM for {task} enforcing exact version pins permissive SPDX licenses and zero critical CVEs",
+      "verifiers": ["supply_chain_and_ci_probe", "policy_and_code_probe"],
+      "required_deliverables": ["sbom_audit_json", "license_and_cve_receipt"],
+      "synthesis_rules": [
+        "Reject floating latest/caret/wildcard dependency versions and require SHA-256 hashes on every component.",
+        "Fail closed on any critical CVE or non-permissive license leak into MIT packages."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "software-supply-chain-sbom"
+      }
+    },
+    "profile_edge_runtime_forge": {
+      "alias": "open-wasm-edge-worker-forge",
+      "display_name": "OpenWasmEdgeWorkerForge Bundle Size, Cold-Start & Edge Runtime Harness",
+      "summary": "Edge Worker and WebAssembly (WASM, workerd, Wasmtime, Spin) engineering harness enforcing bundle size caps, cold-start latency budgets, compatibility dates, and zero host-only Node builtin imports.",
+      "preflight_queries": [
+        "Cloudflare Workers workerd bundle size limits cold start",
+        "Wasmtime Spin WebAssembly Component Model WASI 0.2",
+        "Durable Objects edge SQLite state best practices",
+        "edge runtime compatibility date zero Node fs imports"
+      ],
+      "ask_template": "build and audit an edge Worker or WebAssembly service for {task} verifying bundle size cold start and runtime compatibility",
+      "verifiers": ["supply_chain_and_ci_probe", "policy_and_code_probe"],
+      "required_deliverables": ["edge_bundle_audit_json", "worker_build_receipt"],
+      "synthesis_rules": [
+        "Block host-only Node builtins (fs, child_process, cluster, net) before edge deployment.",
+        "Keep bundle bytes and cold-start latency strictly within declared edge NodeGrid ceilings."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "edge-workers-and-wasm"
+      }
+    },
+    "profile_query_plan_optimizer": {
+      "alias": "open-sql-query-optimizer",
+      "display_name": "OpenSQLQueryOptimizer Live EXPLAIN QUERY PLAN & Index Coverage Harness",
+      "summary": "Database query performance harness spinning up isolated SQLite sandboxes to run LIVE EXPLAIN QUERY PLAN checks, mechanically eliminating unindexed full-table scans and verifying query latency budgets.",
+      "preflight_queries": [
+        "SQLite EXPLAIN QUERY PLAN covering index optimization",
+        "PostgreSQL DuckDB query planner index selectivity tuning",
+        "SQLFluff static SQL linting N+1 query elimination",
+        "composite B-tree index prefix order benchmarks"
+      ],
+      "ask_template": "audit and optimize SQL schema and queries for {task} verifying live EXPLAIN QUERY PLAN index coverage and latency",
+      "verifiers": ["query_plan_and_crypto_probe", "policy_and_code_probe"],
+      "required_deliverables": ["sql_plan_audit_json", "explain_plan_receipt"],
+      "synthesis_rules": [
+        "Never assume an index is used; verify every hot query live with EXPLAIN QUERY PLAN in an isolated sandbox.",
+        "Fail closed on unindexed SCAN operations over production query paths."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "sql-query-optimization"
+      }
+    },
+    "profile_prompt_eval_optimizer": {
+      "alias": "open-llm-eval-prompt-optimizer",
+      "display_name": "OpenLLMEvalPromptOptimizer Non-Regression, Cost & JSON Fidelity Harness",
+      "summary": "DSPy/TextGrad-aligned prompt and agent optimizer enforcing minimum sample denominators, strict non-regression vs baseline accuracy, bounded cost multipliers, and >= 95% structured JSON validity.",
+      "preflight_queries": [
+        "DSPy TextGrad prompt optimization evaluation metrics",
+        "agent benchmark token cost task success measurements",
+        "structured JSON output schema adherence evaluation",
+        "non-regression eval gate denominator reporting"
+      ],
+      "ask_template": "optimize and verify prompt or agent pipeline changes for {task} proving non-regression accuracy bounded cost and JSON validity",
+      "verifiers": ["realtime_eval_and_protocol_probe", "policy_and_code_probe"],
+      "required_deliverables": ["eval_optimization_report_json", "non_regression_receipt"],
+      "synthesis_rules": [
+        "Report raw passed/total denominators rather than cherry-picked examples; block promotion on any accuracy regression.",
+        "Measure token/dollar cost alongside accuracy so improvements never hide runaway spend."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "prompt-and-eval-optimization"
+      }
+    },
+    "profile_crypto_auth_auditor": {
+      "alias": "open-cryptography-auth-auditor",
+      "display_name": "OpenCryptographyAuthAuditor JWT, TLS, Cipher & Auth-Hygiene Harness",
+      "summary": "Static security policy harness auditing code and auth designs to mechanically fail closed on JWT alg:none, MD5/SHA1 password hashes, ECB cipher mode, disabled TLS verification, and wildcard CORS with credentials.",
+      "preflight_queries": [
+        "OWASP JWT security alg none key confusion mitigation",
+        "Argon2id AES-GCM Ed25519 modern cryptography defaults",
+        "Semgrep Gitleaks static auth and secret scanning",
+        "OAuth2 OIDC PKCE TLS verification security checklist"
+      ],
+      "ask_template": "audit cryptography, JWT, OAuth2, TLS, and CORS configuration for {task} failing closed on weak primitives",
+      "verifiers": ["query_plan_and_crypto_probe", "policy_and_code_probe"],
+      "required_deliverables": ["crypto_policy_audit_json", "auth_security_receipt"],
+      "synthesis_rules": [
+        "Reject MD5/SHA1 for password hashing, ECB cipher modes, JWT alg:none, verify=False TLS flags, and wildcard credentialed CORS.",
+        "Require modern AEAD/KDF primitives (AES-GCM, ChaCha20-Poly1305, Argon2id, Ed25519) with zero hardcoded secrets."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "cryptography-and-auth-security"
+      }
+    },
+    "profile_geospatial_routing_engine": {
+      "alias": "open-geospatial-gis-engine",
+      "display_name": "OpenGeospatialGISEngine GeoJSON, WGS84 Bounds & Haversine Route Harness",
+      "summary": "Geospatial, service-territory, and route-planning harness mechanically verifying WGS84 [lon, lat] bounds (catching swapped coordinates), closed polygon rings, exact great-circle Haversine route distances, and travel-speed feasibility.",
+      "preflight_queries": [
+        "GeoJSON RFC 7946 lon lat coordinate order polygon rings",
+        "OSRM OpenStreetMap Turf.js PostGIS route optimization",
+        "landscaping lawn care route scheduling service territory geofencing",
+        "Haversine great circle distance dispatch feasibility"
+      ],
+      "ask_template": "build or verify GeoJSON service territories and multi-stop routes for {task} checking WGS84 bounds closed rings and Haversine distances",
+      "verifiers": ["geospatial_and_table_probe", "policy_and_code_probe"],
+      "required_deliverables": ["verified_route_geojson", "geospatial_audit_receipt"],
+      "synthesis_rules": [
+        "Enforce GeoJSON RFC 7946 [longitude, latitude] ordering inside [-180, 180] x [-90, 90] and closed polygon rings.",
+        "Cross-check declared route distances and drive hours mathematically via great-circle Haversine bounds."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "geospatial-and-routing"
+      }
+    },
+    "profile_structured_doc_extractor": {
+      "alias": "open-document-table-extractor",
+      "display_name": "OpenDocumentTableExtractor Receipt, Invoice & Ledger Reconciliation Harness",
+      "summary": "Document OCR and table extraction harness (Docling, Marker, PyMuPDF) mechanically reconciling every extracted line item (qty * unit_price == line_total), subtotal sums, and grand totals (subtotal + tax - discount) to catch decimal and OCR slips.",
+      "preflight_queries": [
+        "Docling Marker PyMuPDF structured PDF invoice table extraction",
+        "receipt scanning bookkeeping automation pricing small businesses",
+        "automated invoice line item tax subtotal reconciliation",
+        "OCR structured JSON schema verification financial documents"
+      ],
+      "ask_template": "extract and mathematically reconcile structured line items, subtotals, tax, and totals from documents for {task}",
+      "verifiers": ["geospatial_and_table_probe", "policy_and_code_probe"],
+      "required_deliverables": ["structured_document_extract_json", "reconciliation_receipt"],
+      "synthesis_rules": [
+        "Never trust raw OCR output without verifying qty * unit_price == line_total and subtotal + tax - discount == grand_total within cent tolerance.",
+        "Keep private customer invoices strictly local and zero-PII in public logs."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "document-ocr-and-reconciliation"
+      }
+    },
+    "profile_realtime_voice_ops": {
+      "alias": "open-voice-rtc-telephony-ops",
+      "display_name": "OpenVoiceRTCTelephonyOps Real-Time Turn-Latency, Barge-In & Consent Harness",
+      "summary": "Real-time voice agent and WebRTC telephony harness (LiveKit, Pipecat, Whisper.cpp, Kokoro) auditing exact end-to-end turn latency (VAD + STT + LLM TTFT + TTS TTFB + transport <= 800 ms), barge-in interruption, recording consent disclosure, and clip-safe audio.",
+      "preflight_queries": [
+        "LiveKit Pipecat real-time voice agent WebRTC turn latency",
+        "Silero VAD whisper.cpp Kokoro TTS streaming voice pipeline",
+        "voice agent barge-in interruption telephony consent compliance",
+        "Twilio WebRTC SIP streaming audio latency optimization"
+      ],
+      "ask_template": "architect and verify a real-time voice agent pipeline for {task} checking sub-800ms turn latency barge-in and consent compliance",
+      "verifiers": ["realtime_eval_and_protocol_probe", "policy_and_code_probe"],
+      "required_deliverables": ["voice_pipeline_budget_json", "latency_and_compliance_receipt"],
+      "synthesis_rules": [
+        "Budget every turn stage (VAD, STT, LLM TTFT, TTS TTFB, network transport) and verify total latency <= 800 ms.",
+        "Require explicit barge-in interruption handling, call-recording consent disclosure, and peak audio <= -0.3 dBFS."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "realtime-voice-agents"
+      }
+    },
+    "profile_ci_pipeline_hardener": {
+      "alias": "open-ci-cd-pipeline-hardener",
+      "display_name": "OpenCICDPipelineHardener Workflow SHA-Pinning, Least-Privilege & Timeout Harness",
+      "summary": "CI/CD workflow hardening harness auditing GitHub Actions YAML for explicit least-privilege permissions, 40-char commit-SHA action pinning, bounded job timeouts, and zero pull_request_target script-injection traps.",
+      "preflight_queries": [
+        "zizmor actionlint GitHub Actions workflow security hardening",
+        "GitHub Actions commit SHA pinning least privilege permissions",
+        "pull_request_target script injection prevention CI security",
+        "reproducible CI timeout minutes runner cost guard"
+      ],
+      "ask_template": "audit and harden CI/CD workflow YAML for {task} enforcing commit-SHA pinning least-privilege permissions and timeouts",
+      "verifiers": ["supply_chain_and_ci_probe", "policy_and_code_probe"],
+      "required_deliverables": ["hardened_workflow_yml", "ci_security_receipt"],
+      "synthesis_rules": [
+        "Pin every third-party action to a full 40-character commit SHA and declare minimal permissions explicitly.",
+        "Set bounded timeout-minutes on every job and forbid untrusted pull_request_target interpolation."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "ci-cd-pipeline-security"
+      }
+    },
+    "profile_agent_protocol_auditor": {
+      "alias": "open-multi-agent-protocol-auditor",
+      "display_name": "OpenMultiAgentProtocolAuditor MCP/A2A Handoff, Loop-Guard & Budget Harness",
+      "summary": "Multi-agent protocol and orchestration harness (MCP, Agent2Agent A2A) verifying delegation graph cycle bounds, max hop/turn ceilings, dollar budget caps, retry idempotency keys, and untrusted-input sanitization.",
+      "preflight_queries": [
+        "Model Context Protocol MCP Agent2Agent A2A handoff security",
+        "multi-agent infinite loop guard max hops budget ceiling",
+        "idempotency keys agent tool retry safety",
+        "untrusted input sanitization multi-agent delegation"
+      ],
+      "ask_template": "audit a multi-agent MCP or A2A orchestration protocol for {task} verifying loop guards budget caps and idempotency",
+      "verifiers": ["realtime_eval_and_protocol_probe", "policy_and_code_probe"],
+      "required_deliverables": ["agent_protocol_audit_json", "handoff_safety_receipt"],
+      "synthesis_rules": [
+        "Guard every cyclic agent handoff graph with strict max_handoff_hops and dollar budget caps.",
+        "Require idempotency keys on side-effecting retries and sanitize untrusted external strings before tool dispatch."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "multi-agent-protocols"
+      }
+    },
+    "profile_iac_cluster_guard": {
+      "alias": "open-kubernetes-iac-guard",
+      "display_name": "OpenKubernetesIaCGuard Container, Cluster & Cloud Policy Hardening Harness",
+      "summary": "Infrastructure-as-code and cluster security harness (Kubernetes, OpenTofu, Helm, Docker) mechanically rejecting privileged containers, missing runAsNonRoot/readOnlyRootFilesystem flags, missing CPU/memory limits, :latest tags, and 0.0.0.0/0 admin ports.",
+      "preflight_queries": [
+        "Kubernetes Pod Security Standards runAsNonRoot readOnlyRootFilesystem",
+        "OpenTofu Terraform Helm IaC policy hardening Trivy",
+        "container resource limits pinned image digest security",
+        "zero 0.0.0.0/0 SSH database port exposure cloud security"
+      ],
+      "ask_template": "audit and harden Kubernetes, Docker, or OpenTofu infrastructure manifests for {task}",
+      "verifiers": ["infra_ledger_and_urdf_probe", "policy_and_code_probe"],
+      "required_deliverables": ["hardened_iac_yaml", "cluster_policy_receipt"],
+      "synthesis_rules": [
+        "Enforce runAsNonRoot: true, readOnlyRootFilesystem: true, explicit CPU/memory limits, and pinned image tags on every workload.",
+        "Fail closed on privileged containers or public 0.0.0.0/0 exposure of SSH or database ports."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "kubernetes-and-iac-security"
+      }
+    },
+    "profile_compiler_transpiler_forge": {
+      "alias": "open-compiler-ast-transpiler",
+      "display_name": "OpenCompilerASTTranspiler Differential Equivalence & Parser Harness",
+      "summary": "Polyglot transpiler, AST rewrite, and parser-engineering harness (Tree-sitter, Ruff, LLVM) verifying 100% differential input/output equivalence across paired reference and translated test vectors.",
+      "preflight_queries": [
+        "Tree-sitter incremental parser grammar AST rewriting",
+        "differential testing compiler transpiler equivalence",
+        "Ruff Rust Python AST linter code transformation",
+        "polyglot code regeneration deterministic test vectors"
+      ],
+      "ask_template": "build or audit a parser, AST transform, or polyglot transpiler for {task} proving differential output equivalence",
+      "verifiers": ["ir_stats_and_differential_probe", "policy_and_code_probe"],
+      "required_deliverables": ["differential_equivalence_json", "transpiler_receipt"],
+      "synthesis_rules": [
+        "Prove exact output equivalence across representative and edge-case test vectors against the reference implementation.",
+        "Never skip failing edge vectors or alter reference oracle outputs to force a match."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "compilers-and-transpilers"
+      }
+    },
+    "profile_distributed_state_verifier": {
+      "alias": "open-distributed-consensus-sim",
+      "display_name": "OpenDistributedConsensusSim CRDT Algebraic Laws & State Replay Harness",
+      "summary": "Distributed systems, CRDT (Automerge, Yjs), and event-sourcing harness verifying commutativity, associativity, idempotency, deterministic event-log replay, and quorum safety.",
+      "preflight_queries": [
+        "Automerge Yjs CRDT commutativity associativity idempotency",
+        "Raft consensus distributed state machine deterministic simulation",
+        "TigerBeetle deterministic simulation testing distributed ledger",
+        "event sourcing replay idempotent message processing"
+      ],
+      "ask_template": "verify distributed consensus, CRDT merge laws, or deterministic event-log replay for {task}",
+      "verifiers": ["ir_stats_and_differential_probe", "numeric_kernel_probe"],
+      "required_deliverables": ["differential_equivalence_json", "crdt_laws_receipt"],
+      "synthesis_rules": [
+        "Prove CRDT merge commutativity, associativity, and idempotency explicitly across concurrent edit histories.",
+        "Verify deterministic replay across identical event logs without non-deterministic clock leaks."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "distributed-systems-and-crdts"
+      }
+    },
+    "profile_compute_kernel_profiler": {
+      "alias": "open-gpu-kernel-perf-bench",
+      "display_name": "OpenGPUKernelPerfBench Roofline Feasibility & FP64 Accuracy Harness",
+      "summary": "CUDA, Triton, Tinygrad, and WGSL compute-kernel benchmarking harness verifying numerical error vs FP64 reference, zero NaN/Inf outputs, and physical hardware bandwidth/GFLOPS roofline feasibility.",
+      "preflight_queries": [
+        "OpenAI Triton GPU kernel roofline memory bandwidth optimization",
+        "Tinygrad WebGPU WGSL compute shader numerical accuracy",
+        "CUDA SIMD fused kernel FP16 vs FP64 error tolerance",
+        "roofline model arithmetic intensity peak GFLOPS bounds"
+      ],
+      "ask_template": "benchmark and audit a GPU or SIMD compute kernel for {task} checking FP64 accuracy and hardware roofline bounds",
+      "verifiers": ["ir_stats_and_differential_probe", "policy_and_code_probe"],
+      "required_deliverables": ["compute_kernel_bench_json", "roofline_audit_receipt"],
+      "synthesis_rules": [
+        "Verify numerical outputs contain zero NaN/Inf and stay within declared FP64 reference tolerance.",
+        "Reject physically impossible benchmark claims exceeding hardware peak bandwidth or peak GFLOPS."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "gpu-kernels-and-roofline"
+      }
+    },
+    "profile_double_entry_ledger_auditor": {
+      "alias": "open-payment-ledger-reconciler",
+      "display_name": "OpenPaymentLedgerReconciler Double-Entry Balance & Idempotency Harness",
+      "summary": "Double-entry accounting and payment-webhook reconciliation harness (TigerBeetle, Beancount) mechanically verifying sum(debits) == sum(credits) on every journal posting, unique idempotency keys, and exact Assets == Liabilities + Equity balance sheets.",
+      "preflight_queries": [
+        "TigerBeetle double entry accounting ledger idempotency",
+        "Beancount plain text accounting balance sheet verification",
+        "payment webhook idempotency cent-exact reconciliation",
+        "immutable journal entries debit credit conservation"
+      ],
+      "ask_template": "reconcile double-entry accounting journal entries and balance sheet equations for {task}",
+      "verifiers": ["infra_ledger_and_urdf_probe", "policy_and_code_probe"],
+      "required_deliverables": ["double_entry_ledger_json", "reconciliation_receipt"],
+      "synthesis_rules": [
+        "Enforce exact debit == credit balance on every multi-posting journal entry and unique idempotency keys against webhook retries.",
+        "Verify Assets == Liabilities + Equity within cent tolerance and keep private account numbers strictly local."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "accounting-ledgers-and-payments"
+      }
+    },
+    "profile_privacy_compliance_auditor": {
+      "alias": "open-privacy-gdpr-dsar-guard",
+      "display_name": "OpenPrivacyGDPRDSARGuard Data-Map, Retention TTL & Zero-PII Log Harness",
+      "summary": "Privacy engineering harness auditing dataset inventories to enforce declared lawful basis, finite retention TTLs, encryption at rest, DSAR deletion support, and zero raw PII fields in public logs.",
+      "preflight_queries": [
+        "privacy by design data minimization retention TTL engineering",
+        "DSAR automated user deletion export verification",
+        "PII redaction structured logging security audit",
+        "encryption at rest row level tenant isolation"
+      ],
+      "ask_template": "audit dataset privacy controls, retention TTLs, DSAR deletion support, and log hygiene for {task}",
+      "verifiers": ["infra_ledger_and_urdf_probe", "policy_and_code_probe"],
+      "required_deliverables": ["privacy_data_map_json", "privacy_audit_receipt"],
+      "synthesis_rules": [
+        "Require explicit lawful basis, finite retention_days, encryption at rest, and DSAR deletion support on every dataset.",
+        "Fail closed if raw PII field names (email, phone, ssn, password, credit_card) appear in public logs."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "privacy-engineering"
+      }
+    },
+    "profile_search_ir_evaluator": {
+      "alias": "open-search-ranking-evaluator",
+      "display_name": "OpenSearchRankingEvaluator Hybrid Search NDCG@k, MRR & Recall Harness",
+      "summary": "Information-retrieval and RAG evaluation harness (Meilisearch, Typesense, FastEmbed, SQLite FTS5) computing exact NDCG@k, MRR@k, and Recall@k over graded relevance labels to prevent ranking drift.",
+      "preflight_queries": [
+        "Meilisearch Typesense hybrid keyword semantic search ranking",
+        "NDCG MRR Recall@k RAG retrieval evaluation metrics",
+        "Reciprocal Rank Fusion RRF BM25 dense vector search",
+        "FastEmbed BGE local embeddings retrieval benchmark"
+      ],
+      "ask_template": "evaluate hybrid search or RAG retrieval ranking quality for {task} computing exact NDCG@k, MRR@k, and Recall@k",
+      "verifiers": ["ir_stats_and_differential_probe", "policy_and_code_probe"],
+      "required_deliverables": ["ir_ranking_eval_json", "ranking_scorecard_receipt"],
+      "synthesis_rules": [
+        "Measure NDCG@k, MRR@k, and Recall@k mechanically over fixed relevance judgments before and after any ranking weight change.",
+        "Tag all metrics recorded or benchmark and keep evaluation queries separate from index tuning heuristics."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "search-and-rag-evaluation"
+      }
+    },
+    "profile_experimentation_stats_auditor": {
+      "alias": "open-feature-flag-ab-stats",
+      "display_name": "OpenFeatureFlagABStats SRM Chi-Square & Experimentation Math Harness",
+      "summary": "Online A/B testing and feature-flag experimentation harness (GrowthBook, PostHog) running Pearson chi-square Sample Ratio Mismatch (SRM) tests, arm sample-size floors, and exact relative lift verification.",
+      "preflight_queries": [
+        "GrowthBook open source feature flags Bayesian frequentist A/B testing",
+        "Sample Ratio Mismatch SRM chi-square test broken randomization",
+        "online controlled experiments statistical power minimum sample size",
+        "feature flag guardrail metrics safe rollout"
+      ],
+      "ask_template": "audit an A/B experiment or feature rollout for {task} checking SRM chi-square randomization health and lift math",
+      "verifiers": ["ir_stats_and_differential_probe", "policy_and_code_probe"],
+      "required_deliverables": ["ab_experiment_audit_json", "srm_stats_receipt"],
+      "synthesis_rules": [
+        "Always check Sample Ratio Mismatch via chi-square before trusting any A/B lift result; fail closed on SRM violations.",
+        "Verify minimum sample sizes per arm and exact relative lift equations mechanically."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "experimentation-and-ab-testing"
+      }
+    },
+    "profile_robot_kinematics_urdf": {
+      "alias": "open-robotics-ros-urdf-auditor",
+      "display_name": "OpenRoboticsROSURDFAuditor XML Kinematics, Inertia & Joint-Limit Harness",
+      "summary": "Robot description harness (ROS 2 URDF, MuJoCo MJCF) parsing real XML link-joint trees to verify positive link masses, physically valid inertia tensors (triangle inequality), acyclic kinematics, and finite joint limits.",
+      "preflight_queries": [
+        "ROS 2 URDF XML inertial tensor triangle inequality validation",
+        "MuJoCo MJCF robot kinematics joint limits effort velocity",
+        "URDF acyclic kinematic chain collision visual parity",
+        "open source robotics URDF Menagerie verification"
+      ],
+      "ask_template": "audit a URDF or robotics kinematic description for {task} verifying positive mass inertia triangle inequality and joint limits",
+      "verifiers": ["infra_ledger_and_urdf_probe", "policy_and_code_probe"],
+      "required_deliverables": ["validated_robot_urdf", "urdf_kinematics_receipt"],
+      "synthesis_rules": [
+        "Verify every inertial link has positive mass and diagonal inertia values obeying the physical triangle inequality.",
+        "Verify acyclic parent-child joint trees and finite lower < upper, effort > 0, and velocity > 0 joint limits."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "robotics-urdf-and-kinematics"
+      }
+    },
+    "profile_commercial_clause_auditor": {
+      "alias": "open-contract-clause-redliner",
+      "display_name": "OpenContractClauseRedliner Factual Vendor SLA, Renewal & Data-Rights Harness",
+      "summary": "Factual vendor-contract and SaaS terms checklist harness (not legal advice) verifying auto-renewal notice windows, customer data export rights, explicit liability caps, and unflagged IP-assignment clauses.",
+      "preflight_queries": [
+        "SaaS vendor contract checklist auto-renewal notice data export rights",
+        "cloud SLA uptime credits liability cap standard terms",
+        "open source commercial terms factual risk checklist",
+        "enterprise DPA data ownership portability clause review"
+      ],
+      "ask_template": "run a factual vendor contract clause checklist for {task} checking renewal notice data export rights and liability caps",
+      "verifiers": ["infra_ledger_and_urdf_probe", "policy_and_code_probe"],
+      "required_deliverables": ["contract_clause_audit_json", "clause_checklist_receipt"],
+      "synthesis_rules": [
+        "Include an explicit not-legal-advice disclaimer on every factual contract checklist.",
+        "Flag short auto-renewal windows, missing data-export clauses, missing liability caps, or IP-grab wording deterministically."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "vendor-contracts-and-slas"
+      }
     }
   }
 }

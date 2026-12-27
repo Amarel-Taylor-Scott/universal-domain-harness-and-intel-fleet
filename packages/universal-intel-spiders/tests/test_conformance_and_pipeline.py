@@ -153,14 +153,14 @@ class PipelineUnitTests(unittest.TestCase):
             finally:
                 ledger.close()
 
-    def test_all_eighteen_lanes_fortytwo_packs_search_catalog_and_durable_queue(self) -> None:
+    def test_all_twenty_lanes_fifty_packs_search_catalog_and_durable_queue(self) -> None:
         lanes = dict(self.targets.get("lanes") or {})
-        self.assertEqual(len(lanes), 18)
+        self.assertEqual(len(lanes), 20)
         packs = sorted((PKG_ROOT / "config" / "target_packs").glob("*.json"))
-        self.assertEqual(len(packs), 42)
+        self.assertEqual(len(packs), 50)
         cat = json.loads((PKG_ROOT / "config" / "search_engine_catalog_grid.json").read_text(encoding="utf-8"))
-        self.assertGreaterEqual(int(cat.get("total_engines", 0)), 240)
-        self.assertGreaterEqual(len(cat.get("engines") or []), 240)
+        self.assertGreaterEqual(int(cat.get("total_engines", 0)), 280)
+        self.assertGreaterEqual(len(cat.get("engines") or []), 280)
         self.assertGreaterEqual(len(cat.get("investigation_strategies") or []), 6)
         with tempfile.TemporaryDirectory() as tmp:
             q = DurableJobQueue(Path(tmp) / "q.sqlite", self.grid)

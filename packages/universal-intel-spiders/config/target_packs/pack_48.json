@@ -1,0 +1,19 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_48",
+  "pack_label": "Remittance Fees, Trade Labor Benchmarks, Equipment Rentals & AI Safety Grants",
+  "domains": ["remittance", "trades", "rentals", "grants", "ai-safety"],
+  "browser_and_sitemap_urls": [
+    "https://wise.com/us/send-money/send-money-to-the-philippines",
+    "https://www.remitly.com/us/en/philippines",
+    "https://www.xoom.com/philippines/send-money",
+    "https://www.openphilanthropy.org/grants/",
+    "https://www.matsprogram.org/",
+    "https://www.supplyhouse.com/"
+  ],
+  "investigation_queries": [
+    "Wise Remitly Xoom Philippines remittance transfer fee exchange rate spread compared",
+    "MATS Open Philanthropy AI safety fellowships grants deadlines 2026",
+    "commercial van truck heavy equipment rental daily weekly rates benchmarks"
+  ]
+}

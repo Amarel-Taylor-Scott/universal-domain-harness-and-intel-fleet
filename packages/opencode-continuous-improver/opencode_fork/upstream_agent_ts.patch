@@ -1,6 +1,6 @@
 --- a/packages/opencode/src/agent/agent.ts
 +++ b/packages/opencode/src/agent/agent.ts
-@@ -179,6 +179,156 @@
+@@ -179,6 +179,206 @@
              mode: "primary",
              native: true,
            },
@@ -150,6 +150,56 @@
 +              "Persistent WCAG 2.2 accessibility, quarantine-gated browser agent, zero-loss migration roundtrip, API contract diff, and sandbox chaos DR SRE.",
 +            options: {},
 +            color: "#10B981",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "supply-chain-edge-ci-guard": {
++            name: "supply-chain-edge-ci-guard",
++            description:
++              "Persistent software supply-chain SBOM pin/SPDX/CVE guard, edge Worker/WASM bundle auditor, and SHA-pinned least-privilege CI/CD hardener.",
++            options: {},
++            color: "#0EA5E9",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "sql-crypto-and-geo-auditor": {
++            name: "sql-crypto-and-geo-auditor",
++            description:
++              "Persistent live SQL EXPLAIN QUERY PLAN optimizer, static JWT/TLS/crypto security auditor, GeoJSON/Haversine router, and invoice OCR reconciler.",
++            options: {},
++            color: "#D946EF",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "voice-eval-and-protocol-architect": {
++            name: "voice-eval-and-protocol-architect",
++            description:
++              "Persistent prompt/eval non-regression optimizer, sub-800ms WebRTC voice agent architect, and MCP/A2A multi-agent loop-guard auditor.",
++            options: {},
++            color: "#F59E0B",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "iac-ledger-and-urdf-guard": {
++            name: "iac-ledger-and-urdf-guard",
++            description:
++              "Persistent Kubernetes/IaC hardening guard, double-entry accounting reconciler, privacy/DSAR auditor, URDF kinematics validator, and clause checker.",
++            options: {},
++            color: "#84CC16",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "ir-stats-and-kernel-prover": {
++            name: "ir-stats-and-kernel-prover",
++            description:
++              "Persistent Search/RAG NDCG/MRR evaluator, A/B SRM chi-square statistician, differential transpiler/CRDT prover, and GPU kernel roofline auditor.",
++            options: {},
++            color: "#EC4899",
 +            permission: Permission.merge(defaults, user),
 +            mode: "primary",
 +            native: true,

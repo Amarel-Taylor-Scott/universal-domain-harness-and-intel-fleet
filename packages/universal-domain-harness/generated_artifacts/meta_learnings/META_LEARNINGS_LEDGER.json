@@ -1,18 +1,18 @@
 {
  "schema_id": "universal.meta_learning_report.v1",
  "report_kind": "meta_learning_ledger",
- "generated_at": "2026-12-27T05:45:37Z",
+ "generated_at": "2026-12-27T06:17:03Z",
  "provenance_tag": "recorded",
  "stores_mined": {
   "fleet": {
    "available": true,
    "db_path": "packages/universal-intel-spiders/state/spider_fleet.sqlite",
-   "tracked_sources": 581,
-   "total_submissions": 307,
+   "tracked_sources": 636,
+   "total_submissions": 352,
    "submitted_states": {
     "refused": 1,
     "shown": 79,
-    "waiting": 227
+    "waiting": 272
    },
    "lane_yields": [
     {
@@ -26,30 +26,48 @@
     },
     {
      "lane_id": "stream_01_static_pricing_diff",
-     "total_attempts": 84,
-     "submitted": 72,
+     "total_attempts": 90,
+     "submitted": 77,
      "shown": 15,
-     "refused_or_precheck_failed": 12,
+     "refused_or_precheck_failed": 13,
      "avg_check_score": 92.8,
      "acceptance_rate_0_100": 86
     },
     {
      "lane_id": "stream_14_lateral_relation_explorer",
-     "total_attempts": 78,
-     "submitted": 31,
+     "total_attempts": 84,
+     "submitted": 36,
      "shown": 30,
      "refused_or_precheck_failed": 48,
      "avg_check_score": 67.4,
-     "acceptance_rate_0_100": 40
+     "acceptance_rate_0_100": 43
+    },
+    {
+     "lane_id": "stream_19_self_testing_harness_arena",
+     "total_attempts": 30,
+     "submitted": 18,
+     "shown": 0,
+     "refused_or_precheck_failed": 12,
+     "avg_check_score": 65.0,
+     "acceptance_rate_0_100": 60
     },
     {
      "lane_id": "stream_13_directory_and_catalog_spider",
-     "total_attempts": 48,
+     "total_attempts": 49,
      "submitted": 17,
      "shown": 12,
-     "refused_or_precheck_failed": 31,
+     "refused_or_precheck_failed": 32,
      "avg_check_score": 64.4,
      "acceptance_rate_0_100": 35
+    },
+    {
+     "lane_id": "stream_20_live_search_and_rag_benchmark",
+     "total_attempts": 23,
+     "submitted": 15,
+     "shown": 0,
+     "refused_or_precheck_failed": 6,
+     "avg_check_score": 65.7,
+     "acceptance_rate_0_100": 65
     },
     {
      "lane_id": "stream_18_frontier_domain_and_restore_drill",
@@ -104,38 +122,24 @@
      "refused_or_precheck_failed": 15,
      "avg_check_score": 81.0,
      "acceptance_rate_0_100": 21
-    },
-    {
-     "lane_id": "stream_05_cc0_assets_and_sim_reference",
-     "total_attempts": 5,
-     "submitted": 4,
-     "shown": 0,
-     "refused_or_precheck_failed": 1,
-     "avg_check_score": 80.0,
-     "acceptance_rate_0_100": 80
-    },
-    {
-     "lane_id": "stream_08_browser_and_sitemap_investigator",
-     "total_attempts": 12,
-     "submitted": 2,
-     "shown": 0,
-     "refused_or_precheck_failed": 10,
-     "avg_check_score": 96.5,
-     "acceptance_rate_0_100": 17
     }
    ],
    "refusal_reasons": [
     {
      "reason": "low_score",
-     "count": 126
+     "count": 133
+    },
+    {
+     "reason": "markup is in it",
+     "count": 17
     },
     {
      "reason": "[{'field': 'connections 1', 'why': 'it does not have the shape that work.txt describes'}]",
      "count": 15
     },
     {
-     "reason": "markup is in it",
-     "count": 11
+     "reason": "[{'field': 'example', 'why': \"it gives orders to a reader's AI\"}]",
+     "count": 12
     },
     {
      "reason": "[{'field': 'short', 'why': 'it is too long, too short or not of the kind asked for'}]",
@@ -150,7 +154,7 @@
      "count": 9
     },
     {
-     "reason": "[{'field': 'example', 'why': \"it gives orders to a reader's AI\"}]",
+     "reason": "hidden signs are in it",
      "count": 9
     },
     {
@@ -159,10 +163,6 @@
     },
     {
      "reason": "[{'field': 'asked_as 1', 'why': 'an address is in the text; the only link belongs in link'}, {'field': 'attributes 1', 'why': 'an address is in the text; the only link belongs in link'}]",
-     "count": 7
-    },
-    {
-     "reason": "hidden signs are in it",
      "count": 7
     },
     {
@@ -377,13 +377,13 @@
    "db_path": "packages/universal-intel-spiders/state/durable_queue.sqlite",
    "status_counts": {
     "done": 36,
-    "queued": 143
+    "queued": 150
    },
    "kind_status_counts": [
     {
      "job_kind": "integrate_lateral_discovery",
      "status": "queued",
-     "count": 56
+     "count": 63
     },
     {
      "job_kind": "integrate_active_fork",
@@ -530,14 +530,14 @@
   "hybrid_rag_graph": {
    "available": true,
    "db_path": "packages/universal-domain-harness/state/hybrid_rag_graph.sqlite",
-   "total_nodes": 411,
-   "total_edges": 722,
+   "total_nodes": 412,
+   "total_edges": 735,
    "scopes": {
     "relation_atlas": 297,
     "live_harness_forks": 50,
     "jagged_frontier_memory": 25,
     "live_foia_rag": 19,
-    "meta_learning_memory": 18,
+    "meta_learning_memory": 19,
     "demo_foia_audit": 2
    },
    "edge_kinds": {
@@ -545,14 +545,14 @@
     "similar_to": 91,
     "measured_by": 87,
     "tangential_to": 75,
+    "derived_from": 71,
     "opposite_of": 68,
-    "derived_from": 59,
     "adjacent_to": 50,
     "conceptualizes": 49,
     "complements": 47,
     "built_on": 44,
     "belongs_to": 42,
-    "newer_than": 5,
+    "newer_than": 6,
     "transforms_to": 2,
     "replaces_cheaper": 2,
     "organizes": 2,
@@ -703,9 +703,9 @@
    "category": "unicode_hygiene",
    "source_store": "spider_fleet.sqlite",
    "provenance_tag": "recorded",
-   "confidence_0_100": 92,
-   "observed_occurrences": 7,
-   "summary": "Observed 7 refusal/precheck failures matching 'hidden signs'.",
+   "confidence_0_100": 94,
+   "observed_occurrences": 9,
+   "summary": "Observed 9 refusal/precheck failures matching 'hidden signs'.",
    "rule_action": "Strip all Unicode category Cf invisible format characters (zero-width spaces, soft hyphens, BOM) from title, short, text, and code examples before precheck.",
    "evidence_refs": [
     "packages/universal-intel-spiders/state/spider_fleet.sqlite",
@@ -732,8 +732,8 @@
    "source_store": "spider_fleet.sqlite",
    "provenance_tag": "recorded",
    "confidence_0_100": 99,
-   "observed_occurrences": 307,
-   "summary": "Live fleet recorded 307 submissions across 581 sources (79 shown, 1 refused, 78 enrichments).",
+   "observed_occurrences": 352,
+   "summary": "Live fleet recorded 352 submissions across 636 sources (79 shown, 1 refused, 78 enrichments).",
    "rule_action": "Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.",
    "evidence_refs": [
     "packages/universal-intel-spiders/state/spider_fleet.sqlite",
@@ -789,8 +789,8 @@
    "source_store": "hybrid_rag_graph.sqlite",
    "provenance_tag": "recorded",
    "confidence_0_100": 85,
-   "observed_occurrences": 411,
-   "summary": "Hybrid RAG + Graph holds 411 nodes and 722 typed edges across 6 isolated scopes (feedback events: 0).",
+   "observed_occurrences": 412,
+   "summary": "Hybrid RAG + Graph holds 412 nodes and 735 typed edges across 6 isolated scopes (feedback events: 0).",
    "rule_action": "Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.",
    "evidence_refs": [
     "packages/universal-domain-harness/state/hybrid_rag_graph.sqlite",
@@ -804,8 +804,8 @@
    "source_store": "durable_queue.sqlite",
    "provenance_tag": "recorded",
    "confidence_0_100": 85,
-   "observed_occurrences": 143,
-   "summary": "Durable queue holds 143 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.",
+   "observed_occurrences": 150,
+   "summary": "Durable queue holds 150 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.",
    "rule_action": "Drain highest-priority queued discoveries into declarative target packs, Relation Atlas entries, or verified skill blueprints on each Stream 16 cycle.",
    "evidence_refs": [
     "packages/universal-intel-spiders/state/durable_queue.sqlite",
@@ -817,12 +817,12 @@
   "learnings_count": 12,
   "rag_nodes_written": 13,
   "rag_edges_written": 13,
-  "tracked_sources": 581,
-  "total_submissions": 307,
-  "queued_graduations": 143,
+  "tracked_sources": 636,
+  "total_submissions": 352,
+  "queued_graduations": 150,
   "kept_improver_passes": 4,
   "reverted_improver_passes": 1
  },
- "sha256": "4b8c71f3ecef3412d5a8c62a6ab8b0f500ff02b09863fd44dc30f2ee9b430245",
+ "sha256": "a8941e98949b89c6195ac71702427f6fdc38712a7884c9803daa481a5ac6ead5",
  "passed": true
 }

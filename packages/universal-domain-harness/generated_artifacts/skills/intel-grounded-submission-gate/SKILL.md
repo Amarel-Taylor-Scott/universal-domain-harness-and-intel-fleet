@@ -1,9 +1,9 @@
 ---
 name: intel-grounded-submission-gate
 description: Verify and submit primary-source intelligence bits to intel.teleionlabs.com using literal page grounding, date/length clamping, GitHub raw mapping, and zero-PII checks.
-version: 1.6.0
+version: 1.7.0
 provenance_tag: recorded
-generated_at: 2026-12-27T05:45:37Z
+generated_at: 2026-12-27T06:17:03Z
 grounded_learnings_count: 7
 ---
 
@@ -11,7 +11,7 @@ grounded_learnings_count: 7
 
 Verify and submit primary-source intelligence bits to intel.teleionlabs.com using literal page grounding, date/length clamping, GitHub raw mapping, and zero-PII checks.
 
-Grounded against live local telemetry on 2026-12-27: 307 fleet submissions, 411 RAG graph nodes, 4 kept / 1 reverted improver passes, 143 queued graduation jobs.
+Grounded against live local telemetry on 2026-12-27: 352 fleet submissions, 412 RAG graph nodes, 4 kept / 1 reverted improver passes, 150 queued graduation jobs.
 
 ## When To Use
 
@@ -31,9 +31,9 @@ Use before calling POST /bits or POST /bits/add on intel.teleionlabs.com, whenev
 - **ml_refusal_short_length_bounds** (recorded, confidence 95): Observed 10 refusal/precheck failures matching 'too long, too short'. Mitigation: Clamp the short summary field strictly below 110 characters via sanitize_plain_prose and guarantee a non-empty plain-text title and body before precheck.
 - **ml_refusal_future_date_clamp** (recorded, confidence 94): Observed 9 refusal/precheck failures matching 'not lie ahead'. Mitigation: Clamp every document publication date (at) strictly to UTC today or earlier so advance-filed regulatory notices never fail temporal prechecks.
 - **ml_refusal_connections_shape** (recorded, confidence 100): Observed 15 refusal/precheck failures matching 'shape that work.txt describes'. Mitigation: Validate optional connections arrays against the live API schema contract or omit unverified connection objects before dispatching POST /bits.
-- **ml_refusal_hidden_invisible_unicode** (recorded, confidence 92): Observed 7 refusal/precheck failures matching 'hidden signs'. Mitigation: Strip all Unicode category Cf invisible format characters (zero-width spaces, soft hyphens, BOM) from title, short, text, and code examples before precheck.
+- **ml_refusal_hidden_invisible_unicode** (recorded, confidence 94): Observed 9 refusal/precheck failures matching 'hidden signs'. Mitigation: Strip all Unicode category Cf invisible format characters (zero-width spaces, soft hyphens, BOM) from title, short, text, and code examples before precheck.
 - **ml_refusal_address_in_attribute** (recorded, confidence 96): Observed 11 refusal/precheck failures matching 'only link belongs in link'. Mitigation: Keep URLs and www host addresses strictly inside the top-level link field (or explicitly typed raw_file fields), never inside prose or free-text attributes.
-- **ml_fleet_checked_acceptance_rate** (recorded, confidence 99): Live fleet recorded 307 submissions across 581 sources (79 shown, 1 refused, 78 enrichments). Mitigation: Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.
+- **ml_fleet_checked_acceptance_rate** (recorded, confidence 99): Live fleet recorded 352 submissions across 636 sources (79 shown, 1 refused, 78 enrichments). Mitigation: Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.
 
 ## Verification Gate
 
@@ -52,3 +52,4 @@ python3 packages/universal-intel-spiders/src/spider_runner.py --lane stream_15_m
 - `2026-12-27` (v4): Synthesized/updated from `dcdc6fec6bc6` with 7 empirical anti-patterns (recorded).
 - `2026-12-27` (v5): Synthesized/updated from `e45d21ce1bed` with 7 empirical anti-patterns (recorded).
 - `2026-12-27` (v6): Synthesized/updated from `4b8c71f3ecef` with 7 empirical anti-patterns (recorded).
+- `2026-12-27` (v7): Synthesized/updated from `a8941e98949b` with 7 empirical anti-patterns (recorded).

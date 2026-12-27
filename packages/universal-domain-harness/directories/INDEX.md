@@ -1,21 +1,21 @@
 # Universal Relation & System Directory Atlas
 
-Generated (UTC): `2026-12-27T05:45:39Z` | Interactive Explorer: [index.html](file://packages/universal-domain-harness/directories/index.html)
+Generated (UTC): `2026-12-27T06:17:08Z` | Interactive Explorer: [index.html](file://packages/universal-domain-harness/directories/index.html)
 
 ## Core Perspective Directories
 
-- [Systems, Harnesses & Verified Bits](file://packages/universal-domain-harness/directories/systems/DIRECTORY.md) (`288` entries)
+- [Systems, Harnesses & Verified Bits](file://packages/universal-domain-harness/directories/systems/DIRECTORY.md) (`310` entries)
 - [Ideas, Strategies & Mental Models](file://packages/universal-domain-harness/directories/ideas/DIRECTORY.md) (`18` entries)
-- [Measurements, Probes & Metric Axes](file://packages/universal-domain-harness/directories/measurements/DIRECTORY.md) (`180` entries)
+- [Measurements, Probes & Metric Axes](file://packages/universal-domain-harness/directories/measurements/DIRECTORY.md) (`215` entries)
 - [Tangential Cross-Domain Bridges](file://packages/universal-domain-harness/directories/tangential/DIRECTORY.md) (`12` entries)
 - [Opposites, Inversions & Contrarians](file://packages/universal-domain-harness/directories/opposites/DIRECTORY.md) (`12` entries)
 
 ## Master Ecosystem Catalogs
 
-- [Specialized Harnesses Catalog](file://packages/universal-domain-harness/directories/catalogs/HARNESSES_DIRECTORY.md) (`70` harnesses)
-- [Public Search Engines & Databases](file://packages/universal-domain-harness/directories/catalogs/SEARCH_ENGINES_DIRECTORY.md) (`240` engines)
-- [Persistent Spider Fleet Lanes](file://packages/universal-domain-harness/directories/catalogs/SPIDER_FLEET_DIRECTORY.md) (`18` lanes)
-- [Multi-Industry Target Packs](file://packages/universal-domain-harness/directories/catalogs/TARGET_PACKS_DIRECTORY.md) (`42` packs)
+- [Specialized Harnesses Catalog](file://packages/universal-domain-harness/directories/catalogs/HARNESSES_DIRECTORY.md) (`90` harnesses)
+- [Public Search Engines & Databases](file://packages/universal-domain-harness/directories/catalogs/SEARCH_ENGINES_DIRECTORY.md) (`280` engines)
+- [Persistent Spider Fleet Lanes](file://packages/universal-domain-harness/directories/catalogs/SPIDER_FLEET_DIRECTORY.md) (`20` lanes)
+- [Multi-Industry Target Packs](file://packages/universal-domain-harness/directories/catalogs/TARGET_PACKS_DIRECTORY.md) (`50` packs)
 
 ## Live 8-Lens Relational Dossiers
 

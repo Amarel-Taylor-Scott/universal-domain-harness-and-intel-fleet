@@ -1,9 +1,9 @@
 ---
 name: multi-db-rag-graph-provisioner
 description: Provision, isolate, and benchmark a 4-tier database stack (SQLite WAL FTS5 + Vector + Typed Graph, Governance SQLite, DuckDB + Parquet warehouse, and Postgres + pgvector RLS DDL).
-version: 1.6.0
+version: 1.7.0
 provenance_tag: recorded
-generated_at: 2026-12-27T05:45:37Z
+generated_at: 2026-12-27T06:17:03Z
 grounded_learnings_count: 1
 ---
 
@@ -11,7 +11,7 @@ grounded_learnings_count: 1
 
 Provision, isolate, and benchmark a 4-tier database stack (SQLite WAL FTS5 + Vector + Typed Graph, Governance SQLite, DuckDB + Parquet warehouse, and Postgres + pgvector RLS DDL).
 
-Grounded against live local telemetry on 2026-12-27: 307 fleet submissions, 411 RAG graph nodes, 4 kept / 1 reverted improver passes, 143 queued graduation jobs.
+Grounded against live local telemetry on 2026-12-27: 352 fleet submissions, 412 RAG graph nodes, 4 kept / 1 reverted improver passes, 150 queued graduation jobs.
 
 ## When To Use
 
@@ -27,7 +27,7 @@ Use whenever standing up a new agent memory store, upgrading retrieval fusion we
 
 ## Empirical Failure Anti-Patterns
 
-- **ml_rag_graph_density_and_feedback** (recorded, confidence 85): Hybrid RAG + Graph holds 411 nodes and 722 typed edges across 6 isolated scopes (feedback events: 0). Mitigation: Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.
+- **ml_rag_graph_density_and_feedback** (recorded, confidence 85): Hybrid RAG + Graph holds 412 nodes and 735 typed edges across 6 isolated scopes (feedback events: 0). Mitigation: Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.
 
 ## Verification Gate
 
@@ -46,3 +46,4 @@ python3 packages/universal-domain-harness/src/harness_cli.py verify --profile op
 - `2026-12-27` (v4): Synthesized/updated from `dcdc6fec6bc6` with 1 empirical anti-patterns (recorded).
 - `2026-12-27` (v5): Synthesized/updated from `e45d21ce1bed` with 1 empirical anti-patterns (recorded).
 - `2026-12-27` (v6): Synthesized/updated from `4b8c71f3ecef` with 1 empirical anti-patterns (recorded).
+- `2026-12-27` (v7): Synthesized/updated from `a8941e98949b` with 1 empirical anti-patterns (recorded).

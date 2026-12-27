@@ -962,6 +962,180 @@
       "active": 0.02,
       "high": 0.1
     },
+    "sha1_hex_chars": {
+      "type": "integer_range",
+      "low": 40,
+      "active": 40,
+      "high": 40
+    },
+    "ci_max_timeout_minutes": {
+      "type": "integer_range",
+      "low": 5,
+      "active": 60,
+      "high": 360
+    },
+    "edge_max_bundle_bytes": {
+      "type": "integer_range",
+      "low": 100000,
+      "active": 3145728,
+      "high": 10485760
+    },
+    "edge_max_cold_start_ms": {
+      "type": "integer_range",
+      "low": 5,
+      "active": 50,
+      "high": 500
+    },
+    "sql_max_query_ms": {
+      "type": "float_range",
+      "low": 1.0,
+      "active": 100.0,
+      "high": 5000.0
+    },
+    "geo_max_lon_deg": {
+      "type": "float_range",
+      "low": 180.0,
+      "active": 180.0,
+      "high": 180.0
+    },
+    "geo_max_lat_deg": {
+      "type": "float_range",
+      "low": 90.0,
+      "active": 90.0,
+      "high": 90.0
+    },
+    "geo_earth_radius_km": {
+      "type": "float_range",
+      "low": 6371.0,
+      "active": 6371.0,
+      "high": 6371.0
+    },
+    "geo_min_ring_points": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 4,
+      "high": 4
+    },
+    "geo_max_ground_speed_kmh": {
+      "type": "float_range",
+      "low": 40.0,
+      "active": 130.0,
+      "high": 300.0
+    },
+    "geo_distance_tolerance_ratio": {
+      "type": "float_range",
+      "low": 0.01,
+      "active": 0.05,
+      "high": 0.2
+    },
+    "table_cent_tolerance": {
+      "type": "float_range",
+      "low": 0.001,
+      "active": 0.02,
+      "high": 0.5
+    },
+    "eval_min_cases": {
+      "type": "integer_range",
+      "low": 5,
+      "active": 20,
+      "high": 10000
+    },
+    "eval_max_cost_multiplier": {
+      "type": "float_range",
+      "low": 1.0,
+      "active": 1.25,
+      "high": 3.0
+    },
+    "eval_min_json_valid_ratio": {
+      "type": "float_range",
+      "low": 0.8,
+      "active": 0.95,
+      "high": 1.0
+    },
+    "voice_max_turn_latency_ms": {
+      "type": "float_range",
+      "low": 300.0,
+      "active": 800.0,
+      "high": 2000.0
+    },
+    "voice_latency_sum_tolerance_ms": {
+      "type": "float_range",
+      "low": 1.0,
+      "active": 15.0,
+      "high": 100.0
+    },
+    "protocol_max_allowed_hops": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 12,
+      "high": 64
+    },
+    "protocol_max_budget_usd": {
+      "type": "float_range",
+      "low": 0.1,
+      "active": 25.0,
+      "high": 500.0
+    },
+    "ledger_min_postings_per_entry": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 2,
+      "high": 2
+    },
+    "contract_min_renewal_notice_days": {
+      "type": "integer_range",
+      "low": 15,
+      "active": 30,
+      "high": 120
+    },
+    "ir_min_ndcg": {
+      "type": "float_range",
+      "low": 0.4,
+      "active": 0.7,
+      "high": 1.0
+    },
+    "ir_min_mrr": {
+      "type": "float_range",
+      "low": 0.4,
+      "active": 0.7,
+      "high": 1.0
+    },
+    "ir_min_recall": {
+      "type": "float_range",
+      "low": 0.5,
+      "active": 0.75,
+      "high": 1.0
+    },
+    "ir_eval_top_k": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 5,
+      "high": 20
+    },
+    "ab_max_srm_chi2": {
+      "type": "float_range",
+      "low": 3.841,
+      "active": 6.635,
+      "high": 10.828
+    },
+    "ab_min_sample_per_arm": {
+      "type": "integer_range",
+      "low": 50,
+      "active": 200,
+      "high": 100000
+    },
+    "ab_lift_tolerance": {
+      "type": "float_range",
+      "low": 0.001,
+      "active": 0.01,
+      "high": 0.05
+    },
+    "kernel_max_abs_err": {
+      "type": "float_range",
+      "low": 0.000001,
+      "active": 0.001,
+      "high": 0.05
+    },
     "allowed_spdx_licences": {
       "type": "choice",
       "values": [

@@ -1,15 +1,15 @@
 # Grounded Meta-Learnings Digest
 
-- **Generated (UTC):** `2026-12-27T05:45:37Z`
+- **Generated (UTC):** `2026-12-27T06:17:03Z`
 - **Provenance:** `recorded`
 - **Total Extracted Meta-Learnings:** `12`
 - **Hybrid RAG Nodes / Edges Written (`meta_learning_memory`):** `13` / `13`
-- **SHA-256 Receipt:** `4b8c71f3ecef3412d5a8c62a6ab8b0f500ff02b09863fd44dc30f2ee9b430245`
+- **SHA-256 Receipt:** `a8941e98949b89c6195ac71702427f6fdc38712a7884c9803daa481a5ac6ead5`
 
 ## Live Store Snapshots
-- **Spider Fleet (`spider_fleet.sqlite`):** tracked sources=`581`, live submissions=`307`, enrichments=`78`, states=`{'refused': 1, 'shown': 79, 'waiting': 227}`
-- **Durable Queue (`durable_queue.sqlite`):** status counts=`{'done': 36, 'queued': 143}`
-- **Hybrid RAG + Graph (`hybrid_rag_graph.sqlite`):** nodes=`411`, edges=`722`, scopes=`6`
+- **Spider Fleet (`spider_fleet.sqlite`):** tracked sources=`636`, live submissions=`352`, enrichments=`78`, states=`{'refused': 1, 'shown': 79, 'waiting': 272}`
+- **Durable Queue (`durable_queue.sqlite`):** status counts=`{'done': 36, 'queued': 150}`
+- **Hybrid RAG + Graph (`hybrid_rag_graph.sqlite`):** nodes=`412`, edges=`735`, scopes=`6`
 - **Continuous Improver Ledgers:** campaigns=`1`, kept passes=`4`, automatic rollbacks=`1`
 
 ## Extracted Empirical Rules & Meta-Learnings
@@ -33,8 +33,8 @@
 - **Actionable Rule:** Validate optional connections arrays against the live API schema contract or omit unverified connection objects before dispatching POST /bits.
 - **Evidence:** `packages/universal-intel-spiders/state/spider_fleet.sqlite, refusal_pattern:refusal_connections_shape`
 
-### `ml_refusal_hidden_invisible_unicode` (unicode_hygiene, confidence 92/100, `recorded`)
-- **Observation:** Observed 7 refusal/precheck failures matching 'hidden signs'.
+### `ml_refusal_hidden_invisible_unicode` (unicode_hygiene, confidence 94/100, `recorded`)
+- **Observation:** Observed 9 refusal/precheck failures matching 'hidden signs'.
 - **Actionable Rule:** Strip all Unicode category Cf invisible format characters (zero-width spaces, soft hyphens, BOM) from title, short, text, and code examples before precheck.
 - **Evidence:** `packages/universal-intel-spiders/state/spider_fleet.sqlite, refusal_pattern:refusal_hidden_invisible_unicode`
 
@@ -44,7 +44,7 @@
 - **Evidence:** `packages/universal-intel-spiders/state/spider_fleet.sqlite, refusal_pattern:refusal_address_in_attribute`
 
 ### `ml_fleet_checked_acceptance_rate` (fleet_yield, confidence 99/100, `recorded`)
-- **Observation:** Live fleet recorded 307 submissions across 581 sources (79 shown, 1 refused, 78 enrichments).
+- **Observation:** Live fleet recorded 352 submissions across 636 sources (79 shown, 1 refused, 78 enrichments).
 - **Actionable Rule:** Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.
 - **Evidence:** `packages/universal-intel-spiders/state/spider_fleet.sqlite, table:submission_history`
 
@@ -64,11 +64,11 @@
 - **Evidence:** `packages/opencode-continuous-improver/runs, track:pass_gameplay_ideas_and_storytelling`
 
 ### `ml_rag_graph_density_and_feedback` (knowledge_graph_memory, confidence 85/100, `recorded`)
-- **Observation:** Hybrid RAG + Graph holds 411 nodes and 722 typed edges across 6 isolated scopes (feedback events: 0).
+- **Observation:** Hybrid RAG + Graph holds 412 nodes and 735 typed edges across 6 isolated scopes (feedback events: 0).
 - **Actionable Rule:** Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.
 - **Evidence:** `packages/universal-domain-harness/state/hybrid_rag_graph.sqlite, table:graph_nodes, table:graph_edges`
 
 ### `ml_durable_queue_graduation_backlog` (ecosystem_growth, confidence 85/100, `recorded`)
-- **Observation:** Durable queue holds 143 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.
+- **Observation:** Durable queue holds 150 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.
 - **Actionable Rule:** Drain highest-priority queued discoveries into declarative target packs, Relation Atlas entries, or verified skill blueprints on each Stream 16 cycle.
 - **Evidence:** `packages/universal-intel-spiders/state/durable_queue.sqlite, table:durable_jobs`

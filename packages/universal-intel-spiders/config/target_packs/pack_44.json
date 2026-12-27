@@ -1,0 +1,16 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_44",
+  "pack_label": "Edge Workers, WebAssembly Component Model & Low-Cold-Start Runtimes",
+  "domains": ["wasm", "edge", "workers", "runtimes"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/bytecodealliance/wasmtime",
+    "https://github.com/cloudflare/workerd",
+    "https://github.com/fermyon/spin",
+    "https://github.com/extism/extism"
+  ],
+  "investigation_queries": [
+    "Wasmtime workerd Fermyon Spin WebAssembly WASI edge worker runtimes",
+    "edge runtime cold start latency bundle size limits benchmarks"
+  ]
+}

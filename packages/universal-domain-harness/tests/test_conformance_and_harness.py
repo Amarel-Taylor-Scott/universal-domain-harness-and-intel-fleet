@@ -43,7 +43,10 @@ from src.verifiers import (
     run_eligibility_and_localization_probe,
     run_evidence_integrity_probe,
     run_formal_and_dimensional_probe,
+    run_geospatial_and_table_probe,
     run_harness_fork_audit_probe,
+    run_infra_ledger_and_urdf_probe,
+    run_ir_stats_and_differential_probe,
     run_media_to_spatial_probe,
     run_mesh_asset_probe,
     run_meta_artifact_and_skill_probe,
@@ -51,9 +54,12 @@ from src.verifiers import (
     run_numeric_kernel_probe,
     run_policy_and_code_probe,
     run_public_records_request_probe,
+    run_query_plan_and_crypto_probe,
+    run_realtime_eval_and_protocol_probe,
     run_relation_directory_probe,
     run_skeletal_and_dfm_asset_probe,
     run_statistical_anomaly_probe,
+    run_supply_chain_and_ci_probe,
 )
 
 
@@ -110,9 +116,9 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.grid = NodeGrid.from_file(PKG_ROOT / "config" / "harness_kernel_grid.json")
         self.registry = ProfileRegistry.from_file(PKG_ROOT / "config" / "harness_profiles_grid.json")
 
-    def test_seventy_profiles_and_67200_variation_axes(self) -> None:
-        self.assertEqual(len(self.registry.profiles), 70)
-        self.assertEqual(len(VERIFIER_REGISTRY), 22)
+    def test_ninety_profiles_and_86400_variation_axes(self) -> None:
+        self.assertEqual(len(self.registry.profiles), 90)
+        self.assertEqual(len(VERIFIER_REGISTRY), 28)
         self.assertNotIn("open-whistleblower", self.registry.alias_map)
         self.assertNotIn("open-foia-fraud", self.registry.alias_map)
         for alias in (
@@ -137,6 +143,14 @@ class HarnessKernelUnitTests(unittest.TestCase):
             "open-formal-verifier", "open-hardware-dfm-forge", "open-web-perf-a11y", "open-data-migration-guard",
             "open-grants-and-compliance", "open-bilingual-localization", "open-chaos-dr-drill", "open-bio-protocol-verifier",
             "open-api-contract-verifier", "open-sre-incident-replay", "open-unit-economics-auditor",
+            "open-supply-chain-sbom-guard", "open-wasm-edge-worker-forge", "open-sql-query-optimizer",
+            "open-llm-eval-prompt-optimizer", "open-cryptography-auth-auditor", "open-geospatial-gis-engine",
+            "open-document-table-extractor", "open-voice-rtc-telephony-ops", "open-ci-cd-pipeline-hardener",
+            "open-multi-agent-protocol-auditor",
+            "open-kubernetes-iac-guard", "open-compiler-ast-transpiler", "open-distributed-consensus-sim",
+            "open-gpu-kernel-perf-bench", "open-payment-ledger-reconciler", "open-privacy-gdpr-dsar-guard",
+            "open-search-ranking-evaluator", "open-feature-flag-ab-stats", "open-robotics-ros-urdf-auditor",
+            "open-contract-clause-redliner",
         ):
             pid, cfg = self.registry.resolve(alias)
             self.assertTrue(pid)
@@ -148,7 +162,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertEqual(len(axes.languages), 12)
         self.assertEqual(len(axes.styles), 10)
         self.assertEqual(len(axes.prompt_packs), 8)
-        self.assertEqual(axes.combination_count(len(self.registry.profiles)), 67200)
+        self.assertEqual(axes.combination_count(len(self.registry.profiles)), 86400)
         for lang in ("cpp17", "rust", "rattle", "sql_duckdb", "julia", "zig"):
             compiled = compile_variation("open-ple-workspace", lang, "brutalist_technical", "maker_checker_loop", self.registry, axes, self.grid)
             self.assertIn(lang, compiled["starter_code"])
@@ -281,7 +295,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertIsNotNone(init_rep)
         self.assertIn("serverInfo", init_rep["result"])
         list_rep = srv.handle_message({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}})
-        self.assertEqual(len(list_rep["result"]["tools"]), 29)
+        self.assertEqual(len(list_rep["result"]["tools"]), 35)
         call_rep = srv.handle_message({
             "jsonrpc": "2.0",
             "id": 3,
@@ -291,7 +305,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertFalse(call_rep["result"]["isError"])
         with tempfile.TemporaryDirectory() as tmp:
             res = emit_profile_dropins(PKG_ROOT, self.grid, self.registry, Path(tmp))
-            self.assertEqual(len(res["profiles"]), 70)
+            self.assertEqual(len(res["profiles"]), 90)
             f_rep = Path(tmp) / "fork_report.json"
             f_rep.write_text(json.dumps({
                 "schema_id": "universal.repository_fork_report.v1",
@@ -726,6 +740,224 @@ class HarnessKernelUnitTests(unittest.TestCase):
                 "target_locales": {"es": {"quote": "Pagar $999 sin variable"}},
             }), encoding="utf-8")
             self.assertFalse(run_eligibility_and_localization_probe(loc_bad, tp, self.grid)["passed"])
+
+    def test_four_systems_probes_sbom_sql_geo_voice_protocol(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tp = Path(tmp)
+            # 1. Supply chain SBOM + CI YAML + Edge bundle
+            sbom_ok = tp / "sbom_ok.json"
+            sbom_ok.write_text(json.dumps({
+                "schema_id": "universal.sbom_audit.v1",
+                "critical_cve_count": 0,
+                "components": [{"name": "pillow", "version": "11.1.0", "spdx_license": "MIT", "sha256": "abc123"}],
+            }), encoding="utf-8")
+            self.assertTrue(run_supply_chain_and_ci_probe(sbom_ok, tp, self.grid)["passed"])
+
+            ci_ok = tp / "ci_ok.yml"
+            ci_ok.write_text(
+                "name: Verify\npermissions:\n  contents: read\njobs:\n  test:\n    timeout-minutes: 15\n"
+                "    steps:\n      - uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11\n",
+                encoding="utf-8",
+            )
+            self.assertTrue(run_supply_chain_and_ci_probe(ci_ok, tp, self.grid)["passed"])
+            ci_bad = tp / "ci_bad.yml"
+            ci_bad.write_text("on: pull_request_target\njobs:\n  x:\n    steps:\n      - uses: actions/checkout@v4\n      - run: echo ${{ github.event.pull_request.title }}\n", encoding="utf-8")
+            self.assertFalse(run_supply_chain_and_ci_probe(ci_bad, tp, self.grid)["passed"])
+
+            edge_bad = tp / "edge_bad.json"
+            edge_bad.write_text(json.dumps({
+                "schema_id": "universal.edge_bundle_audit.v1",
+                "bundle_bytes": 50000,
+                "cold_start_ms": 10,
+                "compatibility_date": "2026-12-01",
+                "detected_imports": ["node:fs"],
+            }), encoding="utf-8")
+            self.assertFalse(run_supply_chain_and_ci_probe(edge_bad, tp, self.grid)["passed"])
+
+            # 2. LIVE SQLite EXPLAIN QUERY PLAN (indexed PASS vs unindexed full table SCAN FAIL!) + Crypto antipattern
+            sql_ok = tp / "sql_ok.json"
+            sql_ok.write_text(json.dumps({
+                "schema_id": "universal.sql_plan_audit.v1",
+                "forbid_full_table_scan": True,
+                "schema_sql": "CREATE TABLE jobs (id INTEGER PRIMARY KEY, region TEXT, status TEXT); CREATE INDEX idx_jobs_region ON jobs(region);",
+                "seed_sql": "INSERT INTO jobs VALUES (1,'north','open'),(2,'south','closed');",
+                "queries": [{"query_id": "by_region", "sql": "SELECT id FROM jobs WHERE region = 'north'", "min_expected_rows": 1}],
+            }), encoding="utf-8")
+            self.assertTrue(run_query_plan_and_crypto_probe(sql_ok, tp / "sql_ok_out", self.grid)["passed"])
+
+            sql_scan = tp / "sql_scan.json"
+            sql_scan.write_text(json.dumps({
+                "schema_id": "universal.sql_plan_audit.v1",
+                "forbid_full_table_scan": True,
+                "schema_sql": "CREATE TABLE jobs (id INTEGER PRIMARY KEY, region TEXT);",
+                "seed_sql": "INSERT INTO jobs VALUES (1,'north');",
+                "queries": [{"query_id": "unindexed", "sql": "SELECT id FROM jobs WHERE region = 'north'", "min_expected_rows": 1}],
+            }), encoding="utf-8")
+            self.assertFalse(run_query_plan_and_crypto_probe(sql_scan, tp / "sql_scan_out", self.grid)["passed"])
+
+            bad_crypto = tp / "weak_auth.py"
+            bad_crypto.write_text("import hashlib\ndef h(p): return hashlib.md5(p).hexdigest()\n", encoding="utf-8")
+            self.assertFalse(run_query_plan_and_crypto_probe(bad_crypto, tp, self.grid)["passed"])
+
+            # 3. Geospatial GeoJSON + Haversine route & Structured Invoice Reconciliation
+            geo_ok = tp / "route_ok.geojson"
+            geo_ok.write_text(json.dumps({
+                "type": "FeatureCollection",
+                "features": [{
+                    "type": "Feature",
+                    "geometry": {"type": "Polygon", "coordinates": [[[-74.0, 40.7], [-73.9, 40.7], [-73.9, 40.8], [-74.0, 40.8], [-74.0, 40.7]]]},
+                }],
+                "route_waypoints": [[-74.006, 40.7128], [-73.9352, 40.7306]],
+                "declared_distance_km": 6.29,
+                "estimated_drive_hours": 0.25,
+            }), encoding="utf-8")
+            self.assertTrue(run_geospatial_and_table_probe(geo_ok, tp, self.grid)["passed"])
+
+            inv_ok = tp / "invoice_ok.json"
+            inv_ok.write_text(json.dumps({
+                "schema_id": "universal.structured_document_extract.v1",
+                "currency": "USD",
+                "document_date": "2026-12-27",
+                "line_items": [{"desc": "Part A", "quantity": 2, "unit_price": 45.0, "line_total": 90.0}, {"desc": "Labor", "quantity": 1.5, "unit_price": 120.0, "line_total": 180.0}],
+                "declared_subtotal": 270.0,
+                "tax_amount": 21.6,
+                "discount_amount": 10.0,
+                "declared_grand_total": 281.6,
+            }), encoding="utf-8")
+            self.assertTrue(run_geospatial_and_table_probe(inv_ok, tp, self.grid)["passed"])
+
+            inv_bad = tp / "invoice_bad.json"
+            inv_bad.write_text(inv_ok.read_text(encoding="utf-8").replace("281.6", "299.9"), encoding="utf-8")
+            self.assertFalse(run_geospatial_and_table_probe(inv_bad, tp, self.grid)["passed"])
+
+            # 4. Prompt eval non-regression, Real-Time Voice latency budget, Multi-Agent protocol guard
+            eval_ok = tp / "eval_ok.json"
+            eval_ok.write_text(json.dumps({
+                "schema_id": "universal.eval_optimization_report.v1",
+                "total_cases": 40,
+                "baseline_passed": 30,
+                "candidate_passed": 36,
+                "baseline_cost_usd": 1.2,
+                "candidate_cost_usd": 1.3,
+                "structured_output_valid_ratio": 0.98,
+            }), encoding="utf-8")
+            self.assertTrue(run_realtime_eval_and_protocol_probe(eval_ok, tp, self.grid)["passed"])
+
+            voice_ok = tp / "voice_ok.json"
+            voice_ok.write_text(json.dumps({
+                "schema_id": "universal.voice_pipeline_budget.v1",
+                "vad_ms": 40.0,
+                "stt_ms": 140.0,
+                "llm_ttft_ms": 220.0,
+                "tts_ttfb_ms": 160.0,
+                "transport_ms": 70.0,
+                "declared_turn_latency_ms": 630.0,
+                "barge_in_supported": True,
+                "recording_consent_prompt_present": True,
+                "audio_peak_dbfs": -1.2,
+            }), encoding="utf-8")
+            self.assertTrue(run_realtime_eval_and_protocol_probe(voice_ok, tp, self.grid)["passed"])
+
+            proto_ok = tp / "agent_proto_ok.json"
+            proto_ok.write_text(json.dumps({
+                "schema_id": "universal.agent_protocol_audit.v1",
+                "handoff_edges": [{"from_agent": "coord", "to_agent": "builder"}, {"from_agent": "builder", "to_agent": "reviewer"}],
+                "max_handoff_hops": 6,
+                "max_run_budget_usd": 5.0,
+                "idempotency_key_required": True,
+                "untrusted_input_sanitized": True,
+            }), encoding="utf-8")
+            self.assertTrue(run_realtime_eval_and_protocol_probe(proto_ok, tp, self.grid)["passed"])
+
+    def test_advanced_probes_iac_ledger_urdf_ir_ab_and_roofline(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tp = Path(tmp)
+            # 1. Hardened K8s YAML PASS vs privileged/:latest FAIL
+            k8s_ok = tp / "deploy_ok.yaml"
+            k8s_ok.write_text(
+                "apiVersion: apps/v1\nkind: Deployment\nspec:\n  containers:\n"
+                "    - name: app\n      image: ghcr.io/org/app:1.4.2\n      securityContext:\n"
+                "        runAsNonRoot: true\n        readOnlyRootFilesystem: true\n"
+                "      resources:\n        limits:\n          cpu: 500m\n          memory: 256Mi\n",
+                encoding="utf-8",
+            )
+            self.assertTrue(run_infra_ledger_and_urdf_probe(k8s_ok, tp, self.grid)["passed"])
+
+            k8s_bad = tp / "deploy_bad.yaml"
+            k8s_bad.write_text("containers:\n  - image: app:latest\n    securityContext:\n      privileged: true\n", encoding="utf-8")
+            self.assertFalse(run_infra_ledger_and_urdf_probe(k8s_bad, tp, self.grid)["passed"])
+
+            # 2. Double-entry accounting ledger (balanced PASS vs unbalanced FAIL)
+            led_ok = tp / "ledger_ok.json"
+            led_ok.write_text(json.dumps({
+                "schema_id": "universal.double_entry_ledger.v1",
+                "journal_entries": [{
+                    "idempotency_key": "tx_001",
+                    "postings": [{"account": "cash", "debit": 500.0, "credit": 0.0}, {"account": "revenue", "debit": 0.0, "credit": 500.0}],
+                }],
+                "balance_sheet": {"assets": 1500.0, "liabilities": 400.0, "equity": 1100.0},
+            }), encoding="utf-8")
+            self.assertTrue(run_infra_ledger_and_urdf_probe(led_ok, tp, self.grid)["passed"])
+            led_bad = tp / "ledger_bad.json"
+            led_bad.write_text(led_ok.read_text(encoding="utf-8").replace("500.0, \"credit\": 0.0", "525.0, \"credit\": 0.0"), encoding="utf-8")
+            self.assertFalse(run_infra_ledger_and_urdf_probe(led_bad, tp, self.grid)["passed"])
+
+            # 3. URDF XML robot kinematics (valid positive inertia PASS vs negative/triangle-violating FAIL)
+            urdf_ok = tp / "arm_ok.urdf"
+            urdf_ok.write_text(
+                '<robot name="arm">'
+                '<link name="base"><inertial><mass value="2.0"/><inertia ixx="0.1" iyy="0.1" izz="0.1"/></inertial></link>'
+                '<link name="link1"><inertial><mass value="1.0"/><inertia ixx="0.05" iyy="0.05" izz="0.05"/></inertial></link>'
+                '<joint name="j1" type="revolute"><parent link="base"/><child link="link1"/><limit lower="-1.5" upper="1.5" effort="20" velocity="3.0"/></joint>'
+                '</robot>',
+                encoding="utf-8",
+            )
+            self.assertTrue(run_infra_ledger_and_urdf_probe(urdf_ok, tp, self.grid)["passed"])
+
+            # 4. IR Ranking NDCG@5/MRR/Recall PASS vs poor ranking FAIL
+            ir_ok = tp / "ir_ok.json"
+            ir_ok.write_text(json.dumps({
+                "schema_id": "universal.ir_ranking_eval.v1",
+                "top_k": 5,
+                "queries": [{"query": "rag", "ranked_ids": ["d1", "d2", "d3"], "relevance_map": {"d1": 2.0, "d2": 1.0}}],
+            }), encoding="utf-8")
+            self.assertTrue(run_ir_stats_and_differential_probe(ir_ok, tp, self.grid)["passed"])
+
+            # 5. A/B Experiment SRM Chi-Square PASS vs severe SRM FAIL + GPU roofline
+            ab_ok = tp / "ab_ok.json"
+            ab_ok.write_text(json.dumps({
+                "schema_id": "universal.ab_experiment_audit.v1",
+                "control_samples": 1000,
+                "control_conversions": 100,
+                "treatment_samples": 1010,
+                "treatment_conversions": 121,
+                "expected_treatment_ratio": 0.5,
+                "declared_relative_lift": 0.198,
+            }), encoding="utf-8")
+            self.assertTrue(run_ir_stats_and_differential_probe(ab_ok, tp, self.grid)["passed"])
+            ab_srm = tp / "ab_srm.json"
+            ab_srm.write_text(json.dumps({
+                "schema_id": "universal.ab_experiment_audit.v1",
+                "control_samples": 1000,
+                "control_conversions": 100,
+                "treatment_samples": 1350,
+                "treatment_conversions": 150,
+                "expected_treatment_ratio": 0.5,
+                "declared_relative_lift": 0.111,
+            }), encoding="utf-8")
+            self.assertFalse(run_ir_stats_and_differential_probe(ab_srm, tp, self.grid)["passed"])
+
+            gpu_ok = tp / "gpu_ok.json"
+            gpu_ok.write_text(json.dumps({
+                "schema_id": "universal.compute_kernel_bench.v1",
+                "achieved_bandwidth_gbps": 680.0,
+                "hardware_peak_bandwidth_gbps": 900.0,
+                "achieved_gflops": 18000.0,
+                "hardware_peak_gflops": 30000.0,
+                "max_abs_err_vs_fp64": 0.0002,
+                "nan_or_inf_detected": False,
+            }), encoding="utf-8")
+            self.assertTrue(run_ir_stats_and_differential_probe(gpu_ok, tp, self.grid)["passed"])
 
 
 if __name__ == "__main__":

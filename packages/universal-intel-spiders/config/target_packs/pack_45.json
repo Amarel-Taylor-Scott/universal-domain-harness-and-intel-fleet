@@ -1,0 +1,16 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_45",
+  "pack_label": "SQL Query Plan Optimization, Static Cryptography & Auth Security Scanners",
+  "domains": ["sql", "databases", "cryptography", "security"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/sqlfluff/sqlfluff",
+    "https://github.com/semgrep/semgrep",
+    "https://github.com/gitleaks/gitleaks",
+    "https://github.com/trufflesecurity/trufflehog"
+  ],
+  "investigation_queries": [
+    "SQLite Postgres EXPLAIN QUERY PLAN index optimization SQLFluff",
+    "Semgrep Gitleaks TruffleHog JWT cryptography auth security auditing"
+  ]
+}

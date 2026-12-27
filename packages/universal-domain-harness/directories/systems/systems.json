@@ -1493,6 +1493,426 @@
   "confidence": 85
  },
  {
+  "id": "harness:open-supply-chain-sbom-guard",
+  "profile_id": "profile_dependency_sbom_guard",
+  "title": "OpenSupplyChainSBOMGuard Exact Dependency Pin, SPDX & CVE Harness",
+  "alias": "open-supply-chain-sbom-guard",
+  "kind": "harness",
+  "summary": "Software supply-chain security harness auditing CycloneDX/SPDX SBOM manifests for exact version pinning (zero latest/caret drift), permissive SPDX license hygiene, SHA-256 checksums, and zero critical CVEs.",
+  "verifiers": [
+   "supply_chain_and_ci_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "sbom_audit_json",
+   "license_and_cve_receipt"
+  ],
+  "topic": "software-supply-chain-sbom",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-supply-chain-sbom-guard/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-wasm-edge-worker-forge",
+  "profile_id": "profile_edge_runtime_forge",
+  "title": "OpenWasmEdgeWorkerForge Bundle Size, Cold-Start & Edge Runtime Harness",
+  "alias": "open-wasm-edge-worker-forge",
+  "kind": "harness",
+  "summary": "Edge Worker and WebAssembly (WASM, workerd, Wasmtime, Spin) engineering harness enforcing bundle size caps, cold-start latency budgets, compatibility dates, and zero host-only Node builtin imports.",
+  "verifiers": [
+   "supply_chain_and_ci_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "edge_bundle_audit_json",
+   "worker_build_receipt"
+  ],
+  "topic": "edge-workers-and-wasm",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-wasm-edge-worker-forge/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-sql-query-optimizer",
+  "profile_id": "profile_query_plan_optimizer",
+  "title": "OpenSQLQueryOptimizer Live EXPLAIN QUERY PLAN & Index Coverage Harness",
+  "alias": "open-sql-query-optimizer",
+  "kind": "harness",
+  "summary": "Database query performance harness spinning up isolated SQLite sandboxes to run LIVE EXPLAIN QUERY PLAN checks, mechanically eliminating unindexed full-table scans and verifying query latency budgets.",
+  "verifiers": [
+   "query_plan_and_crypto_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "sql_plan_audit_json",
+   "explain_plan_receipt"
+  ],
+  "topic": "sql-query-optimization",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-sql-query-optimizer/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-llm-eval-prompt-optimizer",
+  "profile_id": "profile_prompt_eval_optimizer",
+  "title": "OpenLLMEvalPromptOptimizer Non-Regression, Cost & JSON Fidelity Harness",
+  "alias": "open-llm-eval-prompt-optimizer",
+  "kind": "harness",
+  "summary": "DSPy/TextGrad-aligned prompt and agent optimizer enforcing minimum sample denominators, strict non-regression vs baseline accuracy, bounded cost multipliers, and >= 95% structured JSON validity.",
+  "verifiers": [
+   "realtime_eval_and_protocol_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "eval_optimization_report_json",
+   "non_regression_receipt"
+  ],
+  "topic": "prompt-and-eval-optimization",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-llm-eval-prompt-optimizer/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-cryptography-auth-auditor",
+  "profile_id": "profile_crypto_auth_auditor",
+  "title": "OpenCryptographyAuthAuditor JWT, TLS, Cipher & Auth-Hygiene Harness",
+  "alias": "open-cryptography-auth-auditor",
+  "kind": "harness",
+  "summary": "Static security policy harness auditing code and auth designs to mechanically fail closed on JWT alg:none, MD5/SHA1 password hashes, ECB cipher mode, disabled TLS verification, and wildcard CORS with credentials.",
+  "verifiers": [
+   "query_plan_and_crypto_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "crypto_policy_audit_json",
+   "auth_security_receipt"
+  ],
+  "topic": "cryptography-and-auth-security",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-cryptography-auth-auditor/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-geospatial-gis-engine",
+  "profile_id": "profile_geospatial_routing_engine",
+  "title": "OpenGeospatialGISEngine GeoJSON, WGS84 Bounds & Haversine Route Harness",
+  "alias": "open-geospatial-gis-engine",
+  "kind": "harness",
+  "summary": "Geospatial, service-territory, and route-planning harness mechanically verifying WGS84 [lon, lat] bounds (catching swapped coordinates), closed polygon rings, exact great-circle Haversine route distances, and travel-speed feasibility.",
+  "verifiers": [
+   "geospatial_and_table_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "verified_route_geojson",
+   "geospatial_audit_receipt"
+  ],
+  "topic": "geospatial-and-routing",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-geospatial-gis-engine/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-document-table-extractor",
+  "profile_id": "profile_structured_doc_extractor",
+  "title": "OpenDocumentTableExtractor Receipt, Invoice & Ledger Reconciliation Harness",
+  "alias": "open-document-table-extractor",
+  "kind": "harness",
+  "summary": "Document OCR and table extraction harness (Docling, Marker, PyMuPDF) mechanically reconciling every extracted line item (qty * unit_price == line_total), subtotal sums, and grand totals (subtotal + tax - discount) to catch decimal and OCR slips.",
+  "verifiers": [
+   "geospatial_and_table_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "structured_document_extract_json",
+   "reconciliation_receipt"
+  ],
+  "topic": "document-ocr-and-reconciliation",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-document-table-extractor/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-voice-rtc-telephony-ops",
+  "profile_id": "profile_realtime_voice_ops",
+  "title": "OpenVoiceRTCTelephonyOps Real-Time Turn-Latency, Barge-In & Consent Harness",
+  "alias": "open-voice-rtc-telephony-ops",
+  "kind": "harness",
+  "summary": "Real-time voice agent and WebRTC telephony harness (LiveKit, Pipecat, Whisper.cpp, Kokoro) auditing exact end-to-end turn latency (VAD + STT + LLM TTFT + TTS TTFB + transport <= 800 ms), barge-in interruption, recording consent disclosure, and clip-safe audio.",
+  "verifiers": [
+   "realtime_eval_and_protocol_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "voice_pipeline_budget_json",
+   "latency_and_compliance_receipt"
+  ],
+  "topic": "realtime-voice-agents",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-voice-rtc-telephony-ops/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-ci-cd-pipeline-hardener",
+  "profile_id": "profile_ci_pipeline_hardener",
+  "title": "OpenCICDPipelineHardener Workflow SHA-Pinning, Least-Privilege & Timeout Harness",
+  "alias": "open-ci-cd-pipeline-hardener",
+  "kind": "harness",
+  "summary": "CI/CD workflow hardening harness auditing GitHub Actions YAML for explicit least-privilege permissions, 40-char commit-SHA action pinning, bounded job timeouts, and zero pull_request_target script-injection traps.",
+  "verifiers": [
+   "supply_chain_and_ci_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "hardened_workflow_yml",
+   "ci_security_receipt"
+  ],
+  "topic": "ci-cd-pipeline-security",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-ci-cd-pipeline-hardener/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-multi-agent-protocol-auditor",
+  "profile_id": "profile_agent_protocol_auditor",
+  "title": "OpenMultiAgentProtocolAuditor MCP/A2A Handoff, Loop-Guard & Budget Harness",
+  "alias": "open-multi-agent-protocol-auditor",
+  "kind": "harness",
+  "summary": "Multi-agent protocol and orchestration harness (MCP, Agent2Agent A2A) verifying delegation graph cycle bounds, max hop/turn ceilings, dollar budget caps, retry idempotency keys, and untrusted-input sanitization.",
+  "verifiers": [
+   "realtime_eval_and_protocol_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "agent_protocol_audit_json",
+   "handoff_safety_receipt"
+  ],
+  "topic": "multi-agent-protocols",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-multi-agent-protocol-auditor/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-kubernetes-iac-guard",
+  "profile_id": "profile_iac_cluster_guard",
+  "title": "OpenKubernetesIaCGuard Container, Cluster & Cloud Policy Hardening Harness",
+  "alias": "open-kubernetes-iac-guard",
+  "kind": "harness",
+  "summary": "Infrastructure-as-code and cluster security harness (Kubernetes, OpenTofu, Helm, Docker) mechanically rejecting privileged containers, missing runAsNonRoot/readOnlyRootFilesystem flags, missing CPU/memory limits, :latest tags, and 0.0.0.0/0 admin ports.",
+  "verifiers": [
+   "infra_ledger_and_urdf_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "hardened_iac_yaml",
+   "cluster_policy_receipt"
+  ],
+  "topic": "kubernetes-and-iac-security",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-kubernetes-iac-guard/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-compiler-ast-transpiler",
+  "profile_id": "profile_compiler_transpiler_forge",
+  "title": "OpenCompilerASTTranspiler Differential Equivalence & Parser Harness",
+  "alias": "open-compiler-ast-transpiler",
+  "kind": "harness",
+  "summary": "Polyglot transpiler, AST rewrite, and parser-engineering harness (Tree-sitter, Ruff, LLVM) verifying 100% differential input/output equivalence across paired reference and translated test vectors.",
+  "verifiers": [
+   "ir_stats_and_differential_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "differential_equivalence_json",
+   "transpiler_receipt"
+  ],
+  "topic": "compilers-and-transpilers",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-compiler-ast-transpiler/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-distributed-consensus-sim",
+  "profile_id": "profile_distributed_state_verifier",
+  "title": "OpenDistributedConsensusSim CRDT Algebraic Laws & State Replay Harness",
+  "alias": "open-distributed-consensus-sim",
+  "kind": "harness",
+  "summary": "Distributed systems, CRDT (Automerge, Yjs), and event-sourcing harness verifying commutativity, associativity, idempotency, deterministic event-log replay, and quorum safety.",
+  "verifiers": [
+   "ir_stats_and_differential_probe",
+   "numeric_kernel_probe"
+  ],
+  "deliverables": [
+   "differential_equivalence_json",
+   "crdt_laws_receipt"
+  ],
+  "topic": "distributed-systems-and-crdts",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-distributed-consensus-sim/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-gpu-kernel-perf-bench",
+  "profile_id": "profile_compute_kernel_profiler",
+  "title": "OpenGPUKernelPerfBench Roofline Feasibility & FP64 Accuracy Harness",
+  "alias": "open-gpu-kernel-perf-bench",
+  "kind": "harness",
+  "summary": "CUDA, Triton, Tinygrad, and WGSL compute-kernel benchmarking harness verifying numerical error vs FP64 reference, zero NaN/Inf outputs, and physical hardware bandwidth/GFLOPS roofline feasibility.",
+  "verifiers": [
+   "ir_stats_and_differential_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "compute_kernel_bench_json",
+   "roofline_audit_receipt"
+  ],
+  "topic": "gpu-kernels-and-roofline",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-gpu-kernel-perf-bench/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-payment-ledger-reconciler",
+  "profile_id": "profile_double_entry_ledger_auditor",
+  "title": "OpenPaymentLedgerReconciler Double-Entry Balance & Idempotency Harness",
+  "alias": "open-payment-ledger-reconciler",
+  "kind": "harness",
+  "summary": "Double-entry accounting and payment-webhook reconciliation harness (TigerBeetle, Beancount) mechanically verifying sum(debits) == sum(credits) on every journal posting, unique idempotency keys, and exact Assets == Liabilities + Equity balance sheets.",
+  "verifiers": [
+   "infra_ledger_and_urdf_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "double_entry_ledger_json",
+   "reconciliation_receipt"
+  ],
+  "topic": "accounting-ledgers-and-payments",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-payment-ledger-reconciler/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-privacy-gdpr-dsar-guard",
+  "profile_id": "profile_privacy_compliance_auditor",
+  "title": "OpenPrivacyGDPRDSARGuard Data-Map, Retention TTL & Zero-PII Log Harness",
+  "alias": "open-privacy-gdpr-dsar-guard",
+  "kind": "harness",
+  "summary": "Privacy engineering harness auditing dataset inventories to enforce declared lawful basis, finite retention TTLs, encryption at rest, DSAR deletion support, and zero raw PII fields in public logs.",
+  "verifiers": [
+   "infra_ledger_and_urdf_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "privacy_data_map_json",
+   "privacy_audit_receipt"
+  ],
+  "topic": "privacy-engineering",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-privacy-gdpr-dsar-guard/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-search-ranking-evaluator",
+  "profile_id": "profile_search_ir_evaluator",
+  "title": "OpenSearchRankingEvaluator Hybrid Search NDCG@k, MRR & Recall Harness",
+  "alias": "open-search-ranking-evaluator",
+  "kind": "harness",
+  "summary": "Information-retrieval and RAG evaluation harness (Meilisearch, Typesense, FastEmbed, SQLite FTS5) computing exact NDCG@k, MRR@k, and Recall@k over graded relevance labels to prevent ranking drift.",
+  "verifiers": [
+   "ir_stats_and_differential_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "ir_ranking_eval_json",
+   "ranking_scorecard_receipt"
+  ],
+  "topic": "search-and-rag-evaluation",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-search-ranking-evaluator/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-feature-flag-ab-stats",
+  "profile_id": "profile_experimentation_stats_auditor",
+  "title": "OpenFeatureFlagABStats SRM Chi-Square & Experimentation Math Harness",
+  "alias": "open-feature-flag-ab-stats",
+  "kind": "harness",
+  "summary": "Online A/B testing and feature-flag experimentation harness (GrowthBook, PostHog) running Pearson chi-square Sample Ratio Mismatch (SRM) tests, arm sample-size floors, and exact relative lift verification.",
+  "verifiers": [
+   "ir_stats_and_differential_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "ab_experiment_audit_json",
+   "srm_stats_receipt"
+  ],
+  "topic": "experimentation-and-ab-testing",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-feature-flag-ab-stats/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-robotics-ros-urdf-auditor",
+  "profile_id": "profile_robot_kinematics_urdf",
+  "title": "OpenRoboticsROSURDFAuditor XML Kinematics, Inertia & Joint-Limit Harness",
+  "alias": "open-robotics-ros-urdf-auditor",
+  "kind": "harness",
+  "summary": "Robot description harness (ROS 2 URDF, MuJoCo MJCF) parsing real XML link-joint trees to verify positive link masses, physically valid inertia tensors (triangle inequality), acyclic kinematics, and finite joint limits.",
+  "verifiers": [
+   "infra_ledger_and_urdf_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "validated_robot_urdf",
+   "urdf_kinematics_receipt"
+  ],
+  "topic": "robotics-urdf-and-kinematics",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-robotics-ros-urdf-auditor/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-contract-clause-redliner",
+  "profile_id": "profile_commercial_clause_auditor",
+  "title": "OpenContractClauseRedliner Factual Vendor SLA, Renewal & Data-Rights Harness",
+  "alias": "open-contract-clause-redliner",
+  "kind": "harness",
+  "summary": "Factual vendor-contract and SaaS terms checklist harness (not legal advice) verifying auto-renewal notice windows, customer data export rights, explicit liability caps, and unflagged IP-assignment clauses.",
+  "verifiers": [
+   "infra_ledger_and_urdf_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "contract_clause_audit_json",
+   "clause_checklist_receipt"
+  ],
+  "topic": "vendor-contracts-and-slas",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-contract-clause-redliner/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
   "id": "spider:stream_01_static_pricing_diff",
   "lane_id": "stream_01_static_pricing_diff",
   "title": "Stream 01 Static Pricing Diff",
@@ -1707,6 +2127,480 @@
   "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
   "provenance_tag": "recorded",
   "confidence": 85
+ },
+ {
+  "id": "spider:stream_19_self_testing_harness_arena",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "title": "Stream 19 Self Testing Harness Arena",
+  "kind": "spider",
+  "handler": "self_testing_harness_arena_stream",
+  "cadence": "*-*-* 04:15:00",
+  "summary": "Continuously executes 24 positive and adversarial negative-control Arena fixtures across probes #17 through #28, verifying 100% sensitivity, 100% specificity, and bounded probe latency.",
+  "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "spider:stream_20_live_search_and_rag_benchmark",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "title": "Stream 20 Live Search And Rag Benchmark",
+  "kind": "spider",
+  "handler": "live_search_and_rag_benchmark_stream",
+  "cadence": "*-*-* 05:15:00",
+  "summary": "Continuously benchmarks live local Hybrid RAG + Graph retrieval quality (NDCG@k, MRR@k, Recall@k) over real active nodes in hybrid_rag_graph.sqlite using ir_stats_and_differential_probe.",
+  "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "bit:b_57471efc1d6019580456",
+  "title": "apache/arrow (Apache-2.0) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 71) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/apache/arrow/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 71
+ },
+ {
+  "id": "bit:b_e7bd4326d349fba1f48c",
+  "title": "prometheus/prometheus (Apache-2.0) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/prometheus/prometheus/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_c6c19c7dc0520a795fb5",
+  "title": "grafana/k6 (AGPL-3.0) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 71) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/grafana/k6/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 71
+ },
+ {
+  "id": "bit:b_bfe39e64edb5d17bac18",
+  "title": "growthbook/growthbook (Open-Source) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/growthbook/growthbook/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_11d1f81f98fcbf0e1fe7",
+  "title": "typesense/typesense (GPL-3.0) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 67) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/typesense/typesense/blob/v31/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 67
+ },
+ {
+  "id": "bit:b_145c3a58cb0ecf01063a",
+  "title": "meilisearch/meilisearch (Open-Source) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/meilisearch/meilisearch/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_c3d3ce5f81b569c3d1a5",
+  "title": "astral-sh/ruff (MIT) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 60) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/astral-sh/ruff/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 60
+ },
+ {
+  "id": "bit:b_faab19697cf398940cd2",
+  "title": "tree-sitter/tree-sitter (MIT) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/tree-sitter/tree-sitter/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_3cb7ef8f0c6cf5e9093e",
+  "title": "yjs/yjs (Open-Source) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/yjs/yjs/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_50dca26a6d8bd3d09f24",
+  "title": "automerge/automerge (MIT) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/automerge/automerge/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_dc418c876be9191ba9f1",
+  "title": "triton-lang/triton (MIT) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/triton-lang/triton/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_ca2136bfea8e5db3ef2b",
+  "title": "beancount/beancount (GPL-2.0) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 77) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/beancount/beancount/blob/master/README.rst",
+  "provenance_tag": "recorded",
+  "confidence": 77
+ },
+ {
+  "id": "bit:b_e11d02363baa6de61f5e",
+  "title": "tigerbeetle/tigerbeetle (Apache-2.0) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 72) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/tigerbeetle/tigerbeetle/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 72
+ },
+ {
+  "id": "bit:b_80693e4e0af54afc4f22",
+  "title": "traefik/traefik (MIT) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 70) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/traefik/traefik/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "bit:b_d7fe400fa732099da71c",
+  "title": "helm/helm (Apache-2.0) architecture reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_20_live_search_and_rag_benchmark",
+  "summary": "Verified fleet submission (waiting, score 60) via stream_20_live_search_and_rag_benchmark.",
+  "source_url": "https://github.com/helm/helm/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 60
+ },
+ {
+  "id": "bit:b_dc2f23b3065a3dc35b74",
+  "title": "open-mmlab/mmpose (Apache-2.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 74) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/open-mmlab/mmpose/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 74
+ },
+ {
+  "id": "bit:b_26d38dd70e3529b48a1f",
+  "title": "WeblateOrg/weblate (GPL-3.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/WeblateOrg/weblate/blob/main/README.rst",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_49ce02b8fa3e421b8b1c",
+  "title": "a2aproject/A2A (Apache-2.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 71) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/a2aproject/A2A/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 71
+ },
+ {
+  "id": "bit:b_f63003e78820ba023bcf",
+  "title": "ggml-org/whisper.cpp (MIT) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/ggml-org/whisper.cpp/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_9267af6cf03d8a491d33",
+  "title": "pipecat-ai/pipecat (BSD-2-Clause) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/pipecat-ai/pipecat/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_9ab474b80506d5093a64",
+  "title": "VikParuchuri/marker (Apache-2.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/VikParuchuri/marker/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_61b70b7af4a5273c4c47",
+  "title": "Project-OSRM/osrm-backend (BSD-2-Clause) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/Project-OSRM/osrm-backend/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_12d539af624abf554625",
+  "title": "Turfjs/turf (MIT) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 67) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/Turfjs/turf/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 67
+ },
+ {
+  "id": "bit:b_dad024b3e3a168cf23d1",
+  "title": "gitleaks/gitleaks (MIT) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 71) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/gitleaks/gitleaks/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 71
+ },
+ {
+  "id": "bit:b_b6033f1d88a33c4f8c52",
+  "title": "semgrep/semgrep (LGPL-2.1) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/semgrep/semgrep/blob/develop/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_1ad72e25fb1bb408b751",
+  "title": "sqlfluff/sqlfluff (MIT) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/sqlfluff/sqlfluff/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_b7c7328bb9ff0c9a77e9",
+  "title": "fermyon/spin (Apache-2.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/fermyon/spin/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_1e1714d549d9c4be15e5",
+  "title": "cloudflare/workerd (Apache-2.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 67) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/cloudflare/workerd/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 67
+ },
+ {
+  "id": "bit:b_09c32ff91eeebf6d1867",
+  "title": "bytecodealliance/wasmtime (Apache-2.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/bytecodealliance/wasmtime/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_c56a5dd6f492f6c71271",
+  "title": "rhysd/actionlint (MIT) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/rhysd/actionlint/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_fa2852fa54545725820d",
+  "title": "woodruffw/zizmor (MIT) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/woodruffw/zizmor/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_12389604200d3758a688",
+  "title": "google/osv-scanner (Apache-2.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/google/osv-scanner/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_87c00f3b56f51f12805c",
+  "title": "aquasecurity/trivy (Apache-2.0) implementation reference and CLI guide",
+  "kind": "fact",
+  "lane_id": "stream_19_self_testing_harness_arena",
+  "summary": "Verified fleet submission (waiting, score 74) via stream_19_self_testing_harness_arena.",
+  "source_url": "https://github.com/aquasecurity/trivy/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 74
+ },
+ {
+  "id": "bit:b_15457108a2836725501e",
+  "title": "LiveKit Cloud real-time WebRTC voice and video agent pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 95) via stream_01_static_pricing_diff.",
+  "source_url": "https://livekit.io/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 95
+ },
+ {
+  "id": "bit:b_665428ae64781ba8aee7",
+  "title": "Anthropic Claude API pricing prompt caching and batch discounts",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.anthropic.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_261464d3bf9dffc564ec",
+  "title": "OpenAI API model pricing per million tokens and batch discounts",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://openai.com/api/pricing/",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_674b036e2d01e5903776",
+  "title": "DigitalOcean Hatch startup cloud credit tiers and pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 90) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.digitalocean.com/hatch",
+  "provenance_tag": "recorded",
+  "confidence": 90
+ },
+ {
+  "id": "bit:b_60443cf3ef0364ce4468",
+  "title": "MATS ML Alignment and Theory Scholars AI safety fellowship stipend",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 92) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.matsprogram.org/",
+  "provenance_tag": "recorded",
+  "confidence": 92
+ },
+ {
+  "id": "bit:b_34624919c788ae7f2daa",
+  "title": "VictorQuerinoMartins/webgpu-vs-webgl-benchmark (MIT measurements for WebGPU 3D rendering)",
+  "kind": "fact",
+  "lane_id": "stream_14_lateral_relation_explorer",
+  "summary": "Verified fleet submission (waiting, score 76) via stream_14_lateral_relation_explorer.",
+  "source_url": "https://github.com/VictorQuerinoMartins/webgpu-vs-webgl-benchmark",
+  "provenance_tag": "recorded",
+  "confidence": 76
+ },
+ {
+  "id": "bit:b_6ab2ce4adf42dd9cbe4f",
+  "title": "tpt-solutions/tpt-vertex (APACHE-2.0 similar for WebGPU 3D rendering)",
+  "kind": "fact",
+  "lane_id": "stream_14_lateral_relation_explorer",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_14_lateral_relation_explorer.",
+  "source_url": "https://github.com/tpt-solutions/tpt-vertex",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_413287c7fa70e019f3b3",
+  "title": "brunoan28112025-blip/app (MIT similar for WebGPU 3D rendering)",
+  "kind": "fact",
+  "lane_id": "stream_14_lateral_relation_explorer",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_14_lateral_relation_explorer.",
+  "source_url": "https://github.com/brunoan28112025-blip/app",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_6aeacab2d2e5b37df32d",
+  "title": "GrillerGeek/story-stick (MIT similar for WebGPU 3D rendering)",
+  "kind": "fact",
+  "lane_id": "stream_14_lateral_relation_explorer",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_14_lateral_relation_explorer.",
+  "source_url": "https://github.com/GrillerGeek/story-stick",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_83bcad0dbc5c05eecf23",
+  "title": "SohamTilekar/vidiopy (MIT similar for FFmpeg automated video editing)",
+  "kind": "fact",
+  "lane_id": "stream_14_lateral_relation_explorer",
+  "summary": "Verified fleet submission (waiting, score 71) via stream_14_lateral_relation_explorer.",
+  "source_url": "https://github.com/SohamTilekar/vidiopy",
+  "provenance_tag": "recorded",
+  "confidence": 71
+ },
+ {
+  "id": "bit:b_c10f271c5557749aef33",
+  "title": "GitHub - browser-use/browser-use: Stealth browser infrastructure for AI agents. \u00b7 GitHub",
+  "kind": "fact",
+  "lane_id": "stream_08_browser_and_sitemap_investigator",
+  "summary": "Verified fleet submission (waiting, score 87) via stream_08_browser_and_sitemap_investigator.",
+  "source_url": "https://github.com/browser-use/browser-use",
+  "provenance_tag": "recorded",
+  "confidence": 87
+ },
+ {
+  "id": "bit:b_00d080b0bc20f4ff67d4",
+  "title": "GitHub - AmberSahdev/Open-Interface: Control Any Computer Using LLMs. \u00b7 GitHub",
+  "kind": "fact",
+  "lane_id": "stream_08_browser_and_sitemap_investigator",
+  "summary": "Verified fleet submission (waiting, score 92) via stream_08_browser_and_sitemap_investigator.",
+  "source_url": "https://github.com/AmberSahdev/Open-Interface",
+  "provenance_tag": "recorded",
+  "confidence": 92
  },
  {
   "id": "bit:b_17c31db2e4cdc64aaa4e",
@@ -3257,455 +4151,5 @@
   "source_url": "https://github.com/qdrant/qdrant/blob/master/README.md",
   "provenance_tag": "recorded",
   "confidence": 70
- },
- {
-  "id": "bit:b_ac0de7230f4455b5984f",
-  "title": "asg017/sqlite-vec (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/asg017/sqlite-vec/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_06a4b88f5bd188b50fe3",
-  "title": "pgvector/pgvector (Open-Source) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/pgvector/pgvector/blob/master/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_543a0fc7364f6b6e7fcd",
-  "title": "duckdb/duckdb (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/duckdb/duckdb/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_b458583eed394aa634bb",
-  "title": "huggingface/smolagents (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/huggingface/smolagents/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_445a67f904c299868079",
-  "title": "pydantic/pydantic-ai (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/pydantic/pydantic-ai/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 62
- },
- {
-  "id": "bit:b_64744f9795a1f4e336c1",
-  "title": "microsoft/autogen (CC-BY-4.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 73) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/microsoft/autogen/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 73
- },
- {
-  "id": "bit:b_c1b2c8a5adab1c3bf70d",
-  "title": "crewAIInc/crewAI (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/crewAIInc/crewAI/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_f41ef35d9a6b6ea568e5",
-  "title": "langchain-ai/langgraph (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 66) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/langchain-ai/langgraph/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_54f760785c054b7b36cf",
-  "title": "modelcontextprotocol/servers (Open-Source) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/modelcontextprotocol/servers/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_923b54ebbc04a1a69787",
-  "title": "block/goose (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 66) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/block/goose/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_0ef711ca7dc900e371b1",
-  "title": "cline/cline (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/cline/cline/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 62
- },
- {
-  "id": "bit:b_8493a6b8d3165ea221ca",
-  "title": "All-Hands-AI/OpenHands (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/All-Hands-AI/OpenHands/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_5ef087577b6258ef7ae4",
-  "title": "Aider-AI/aider (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Aider-AI/aider/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_91833d7cd09a17027fb7",
-  "title": "xlang-ai/OSWorld (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 72) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/xlang-ai/OSWorld/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 72
- },
- {
-  "id": "bit:b_5d9ddaf5dd33709cde2b",
-  "title": "SWE-bench/SWE-bench (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/SWE-bench/SWE-bench/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_0e35b3c87bed5b433a18",
-  "title": "EleutherAI/lm-evaluation-harness (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 66) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/EleutherAI/lm-evaluation-harness/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_5047f2abab8ffd1abde3",
-  "title": "anthropics/skills (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/anthropics/skills/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_e9c09ab3c4fbce719dee",
-  "title": "MotherDuck serverless DuckDB analytics warehouse pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 98) via stream_01_static_pricing_diff.",
-  "source_url": "https://motherduck.com/product/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 98
- },
- {
-  "id": "bit:b_8f033bc7db9e06dc90f9",
-  "title": "Upstash serverless Vector database pricing and free tier",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 94) via stream_01_static_pricing_diff.",
-  "source_url": "https://upstash.com/pricing/vector",
-  "provenance_tag": "recorded",
-  "confidence": 94
- },
- {
-  "id": "bit:b_0924dea6cdba88f0181e",
-  "title": "Turso libSQL edge SQLite database pricing and free tier",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 91) via stream_01_static_pricing_diff.",
-  "source_url": "https://turso.tech/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 91
- },
- {
-  "id": "bit:b_94c1008b3ed2024a4c77",
-  "title": "Zilliz Cloud managed Milvus vector database pricing and free tier",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 94) via stream_01_static_pricing_diff.",
-  "source_url": "https://zilliz.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 94
- },
- {
-  "id": "bit:b_2a283398f303e38f3dd4",
-  "title": "Qdrant Cloud managed vector database pricing and free tier",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 94) via stream_01_static_pricing_diff.",
-  "source_url": "https://qdrant.tech/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 94
- },
- {
-  "id": "bit:b_8bcdf248a78da9f9e305",
-  "title": "this-already-exists-dont-rebuild-it (MIT): Python catalog and lookup tool for finding existing",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/this-already-exists-dont-rebuild-it/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_e46928203e5157096de3",
-  "title": "ai-agent-skills-directory (MIT): Curated directory of AI agent skill ecosystems (MCP, Claude Code",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 81) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/ai-agent-skills-directory/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 81
- },
- {
-  "id": "bit:b_5e4cdc470dbff9b24993",
-  "title": "teleion-destructible-worlds-3d (MIT): Six zero-dependency WebGL2 3D engines and seven playable",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/teleion-destructible-worlds-3d/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_0cbf5e8c00615ba42e66",
-  "title": "teleion-pbr-texture-and-blender-forge (MIT): Deterministic Python and Blender 4.3 procedural studio",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/teleion-pbr-texture-and-blender-forge/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_79f381110a093b41da33",
-  "title": "nano-ensemble-crisis-router (MIT): Deterministic text standardizer, calibrated epistemic-uncertainty",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 78) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/nano-ensemble-crisis-router/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 78
- },
- {
-  "id": "bit:b_45e2eb0d09824f1a9539",
-  "title": "polyglot-search-swarm (MIT): Multi-language, multi-locale, and alternative search engine diversity",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 66) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/polyglot-search-swarm/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_8184fd43530f46239404",
-  "title": "agent-systems-architecture-papers-2026 (MIT): Three empirical systems papers on reliability, compute",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 69) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/agent-systems-architecture-papers-2026/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 69
- },
- {
-  "id": "bit:b_c123fb22cdf0264c23d7",
-  "title": "piu-bench-openinvestigator (MIT): PIU-Bench & OpenInvestigator: Measuring and Solving Premature",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 68) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/piu-bench-openinvestigator/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 68
- },
- {
-  "id": "bit:b_436912d49acef6cb5e3c",
-  "title": "reward-hack-intent-probes (MIT): Internal linear activation probes and mechanistic weight-space",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/reward-hack-intent-probes/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_560cfa26a18248a3b224",
-  "title": "blind-reward (MIT): CLI and benchmark suite testing how much reward an LLM grader pays answers written",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 68) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/blind-reward/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 68
- },
- {
-  "id": "bit:b_12cf8e30a33cdf3378da",
-  "title": "verdictkit (MIT): Turn an experiment into a defensible ACCEPT/REJECT/INCONCLUSIVE verdict. Composes",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_e6401c952749ce98e3bf",
-  "title": "buildgate (MIT): Anti-gaming build gate for AI-generated code: deterministic verify +",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/buildgate/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_b057c8aa8437d08c38b2",
-  "title": "stepcache (MIT): Content-addressed incremental recomputation for multi-step LLM/data pipelines: a",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/stepcache/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 62
- },
- {
-  "id": "bit:b_ba8edf06c6d1fb7887c4",
-  "title": "universal-node-graph-flexible-solutioning (MIT): Domain-agnostic node-graph workflow orchestration and",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/universal-node-graph-flexible-solutioning/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_22c47ef0b6aa805282c7",
-  "title": "TaedriCodeGraph (MIT): Python code graph toolkit for indexing repository structure, symbols, and code",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/TaedriCodeGraph/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_3e516d880f39e9e26a09",
-  "title": "in-memory-vector-index (MIT): Pure-Python in-memory cosine nearest-neighbor search: exact brute-force +",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 68) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/in-memory-vector-index/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 68
- },
- {
-  "id": "bit:b_d2e8591c07e7a3bc4e3e",
-  "title": "codemap (MIT): Hybrid cross-repo code-intelligence index: tree-sitter structural graph + BM25 +",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 65) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/codemap/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 65
- },
- {
-  "id": "bit:b_7f29fdeb9f8343322258",
-  "title": "medallion-org-brain-kit (MIT): Bronze - Silver - Gold local SQLite FTS5 Knowledge Medallion with",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_e77a0e0484acb4e8baef",
-  "title": "org-brain-generator (MIT): Pure-stdlib composable Org Brain generator (7 presets, 6 stack axes, 0-100",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_2e43a76be18c1b037d64",
-  "title": "session-org-brain (MIT): Pure-stdlib framework that discovers Codex, ChatGPT, Claude Code, OpenCode",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/session-org-brain/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_b1ba3536f99c5f4f4204",
-  "title": "interrogation-compiler (MIT): Compile code artifacts \u00d7 a 46-dimension question taxonomy into",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 69) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/interrogation-compiler/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 69
- },
- {
-  "id": "bit:b_07c14019c64900e573ac",
-  "title": "open-recursive-intelligence (MIT): Open Recursive Intelligence: 13 pillars, 11 open-standard formats",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/open-recursive-intelligence/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_97670710e9b4976bf7d4",
-  "title": "awesome-ai-and-agents-skills-and-frameworks (MIT): 1,447 agent skills about AI and agents from 74",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/awesome-ai-and-agents-skills-and-frameworks/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
  }
 ]

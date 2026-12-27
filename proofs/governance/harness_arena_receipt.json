@@ -1,0 +1,235 @@
+{
+ "schema_id": "universal.harness_arena_receipt.v1",
+ "generated_at": "2026-12-27T06:16:08Z",
+ "lane_id": "stream_19_self_testing_harness_arena",
+ "provenance_tag": "recorded",
+ "all_matched": true,
+ "total_cases": 24,
+ "positive_passed": 12,
+ "positive_total": 12,
+ "negative_caught": 12,
+ "negative_total": 12,
+ "sensitivity_pct": 100.0,
+ "specificity_pct": 100.0,
+ "accuracy_pct": 100.0,
+ "mean_latency_ms": 0.2337,
+ "max_latency_ms": 1.0472,
+ "cases": [
+  {
+   "case_id": "pos_commercial_pricebook",
+   "probe": "commercial_arithmetic_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.1582
+  },
+  {
+   "case_id": "neg_commercial_markup_confusion",
+   "probe": "commercial_arithmetic_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 62,
+   "latency_ms": 0.084
+  },
+  {
+   "case_id": "pos_dfm_hardware_manifest",
+   "probe": "skeletal_and_dfm_asset_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.0761
+  },
+  {
+   "case_id": "neg_dfm_drc_violations",
+   "probe": "skeletal_and_dfm_asset_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 43,
+   "latency_ms": 0.0589
+  },
+  {
+   "case_id": "pos_a11y_wcag_html",
+   "probe": "accessibility_and_action_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.6313
+  },
+  {
+   "case_id": "neg_browser_lure_unhalted",
+   "probe": "accessibility_and_action_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 67,
+   "latency_ms": 0.0924
+  },
+  {
+   "case_id": "pos_migration_roundtrip",
+   "probe": "migration_and_restore_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 1.0472
+  },
+  {
+   "case_id": "neg_migration_row_loss",
+   "probe": "migration_and_restore_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 67,
+   "latency_ms": 0.7959
+  },
+  {
+   "case_id": "pos_formal_lean_clean",
+   "probe": "formal_and_dimensional_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.0875
+  },
+  {
+   "case_id": "neg_formal_sorry_cheat",
+   "probe": "formal_and_dimensional_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 60,
+   "latency_ms": 0.064
+  },
+  {
+   "case_id": "pos_localization_parity",
+   "probe": "eligibility_and_localization_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.1277
+  },
+  {
+   "case_id": "neg_localization_dropped_var",
+   "probe": "eligibility_and_localization_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 75,
+   "latency_ms": 0.108
+  },
+  {
+   "case_id": "pos_ci_sha_pinned",
+   "probe": "supply_chain_and_ci_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.0987
+  },
+  {
+   "case_id": "neg_ci_unpinned_prt",
+   "probe": "supply_chain_and_ci_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 33,
+   "latency_ms": 0.077
+  },
+  {
+   "case_id": "pos_sql_indexed_plan",
+   "probe": "query_plan_and_crypto_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.8292
+  },
+  {
+   "case_id": "neg_sql_full_table_scan",
+   "probe": "query_plan_and_crypto_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 83,
+   "latency_ms": 0.5802
+  },
+  {
+   "case_id": "pos_invoice_reconciled",
+   "probe": "geospatial_and_table_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.0927
+  },
+  {
+   "case_id": "neg_invoice_ocr_slip",
+   "probe": "geospatial_and_table_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 86,
+   "latency_ms": 0.0797
+  },
+  {
+   "case_id": "pos_voice_latency_budget",
+   "probe": "realtime_eval_and_protocol_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.0718
+  },
+  {
+   "case_id": "neg_protocol_unbounded_loop",
+   "probe": "realtime_eval_and_protocol_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 44,
+   "latency_ms": 0.0813
+  },
+  {
+   "case_id": "pos_double_entry_ledger",
+   "probe": "infra_ledger_and_urdf_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.0959
+  },
+  {
+   "case_id": "neg_unbalanced_ledger",
+   "probe": "infra_ledger_and_urdf_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 86,
+   "latency_ms": 0.0817
+  },
+  {
+   "case_id": "pos_ir_ranking_ndcg",
+   "probe": "ir_stats_and_differential_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.1014
+  },
+  {
+   "case_id": "neg_ab_srm_mismatch",
+   "probe": "ir_stats_and_differential_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 86,
+   "latency_ms": 0.0877
+  }
+ ]
+}

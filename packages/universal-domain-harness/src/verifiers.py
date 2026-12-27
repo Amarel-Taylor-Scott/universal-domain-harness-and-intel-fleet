@@ -1602,6 +1602,10 @@ def run_media_to_spatial_probe(target: Path, output_dir: Path, grid: NodeGrid) -
     }
 
 
+from .advanced_systems_probes import (
+    run_infra_ledger_and_urdf_probe,
+    run_ir_stats_and_differential_probe,
+)
 from .domain_verification_probes import (
     run_accessibility_and_action_probe,
     run_commercial_arithmetic_probe,
@@ -1609,6 +1613,12 @@ from .domain_verification_probes import (
     run_formal_and_dimensional_probe,
     run_migration_and_restore_probe,
     run_skeletal_and_dfm_asset_probe,
+)
+from .frontier_systems_probes import (
+    run_geospatial_and_table_probe,
+    run_query_plan_and_crypto_probe,
+    run_realtime_eval_and_protocol_probe,
+    run_supply_chain_and_ci_probe,
 )
 
 VERIFIER_REGISTRY = {
@@ -1634,4 +1644,10 @@ VERIFIER_REGISTRY = {
     "migration_and_restore_probe": run_migration_and_restore_probe,
     "formal_and_dimensional_probe": run_formal_and_dimensional_probe,
     "eligibility_and_localization_probe": run_eligibility_and_localization_probe,
+    "supply_chain_and_ci_probe": run_supply_chain_and_ci_probe,
+    "query_plan_and_crypto_probe": run_query_plan_and_crypto_probe,
+    "geospatial_and_table_probe": run_geospatial_and_table_probe,
+    "realtime_eval_and_protocol_probe": run_realtime_eval_and_protocol_probe,
+    "infra_ledger_and_urdf_probe": run_infra_ledger_and_urdf_probe,
+    "ir_stats_and_differential_probe": run_ir_stats_and_differential_probe,
 }

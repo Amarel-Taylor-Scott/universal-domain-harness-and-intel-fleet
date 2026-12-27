@@ -1,0 +1,17 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_47",
+  "pack_label": "Real-Time Voice Agents, WebRTC Turn-Taking & Multi-Agent Protocol Standards",
+  "domains": ["voice-ai", "webrtc", "agents", "protocols"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/pipecat-ai/pipecat",
+    "https://github.com/ggml-org/whisper.cpp",
+    "https://github.com/hexgrad/kokoro",
+    "https://github.com/a2aproject/A2A",
+    "https://github.com/open-telemetry/opentelemetry-python"
+  ],
+  "investigation_queries": [
+    "Pipecat LiveKit whisper.cpp Kokoro sub-800ms real-time voice agent pipeline",
+    "Agent2Agent A2A MCP multi-agent handoff protocol idempotency and loop guards"
+  ]
+}

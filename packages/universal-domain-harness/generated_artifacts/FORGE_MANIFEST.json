@@ -1,37 +1,37 @@
 {
  "schema_id": "universal.meta_learning_report.v1",
  "report_kind": "intel_and_text_forge_manifest",
- "generated_at": "2026-12-27T05:45:37Z",
+ "generated_at": "2026-12-27T06:17:03Z",
  "provenance_tag": "recorded",
- "source_ledger_sha256": "4b8c71f3ecef3412d5a8c62a6ab8b0f500ff02b09863fd44dc30f2ee9b430245",
+ "source_ledger_sha256": "a8941e98949b89c6195ac71702427f6fdc38712a7884c9803daa481a5ac6ead5",
  "field_guides": [
   {
    "slug": "grounded-meta-learning-and-skill-evolution",
    "title": "Grounded Agent Meta-Learning and Incremental Skill Evolution",
    "path": "packages/universal-domain-harness/generated_artifacts/field_guides/grounded-meta-learning-and-skill-evolution.md",
    "word_count": 533,
-   "sha256": "eb8403ad6f4e745ac2f1157267828bfe9e0c33d6974f1d29a93150e8f4f6f9a5"
+   "sha256": "994d0a75534f38514a4b5b26717213c0440b9e00a4a4ac9b74b5f2701ae9d59d"
   },
   {
    "slug": "bi-temporal-graph-rag-and-hybrid-memory",
    "title": "Bi-Temporal GraphRAG and Multi-Database Agent Memory",
    "path": "packages/universal-domain-harness/generated_artifacts/field_guides/bi-temporal-graph-rag-and-hybrid-memory.md",
    "word_count": 536,
-   "sha256": "703453e1cce3e9d1297a80c17fd45f17ff543b52c8f6888f6916efc4f6b2b040"
+   "sha256": "bf2ef3789ff0941cf59db0e0929a1687e5c2a8af19755c0e93d582a5f9601e56"
   },
   {
    "slug": "verified-intelligence-harvesting-playbook",
    "title": "Primary-Source Intelligence Harvesting and Refusal Prevention",
    "path": "packages/universal-domain-harness/generated_artifacts/field_guides/verified-intelligence-harvesting-playbook.md",
    "word_count": 528,
-   "sha256": "c0de7e1babaa1b850f979cae34dac814dd3a7dae78854f949ada5a25d5253fbf"
+   "sha256": "9cffc2f646c8ba6a7be7a50dde33cfa4cf420956d527b85c9a39cc4a7a5451a6"
   },
   {
    "slug": "monotonic-iterative-improvement-playbook",
    "title": "Monotonic Continuous Improvement with Headless Probes and Git Rollback",
    "path": "packages/universal-domain-harness/generated_artifacts/field_guides/monotonic-iterative-improvement-playbook.md",
    "word_count": 533,
-   "sha256": "b21e8d088734df149374efc7d627e4198dd411fbe80ba814b86e5812e476bf2d"
+   "sha256": "b1c0c87cca46fe7a0f558eac95d1ab80b22733ee9bba6598846d4ae3e403af06"
   }
  ],
  "intel_drafts": [
@@ -92,5 +92,5 @@
   "min_field_guide_words": 528
  },
  "passed": true,
- "sha256": "9a7129febc04c3efc2104df6eb239bc54648a1422599140aa6d0f250a1a0ff4c"
+ "sha256": "f828f1cbe484badc1a0733eb8022a940bd197afb442fa7dd989ff63b0185fa9b"
 }

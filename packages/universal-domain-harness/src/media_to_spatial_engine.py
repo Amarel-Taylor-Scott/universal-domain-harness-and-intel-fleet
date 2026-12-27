@@ -222,7 +222,7 @@ def analyze_stream_and_plan_clips(
             "-ss", str(h["start_sec"]), "-t", str(h["duration_sec"]),
             "-i", str(video_path),
             "-vf", vf_vert,
-            "-c:v", "libx264", "-pix_fmt", "yuv420p",
+            "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p",
         ]
         if meta["has_audio"]:
             cmd.extend(["-c:a", "aac", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11"])

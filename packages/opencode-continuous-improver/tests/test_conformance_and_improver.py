@@ -97,8 +97,13 @@ class ContinuousImproverUnitTests(unittest.TestCase):
             self.assertTrue((ws / ".opencode" / "agent" / "pricebook-and-cost-auditor.md").exists())
             self.assertTrue((ws / ".opencode" / "agent" / "formal-hardware-and-rig-engineer.md").exists())
             self.assertTrue((ws / ".opencode" / "agent" / "a11y-migration-and-chaos-sre.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "supply-chain-edge-ci-guard.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "sql-crypto-and-geo-auditor.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "voice-eval-and-protocol-architect.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "iac-ledger-and-urdf-guard.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "ir-stats-and-kernel-prover.md").exists())
             self.assertTrue((ws / ".opencode" / "plugins" / "continuous-improver-guard.ts").exists())
-            self.assertEqual(len(self.tracks["profiles"]), 15)
+            self.assertEqual(len(self.tracks["profiles"]), 20)
             self.assertIn("continuous_meta_skill_factory", self.tracks["profiles"])
             self.assertIn("continuous_jagged_frontier_pusher", self.tracks["profiles"])
             self.assertIn("continuous_media_to_3d_reconstructor", self.tracks["profiles"])
@@ -106,6 +111,11 @@ class ContinuousImproverUnitTests(unittest.TestCase):
             self.assertIn("continuous_pricebook_and_cost_auditor", self.tracks["profiles"])
             self.assertIn("continuous_formal_hardware_and_rig_engineer", self.tracks["profiles"])
             self.assertIn("continuous_a11y_migration_and_chaos_sre", self.tracks["profiles"])
+            self.assertIn("continuous_supply_chain_edge_ci_guard", self.tracks["profiles"])
+            self.assertIn("continuous_sql_crypto_and_geo_auditor", self.tracks["profiles"])
+            self.assertIn("continuous_voice_eval_and_protocol_architect", self.tracks["profiles"])
+            self.assertIn("continuous_iac_ledger_and_urdf_guard", self.tracks["profiles"])
+            self.assertIn("continuous_ir_stats_and_kernel_prover", self.tracks["profiles"])
 
             tracks = [{"track_id": "stalled_track"}, {"track_id": "winning_track"}]
             yields = {

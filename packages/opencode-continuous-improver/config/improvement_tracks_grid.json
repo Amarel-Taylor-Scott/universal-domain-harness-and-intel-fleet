@@ -343,6 +343,101 @@
           "focus": "Call harness_run_migration_or_restore_drill and harness_audit_formal_or_protocol_spec to verify zero-loss rollbacks, RTO budgets, and SLO burn math."
         }
       ]
+    },
+    "continuous_supply_chain_edge_ci_guard": {
+      "display_name": "OpenCode Continuous SBOM, Edge WASM Worker & CI/CD Hardening Guard",
+      "opencode_agent": "supply-chain-edge-ci-guard",
+      "harness_profile": "open-supply-chain-sbom-guard",
+      "verifier_probe": "supply_chain_and_ci_probe",
+      "summary": "Persistently hardens SBOM dependency pins and SPDX licenses, enforces edge Worker/WASM bundle budgets, and pins GitHub Actions workflows to 40-char commit SHAs.",
+      "tracks": [
+        {
+          "track_id": "sec_sbom_and_ci_pinning",
+          "label": "SBOM Exact Pinning, SPDX Compliance & CI SHA Hardening",
+          "focus": "Call harness_audit_supply_chain_or_ci to enforce pinned dependencies, zero critical CVEs, least-privilege permissions, and SHA-pinned actions."
+        },
+        {
+          "track_id": "sec_edge_bundle_and_cold_start",
+          "label": "Edge Worker Bundle Size, Cold-Start & Zero Node-Builtin Gate",
+          "focus": "Verify edge bundle bytes, cold-start ms, compatibility date, and zero banned Node imports before deployment."
+        }
+      ]
+    },
+    "continuous_sql_crypto_and_geo_auditor": {
+      "display_name": "OpenCode Continuous SQL Plan, Cryptography, Geospatial & Invoice Table Auditor",
+      "opencode_agent": "sql-crypto-and-geo-auditor",
+      "harness_profile": "open-sql-query-optimizer",
+      "verifier_probe": "query_plan_and_crypto_probe",
+      "summary": "Persistently eliminates unindexed SQL full-table scans via live EXPLAIN QUERY PLAN, blocks weak crypto/auth primitives, validates GeoJSON/Haversine routes, and reconciles invoice tables.",
+      "tracks": [
+        {
+          "track_id": "data_live_sql_plan_and_crypto",
+          "label": "Live EXPLAIN QUERY PLAN Index Audit & Static Crypto/JWT Policy",
+          "focus": "Call harness_audit_sql_plan_or_crypto to confirm index usage on hot SQL queries and block weak hash/cipher/JWT/CORS patterns."
+        },
+        {
+          "track_id": "data_geospatial_and_table_reconciliation",
+          "label": "WGS84 GeoJSON Route Bounds & Invoice Line-Item Reconciliation",
+          "focus": "Call harness_audit_geospatial_or_table to verify polygon closure, Haversine distances, and subtotal + tax == grand_total arithmetic."
+        }
+      ]
+    },
+    "continuous_voice_eval_and_protocol_architect": {
+      "display_name": "OpenCode Continuous Prompt Eval, Sub-800ms Voice & Multi-Agent Protocol Architect",
+      "opencode_agent": "voice-eval-and-protocol-architect",
+      "harness_profile": "open-multi-agent-protocol-auditor",
+      "verifier_probe": "realtime_eval_and_protocol_probe",
+      "summary": "Persistently enforces non-regression prompt eval gates, sub-800ms real-time voice turn-latency and consent checks, and MCP/A2A delegation loop and budget ceilings.",
+      "tracks": [
+        {
+          "track_id": "ai_eval_and_voice_turn_budget",
+          "label": "Denominator-Backed Eval Non-Regression & Real-Time Voice Budget",
+          "focus": "Call harness_audit_eval_voice_or_protocol to confirm candidate accuracy gains, cost multipliers, sub-800ms voice turns, and barge-in/consent."
+        },
+        {
+          "track_id": "ai_protocol_loop_and_budget_guard",
+          "label": "MCP/A2A Delegation Cycle Bounds, Budget Caps & Idempotency",
+          "focus": "Verify max_handoff_hops, dollar ceilings, idempotency keys, and untrusted input quarantine across multi-agent workflows."
+        }
+      ]
+    },
+    "continuous_iac_ledger_and_urdf_guard": {
+      "display_name": "OpenCode Continuous IaC Cluster, Double-Entry Ledger, Privacy & URDF Guard",
+      "opencode_agent": "iac-ledger-and-urdf-guard",
+      "harness_profile": "open-kubernetes-iac-guard",
+      "verifier_probe": "infra_ledger_and_urdf_probe",
+      "summary": "Persistently enforces non-root IaC hardening, exact double-entry debit/credit balance, privacy retention TTLs, URDF inertia triangle inequalities, and vendor clause checklists.",
+      "tracks": [
+        {
+          "track_id": "infra_k8s_and_privacy_hardening",
+          "label": "Cluster Pod Security, Zero :latest Tags & Privacy/DSAR Data-Maps",
+          "focus": "Call harness_audit_iac_ledger_or_urdf to reject privileged containers, open admin CIDRs, and unencrypted or PII-leaking logs."
+        },
+        {
+          "track_id": "infra_double_entry_and_urdf_physics",
+          "label": "Double-Entry Accounting Balance & URDF Kinematic/Inertia Validation",
+          "focus": "Verify exact debit==credit reconciliation, balance sheet conservation, positive URDF masses, and acyclic robot joint trees."
+        }
+      ]
+    },
+    "continuous_ir_stats_and_kernel_prover": {
+      "display_name": "OpenCode Continuous Search NDCG, A/B SRM Stats, CRDT & GPU Roofline Prover",
+      "opencode_agent": "ir-stats-and-kernel-prover",
+      "harness_profile": "open-search-ranking-evaluator",
+      "verifier_probe": "ir_stats_and_differential_probe",
+      "summary": "Persistently benchmarks hybrid RAG NDCG@k/MRR/Recall, audits A/B randomization via chi-square SRM tests, proves differential/CRDT equivalence, and validates GPU kernel rooflines.",
+      "tracks": [
+        {
+          "track_id": "quant_rag_ndcg_and_ab_srm",
+          "label": "Live RAG NDCG@k/MRR Ranking & A/B Chi-Square SRM Guard",
+          "focus": "Call harness_audit_ir_ab_or_kernel to prevent retrieval quality drift and catch Sample Ratio Mismatch before trusting experiment lifts."
+        },
+        {
+          "track_id": "quant_differential_crdt_and_gpu_roofline",
+          "label": "Differential Transpiler/CRDT Equivalence & GPU Kernel Roofline Bounds",
+          "focus": "Verify 100% differential vector parity, CRDT algebraic laws, FP64 error tolerance, and physical hardware bandwidth/GFLOPS ceilings."
+        }
+      ]
     }
   }
 }

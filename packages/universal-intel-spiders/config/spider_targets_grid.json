@@ -452,6 +452,20 @@
       "randomized_delay_sec": 180,
       "ttl_tier": "slow",
       "description": "Runs live non-destructive sandbox chaos restore drills (hot SQLite snapshot, SHA-256 check, stale WAL recovery, PRAGMA integrity_check, RTO timing) across all operational databases and audits harness-to-probe coverage."
+    },
+    "stream_19_self_testing_harness_arena": {
+      "handler": "self_testing_harness_arena_stream",
+      "cadence_calendar": "*-*-* 04:15:00",
+      "randomized_delay_sec": 180,
+      "ttl_tier": "slow",
+      "description": "Continuously executes 24 positive and adversarial negative-control Arena fixtures across probes #17 through #28, verifying 100% sensitivity, 100% specificity, and bounded probe latency."
+    },
+    "stream_20_live_search_and_rag_benchmark": {
+      "handler": "live_search_and_rag_benchmark_stream",
+      "cadence_calendar": "*-*-* 05:15:00",
+      "randomized_delay_sec": 180,
+      "ttl_tier": "slow",
+      "description": "Continuously benchmarks live local Hybrid RAG + Graph retrieval quality (NDCG@k, MRR@k, Recall@k) over real active nodes in hybrid_rag_graph.sqlite using ir_stats_and_differential_probe."
     }
   }
 }

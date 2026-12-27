@@ -1,9 +1,9 @@
 ---
 name: iterative-visual-surface-polisher
 description: Iteratively upgrade low-poly interactive 3D scenes, shaders, and web apps across geometry, PBR materials, lighting, motion, and gameplay tracks with headless visual probing and automatic git rollback.
-version: 1.6.0
+version: 1.7.0
 provenance_tag: recorded
-generated_at: 2026-12-27T05:45:37Z
+generated_at: 2026-12-27T06:17:03Z
 grounded_learnings_count: 2
 ---
 
@@ -11,7 +11,7 @@ grounded_learnings_count: 2
 
 Iteratively upgrade low-poly interactive 3D scenes, shaders, and web apps across geometry, PBR materials, lighting, motion, and gameplay tracks with headless visual probing and automatic git rollback.
 
-Grounded against live local telemetry on 2026-12-27: 307 fleet submissions, 411 RAG graph nodes, 4 kept / 1 reverted improver passes, 143 queued graduation jobs.
+Grounded against live local telemetry on 2026-12-27: 352 fleet submissions, 412 RAG graph nodes, 4 kept / 1 reverted improver passes, 150 queued graduation jobs.
 
 ## When To Use
 
@@ -47,3 +47,4 @@ python3 packages/universal-domain-harness/src/harness_cli.py verify --profile op
 - `2026-12-27` (v4): Synthesized/updated from `dcdc6fec6bc6` with 2 empirical anti-patterns (recorded).
 - `2026-12-27` (v5): Synthesized/updated from `e45d21ce1bed` with 2 empirical anti-patterns (recorded).
 - `2026-12-27` (v6): Synthesized/updated from `4b8c71f3ecef` with 2 empirical anti-patterns (recorded).
+- `2026-12-27` (v7): Synthesized/updated from `a8941e98949b` with 2 empirical anti-patterns (recorded).

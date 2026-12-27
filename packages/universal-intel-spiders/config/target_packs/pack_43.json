@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_43",
+  "pack_label": "Software Supply Chain, SBOM Attestation, Dependency Pinning & CI Workflow Security",
+  "domains": ["supply-chain", "sbom", "ci-cd", "security"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/anchore/syft",
+    "https://github.com/anchore/grype",
+    "https://github.com/aquasecurity/trivy",
+    "https://github.com/google/osv-scanner",
+    "https://github.com/woodruffw/zizmor",
+    "https://github.com/rhysd/actionlint"
+  ],
+  "investigation_queries": [
+    "Syft Grype Trivy OSV-Scanner CycloneDX SPDX SBOM vulnerability scanning",
+    "zizmor actionlint GitHub Actions SHA pinning least privilege security"
+  ]
+}

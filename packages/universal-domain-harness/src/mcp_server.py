@@ -16,6 +16,10 @@ PKG_ROOT = Path(__file__).resolve().parent.parent
 if str(PKG_ROOT) not in sys.path:
     sys.path.insert(0, str(PKG_ROOT))
 
+from src.advanced_systems_probes import (
+    run_infra_ledger_and_urdf_probe,
+    run_ir_stats_and_differential_probe,
+)
 from src.domain_verification_probes import (
     run_accessibility_and_action_probe,
     run_commercial_arithmetic_probe,
@@ -26,6 +30,12 @@ from src.domain_verification_probes import (
 )
 from src.dropin_generator import emit_profile_dropins
 from src.fork_scout import scout_harnesses_and_forks
+from src.frontier_systems_probes import (
+    run_geospatial_and_table_probe,
+    run_query_plan_and_crypto_probe,
+    run_realtime_eval_and_protocol_probe,
+    run_supply_chain_and_ci_probe,
+)
 from src.governance_and_db_stack import (
     provision_and_benchmark_db_stack,
     run_rule_enforcement_audit,
@@ -387,6 +397,78 @@ TOOLS_MANIFEST: list[dict[str, Any]] = [
             "required": ["target_path"],
         },
     },
+    {
+        "name": "harness_audit_supply_chain_or_ci",
+        "description": "Audit SBOM exact version pinning/SPDX licenses/CVEs, GitHub Actions CI SHA-pinning/least-privilege permissions, or edge Worker/WASM bundle and cold-start budgets.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_sql_plan_or_crypto",
+        "description": "Run LIVE isolated SQLite EXPLAIN QUERY PLAN index-coverage checks OR static cryptography/JWT/TLS/CORS antipattern audits.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_geospatial_or_table",
+        "description": "Verify GeoJSON WGS84 coordinate bounds, closed polygon rings, and Haversine route distances OR invoice/receipt line-item and tax arithmetic reconciliation.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_eval_voice_or_protocol",
+        "description": "Verify prompt/eval non-regression and cost scorecards, real-time voice sub-800ms turn latency and consent, or multi-agent MCP/A2A loop and budget guards.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_iac_ledger_or_urdf",
+        "description": "Audit Kubernetes/IaC hardening YAML, double-entry accounting ledgers (debits==credits), privacy/DSAR data maps, URDF robot XML kinematics/inertia, or factual vendor contract checklists.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_audit_ir_ab_or_kernel",
+        "description": "Compute exact Search/RAG NDCG@k, MRR@k, Recall@k, A/B SRM chi-square randomization health, differential/CRDT equivalence, or GPU kernel roofline feasibility.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
 ]
 
 
@@ -647,6 +729,24 @@ class HarnessMcpServer:
         if name == "harness_audit_eligibility_or_localization":
             o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
             return run_eligibility_and_localization_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_supply_chain_or_ci":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_supply_chain_and_ci_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_sql_plan_or_crypto":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_query_plan_and_crypto_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_geospatial_or_table":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_geospatial_and_table_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_eval_voice_or_protocol":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_realtime_eval_and_protocol_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_iac_ledger_or_urdf":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_infra_ledger_and_urdf_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_audit_ir_ab_or_kernel":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
+            return run_ir_stats_and_differential_probe(Path(str(args["target_path"])), o_dir, self.grid)
         raise KeyError(f"Unknown tool: {name}")
 
     def serve_stdio(self) -> int:

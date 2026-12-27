@@ -1,0 +1,21 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_49",
+  "pack_label": "Kubernetes IaC Hardening, Double-Entry Ledgers, CRDTs & GPU Compute Kernels",
+  "domains": ["kubernetes", "iac", "ledgers", "crdt", "gpu-kernels"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/opentofu/opentofu",
+    "https://github.com/helm/helm",
+    "https://github.com/tigerbeetle/tigerbeetle",
+    "https://github.com/beancount/beancount",
+    "https://github.com/triton-lang/triton",
+    "https://github.com/tinygrad/tinygrad",
+    "https://github.com/automerge/automerge",
+    "https://github.com/yjs/yjs"
+  ],
+  "investigation_queries": [
+    "OpenTofu Helm Kubernetes Pod Security Standards non-root readOnlyRootFilesystem",
+    "TigerBeetle Beancount double entry accounting idempotent ledger verification",
+    "Triton Tinygrad Automerge Yjs GPU roofline and CRDT algebraic laws"
+  ]
+}

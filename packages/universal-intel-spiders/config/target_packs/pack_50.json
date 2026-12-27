@@ -1,0 +1,22 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_50",
+  "pack_label": "Hybrid Search Ranking, A/B Experimentation SRM, Compilers, Robotics URDF & Observability",
+  "domains": ["search-ranking", "experimentation", "compilers", "robotics", "observability"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/meilisearch/meilisearch",
+    "https://github.com/typesense/typesense",
+    "https://github.com/qdrant/fastembed",
+    "https://github.com/growthbook/growthbook",
+    "https://github.com/tree-sitter/tree-sitter",
+    "https://github.com/astral-sh/ruff",
+    "https://github.com/google-deepmind/mujoco",
+    "https://github.com/grafana/k6",
+    "https://github.com/prometheus/prometheus",
+    "https://github.com/envoyproxy/envoy"
+  ],
+  "investigation_queries": [
+    "Meilisearch Typesense FastEmbed hybrid search NDCG MRR evaluation",
+    "GrowthBook A/B experimentation SRM chi-square Tree-sitter Ruff MuJoCo URDF"
+  ]
+}

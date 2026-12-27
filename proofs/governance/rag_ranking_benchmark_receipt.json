@@ -1,0 +1,26 @@
+{
+ "schema_id": "universal.rag_ranking_benchmark_receipt.v1",
+ "generated_at": "2026-12-27T06:17:01Z",
+ "lane_id": "stream_20_live_search_and_rag_benchmark",
+ "provenance_tag": "recorded",
+ "passed": true,
+ "score": 100,
+ "metrics": {
+  "schema_id": "universal.ir_ranking_eval.v1",
+  "pii_hits": 0,
+  "queries_count": 12,
+  "top_k": 5,
+  "mean_ndcg": 1.0,
+  "mean_mrr": 1.0,
+  "mean_recall": 1.0
+ },
+ "checks": {
+  "schema_valid": true,
+  "queries_non_empty": true,
+  "ndcg_at_k_meets_floor": true,
+  "mrr_at_k_meets_floor": true,
+  "recall_at_k_meets_floor": true,
+  "zero_pii_leaks": true,
+  "zero_em_dash": true
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_46",
+  "pack_label": "Geospatial Routing, GeoJSON Engines & Structured Invoice/PDF Table Extraction",
+  "domains": ["geospatial", "gis", "routing", "ocr", "documents"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/Turfjs/turf",
+    "https://github.com/Project-OSRM/osrm-backend",
+    "https://github.com/docling-project/docling",
+    "https://github.com/VikParuchuri/marker",
+    "https://github.com/jsvine/pdfplumber"
+  ],
+  "investigation_queries": [
+    "Turf.js OSRM PostGIS GeoJSON service territory routing Haversine",
+    "Docling Marker pdfplumber structured invoice receipt table OCR extraction"
+  ]
+}
