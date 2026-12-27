@@ -47,3 +47,5 @@ This is a deterministic test of this one-pixel stencil. It is not a benchmark of
 [Three terrain checks](terrain/README.md) revisit the wider stencil, measure what a zero-only import loses, and compare a real HTTP window with a complete elevation file. The network example runs only when explicitly requested.
 
 [Worldsmith’s tile-order experiment](https://github.com/Amarel-Taylor-Scott/worldsmith/blob/b4470a538401c3f0fd97478e58fe56064b44eef8/studies/terrain_order/README.md) covers T01. It includes a deliberately broken control so that the comparison can detect an order-dependent terrain.
+
+[The store inventory example](campaigns/README.md) covers M03. In a synthetic test, dropping stores after they sold out reversed the sign of the sales comparison. The real-world question remains open.
