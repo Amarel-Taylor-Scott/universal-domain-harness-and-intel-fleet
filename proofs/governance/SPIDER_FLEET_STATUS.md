@@ -1,16 +1,16 @@
 # Universal Persistent Spider Fleet Status
 
-Updated: `2026-12-27T05:45:40Z`
+Updated: `2026-12-27T06:17:09Z`
 
 ## Totals
 
-- Tracked sources in SQLite ledger: **582**
-- Total new/updated bits submitted: **307**
+- Tracked sources in SQLite ledger: **636**
+- Total new/updated bits submitted: **352**
 - Total existing-bit enrichments submitted: **78**
 - Total verified raw artifacts attached: **0**
 - Active demand seeds harvested (`/wanted.json` + `/todo.json`): **65**
-- Total spider lane runs completed: **77**
-- Live remote submission states: `{"refused": 1, "shown": 79, "waiting": 227}`
+- Total spider lane runs completed: **88**
+- Live remote submission states: `{"refused": 1, "shown": 79, "waiting": 272}`
 
 ## Persistent Lanes
 
@@ -22,15 +22,17 @@ Updated: `2026-12-27T05:45:40Z`
 | `stream_04_iterated_exemplar_miner` | `00/6:35:00` | 6 | 44 | 11 | 0 | 0 | 43 | `2026-12-27T05:40:30Z` |
 | `stream_05_cc0_assets_and_sim_reference` | `00/12:15:00` | 2 | 53 | 4 | 0 | 0 | 49 | `2026-12-27T05:18:34Z` |
 | `stream_06_live_bit_enricher` | `00/2:25:00` | 8 | 688 | 0 | 78 | 0 | 0 | `2026-12-27T05:27:16Z` |
-| `stream_07_demand_and_freshness_auditor` | `00/4:45:00` | 9 | 585 | 0 | 0 | 0 | 0 | `2026-12-27T05:23:10Z` |
-| `stream_08_browser_and_sitemap_investigator` | `00/6:50:00` | 2 | 20 | 2 | 0 | 0 | 22 | `2026-12-26T23:54:10Z` |
+| `stream_07_demand_and_freshness_auditor` | `00/4:45:00` | 10 | 650 | 0 | 0 | 0 | 0 | `2026-12-27T05:46:59Z` |
+| `stream_08_browser_and_sitemap_investigator` | `00/6:50:00` | 3 | 29 | 4 | 0 | 0 | 29 | `2026-12-27T05:55:45Z` |
 | `stream_09_federated_search_investigator` | `00/4:30:00` | 5 | 19 | 9 | 0 | 0 | 14 | `2026-12-27T05:33:30Z` |
-| `stream_10_grid_autotuner` | `00/6:55:00` | 3 | 66 | 0 | 0 | 0 | 0 | `2026-12-26T23:58:00Z` |
+| `stream_10_grid_autotuner` | `00/6:55:00` | 4 | 66 | 0 | 0 | 0 | 0 | `2026-12-27T05:58:17Z` |
 | `stream_11_ecosystem_integrator` | `00/6:15:00` | 3 | 118 | 0 | 0 | 0 | 0 | `2026-12-27T05:18:32Z` |
 | `stream_12_harness_fork_scout` | `00/8:40:00` | 3 | 46 | 8 | 0 | 0 | 38 | `2026-12-27T05:45:02Z` |
 | `stream_13_directory_and_catalog_spider` | `00/6:42:00` | 3 | 69 | 17 | 0 | 0 | 52 | `2026-12-27T05:45:38Z` |
-| `stream_14_lateral_relation_explorer` | `00/6:54:00` | 2 | 52 | 10 | 0 | 0 | 42 | `2026-12-26T23:55:31Z` |
-| `stream_15_meta_governance_auditor` | `00/6:58:00` | 8 | 656 | 0 | 0 | 0 | 0 | `2026-12-27T05:45:39Z` |
-| `stream_16_meta_learning_and_skill_factory` | `00/6:32:00` | 6 | 179 | 0 | 0 | 0 | 0 | `2026-12-27T05:45:37Z` |
-| `stream_17_continuous_github_and_drive_sync` | `00/12:40:00` | 2 | 543 | 0 | 0 | 0 | 0 | `2026-12-27T05:40:50Z` |
-| `stream_18_frontier_domain_and_restore_drill` | `*-*-* 03:15:00` | 1 | 74 | 0 | 0 | 0 | 0 | `2026-12-27T05:45:35Z` |
+| `stream_14_lateral_relation_explorer` | `00/6:54:00` | 3 | 59 | 15 | 0 | 0 | 44 | `2026-12-27T05:57:39Z` |
+| `stream_15_meta_governance_auditor` | `00/6:58:00` | 10 | 820 | 0 | 0 | 0 | 0 | `2026-12-27T06:17:06Z` |
+| `stream_16_meta_learning_and_skill_factory` | `00/6:32:00` | 7 | 209 | 0 | 0 | 0 | 0 | `2026-12-27T06:17:03Z` |
+| `stream_17_continuous_github_and_drive_sync` | `00/12:40:00` | 3 | 847 | 0 | 0 | 0 | 0 | `2026-12-27T05:46:41Z` |
+| `stream_18_frontier_domain_and_restore_drill` | `*-*-* 03:15:00` | 2 | 168 | 0 | 0 | 0 | 0 | `2026-12-27T06:16:07Z` |
+| `stream_19_self_testing_harness_arena` | `*-*-* 04:15:00` | 1 | 24 | 0 | 0 | 0 | 0 | `2026-12-27T06:16:08Z` |
+| `stream_20_live_search_and_rag_benchmark` | `*-*-* 05:15:00` | 1 | 12 | 0 | 0 | 0 | 0 | `2026-12-27T06:17:01Z` |
