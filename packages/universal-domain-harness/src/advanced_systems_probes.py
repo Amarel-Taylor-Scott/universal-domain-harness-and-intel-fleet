@@ -418,3 +418,99 @@ def run_ir_stats_and_differential_probe(target: Path, output_dir: Path, grid: No
         "metrics": metrics,
         "diagnostics": diagnostics,
     }
+
+
+def run_investigation_persistence_probe(target: Path, output_dir: Path, grid: NodeGrid) -> dict[str, Any]:
+    """Anti-premature-closure gate verifying multi-hop depth, triangulation, ACH falsification, drained frontier, contradictions, and 4-axis confidence."""
+    resolved = target
+    if not resolved.is_file():
+        cands = sorted(resolved.glob("*closure_dossier*.json")) + sorted(resolved.glob("*.json"))
+        if not cands:
+            raise FileNotFoundError(f"No investigation_closure_dossier.v1 JSON found at {target}")
+        resolved = cands[0]
+
+    raw_text = resolved.read_text(encoding="utf-8")
+    doc = json.loads(raw_text)
+    pii_hits = SECRET_OR_PII_RE.findall(raw_text)
+    diagnostics: list[str] = []
+
+    max_hop = int(doc.get("max_hop_depth") or 0)
+    leads = list(doc.get("leads_frontier") or [])
+    hyps = list(doc.get("hypotheses_ledger") or [])
+    evs = list(doc.get("evidence_items") or [])
+    contras = list(doc.get("contradiction_queue") or [])
+    axes = dict(doc.get("confidence_axes") or {})
+    disclaimer = str(doc.get("disclaimer") or "").lower()
+
+    min_hop = grid.get_int("inv_min_hop_depth")
+    min_origins = grid.get_int("inv_min_independent_origins")
+    min_hyps = grid.get_int("inv_min_hypotheses")
+    min_fals = grid.get_int("inv_min_falsification_attempts")
+    hi_prio = grid.get_float("inv_high_priority_lead_floor")
+    max_conf = grid.get_int("analog_scale_max")
+
+    active_evs = [e for e in evs if not str(e.get("superseded_by") or "").strip()]
+    distinct_origins = {str(e.get("origin_host") or "").strip().lower() for e in active_evs if str(e.get("origin_host") or "").strip()}
+    ev_cited_ok = bool(active_evs) and all(
+        bool(str(e.get("source_ref") or "").strip()) and bool(str(e.get("content_sha256") or "").strip())
+        for e in active_evs
+    )
+
+    has_null_hyp = any(bool(h.get("is_null_hypothesis")) for h in hyps)
+    falsification_ok = len(hyps) >= min_hyps and all(int(h.get("falsification_attempts") or 0) >= min_fals for h in hyps)
+
+    open_hi_leads = [
+        l for l in leads
+        if str(l.get("status") or "").lower() in ("unexplored", "leased")
+        and float(l.get("priority") or 0.0) >= hi_prio
+    ]
+    silent_open_contras = [c for c in contras if str(c.get("status") or "").lower() == "open"]
+
+    req_axes = ("search_relevance", "source_confidence", "claim_support", "permission_to_act")
+    axes_ok = all(
+        ax in axes and 0 <= int(axes[ax]) <= max_conf
+        for ax in req_axes
+    )
+    lead_framing_ok = ("investigative lead" in disclaimer) or ("not proof" in disclaimer)
+
+    checks = {
+        "schema_valid": str(doc.get("schema_id") or "") == "universal.investigation_closure_dossier.v1",
+        "min_hop_depth_reached": max_hop >= min_hop,
+        "independent_origin_triangulation": len(distinct_origins) >= min_origins and ev_cited_ok,
+        "null_and_rival_hypotheses_falsification_tested": has_null_hyp and falsification_ok,
+        "zero_unworked_high_priority_leads": len(open_hi_leads) == 0,
+        "zero_unreconciled_contradictions": len(silent_open_contras) == 0,
+        "four_axis_confidence_calibrated": axes_ok and lead_framing_ok,
+        "zero_pii_or_secret_leaks": len(pii_hits) == 0,
+        "zero_em_dash": "\u2014" not in raw_text,
+    }
+
+    if not checks["min_hop_depth_reached"]:
+        diagnostics.append("Premature closure blocked: expand investigation to meet inv_min_hop_depth.")
+    if not checks["independent_origin_triangulation"]:
+        diagnostics.append("Premature closure blocked: corroborate findings across independent primary origins with SHA-256 exhibits.")
+    if not checks["null_and_rival_hypotheses_falsification_tested"]:
+        diagnostics.append("Premature closure blocked: test both the explicit null/opposite hypothesis and rival hypotheses for disconfirming evidence.")
+    if not checks["zero_unworked_high_priority_leads"]:
+        diagnostics.append("Premature closure blocked: drain or lawfully park all open high-priority leads in leads_frontier.")
+    if not checks["zero_unreconciled_contradictions"]:
+        diagnostics.append("Premature closure blocked: reconcile or explicitly surface every open contradiction in contradiction_queue.")
+
+    return {
+        "probe": "investigation_persistence_probe",
+        "target": str(resolved),
+        "passed": all(checks.values()),
+        "score": _score_from_checks(checks, grid),
+        "checks": checks,
+        "metrics": {
+            "max_hop_depth": max_hop,
+            "active_evidence_count": len(active_evs),
+            "distinct_origins_count": len(distinct_origins),
+            "hypotheses_count": len(hyps),
+            "open_high_priority_leads": len(open_hi_leads),
+            "open_contradictions": len(silent_open_contras),
+            "pii_hits": len(pii_hits),
+        },
+        "diagnostics": diagnostics,
+    }
+

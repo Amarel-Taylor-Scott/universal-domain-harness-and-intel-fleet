@@ -466,6 +466,13 @@
       "randomized_delay_sec": 180,
       "ttl_tier": "slow",
       "description": "Continuously benchmarks live local Hybrid RAG + Graph retrieval quality (NDCG@k, MRR@k, Recall@k) over real active nodes in hybrid_rag_graph.sqlite using ir_stats_and_differential_probe."
+    },
+    "stream_21_persistent_investigator_watchdog": {
+      "handler": "persistent_investigator_watchdog_stream",
+      "cadence_calendar": "00/6:45:00",
+      "randomized_delay_sec": 180,
+      "ttl_tier": "slow",
+      "description": "Continuously polls persistent SQLite WAL investigation watchlists for SHA-256 diffs, auto-reopens cases on new evidence, compiles fresh-context CASE_WAKEUP_PACKET.md, and enforces Probe #29 anti-premature-closure gates."
     }
   }
 }

@@ -1,0 +1,52 @@
+{
+ "schema_id": "universal.spatiotemporal_world_snapshot.v1",
+ "case_id": "case_5w1h_public_trial_alibi_01",
+ "target_time_utc": "2026-06-14T21:15:00Z",
+ "entities_tracked": 2,
+ "entities": {
+  "Subject_B": {
+   "active_at_moment": [
+    {
+     "moment_id": "M01",
+     "what": "RFID badge scan and camera entry logged at Pier 7 Cold Storage Gate.",
+     "where": "Pier 7 Cold Storage, Boston, MA",
+     "when": "2026-06-14T21:00:00Z..2026-06-14T21:22:00Z",
+     "why": "Scheduled night inventory inspection per signed dispatch sheet.",
+     "why_provenance": "recorded",
+     "how": "Proximity badge #8821 swiped on Gate B reader plus CCTV frame stamp.",
+     "source_exhibit_id": "EXH-001-BADGE-LOG"
+    },
+    {
+     "moment_id": "M02",
+     "what": "Sworn alibi witness testimony claims Subject_B remained continuously inside South End Diner.",
+     "where": "South End Diner, Boston, MA",
+     "when": "2026-06-14T21:12:00Z..2026-06-14T21:35:00Z",
+     "why": "Unverified alibi testimony; motive for discrepancy not established.",
+     "why_provenance": "unknown",
+     "how": "Verbatim trial transcript Q&A lines 412-438.",
+     "source_exhibit_id": "EXH-002-TRANSCRIPT"
+    }
+   ],
+   "last_known_before": "",
+   "next_known_after": "M03",
+   "active_locations_count": 2
+  },
+  "Witness_Alpha": {
+   "active_at_moment": [
+    {
+     "moment_id": "M01",
+     "what": "RFID badge scan and camera entry logged at Pier 7 Cold Storage Gate.",
+     "where": "Pier 7 Cold Storage, Boston, MA",
+     "when": "2026-06-14T21:00:00Z..2026-06-14T21:22:00Z",
+     "why": "Scheduled night inventory inspection per signed dispatch sheet.",
+     "why_provenance": "recorded",
+     "how": "Proximity badge #8821 swiped on Gate B reader plus CCTV frame stamp.",
+     "source_exhibit_id": "EXH-001-BADGE-LOG"
+    }
+   ],
+   "last_known_before": "",
+   "next_known_after": "M04",
+   "active_locations_count": 1
+  }
+ }
+}

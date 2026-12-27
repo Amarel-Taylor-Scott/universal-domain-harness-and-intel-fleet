@@ -66,6 +66,7 @@ def run_lane(
             "frontier_restore_and_readiness_stream",
             "self_testing_harness_arena_stream",
             "live_search_and_rag_benchmark_stream",
+            "persistent_investigator_watchdog_stream",
         ):
             cap_ok, cap_info = dispatcher.has_queue_capacity()
             if not cap_ok:

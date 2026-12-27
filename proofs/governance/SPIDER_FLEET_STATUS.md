@@ -1,16 +1,16 @@
 # Universal Persistent Spider Fleet Status
 
-Updated: `2026-12-27T06:17:09Z`
+Updated: `2026-12-27T06:54:49Z`
 
 ## Totals
 
-- Tracked sources in SQLite ledger: **636**
-- Total new/updated bits submitted: **352**
+- Tracked sources in SQLite ledger: **649**
+- Total new/updated bits submitted: **376**
 - Total existing-bit enrichments submitted: **78**
 - Total verified raw artifacts attached: **0**
 - Active demand seeds harvested (`/wanted.json` + `/todo.json`): **65**
-- Total spider lane runs completed: **88**
-- Live remote submission states: `{"refused": 1, "shown": 79, "waiting": 272}`
+- Total spider lane runs completed: **95**
+- Live remote submission states: `{"refused": 1, "shown": 79, "waiting": 296}`
 
 ## Persistent Lanes
 
@@ -30,9 +30,10 @@ Updated: `2026-12-27T06:17:09Z`
 | `stream_12_harness_fork_scout` | `00/8:40:00` | 3 | 46 | 8 | 0 | 0 | 38 | `2026-12-27T05:45:02Z` |
 | `stream_13_directory_and_catalog_spider` | `00/6:42:00` | 3 | 69 | 17 | 0 | 0 | 52 | `2026-12-27T05:45:38Z` |
 | `stream_14_lateral_relation_explorer` | `00/6:54:00` | 3 | 59 | 15 | 0 | 0 | 44 | `2026-12-27T05:57:39Z` |
-| `stream_15_meta_governance_auditor` | `00/6:58:00` | 10 | 820 | 0 | 0 | 0 | 0 | `2026-12-27T06:17:06Z` |
-| `stream_16_meta_learning_and_skill_factory` | `00/6:32:00` | 7 | 209 | 0 | 0 | 0 | 0 | `2026-12-27T06:17:03Z` |
-| `stream_17_continuous_github_and_drive_sync` | `00/12:40:00` | 3 | 847 | 0 | 0 | 0 | 0 | `2026-12-27T05:46:41Z` |
-| `stream_18_frontier_domain_and_restore_drill` | `*-*-* 03:15:00` | 2 | 168 | 0 | 0 | 0 | 0 | `2026-12-27T06:16:07Z` |
-| `stream_19_self_testing_harness_arena` | `*-*-* 04:15:00` | 1 | 24 | 0 | 0 | 0 | 0 | `2026-12-27T06:16:08Z` |
-| `stream_20_live_search_and_rag_benchmark` | `*-*-* 05:15:00` | 1 | 12 | 0 | 0 | 0 | 0 | `2026-12-27T06:17:01Z` |
+| `stream_15_meta_governance_auditor` | `00/6:58:00` | 11 | 902 | 0 | 0 | 0 | 0 | `2026-12-27T06:54:46Z` |
+| `stream_16_meta_learning_and_skill_factory` | `00/6:32:00` | 8 | 239 | 0 | 0 | 0 | 0 | `2026-12-27T06:54:43Z` |
+| `stream_17_continuous_github_and_drive_sync` | `00/12:40:00` | 4 | 1196 | 0 | 0 | 0 | 0 | `2026-12-27T06:18:17Z` |
+| `stream_18_frontier_domain_and_restore_drill` | `*-*-* 03:15:00` | 3 | 274 | 0 | 0 | 0 | 0 | `2026-12-27T06:54:33Z` |
+| `stream_19_self_testing_harness_arena` | `*-*-* 04:15:00` | 2 | 52 | 0 | 0 | 0 | 0 | `2026-12-27T06:54:34Z` |
+| `stream_20_live_search_and_rag_benchmark` | `*-*-* 05:15:00` | 2 | 24 | 0 | 0 | 0 | 0 | `2026-12-27T06:54:37Z` |
+| `stream_21_persistent_investigator_watchdog` | `00/6:45:00` | 1 | 3 | 0 | 0 | 0 | 0 | `2026-12-27T06:54:39Z` |

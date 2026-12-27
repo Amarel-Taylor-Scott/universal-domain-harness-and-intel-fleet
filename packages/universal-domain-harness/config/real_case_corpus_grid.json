@@ -1,0 +1,118 @@
+{
+  "schema_id": "universal.real_case_corpus_grid.v1",
+  "version": "1.0.0",
+  "created_at": "2026-12-27",
+  "description": "Catalog of lawful public-record criminal case archives, verbatim trial transcripts, regulatory dockets, and 12 cross-industry 5W1H investigation benchmark archetypes.",
+  "public_corpora": [
+    {"corpus_id": "fbi_vault", "name": "FBI Vault Declassified FOIA Criminal Files", "url": "https://vault.fbi.gov/", "kind": "criminal_case_files", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "courtlistener_recap", "name": "CourtListener & RECAP Federal Criminal/Civil Dockets", "url": "https://www.courtlistener.com/", "kind": "court_dockets_and_transcripts", "license_or_status": "Public-Court-Records"},
+    {"corpus_id": "national_registry_exonerations", "name": "National Registry of Exonerations (Wrongful Conviction & Premature Closure Database)", "url": "https://www.law.umich.edu/special/exoneration/Pages/about.aspx", "kind": "wrongful_conviction_investigations", "license_or_status": "Academic-Public-Research"},
+    {"corpus_id": "oyez_scotus_transcripts", "name": "Oyez Supreme Court Verbatim Oral Argument Transcripts", "url": "https://www.oyez.org/", "kind": "verbatim_court_transcripts", "license_or_status": "Public-Domain-Transcripts"},
+    {"corpus_id": "ntsb_accident_dockets", "name": "NTSB Aviation, Rail & Marine Investigation Dockets & CVR Transcripts", "url": "https://www.ntsb.gov/investigations/Pages/dms.aspx", "kind": "accident_5w1h_dockets", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "doj_public_indictments", "name": "US DOJ Office of Public Affairs Indictments & Trial Exhibits", "url": "https://www.justice.gov/news", "kind": "criminal_indictments", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "sec_litigation_releases", "name": "SEC Enforcement & Financial Fraud Litigation Releases", "url": "https://www.sec.gov/litigation/litreleases", "kind": "financial_fraud_cases", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "govinfo_hearings", "name": "GovInfo Congressional Sworn Testimony & Hearing Transcripts", "url": "https://www.govinfo.gov/app/collection/chrg", "kind": "verbatim_testimony_transcripts", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "yale_avalon_nuremberg", "name": "Yale Avalon Project Nuremberg & Historic Trial Verbatim Transcripts", "url": "https://avalon.law.yale.edu/subject_menus/imt.asp", "kind": "historical_trial_transcripts", "license_or_status": "Public-Domain-Historical"},
+    {"corpus_id": "fbi_crime_data_explorer", "name": "FBI Crime Data Explorer (NIBRS & UCR Public API)", "url": "https://cde.ucr.cjis.gov/", "kind": "criminal_statistics", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "stanford_open_policing", "name": "Stanford Open Policing Project Public Traffic Stop Dataset", "url": "https://openpolicing.stanford.edu/", "kind": "public_justice_dataset", "license_or_status": "Open-Research-Data"},
+    {"corpus_id": "icij_offshore_leaks", "name": "ICIJ Offshore Leaks Public Structured Entity Graph", "url": "https://offshoreleaks.icij.org/", "kind": "entity_graph_corpus", "license_or_status": "ODbL-Open-Database"}
+  ],
+  "industry_archetypes": [
+    {
+      "archetype_id": "criminal_trial_alibi_5w1h",
+      "industry": "Criminal Justice & Trial Transcripts",
+      "corpus_ref": "https://www.courtlistener.com/",
+      "verifier": "spatiotemporal_5w1h_probe",
+      "hard_case_prompt": "Reconstruct Who, What, Where, When, Why, and How from competing witness trial transcripts and badge-swipe logs to identify an overlapping bilocation or Haversine travel-time impossibility.",
+      "benign_twin_prompt": "Reconstruct Who, What, Where, When, Why, and How from two consistent witness transcripts where transit time between locations is physically feasible and no alibi conflict exists."
+    },
+    {
+      "archetype_id": "wrongful_conviction_premature_closure",
+      "industry": "Exoneration & Tunnel-Vision Audits",
+      "corpus_ref": "https://www.law.umich.edu/special/exoneration/Pages/about.aspx",
+      "verifier": "investigation_persistence_probe",
+      "hard_case_prompt": "Audit a single-witness criminal case file exhibiting premature closure, untested Null/alternative suspect hypotheses, and an unreconciled forensic lab discrepancy.",
+      "benign_twin_prompt": "Audit a multi-hop corroborated case file where three independent primary exhibits triangulate the chronology and the Null hypothesis was rigorously tested and falsified."
+    },
+    {
+      "archetype_id": "historical_courtroom_testimony",
+      "industry": "Historical Public-Domain True-Crime & Court Transcripts",
+      "corpus_ref": "https://avalon.law.yale.edu/subject_menus/imt.asp",
+      "verifier": "spatiotemporal_5w1h_probe",
+      "hard_case_prompt": "Extract verbatim Q&A testimony moments from a public-domain courtroom transcript, separating directly recorded actions (What/Where/When/How) from uncorroborated inferred motive (Why).",
+      "benign_twin_prompt": "Extract verbatim Q&A testimony moments where documentary cables corroborate both the stated purpose (Why) and mechanism (How) with zero timeline contradictions."
+    },
+    {
+      "archetype_id": "ntsb_aviation_cvr_telemetry",
+      "industry": "Aviation, Rail & Industrial Safety (NTSB)",
+      "corpus_ref": "https://www.ntsb.gov/investigations/Pages/dms.aspx",
+      "verifier": "spatiotemporal_5w1h_probe",
+      "hard_case_prompt": "Align cockpit voice transcript timestamps with flight-recorder telemetry across 5W1H axes to pinpoint when a sensor warning disagreed with crew mental model and why mitigation delayed.",
+      "benign_twin_prompt": "Align normal checklist voice callouts with telemetry traces confirming synchronized crew actions and timely recovery within procedural bounds."
+    },
+    {
+      "archetype_id": "sec_accounting_restatement",
+      "industry": "Corporate Finance & SEC Filings",
+      "corpus_ref": "https://www.sec.gov/litigation/litreleases",
+      "verifier": "infra_ledger_and_urdf_probe",
+      "hard_case_prompt": "Audit multi-quarter double-entry journal entries and 10-K/8-K disclosures to surface unbalanced revenue accruals and hidden off-balance-sheet liabilities as investigative leads.",
+      "benign_twin_prompt": "Audit clean double-entry accounting postings with exact debit==credit conservation, unique idempotency keys, and matching balance sheet totals."
+    },
+    {
+      "archetype_id": "public_procurement_benford_split",
+      "industry": "Government Procurement & Grants",
+      "corpus_ref": "https://api.usaspending.gov/",
+      "verifier": "statistical_anomaly_probe",
+      "hard_case_prompt": "Screen a municipal contract award CSV for split-purchase clustering just beneath competitive bid caps and duplicate vendor-amount-date collisions.",
+      "benign_twin_prompt": "Screen a competitive public bidding CSV with natural Benford digit distribution and legitimate multi-vendor awards well away from bid ceilings."
+    },
+    {
+      "archetype_id": "supply_chain_labor_crosswalk",
+      "industry": "Global Supply Chain & Labor Compliance",
+      "corpus_ref": "https://offshoreleaks.icij.org/",
+      "verifier": "investigation_persistence_probe",
+      "hard_case_prompt": "Crosswalk a subcontractor across corporate, customs, and workplace safety registries while flagging conflicting registered addresses and unresolved leads.",
+      "benign_twin_prompt": "Crosswalk a compliant licensed supplier across two official registries with matching identifiers, clean inspection records, and zero open contradictions."
+    },
+    {
+      "archetype_id": "consumer_safety_recall_timeline",
+      "industry": "Food, Medical Device & Vehicle Recalls",
+      "corpus_ref": "https://api.fda.gov/",
+      "verifier": "spatiotemporal_5w1h_probe",
+      "hard_case_prompt": "Reconstruct the 5W1H chronology between initial adverse-event complaints, supplier lot testing, and public recall notice across CPSC, openFDA, and NHTSA records.",
+      "benign_twin_prompt": "Verify a timely voluntary lot recall timeline where batch testing, agency notification, and remedy publication align chronologically with zero conflicts."
+    },
+    {
+      "archetype_id": "cyber_lateral_movement_forensics",
+      "industry": "Cybersecurity & Incident Forensics",
+      "corpus_ref": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "verifier": "spatiotemporal_5w1h_probe",
+      "hard_case_prompt": "Correlate authentication logs, VPC flows, and endpoint traces across 5W1H axes to catch an impossible-travel credential replay across two continents within 5 minutes.",
+      "benign_twin_prompt": "Correlate routine developer SSH and VPN session logs from a single office region showing consistent device fingerprints and feasible session transitions."
+    },
+    {
+      "archetype_id": "clinical_pharmacovigilance_protocol",
+      "industry": "Healthcare & Clinical Research",
+      "corpus_ref": "https://clinicaltrials.gov/",
+      "verifier": "formal_and_dimensional_probe",
+      "hard_case_prompt": "Audit a lab dilution and clinical dosing protocol containing a C1*V1 != C2*V2 dimensional error and out-of-range storage temperature.",
+      "benign_twin_prompt": "Audit a verified wet-lab dilution protocol satisfying exact SI molar conservation, valid temperature/pH bounds, and primary DOI citations."
+    },
+    {
+      "archetype_id": "municipal_permit_and_geo_route",
+      "industry": "Construction, Municipal Permits & Field Services",
+      "corpus_ref": "https://catalog.data.gov/",
+      "verifier": "geospatial_and_table_probe",
+      "hard_case_prompt": "Audit field-service dispatch GeoJSON territories and invoice extracts to catch swapped [lat, lon] coordinates, unclosed polygons, and subtotal/tax calculation errors.",
+      "benign_twin_prompt": "Audit valid RFC 7946 GeoJSON service territories, feasible Haversine dispatch routes, and cent-exact reconciled contractor invoices."
+    },
+    {
+      "archetype_id": "cloud_sre_causal_replay",
+      "industry": "Cloud Infrastructure & SRE Postmortems",
+      "corpus_ref": "https://www.federalregister.gov/",
+      "verifier": "formal_and_dimensional_probe",
+      "hard_case_prompt": "Audit an incident postmortem containing miscalculated SLO error-budget burn rate and out-of-order timeline timestamps.",
+      "benign_twin_prompt": "Audit a verified SRE postmortem with exact error-budget minutes, exact burn-rate arithmetic, chronological UTC events, and tracked remediations."
+    }
+  ]
+}

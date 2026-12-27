@@ -2,9 +2,9 @@
 
 *Avoiding the coherence trap and context collapse with execution-verified delta updates*
 
-- **Generated (UTC):** `2026-12-27T06:17:03Z`
+- **Generated (UTC):** `2026-12-27T06:54:43Z`
 - **Provenance:** `recorded`
-- **Source Telemetry SHA-256:** `a8941e98949b89c6195ac71702427f6fdc38712a7884c9803daa481a5ac6ead5`
+- **Source Telemetry SHA-256:** `24090e57fb2ae177d0e3e411d82098a15eb29448d221d97db40e52546c20bc69`
 
 ## Core Operating Principles
 
@@ -15,8 +15,8 @@
 
 ## Recorded Local Evidence
 
-- Spider fleet tracked sources: `636` with `352` live verified submissions and `78` enrichments.
-- Hybrid RAG + Graph store: `412` nodes and `735` typed edges across `6` isolated scopes.
+- Spider fleet tracked sources: `649` with `374` live verified submissions and `78` enrichments.
+- Hybrid RAG + Graph store: `413` nodes and `748` typed edges across `6` isolated scopes.
 - Continuous improver runs: `4` kept passes and `1` automatic git rollbacks.
 - Durable discovery queue: `150` queued candidates ready for graduation.
 

@@ -1,0 +1,27 @@
+{
+ "schema_id": "universal.spatiotemporal_5w1h_e2e_proof.v1",
+ "provenance_tag": "recorded",
+ "probe_30_positive_passed": true,
+ "probe_30_positive_score": 100,
+ "probe_30_negative_control_blocked": true,
+ "detected_conflicts_count": 2,
+ "conflict_kinds": [
+  "bilocation_overlap",
+  "impossible_travel_speed"
+ ],
+ "world_state_2115z_subject_b_active_locations": 2,
+ "question_lattice_total": 24,
+ "question_lattice_contradicted": 6,
+ "question_lattice_open_unknown": 1,
+ "benchmark_total_tasks": 48,
+ "benchmark_industries_covered": 12,
+ "benchmark_audit_passed": true,
+ "benchmark_audit_score": 100,
+ "artifacts": {
+  "ledger": "packages/universal-domain-harness/runs/spatiotemporal_5w1h_proof_2026_12_27/5W1H_TRIAL_ALIBI_LEDGER.json",
+  "snapshot": "packages/universal-domain-harness/runs/spatiotemporal_5w1h_proof_2026_12_27/WORLD_STATE_SNAPSHOT.json",
+  "question_lattice": "packages/universal-domain-harness/runs/spatiotemporal_5w1h_proof_2026_12_27/5W1H_QUESTION_LATTICE.json",
+  "benchmark_manifest": "packages/universal-domain-harness/generated_artifacts/real_case_benchmarks/multi_industry_5w1h_benchmark_manifest.json",
+  "benchmark_tasks_jsonl": "packages/universal-domain-harness/generated_artifacts/real_case_benchmarks/multi_industry_5w1h_tasks.jsonl"
+ }
+}

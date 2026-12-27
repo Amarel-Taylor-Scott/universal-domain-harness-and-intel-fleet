@@ -2,7 +2,7 @@
 
 Active scheduled autonomous spider streams.
 
-Total indexed entries: `20`
+Total indexed entries: `21`
 
 - **[Stream 01 Static Pricing Diff](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Monitors official static public pricing, fee, and quota pages across business software, cloud infrastructure, APIs, and commercial services.
 - **[Stream 02 Public Regulatory Api](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Polls official primary government and security JSON APIs for active exploited vulnerabilities, federal rules affecting businesses, and safety/enforcement recalls.
@@ -24,3 +24,4 @@ Total indexed entries: `20`
 - **[Stream 18 Frontier Domain And Restore Drill](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Runs live non-destructive sandbox chaos restore drills (hot SQLite snapshot, SHA-256 check, stale WAL recovery, PRAGMA integrity_check, RTO timing) across all operational databases and audits harness-to-probe coverage.
 - **[Stream 19 Self Testing Harness Arena](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Continuously executes 24 positive and adversarial negative-control Arena fixtures across probes #17 through #28, verifying 100% sensitivity, 100% specificity, and bounded probe latency.
 - **[Stream 20 Live Search And Rag Benchmark](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Continuously benchmarks live local Hybrid RAG + Graph retrieval quality (NDCG@k, MRR@k, Recall@k) over real active nodes in hybrid_rag_graph.sqlite using ir_stats_and_differential_probe.
+- **[Stream 21 Persistent Investigator Watchdog](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (spider, recorded, conf 85/100): Continuously polls persistent SQLite WAL investigation watchlists for SHA-256 diffs, auto-reopens cases on new evidence, compiles fresh-context CASE_WAKEUP_PACKET.md, and enforces Probe #29 anti-premature-closure gates.

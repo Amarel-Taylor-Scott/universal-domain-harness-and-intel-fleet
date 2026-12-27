@@ -2,7 +2,7 @@
  "schema_id": "universal.search_engine_catalog_grid.v1",
  "version": "1.0.0",
  "updated_at": "2026-12-27",
- "total_engines": 280,
+ "total_engines": 320,
  "live_executable_adapters": 48,
  "investigation_strategies": [
   {
@@ -3123,7 +3123,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["formal-verification", "proofs", "math", "compilers"]
+   "domains": [
+    "formal-verification",
+    "proofs",
+    "math",
+    "compilers"
+   ]
   },
   {
    "engine_id": "verus_rust_verifier",
@@ -3134,7 +3139,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["formal-verification", "rust", "smt", "safety"]
+   "domains": [
+    "formal-verification",
+    "rust",
+    "smt",
+    "safety"
+   ]
   },
   {
    "engine_id": "kani_rust_model_checker",
@@ -3145,7 +3155,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["formal-verification", "rust", "model-checking"]
+   "domains": [
+    "formal-verification",
+    "rust",
+    "model-checking"
+   ]
   },
   {
    "engine_id": "z3_smt_theorem_prover",
@@ -3156,7 +3170,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["formal-verification", "smt", "constraints"]
+   "domains": [
+    "formal-verification",
+    "smt",
+    "constraints"
+   ]
   },
   {
    "engine_id": "tau_bench_agent_eval",
@@ -3167,7 +3185,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["benchmarks", "agents", "evals", "rubrics"]
+   "domains": [
+    "benchmarks",
+    "agents",
+    "evals",
+    "rubrics"
+   ]
   },
   {
    "engine_id": "terminal_bench_agent_eval",
@@ -3178,7 +3201,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["benchmarks", "agents", "cli", "evals"]
+   "domains": [
+    "benchmarks",
+    "agents",
+    "cli",
+    "evals"
+   ]
   },
   {
    "engine_id": "livecodebench_contamination_free",
@@ -3189,7 +3217,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["benchmarks", "coding", "anti-contamination"]
+   "domains": [
+    "benchmarks",
+    "coding",
+    "anti-contamination"
+   ]
   },
   {
    "engine_id": "sglang_structured_inference",
@@ -3200,7 +3232,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["ai", "inference", "serving", "gpu"]
+   "domains": [
+    "ai",
+    "inference",
+    "serving",
+    "gpu"
+   ]
   },
   {
    "engine_id": "vllm_paged_attention_runtime",
@@ -3211,7 +3248,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["ai", "inference", "serving", "gpu"]
+   "domains": [
+    "ai",
+    "inference",
+    "serving",
+    "gpu"
+   ]
   },
   {
    "engine_id": "unsloth_fast_finetuning",
@@ -3222,7 +3264,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["ai", "lora", "rlvr", "training"]
+   "domains": [
+    "ai",
+    "lora",
+    "rlvr",
+    "training"
+   ]
   },
   {
    "engine_id": "vggt_visual_geometry_transformer",
@@ -3233,7 +3280,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["video-to-3d", "3d", "camera-pose", "depth"]
+   "domains": [
+    "video-to-3d",
+    "3d",
+    "camera-pose",
+    "depth"
+   ]
   },
   {
    "engine_id": "dust3r_dense_3d_reconstruction",
@@ -3244,7 +3296,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["video-to-3d", "photogrammetry", "3d"]
+   "domains": [
+    "video-to-3d",
+    "photogrammetry",
+    "3d"
+   ]
   },
   {
    "engine_id": "depth_anything_v2_monocular_depth",
@@ -3255,7 +3311,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["video-to-3d", "depth", "vision"]
+   "domains": [
+    "video-to-3d",
+    "depth",
+    "vision"
+   ]
   },
   {
    "engine_id": "nerfstudio_splatfacto_3dgs",
@@ -3266,7 +3326,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["gaussian-splatting", "video-to-3d", "3d"]
+   "domains": [
+    "gaussian-splatting",
+    "video-to-3d",
+    "3d"
+   ]
   },
   {
    "engine_id": "microsoft_trellis_3d_generation",
@@ -3277,7 +3341,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["video-to-3d", "gltf", "3d-assets"]
+   "domains": [
+    "video-to-3d",
+    "gltf",
+    "3d-assets"
+   ]
   },
   {
    "engine_id": "playcanvas_supersplat_editor",
@@ -3288,7 +3356,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["gaussian-splatting", "webgl", "3d"]
+   "domains": [
+    "gaussian-splatting",
+    "webgl",
+    "3d"
+   ]
   },
   {
    "engine_id": "gaussiansplats3d_threejs_viewer",
@@ -3299,7 +3371,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["gaussian-splatting", "threejs", "webgl"]
+   "domains": [
+    "gaussian-splatting",
+    "threejs",
+    "webgl"
+   ]
   },
   {
    "engine_id": "pyscenedetect_shot_boundary",
@@ -3310,7 +3386,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["stream-clipping", "video", "ffmpeg"]
+   "domains": [
+    "stream-clipping",
+    "video",
+    "ffmpeg"
+   ]
   },
   {
    "engine_id": "faster_whisper_word_timestamps",
@@ -3321,7 +3401,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["stream-clipping", "captions", "audio"]
+   "domains": [
+    "stream-clipping",
+    "captions",
+    "audio"
+   ]
   },
   {
    "engine_id": "silero_vad_speech_segments",
@@ -3332,7 +3416,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["stream-clipping", "audio", "vad"]
+   "domains": [
+    "stream-clipping",
+    "audio",
+    "vad"
+   ]
   },
   {
    "engine_id": "tonejs_webaudio_synth",
@@ -3343,7 +3431,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["audio", "music-code", "webaudio", "web"]
+   "domains": [
+    "audio",
+    "music-code",
+    "webaudio",
+    "web"
+   ]
   },
   {
    "engine_id": "strudel_live_coding_synth",
@@ -3354,7 +3447,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["audio", "music-code", "live-coding"]
+   "domains": [
+    "audio",
+    "music-code",
+    "live-coding"
+   ]
   },
   {
    "engine_id": "supercollider_dsp_server",
@@ -3365,7 +3462,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["audio", "dsp", "synthesis"]
+   "domains": [
+    "audio",
+    "dsp",
+    "synthesis"
+   ]
   },
   {
    "engine_id": "faust_functional_dsp_compiler",
@@ -3376,7 +3477,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["audio", "dsp", "compilers", "wasm"]
+   "domains": [
+    "audio",
+    "dsp",
+    "compilers",
+    "wasm"
+   ]
   },
   {
    "engine_id": "sonic_pi_code_music_studio",
@@ -3387,7 +3493,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["audio", "music-code", "education"]
+   "domains": [
+    "audio",
+    "music-code",
+    "education"
+   ]
   },
   {
    "engine_id": "playcanvas_webgpu_engine",
@@ -3398,7 +3508,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["3d", "webgpu", "games", "gaussian-splatting"]
+   "domains": [
+    "3d",
+    "webgpu",
+    "games",
+    "gaussian-splatting"
+   ]
   },
   {
    "engine_id": "pixar_openusd_scene_standard",
@@ -3409,7 +3524,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["3d", "usd", "pipeline", "graphics"]
+   "domains": [
+    "3d",
+    "usd",
+    "pipeline",
+    "graphics"
+   ]
   },
   {
    "engine_id": "rerun_multimodal_3d_viewer",
@@ -3420,7 +3540,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["3d", "robotics", "vision", "rust"]
+   "domains": [
+    "3d",
+    "robotics",
+    "vision",
+    "rust"
+   ]
   },
   {
    "engine_id": "viser_nerfstudio_web_viewer",
@@ -3431,7 +3556,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["3d", "gaussian-splatting", "python"]
+   "domains": [
+    "3d",
+    "gaussian-splatting",
+    "python"
+   ]
   },
   {
    "engine_id": "browser_use_agent_automation",
@@ -3442,7 +3571,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["agents", "browser", "playwright", "automation"]
+   "domains": [
+    "agents",
+    "browser",
+    "playwright",
+    "automation"
+   ]
   },
   {
    "engine_id": "stagehand_browserbase_agent",
@@ -3453,7 +3587,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["agents", "browser", "playwright"]
+   "domains": [
+    "agents",
+    "browser",
+    "playwright"
+   ]
   },
   {
    "engine_id": "skyvern_vision_browser_agent",
@@ -3464,7 +3602,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["agents", "browser", "automation"]
+   "domains": [
+    "agents",
+    "browser",
+    "automation"
+   ]
   },
   {
    "engine_id": "steel_browser_sandbox",
@@ -3475,7 +3617,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["agents", "browser", "sandbox"]
+   "domains": [
+    "agents",
+    "browser",
+    "sandbox"
+   ]
   },
   {
    "engine_id": "vrm_avatar_specification",
@@ -3486,7 +3632,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["rigging", "avatars", "gltf", "3d"]
+   "domains": [
+    "rigging",
+    "avatars",
+    "gltf",
+    "3d"
+   ]
   },
   {
    "engine_id": "mediapipe_pose_holistic",
@@ -3497,7 +3648,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["mocap", "rigging", "vision"]
+   "domains": [
+    "mocap",
+    "rigging",
+    "vision"
+   ]
   },
   {
    "engine_id": "mmpose_openmmlab_mocap",
@@ -3508,7 +3663,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["mocap", "rigging", "3d"]
+   "domains": [
+    "mocap",
+    "rigging",
+    "3d"
+   ]
   },
   {
    "engine_id": "sverchok_parametric_blender",
@@ -3519,7 +3678,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["3d", "parametric", "code-3d"]
+   "domains": [
+    "3d",
+    "parametric",
+    "code-3d"
+   ]
   },
   {
    "engine_id": "cad_sketcher_constraint_addon",
@@ -3530,7 +3693,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["cad", "3d", "parametric"]
+   "domains": [
+    "cad",
+    "3d",
+    "parametric"
+   ]
   },
   {
    "engine_id": "z3_smt_theorem_prover",
@@ -3541,7 +3708,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["formal-verification", "smt", "proofs"]
+   "domains": [
+    "formal-verification",
+    "smt",
+    "proofs"
+   ]
   },
   {
    "engine_id": "mathlib4_lean_library",
@@ -3552,7 +3723,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["formal-verification", "lean4", "proofs"]
+   "domains": [
+    "formal-verification",
+    "lean4",
+    "proofs"
+   ]
   },
   {
    "engine_id": "dafny_verification_aware_lang",
@@ -3563,7 +3738,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["formal-verification", "specs", "proofs"]
+   "domains": [
+    "formal-verification",
+    "specs",
+    "proofs"
+   ]
   },
   {
    "engine_id": "kicad_open_eda_suite",
@@ -3574,7 +3753,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["hardware", "pcb", "dfm", "eda"]
+   "domains": [
+    "hardware",
+    "pcb",
+    "dfm",
+    "eda"
+   ]
   },
   {
    "engine_id": "printables_stl_model_catalog",
@@ -3585,7 +3769,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["hardware", "3d-printing", "stl", "dfm"]
+   "domains": [
+    "hardware",
+    "3d-printing",
+    "stl",
+    "dfm"
+   ]
   },
   {
    "engine_id": "axe_core_wcag_engine",
@@ -3596,7 +3785,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["accessibility", "wcag", "web"]
+   "domains": [
+    "accessibility",
+    "wcag",
+    "web"
+   ]
   },
   {
    "engine_id": "lighthouse_core_web_vitals",
@@ -3607,7 +3800,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["web-perf", "accessibility", "vitals"]
+   "domains": [
+    "web-perf",
+    "accessibility",
+    "vitals"
+   ]
   },
   {
    "engine_id": "litestream_sqlite_streaming_dr",
@@ -3618,7 +3815,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["sqlite", "disaster-recovery", "backups"]
+   "domains": [
+    "sqlite",
+    "disaster-recovery",
+    "backups"
+   ]
   },
   {
    "engine_id": "atlas_declarative_schema_migrations",
@@ -3629,7 +3830,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["migrations", "databases", "sql"]
+   "domains": [
+    "migrations",
+    "databases",
+    "sql"
+   ]
   },
   {
    "engine_id": "schemathesis_openapi_fuzzer",
@@ -3640,7 +3845,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["api-contracts", "openapi", "testing"]
+   "domains": [
+    "api-contracts",
+    "openapi",
+    "testing"
+   ]
   },
   {
    "engine_id": "grants_gov_federal_opportunities",
@@ -3651,7 +3860,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["grants", "eligibility", "government"]
+   "domains": [
+    "grants",
+    "eligibility",
+    "government"
+   ]
   },
   {
    "engine_id": "weblate_continuous_localization",
@@ -3662,7 +3875,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["localization", "i18n", "bilingual"]
+   "domains": [
+    "localization",
+    "i18n",
+    "bilingual"
+   ]
   },
   {
    "engine_id": "anchore_syft_sbom_cli",
@@ -3673,7 +3890,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["sbom", "supply-chain", "security"]
+   "domains": [
+    "sbom",
+    "supply-chain",
+    "security"
+   ]
   },
   {
    "engine_id": "anchore_grype_vuln_scanner",
@@ -3684,7 +3905,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["sbom", "cve", "security"]
+   "domains": [
+    "sbom",
+    "cve",
+    "security"
+   ]
   },
   {
    "engine_id": "aquasecurity_trivy_scanner",
@@ -3695,7 +3920,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["sbom", "cve", "containers", "security"]
+   "domains": [
+    "sbom",
+    "cve",
+    "containers",
+    "security"
+   ]
   },
   {
    "engine_id": "google_osv_scanner",
@@ -3706,7 +3936,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["supply-chain", "osv", "security"]
+   "domains": [
+    "supply-chain",
+    "osv",
+    "security"
+   ]
   },
   {
    "engine_id": "zizmor_github_actions_auditor",
@@ -3717,7 +3951,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["ci-cd", "github-actions", "security"]
+   "domains": [
+    "ci-cd",
+    "github-actions",
+    "security"
+   ]
   },
   {
    "engine_id": "actionlint_ci_linter",
@@ -3728,7 +3966,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["ci-cd", "yaml", "linting"]
+   "domains": [
+    "ci-cd",
+    "yaml",
+    "linting"
+   ]
   },
   {
    "engine_id": "wasmtime_bytecodealliance",
@@ -3739,7 +3981,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["wasm", "edge", "rust", "wasi"]
+   "domains": [
+    "wasm",
+    "edge",
+    "rust",
+    "wasi"
+   ]
   },
   {
    "engine_id": "workerd_edge_js_runtime",
@@ -3750,7 +3997,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["edge", "workers", "wasm"]
+   "domains": [
+    "edge",
+    "workers",
+    "wasm"
+   ]
   },
   {
    "engine_id": "fermyon_spin_wasm_apps",
@@ -3761,7 +4012,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["wasm", "serverless", "edge"]
+   "domains": [
+    "wasm",
+    "serverless",
+    "edge"
+   ]
   },
   {
    "engine_id": "sqlfluff_sql_linter",
@@ -3772,7 +4027,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["sql", "databases", "linting"]
+   "domains": [
+    "sql",
+    "databases",
+    "linting"
+   ]
   },
   {
    "engine_id": "semgrep_static_security",
@@ -3783,7 +4042,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["security", "sast", "cryptography"]
+   "domains": [
+    "security",
+    "sast",
+    "cryptography"
+   ]
   },
   {
    "engine_id": "gitleaks_secret_scanner",
@@ -3794,7 +4057,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["security", "secrets", "git"]
+   "domains": [
+    "security",
+    "secrets",
+    "git"
+   ]
   },
   {
    "engine_id": "turfjs_geospatial_analysis",
@@ -3805,7 +4072,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["geospatial", "geojson", "routing"]
+   "domains": [
+    "geospatial",
+    "geojson",
+    "routing"
+   ]
   },
   {
    "engine_id": "osrm_routing_backend",
@@ -3816,7 +4087,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["geospatial", "routing", "openstreetmap"]
+   "domains": [
+    "geospatial",
+    "routing",
+    "openstreetmap"
+   ]
   },
   {
    "engine_id": "docling_document_parser",
@@ -3827,7 +4102,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["ocr", "pdf", "tables", "documents"]
+   "domains": [
+    "ocr",
+    "pdf",
+    "tables",
+    "documents"
+   ]
   },
   {
    "engine_id": "marker_pdf_markdown_ocr",
@@ -3838,7 +4118,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["ocr", "pdf", "documents"]
+   "domains": [
+    "ocr",
+    "pdf",
+    "documents"
+   ]
   },
   {
    "engine_id": "pipecat_realtime_voice",
@@ -3849,7 +4133,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["voice-ai", "webrtc", "agents"]
+   "domains": [
+    "voice-ai",
+    "webrtc",
+    "agents"
+   ]
   },
   {
    "engine_id": "whisper_cpp_asr",
@@ -3860,7 +4148,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["voice-ai", "stt", "cpp"]
+   "domains": [
+    "voice-ai",
+    "stt",
+    "cpp"
+   ]
   },
   {
    "engine_id": "kokoro_fast_open_tts",
@@ -3871,7 +4163,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["voice-ai", "tts", "audio"]
+   "domains": [
+    "voice-ai",
+    "tts",
+    "audio"
+   ]
   },
   {
    "engine_id": "a2a_agent_protocol_spec",
@@ -3882,7 +4178,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["agents", "protocols", "orchestration"]
+   "domains": [
+    "agents",
+    "protocols",
+    "orchestration"
+   ]
   },
   {
    "engine_id": "opentofu_open_iac",
@@ -3893,7 +4193,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["iac", "cloud", "kubernetes"]
+   "domains": [
+    "iac",
+    "cloud",
+    "kubernetes"
+   ]
   },
   {
    "engine_id": "helm_k8s_package_manager",
@@ -3904,7 +4208,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["kubernetes", "iac", "devops"]
+   "domains": [
+    "kubernetes",
+    "iac",
+    "devops"
+   ]
   },
   {
    "engine_id": "envoy_cloud_native_proxy",
@@ -3915,7 +4223,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["networking", "proxy", "kubernetes"]
+   "domains": [
+    "networking",
+    "proxy",
+    "kubernetes"
+   ]
   },
   {
    "engine_id": "traefik_edge_router",
@@ -3926,7 +4238,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["networking", "ingress", "devops"]
+   "domains": [
+    "networking",
+    "ingress",
+    "devops"
+   ]
   },
   {
    "engine_id": "tigerbeetle_accounting_db",
@@ -3937,7 +4253,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["ledgers", "databases", "distributed-systems"]
+   "domains": [
+    "ledgers",
+    "databases",
+    "distributed-systems"
+   ]
   },
   {
    "engine_id": "beancount_double_entry",
@@ -3948,7 +4268,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["accounting", "ledgers", "python"]
+   "domains": [
+    "accounting",
+    "ledgers",
+    "python"
+   ]
   },
   {
    "engine_id": "triton_gpu_kernel_lang",
@@ -3959,7 +4283,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["gpu", "kernels", "compilers"]
+   "domains": [
+    "gpu",
+    "kernels",
+    "compilers"
+   ]
   },
   {
    "engine_id": "tinygrad_deep_learning_compiler",
@@ -3970,7 +4298,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["gpu", "ml", "compilers"]
+   "domains": [
+    "gpu",
+    "ml",
+    "compilers"
+   ]
   },
   {
    "engine_id": "automerge_local_first_crdt",
@@ -3981,7 +4313,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["crdt", "distributed-systems", "rust"]
+   "domains": [
+    "crdt",
+    "distributed-systems",
+    "rust"
+   ]
   },
   {
    "engine_id": "yjs_shared_data_crdt",
@@ -3992,7 +4328,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["crdt", "collaboration", "javascript"]
+   "domains": [
+    "crdt",
+    "collaboration",
+    "javascript"
+   ]
   },
   {
    "engine_id": "tree_sitter_incremental_parser",
@@ -4003,7 +4343,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["compilers", "ast", "parsers"]
+   "domains": [
+    "compilers",
+    "ast",
+    "parsers"
+   ]
   },
   {
    "engine_id": "ruff_rust_python_linter",
@@ -4014,7 +4358,12 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["compilers", "ast", "python", "rust"]
+   "domains": [
+    "compilers",
+    "ast",
+    "python",
+    "rust"
+   ]
   },
   {
    "engine_id": "meilisearch_hybrid_engine",
@@ -4025,7 +4374,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["search", "rag", "rust"]
+   "domains": [
+    "search",
+    "rag",
+    "rust"
+   ]
   },
   {
    "engine_id": "typesense_typo_tolerant_search",
@@ -4036,7 +4389,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["search", "rag", "cpp"]
+   "domains": [
+    "search",
+    "rag",
+    "cpp"
+   ]
   },
   {
    "engine_id": "qdrant_fastembed_local",
@@ -4047,7 +4404,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["search", "embeddings", "rag"]
+   "domains": [
+    "search",
+    "embeddings",
+    "rag"
+   ]
   },
   {
    "engine_id": "growthbook_feature_ab_platform",
@@ -4058,7 +4419,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["experimentation", "ab-testing", "stats"]
+   "domains": [
+    "experimentation",
+    "ab-testing",
+    "stats"
+   ]
   },
   {
    "engine_id": "grafana_k6_load_testing",
@@ -4069,7 +4434,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["sre", "load-testing", "performance"]
+   "domains": [
+    "sre",
+    "load-testing",
+    "performance"
+   ]
   },
   {
    "engine_id": "prometheus_tsdb_monitoring",
@@ -4080,7 +4449,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["sre", "metrics", "observability"]
+   "domains": [
+    "sre",
+    "metrics",
+    "observability"
+   ]
   },
   {
    "engine_id": "apache_arrow_columnar_memory",
@@ -4091,7 +4464,11 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["data", "parquet", "analytics"]
+   "domains": [
+    "data",
+    "parquet",
+    "analytics"
+   ]
   },
   {
    "engine_id": "apache_iceberg_lakehouse",
@@ -4102,7 +4479,611 @@
    "adapter": "catalog_only",
    "needs_key": false,
    "response_type": "html",
-   "domains": ["data", "migrations", "analytics"]
+   "domains": [
+    "data",
+    "migrations",
+    "analytics"
+   ]
+  },
+  {
+   "engine_id": "opensanctions_followthemoney",
+   "name": "OpenSanctions FollowTheMoney Entity Graph Data Model",
+   "category": "investigation_forensics",
+   "endpoint": "https://github.com/opensanctions/followthemoney",
+   "query_template": "https://github.com/opensanctions/followthemoney",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "investigation",
+    "entity-resolution",
+    "graph"
+   ]
+  },
+  {
+   "engine_id": "opensanctions_yente_matcher",
+   "name": "OpenSanctions Yente Entity Resolution & Screening API",
+   "category": "investigation_forensics",
+   "endpoint": "https://github.com/opensanctions/yente",
+   "query_template": "https://github.com/opensanctions/yente",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "investigation",
+    "entity-resolution",
+    "compliance"
+   ]
+  },
+  {
+   "engine_id": "aleph_investigative_archive",
+   "name": "OCCRP Aleph Investigative Document & Entity Graph Platform",
+   "category": "investigation_forensics",
+   "endpoint": "https://github.com/alephdata/aleph",
+   "query_template": "https://github.com/alephdata/aleph",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "investigation",
+    "documents",
+    "entity-resolution"
+   ]
+  },
+  {
+   "engine_id": "courtlistener_public_dockets",
+   "name": "Free Law Project CourtListener Public Court & RECAP Dockets API",
+   "category": "public_dockets",
+   "endpoint": "https://github.com/freelawproject/courtlistener",
+   "query_template": "https://github.com/freelawproject/courtlistener",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "dockets",
+    "public-records",
+    "investigation"
+   ]
+  },
+  {
+   "engine_id": "muckrock_documentcloud",
+   "name": "MuckRock DocumentCloud Public Records & Annotation Archive",
+   "category": "public_dockets",
+   "endpoint": "https://github.com/muckrock/documentcloud",
+   "query_template": "https://github.com/muckrock/documentcloud",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "foia",
+    "public-records",
+    "documents"
+   ]
+  },
+  {
+   "engine_id": "ossf_scorecard_due_diligence",
+   "name": "OpenSSF Scorecard Automated Open-Source Security Due Diligence",
+   "category": "due_diligence",
+   "endpoint": "https://github.com/ossf/scorecard",
+   "query_template": "https://github.com/ossf/scorecard",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "due-diligence",
+    "supply-chain",
+    "security"
+   ]
+  },
+  {
+   "engine_id": "in_toto_provenance_framework",
+   "name": "CNCF in-toto Supply-Chain & Evidence Provenance Attestation",
+   "category": "provenance",
+   "endpoint": "https://github.com/in-toto/in-toto",
+   "query_template": "https://github.com/in-toto/in-toto",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "provenance",
+    "attestation",
+    "security"
+   ]
+  },
+  {
+   "engine_id": "sigstore_cosign_signing",
+   "name": "Sigstore Cosign Cryptographic Artifact Signing & Verification",
+   "category": "provenance",
+   "endpoint": "https://github.com/sigstore/cosign",
+   "query_template": "https://github.com/sigstore/cosign",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "provenance",
+    "cryptography",
+    "supply-chain"
+   ]
+  },
+  {
+   "engine_id": "opa_policy_as_code",
+   "name": "Open Policy Agent (OPA) Declarative Rego Policy Engine",
+   "category": "policy_enforcement",
+   "endpoint": "https://github.com/open-policy-agent/opa",
+   "query_template": "https://github.com/open-policy-agent/opa",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "governance",
+    "policy",
+    "kubernetes"
+   ]
+  },
+  {
+   "engine_id": "kyverno_cluster_policy",
+   "name": "Kyverno Kubernetes Native Policy & Compliance Engine",
+   "category": "policy_enforcement",
+   "endpoint": "https://github.com/kyverno/kyverno",
+   "query_template": "https://github.com/kyverno/kyverno",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "kubernetes",
+    "policy",
+    "security"
+   ]
+  },
+  {
+   "engine_id": "regulations_gov_public_api",
+   "name": "Regulations.gov Federal Rulemaking & Comment Dockets API",
+   "category": "public_dockets",
+   "endpoint": "https://www.regulations.gov/",
+   "query_template": "https://www.regulations.gov/search?filter={q}",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "dockets",
+    "regulatory",
+    "public-records"
+   ]
+  },
+  {
+   "engine_id": "sec_edgar_full_text_search",
+   "name": "SEC EDGAR Full-Text Filing Search System (EFTS)",
+   "category": "investigation_forensics",
+   "endpoint": "https://efts.sec.gov/LATEST/search-index",
+   "query_template": "https://efts.sec.gov/LATEST/search-index?q={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "financial-filings",
+    "investigation",
+    "forensics"
+   ]
+  },
+  {
+   "engine_id": "propublica_nonprofit_explorer",
+   "name": "ProPublica Nonprofit Explorer IRS Form 990 Public API",
+   "category": "investigation_forensics",
+   "endpoint": "https://projects.propublica.org/nonprofits/api/v2/search.json",
+   "query_template": "https://projects.propublica.org/nonprofits/api/v2/search.json?q={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "investigation",
+    "nonprofits",
+    "public-records"
+   ]
+  },
+  {
+   "engine_id": "gleif_lei_corporate_registry",
+   "name": "GLEIF Legal Entity Identifier (LEI) Global Corporate API",
+   "category": "entity_resolution",
+   "endpoint": "https://api.gleif.org/api/v1/lei-records",
+   "query_template": "https://api.gleif.org/api/v1/lei-records?filter[fulltext]={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "entity-resolution",
+    "corporate",
+    "compliance"
+   ]
+  },
+  {
+   "engine_id": "sam_gov_entity_exclusions",
+   "name": "SAM.gov Federal Contractor UEI & Public Exclusions Portal",
+   "category": "entity_resolution",
+   "endpoint": "https://sam.gov/",
+   "query_template": "https://sam.gov/search/?q={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "entity-resolution",
+    "procurement",
+    "public-records"
+   ]
+  },
+  {
+   "engine_id": "retraction_watch_crossref",
+   "name": "Crossref Retraction Watch Scientific Correction Dataset",
+   "category": "literature_meta_analysis",
+   "endpoint": "https://www.crossref.org/blog/news-crossref-and-retraction-watch/",
+   "query_template": "https://api.crossref.org/works?query={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "meta-analysis",
+    "science",
+    "contradictions"
+   ]
+  },
+  {
+   "engine_id": "pubmed_eutils_biomedical",
+   "name": "NCBI PubMed E-Utilities Primary Biomedical Literature API",
+   "category": "literature_meta_analysis",
+   "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+   "query_template": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&term={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "meta-analysis",
+    "science",
+    "protocols"
+   ]
+  },
+  {
+   "engine_id": "wayback_cdx_temporal_index",
+   "name": "Internet Archive Wayback Machine CDX Temporal Snapshot API",
+   "category": "temporal_watchlist",
+   "endpoint": "https://web.archive.org/cdx/search/cdx",
+   "query_template": "https://web.archive.org/cdx/search/cdx?url={q}&output=json&limit=10",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "watchlist",
+    "chronology",
+    "investigation"
+   ]
+  },
+  {
+   "engine_id": "hashi_vault_secrets_mgmt",
+   "name": "HashiCorp Vault Dynamic Secrets & Encryption Management",
+   "category": "cryptography_auth",
+   "endpoint": "https://github.com/hashicorp/vault",
+   "query_template": "https://github.com/hashicorp/vault",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "security",
+    "secrets",
+    "cryptography"
+   ]
+  },
+  {
+   "engine_id": "ros2_robotics_middleware",
+   "name": "ROS 2 Open-Source Robot Operating System & URDF Ecosystem",
+   "category": "robotics_urdf",
+   "endpoint": "https://github.com/ros2/ros2",
+   "query_template": "https://github.com/ros2/ros2",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "robotics",
+    "urdf",
+    "simulation"
+   ]
+  },
+  {
+   "engine_id": "fbi_vault_foia_archive",
+   "name": "FBI Vault Declassified FOIA Criminal Files",
+   "category": "criminal_public_records",
+   "endpoint": "https://vault.fbi.gov/",
+   "query_template": "https://vault.fbi.gov/search?SearchableText={q}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "criminal-records",
+    "foia",
+    "forensics"
+   ]
+  },
+  {
+   "engine_id": "national_registry_exonerations_db",
+   "name": "National Registry of Exonerations Public Database",
+   "category": "criminal_public_records",
+   "endpoint": "https://www.law.umich.edu/special/exoneration/",
+   "query_template": "https://www.law.umich.edu/special/exoneration/Pages/detaillist.aspx",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "exonerations",
+    "wrongful-conviction",
+    "criminal-records"
+   ]
+  },
+  {
+   "engine_id": "oyez_scotus_transcripts_api",
+   "name": "Oyez Supreme Court Verbatim Oral Argument Transcripts",
+   "category": "court_transcripts",
+   "endpoint": "https://api.oyez.org/cases",
+   "query_template": "https://api.oyez.org/cases?per_page={limit}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "court-transcripts",
+    "legal",
+    "public-records"
+   ]
+  },
+  {
+   "engine_id": "ntsb_carol_accident_dockets",
+   "name": "NTSB CAROL Aviation Rail & Marine Investigation Dockets",
+   "category": "safety_investigations",
+   "endpoint": "https://data.ntsb.gov/carol-main-public/basic-search",
+   "query_template": "https://www.ntsb.gov/investigations/Pages/dms.aspx",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "aviation-safety",
+    "5w1h-chronology",
+    "accident-dockets"
+   ]
+  },
+  {
+   "engine_id": "doj_public_indictments_archive",
+   "name": "US DOJ Office of Public Affairs Indictments & Press Releases",
+   "category": "criminal_public_records",
+   "endpoint": "https://www.justice.gov/api/v1/press_releases.json",
+   "query_template": "https://www.justice.gov/api/v1/press_releases.json?pagesize={limit}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "criminal-indictments",
+    "public-justice",
+    "dockets"
+   ]
+  },
+  {
+   "engine_id": "sec_litigation_releases_index",
+   "name": "SEC Enforcement & Accounting Fraud Litigation Releases",
+   "category": "regulatory_dockets",
+   "endpoint": "https://www.sec.gov/litigation/litreleases",
+   "query_template": "https://www.sec.gov/litigation/litreleases",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "financial-dockets",
+    "sec",
+    "accounting-audit"
+   ]
+  },
+  {
+   "engine_id": "govinfo_congressional_hearings",
+   "name": "GovInfo Congressional Sworn Testimony & Hearing Transcripts",
+   "category": "verbatim_transcripts",
+   "endpoint": "https://www.govinfo.gov/app/collection/chrg",
+   "query_template": "https://www.govinfo.gov/app/collection/chrg",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "verbatim-transcripts",
+    "public-records",
+    "testimony"
+   ]
+  },
+  {
+   "engine_id": "yale_avalon_trial_transcripts",
+   "name": "Yale Avalon Project Historic Trial Verbatim Transcripts",
+   "category": "court_transcripts",
+   "endpoint": "https://avalon.law.yale.edu/subject_menus/imt.asp",
+   "query_template": "https://avalon.law.yale.edu/subject_menus/imt.asp",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "court-transcripts",
+    "historical-trials",
+    "5w1h-chronology"
+   ]
+  },
+  {
+   "engine_id": "fbi_crime_data_explorer_nibrs",
+   "name": "FBI Crime Data Explorer NIBRS Public API",
+   "category": "criminal_public_records",
+   "endpoint": "https://cde.ucr.cjis.gov/",
+   "query_template": "https://cde.ucr.cjis.gov/",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "criminal-statistics",
+    "public-justice",
+    "benchmarks"
+   ]
+  },
+  {
+   "engine_id": "stanford_open_policing_corpus",
+   "name": "Stanford Open Policing Project Public Dataset",
+   "category": "criminal_public_records",
+   "endpoint": "https://openpolicing.stanford.edu/data/",
+   "query_template": "https://openpolicing.stanford.edu/data/",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "csv",
+   "domains": [
+    "public-justice",
+    "statistical-anomaly",
+    "benchmarks"
+   ]
+  },
+  {
+   "engine_id": "icij_offshore_leaks_graph",
+   "name": "ICIJ Offshore Leaks Open Entity Graph Database",
+   "category": "entity_graph_corpus",
+   "endpoint": "https://offshoreleaks.icij.org/",
+   "query_template": "https://offshoreleaks.icij.org/search?q={q}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "entity-crosswalk",
+    "supply-chain",
+    "investigations"
+   ]
+  },
+  {
+   "engine_id": "documentcloud_public_exhibits",
+   "name": "MuckRock DocumentCloud Public Source Exhibits Search",
+   "category": "public_exhibits",
+   "endpoint": "https://api.www.documentcloud.org/api/documents/search/",
+   "query_template": "https://api.www.documentcloud.org/api/documents/search/?q={q}&per_page={limit}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "public-exhibits",
+    "foia",
+    "journalism"
+   ]
+  },
+  {
+   "engine_id": "occrp_aleph_public_datasets",
+   "name": "OCCRP Aleph Open Investigative Entity Datasets",
+   "category": "entity_graph_corpus",
+   "endpoint": "https://aleph.occrp.org/api/2/entities",
+   "query_template": "https://aleph.occrp.org/api/2/entities?q={q}&limit={limit}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "entity-crosswalk",
+    "investigations",
+    "public-records"
+   ]
+  },
+  {
+   "engine_id": "opensanctions_public_entities",
+   "name": "OpenSanctions FollowTheMoney Public Entity Registry",
+   "category": "entity_graph_corpus",
+   "endpoint": "https://www.opensanctions.org/datasets/",
+   "query_template": "https://www.opensanctions.org/search/?q={q}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "entity-crosswalk",
+    "compliance",
+    "supply-chain"
+   ]
+  },
+  {
+   "engine_id": "old_bailey_online_transcripts",
+   "name": "Old Bailey Proceedings Online Public Trial Transcripts",
+   "category": "court_transcripts",
+   "endpoint": "https://www.oldbaileyonline.org/",
+   "query_template": "https://www.oldbaileyonline.org/",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "court-transcripts",
+    "criminal-records",
+    "5w1h-chronology"
+   ]
+  },
+  {
+   "engine_id": "loc_chronicling_america_api",
+   "name": "Library of Congress Chronicling America Public Archive API",
+   "category": "historical_archive",
+   "endpoint": "https://chroniclingamerica.loc.gov/search/pages/results/",
+   "query_template": "https://chroniclingamerica.loc.gov/search/pages/results/?andtext={q}&format=json",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "historical-archive",
+    "primary-sources",
+    "5w1h-chronology"
+   ]
+  },
+  {
+   "engine_id": "nhtsa_recalls_public_api",
+   "name": "NHTSA Vehicle Safety Recalls & Complaints Public API",
+   "category": "safety_investigations",
+   "endpoint": "https://api.nhtsa.gov/recalls/recallsByVehicle",
+   "query_template": "https://api.nhtsa.gov/complaints/complaintsByVehicle",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "consumer-recalls",
+    "safety",
+    "5w1h-chronology"
+   ]
+  },
+  {
+   "engine_id": "cpsc_recalls_open_api",
+   "name": "CPSC Consumer Product Safety Recalls Open API",
+   "category": "safety_investigations",
+   "endpoint": "https://www.saferproducts.gov/RestWebServices/Recall",
+   "query_template": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName={q}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "consumer-recalls",
+    "safety",
+    "public-records"
+   ]
+  },
+  {
+   "engine_id": "osha_inspection_public_data",
+   "name": "US DOL OSHA Public Enforcement Inspection Data",
+   "category": "labor_safety",
+   "endpoint": "https://enforcedata.dol.gov/views/data_catalogs.php",
+   "query_template": "https://enforcedata.dol.gov/views/data_catalogs.php",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "csv",
+   "domains": [
+    "labor-compliance",
+    "safety",
+    "investigations"
+   ]
+  },
+  {
+   "engine_id": "courtlistener_recap_dockets_v4",
+   "name": "CourtListener RECAP Federal Docket & Oral Audio API v4",
+   "category": "court_transcripts",
+   "endpoint": "https://www.courtlistener.com/api/rest/v4/search/",
+   "query_template": "https://www.courtlistener.com/api/rest/v4/search/?q={q}&type=r",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "court-dockets",
+    "court-transcripts",
+    "criminal-records"
+   ]
   }
  ]
 }

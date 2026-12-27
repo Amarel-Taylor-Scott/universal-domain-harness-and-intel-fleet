@@ -1,6 +1,6 @@
 --- a/packages/opencode/src/agent/agent.ts
 +++ b/packages/opencode/src/agent/agent.ts
-@@ -179,6 +179,206 @@
+@@ -179,6 +179,236 @@
              mode: "primary",
              native: true,
            },
@@ -200,6 +200,36 @@
 +              "Persistent Search/RAG NDCG/MRR evaluator, A/B SRM chi-square statistician, differential transpiler/CRDT prover, and GPU kernel roofline auditor.",
 +            options: {},
 +            color: "#EC4899",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "redteam-hypothesis-falsifier": {
++            name: "redteam-hypothesis-falsifier",
++            description:
++              "Adversarial Devil's Advocate investigator solely focused on falsifying leading hypotheses, testing H_null, filing contradictions, and preventing premature closure.",
++            options: {},
++            color: "#EF4444",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "watchlist-case-gatekeeper": {
++            name: "watchlist-case-gatekeeper",
++            description:
++              "Independent persistence gatekeeper polling SHA-256 watchlists, compiling stateless wakeup packets, and enforcing Probe #29 anti-premature-closure transitions.",
++            options: {},
++            color: "#0D9488",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "spatiotemporal-5w1h-analyst": {
++            name: "spatiotemporal-5w1h-analyst",
++            description:
++              "Persistent spatiotemporal 5W1H world-state analyst reconstructing Who/What/Where/When/Why/How at every UTC moment, catching bilocation/travel conflicts, and auditing 12-industry benchmarks.",
++            options: {},
++            color: "#6366F1",
 +            permission: Permission.merge(defaults, user),
 +            mode: "primary",
 +            native: true,

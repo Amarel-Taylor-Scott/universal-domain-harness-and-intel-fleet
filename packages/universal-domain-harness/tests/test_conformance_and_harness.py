@@ -31,7 +31,15 @@ from src.meta_learning_factory import (
     forge_intel_and_text_artifacts,
     synthesize_validated_skills,
 )
+from src.persistent_investigator import InvestigationStateStore, evaluate_case_transition
 from src.relation_atlas import RelationLensRegistry, build_directory_atlas, explore_topic_relations
+from src.spatiotemporal_5w1h_engine import (
+    build_multi_industry_5w1h_benchmark_suite,
+    detect_spatiotemporal_conflicts,
+    generate_5w1h_question_lattice,
+    query_world_state_at,
+    run_spatiotemporal_5w1h_probe,
+)
 from src.variation_compiler import VariationAxisRegistry, compile_variation
 from src.verifiers import (
     VERIFIER_REGISTRY,
@@ -46,6 +54,7 @@ from src.verifiers import (
     run_geospatial_and_table_probe,
     run_harness_fork_audit_probe,
     run_infra_ledger_and_urdf_probe,
+    run_investigation_persistence_probe,
     run_ir_stats_and_differential_probe,
     run_media_to_spatial_probe,
     run_mesh_asset_probe,
@@ -116,9 +125,9 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.grid = NodeGrid.from_file(PKG_ROOT / "config" / "harness_kernel_grid.json")
         self.registry = ProfileRegistry.from_file(PKG_ROOT / "config" / "harness_profiles_grid.json")
 
-    def test_ninety_profiles_and_86400_variation_axes(self) -> None:
-        self.assertEqual(len(self.registry.profiles), 90)
-        self.assertEqual(len(VERIFIER_REGISTRY), 28)
+    def test_one_hundred_two_profiles_and_97920_variation_axes(self) -> None:
+        self.assertEqual(len(self.registry.profiles), 102)
+        self.assertEqual(len(VERIFIER_REGISTRY), 30)
         self.assertNotIn("open-whistleblower", self.registry.alias_map)
         self.assertNotIn("open-foia-fraud", self.registry.alias_map)
         for alias in (
@@ -151,6 +160,11 @@ class HarnessKernelUnitTests(unittest.TestCase):
             "open-gpu-kernel-perf-bench", "open-payment-ledger-reconciler", "open-privacy-gdpr-dsar-guard",
             "open-search-ranking-evaluator", "open-feature-flag-ab-stats", "open-robotics-ros-urdf-auditor",
             "open-contract-clause-redliner",
+            "open-persistent-case-engine", "open-redteam-falsifier", "open-watchlist-diff-sentinel",
+            "open-entity-crosswalk-resolver", "open-chronology-forensics", "open-root-cause-debugger",
+            "open-literature-meta-analyst", "open-due-diligence-verifier", "open-public-docket-tracker",
+            "open-abstain-calibrator",
+            "open-5w1h-timeline-engine", "open-transcript-forensics-bench",
         ):
             pid, cfg = self.registry.resolve(alias)
             self.assertTrue(pid)
@@ -162,7 +176,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertEqual(len(axes.languages), 12)
         self.assertEqual(len(axes.styles), 10)
         self.assertEqual(len(axes.prompt_packs), 8)
-        self.assertEqual(axes.combination_count(len(self.registry.profiles)), 86400)
+        self.assertEqual(axes.combination_count(len(self.registry.profiles)), 97920)
         for lang in ("cpp17", "rust", "rattle", "sql_duckdb", "julia", "zig"):
             compiled = compile_variation("open-ple-workspace", lang, "brutalist_technical", "maker_checker_loop", self.registry, axes, self.grid)
             self.assertIn(lang, compiled["starter_code"])
@@ -295,7 +309,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertIsNotNone(init_rep)
         self.assertIn("serverInfo", init_rep["result"])
         list_rep = srv.handle_message({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}})
-        self.assertEqual(len(list_rep["result"]["tools"]), 35)
+        self.assertEqual(len(list_rep["result"]["tools"]), 42)
         call_rep = srv.handle_message({
             "jsonrpc": "2.0",
             "id": 3,
@@ -305,7 +319,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertFalse(call_rep["result"]["isError"])
         with tempfile.TemporaryDirectory() as tmp:
             res = emit_profile_dropins(PKG_ROOT, self.grid, self.registry, Path(tmp))
-            self.assertEqual(len(res["profiles"]), 90)
+            self.assertEqual(len(res["profiles"]), 102)
             f_rep = Path(tmp) / "fork_report.json"
             f_rep.write_text(json.dumps({
                 "schema_id": "universal.repository_fork_report.v1",
@@ -508,7 +522,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
             tp = Path(tmp)
             vid = tp / "unit_sample.mp4"
             subprocess.run(
-                [ffmpeg, "-y", "-hide_banner", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=size=320x180:rate=15:duration=4", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(vid)],
+                [ffmpeg, "-y", "-hide_banner", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=size=320x180:rate=15:duration=4", "-threads", "1", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", str(vid)],
                 check=True,
             )
             clip_res = analyze_stream_and_plan_clips(vid, self.grid, spatial_cfg, tp / "clips", render_sample_clip=True)
@@ -958,6 +972,159 @@ class HarnessKernelUnitTests(unittest.TestCase):
                 "nan_or_inf_detected": False,
             }), encoding="utf-8")
             self.assertTrue(run_ir_stats_and_differential_probe(gpu_ok, tp, self.grid)["passed"])
+
+    def test_persistent_investigator_v2_4hop_anti_premature_closure_and_watchlist_reopen(self) -> None:
+        import hashlib
+        persist_cfg = json.loads((PKG_ROOT / "config" / "investigation_persistence_grid.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as tmp:
+            tp = Path(tmp)
+            watched_doc = tp / "agency_notice.txt"
+            watched_doc.write_text("Rule effective 2026-01-01: cap is $25,000.\n", encoding="utf-8")
+            init_sha = hashlib.sha256(watched_doc.read_bytes()).hexdigest()
+
+            store = InvestigationStateStore(tp / "cases.sqlite", self.grid)
+            try:
+                store.ensure_case("case_001", "scope_inv_1", "Procurement Cap Variance Audit", "Did the statutory cap change between filings?")
+                store.add_hypothesis("case_001", "h1", "Statutory threshold increased in mid-2026 amendment.", is_null_hypothesis=False)
+                store.add_hypothesis("case_001", "h_null", "Apparent discrepancy is benign date-lag with no rule change.", is_null_hypothesis=True)
+                store.add_lead("case_001", "l1", "primary_source", "Inspect initial bulletin", target_ref="https://origin-a.gov/bulletin", hop_depth=1, priority=0.95)
+                store.record_evidence("case_001", "ev1", "https://origin-a.gov/bulletin", "Bulletin states $25,000 threshold.", provenance_tag="recorded", lead_id="l1")
+                store.update_case_confidence("case_001", 80, 75, 55, 10)
+
+                # Hop 1: Attempting premature closure MUST BE BLOCKED!
+                tr1 = evaluate_case_transition(store, "case_001", tp / "hop1", self.grid)
+                self.assertEqual(tr1["transition_decision"], "CONTINUE_NEXT_HOP")
+                self.assertFalse(tr1["probe_result"]["passed"])
+                self.assertFalse(tr1["probe_result"]["checks"]["min_hop_depth_reached"])
+                self.assertFalse(tr1["probe_result"]["checks"]["null_and_rival_hypotheses_falsification_tested"])
+
+                # Hop 2: Claim lead, record second independent origin + contradiction (auto-spawns reconciliation lead) + dead end
+                claimed = store.claim_next_lead("case_001", "scout_1")
+                self.assertEqual(claimed["lead_id"], "l1")
+                store.update_lead_status("l1", "corroborated")
+                store.add_lead("case_001", "l2", "cross_agency", "Check amendment register", target_ref="https://origin-b.gov/amendment", parent_lead_id="l1", hop_depth=2, priority=0.9)
+                store.record_evidence("case_001", "ev2", "https://origin-b.gov/amendment", "Amendment sets $50,000 threshold effective July 2026.", provenance_tag="recorded", lead_id="l2")
+                store.record_contradiction("case_001", "c1", "ev1", "ev2", "Cap differs ($25k vs $50k)", hop_depth=2)
+                store.record_dead_end("case_001", "de1", "legacy_mirror_404", "404 archive removed", strategy_used="direct_fetch", hop_depth=2)
+                store.update_lead_status("l2", "corroborated")
+
+                # Park a watched file at Hop 2 and mutate it -> poll_watchlist_targets MUST auto-reopen with Hop 3 delta lead!
+                store.add_lead("case_001", "l_watch", "watchlist", "Watch agency notice for amendment", target_ref=str(watched_doc), hop_depth=2, priority=0.85, status="watching", watch_sha256=init_sha)
+                watched_doc.write_text("Rule AMENDED 2026-07-01: cap raised to $50,000.\n", encoding="utf-8")
+                poll = store.poll_watchlist_targets("case_001", force_due=True)
+                self.assertEqual(poll["changes_detected"], 1)
+
+                # Hop 3: Compile stateless wakeup packet with stall ladder, reconcile contradiction, falsify H_null + test H1, drain open leads -> VERIFIED_CLOSURE!
+                wakeup = store.compile_wakeup_packet("case_001", tp / "wakeup", persistence_cfg=persist_cfg, stall_reason="missing_public_record")
+                self.assertTrue(Path(wakeup["wakeup_md_path"]).exists())
+                self.assertEqual(wakeup["escalation"]["next_strategy"], "draft_scoped_foia_and_park_watchlist")
+
+                store.resolve_contradiction("c1", "reconciled_by_supersession", "July 2026 amendment formally supersedes January bulletin.")
+                for delta_lead in poll["changed_leads"]:
+                    store.update_lead_status(delta_lead["spawned_lead_id"], "corroborated", notes="Verified amended $50k notice.")
+                store.record_falsification_attempt("h1", 92, 10, 0, "leading", notes="Corroborated across origin-b and amended local notice.")
+                store.record_falsification_attempt("h_null", 12, 90, 0, "falsified", notes="Falsified by explicit July 2026 amendment text.")
+                store.update_case_confidence("case_001", 94, 92, 91, 35, status="verified_closed")
+
+                tr_final = evaluate_case_transition(store, "case_001", tp / "hop3", self.grid)
+                self.assertEqual(tr_final["transition_decision"], "VERIFIED_CLOSURE", tr_final)
+                self.assertTrue(tr_final["probe_result"]["passed"], tr_final)
+                self.assertEqual(tr_final["probe_result"]["score"], 100)
+            finally:
+                store.close()
+
+    def test_spatiotemporal_5w1h_engine_alibi_conflicts_lattice_and_12industry_benchmark(self) -> None:
+        corpus_cfg = json.loads((PKG_ROOT / "config" / "real_case_corpus_grid.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as tmp:
+            tp = Path(tmp)
+            ledger_doc = {
+                "schema_id": "universal.spatiotemporal_5w1h_ledger.v1",
+                "case_id": "trial_alibi_demo_01",
+                "moments": [
+                    {
+                        "moment_id": "m1",
+                        "t_start_utc": "2026-04-12T20:00:00Z",
+                        "t_end_utc": "2026-04-12T20:20:00Z",
+                        "who": ["Subject_A"],
+                        "what": "Badge swipe recorded at Harbor Warehouse Gate 4.",
+                        "where": "Harbor Warehouse Gate 4, Boston",
+                        "where_lon_lat": [-71.0589, 42.3601],
+                        "why": "Scheduled evening inventory shift per roster exhibit.",
+                        "why_provenance": "recorded",
+                        "how": "RFID card #4412 scanned at electronic turnstile.",
+                        "source_exhibit_id": "EXH-01",
+                        "content_sha256": "aaa111",
+                    },
+                    {
+                        "moment_id": "m2",
+                        "t_start_utc": "2026-04-12T20:10:00Z",
+                        "t_end_utc": "2026-04-12T20:30:00Z",
+                        "who": ["Subject_A"],
+                        "what": "Witness testimony places Subject_A inside Midtown Cafe.",
+                        "where": "Midtown Cafe, Cambridge",
+                        "where_lon_lat": [-71.1097, 42.3736],
+                        "why": "Unverified alibi statement; motive not established.",
+                        "why_provenance": "unknown",
+                        "how": "Direct oral courtroom testimony on cross-examination.",
+                        "source_exhibit_id": "EXH-02",
+                        "content_sha256": "bbb222",
+                    },
+                    {
+                        "moment_id": "m3",
+                        "t_start_utc": "2026-04-12T20:40:00Z",
+                        "t_end_utc": "2026-04-12T20:45:00Z",
+                        "who": ["Subject_A"],
+                        "what": "ATM withdrawal recorded in Manhattan.",
+                        "where": "Midtown ATM, New York",
+                        "where_lon_lat": [-73.9857, 40.7484],
+                        "why": "Possible cloned-card transaction requiring bank-camera verification.",
+                        "why_provenance": "inferred_lead",
+                        "how": "PIN-verified magnetic stripe ATM terminal log.",
+                        "source_exhibit_id": "EXH-03",
+                        "content_sha256": "ccc333",
+                    },
+                ],
+                "detected_conflicts": [
+                    {"conflict_kind": "bilocation_overlap", "moment_a": "m1", "moment_b": "m2"},
+                    {"conflict_kind": "impossible_travel_speed", "moment_a": "m1", "moment_b": "m3"},
+                    {"conflict_kind": "impossible_travel_speed", "moment_a": "m2", "moment_b": "m3"},
+                ],
+            }
+            snap = query_world_state_at(ledger_doc, "2026-04-12T20:15:00Z")
+            self.assertEqual(snap["entities"]["Subject_A"]["active_locations_count"], 2)
+
+            conflicts = detect_spatiotemporal_conflicts(ledger_doc, self.grid)
+            kinds = {c["conflict_kind"] for c in conflicts}
+            self.assertIn("bilocation_overlap", kinds)
+            self.assertIn("impossible_travel_speed", kinds)
+
+            lattice = generate_5w1h_question_lattice(ledger_doc, self.grid)
+            self.assertEqual(lattice["total_questions"], 18)
+            self.assertGreaterEqual(lattice["contradicted_questions"], 4)
+            self.assertGreaterEqual(lattice["open_unknown_questions"], 1)
+
+            good_p = tp / "alibi_declared.json"
+            good_p.write_text(json.dumps(ledger_doc), encoding="utf-8")
+            p_ok = run_spatiotemporal_5w1h_probe(good_p, tp, self.grid)
+            self.assertTrue(p_ok["passed"], p_ok)
+            self.assertEqual(p_ok["score"], 100)
+
+            # Missing declared conflict MUST FAIL closed!
+            bad_doc = dict(ledger_doc)
+            bad_doc["detected_conflicts"] = []
+            bad_p = tp / "alibi_missed.json"
+            bad_p.write_text(json.dumps(bad_doc), encoding="utf-8")
+            p_bad = run_spatiotemporal_5w1h_probe(bad_p, tp, self.grid)
+            self.assertFalse(p_bad["passed"])
+            self.assertFalse(p_bad["checks"]["zero_missed_bilocation_or_travel_conflicts"])
+
+            # 48-task 12-industry zero-contamination benchmark suite passes benchmark_suite_audit_probe 100/100
+            bench = build_multi_industry_5w1h_benchmark_suite(corpus_cfg, tp / "bench_out", self.grid)
+            self.assertEqual(bench["total_tasks"], 48)
+            self.assertEqual(bench["industries_covered"], 12)
+            audit_res = run_benchmark_suite_audit_probe(Path(bench["manifest_path"]), tp / "audit_out", self.grid)
+            self.assertTrue(audit_res["passed"], audit_res)
+            self.assertEqual(audit_res["score"], 100)
 
 
 if __name__ == "__main__":

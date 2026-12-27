@@ -1,0 +1,21 @@
+{
+ "schema_id": "universal.persistent_investigator_4hop_proof.v1",
+ "provenance_tag": "recorded",
+ "hop1_premature_closure_blocked": true,
+ "hop1_score": 56,
+ "hop3_watchlist_auto_reopened": true,
+ "hop3_escalation_strategy": "eight_lens_opposite_and_measurements_sweep",
+ "hop4_verified_closure": true,
+ "hop4_score": 100,
+ "hop4_metrics": {
+  "max_hop_depth": 4,
+  "active_evidence_count": 3,
+  "distinct_origins_count": 3,
+  "hypotheses_count": 2,
+  "open_high_priority_leads": 0,
+  "open_contradictions": 0,
+  "pii_hits": 0
+ },
+ "wakeup_md_path": "packages/universal-domain-harness/runs/persistent_investigator_proof_2026_12_27/CASE_WAKEUP_PACKET.md",
+ "all_assertions_passed": true
+}

@@ -438,6 +438,63 @@
           "focus": "Verify 100% differential vector parity, CRDT algebraic laws, FP64 error tolerance, and physical hardware bandwidth/GFLOPS ceilings."
         }
       ]
+    },
+    "continuous_redteam_hypothesis_falsifier": {
+      "display_name": "OpenCode Continuous Red-Team Hypothesis Falsifier & Contradiction Hunter",
+      "opencode_agent": "redteam-hypothesis-falsifier",
+      "harness_profile": "open-redteam-falsifier",
+      "verifier_probe": "investigation_persistence_probe",
+      "summary": "Persistently challenges leading hypotheses, tests explicit Null/Opposite hypotheses (H_null), logs disagreements into contradiction_queue, and prevents confirmation bias.",
+      "tracks": [
+        {
+          "track_id": "rt_null_and_rival_falsification",
+          "label": "Null & Rival Hypothesis Falsification Sweep",
+          "focus": "Query opposite and measurement lenses to attempt to disprove the current leading hypothesis and update ACH falsification counts."
+        },
+        {
+          "track_id": "rt_contradiction_and_dead_end_logging",
+          "label": "Contradiction Queue Spawning & Dead-End Registry",
+          "focus": "Log conflicting primary sources via harness_case_record_evidence_and_contradiction and record unproductive paths in dead_end_registry."
+        }
+      ]
+    },
+    "continuous_watchlist_case_gatekeeper": {
+      "display_name": "OpenCode Continuous Watchlist Sentinel & Anti-Premature-Closure Gatekeeper",
+      "opencode_agent": "watchlist-case-gatekeeper",
+      "harness_profile": "open-persistent-case-engine",
+      "verifier_probe": "investigation_persistence_probe",
+      "summary": "Manages multi-week SQLite lead queues, polls SHA-256 watchlists for auto-reopen diffs, compiles fresh-context CASE_WAKEUP_PACKET.md briefs, and enforces Probe #29 closure gates.",
+      "tracks": [
+        {
+          "track_id": "gk_watchlist_poll_and_wakeup",
+          "label": "SHA-256 Watchlist Polling & Stateless Wakeup Packet Compilation",
+          "focus": "Call harness_case_poll_watchlists and harness_case_compile_wakeup_packet so multi-day hops run from fresh context with zero drift."
+        },
+        {
+          "track_id": "gk_anti_premature_closure_gate",
+          "label": "Probe #29 Anti-Premature-Closure & Transition Enforcement",
+          "focus": "Call harness_audit_investigation_persistence to emit CONTINUE_NEXT_HOP, PARK_WATCHLIST, ESCALATE_TO_OWNER, or VERIFIED_CLOSURE."
+        }
+      ]
+    },
+    "continuous_spatiotemporal_5w1h_analyst": {
+      "display_name": "OpenCode Continuous Spatiotemporal 5W1H World-State & Real-Case Benchmark Analyst",
+      "opencode_agent": "spatiotemporal-5w1h-analyst",
+      "harness_profile": "open-5w1h-timeline-engine",
+      "verifier_probe": "spatiotemporal_5w1h_probe",
+      "summary": "Reconstructs Who, What, Where, When, Why, and How at every moment in time across criminal transcripts, regulatory dockets, and 12 industries while enforcing Probe #30 bilocation and travel-speed gates.",
+      "tracks": [
+        {
+          "track_id": "5w1h_world_state_and_conflict_audit",
+          "label": "Moment-by-Moment 5W1H World-State & Bilocation/Travel Conflict Audit",
+          "focus": "Call harness_5w1h_world_state_and_audit to query actor positions at key UTC timestamps, surface bilocation or Haversine travel impossibilities, and separate recorded vs inferred_lead motives."
+        },
+        {
+          "track_id": "5w1h_question_lattice_and_12industry_bench",
+          "label": "6-Axis Question Lattice & 48-Task 12-Industry Benchmark Compilation",
+          "focus": "Call harness_build_multi_industry_5w1h_benchmark and audit zero split contamination and benign-twin balance via benchmark_suite_audit_probe."
+        }
+      ]
     }
   }
 }

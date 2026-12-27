@@ -1913,6 +1913,260 @@
   "confidence": 85
  },
  {
+  "id": "harness:open-persistent-case-engine",
+  "profile_id": "profile_persistent_case_engine",
+  "title": "OpenPersistentCaseEngine Multi-Hop SQLite Frontier & ACH Investigator",
+  "alias": "open-persistent-case-engine",
+  "kind": "harness",
+  "summary": "Multi-day crash-safe investigator backed by InvestigationStateStore SQLite WAL (spawnable leads_frontier, ACH competing hypotheses + null hypothesis, SHA-256 exhibits, contradiction queue, dead-end registry, and stateless wakeup packets) gated by investigation_persistence_probe.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "investigation_closure_dossier_json",
+   "case_wakeup_packet_md",
+   "persistence_gate_receipt"
+  ],
+  "topic": "persistent-case-investigation",
+  "allow_public_intel": false,
+  "source_url": "file://packages/universal-domain-harness/exports/open-persistent-case-engine/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-redteam-falsifier",
+  "profile_id": "profile_hypothesis_falsifier",
+  "title": "OpenRedTeamFalsifier Devil's Advocate & Contradiction Hunter Harness",
+  "alias": "open-redteam-falsifier",
+  "kind": "harness",
+  "summary": "Adversarial investigative specialist solely tasked with falsifying the current leading hypothesis, testing explicit Null/Opposite hypotheses, filing disagrees_with contradictions, and auto-spawning reconciliation leads.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "falsification_ledger_json",
+   "contradiction_queue_receipt"
+  ],
+  "topic": "hypothesis-falsification",
+  "allow_public_intel": false,
+  "source_url": "file://packages/universal-domain-harness/exports/open-redteam-falsifier/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-watchlist-diff-sentinel",
+  "profile_id": "profile_temporal_watchlist_sentinel",
+  "title": "OpenWatchlistDiffSentinel Multi-Week SHA-256 Event Re-Opener Harness",
+  "alias": "open-watchlist-diff-sentinel",
+  "kind": "harness",
+  "summary": "Long-horizon temporal monitoring harness that parks waiting leads (dockets, pricing pages, filings, FOIA clocks, local folders) in status=watching, computes periodic SHA-256 diffs, records bi-temporal superseded_by evidence, and automatically re-opens cases when facts change.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "watchlist_poll_receipt_json",
+   "reopened_delta_leads"
+  ],
+  "topic": "temporal-watchlist-monitoring",
+  "allow_public_intel": false,
+  "source_url": "file://packages/universal-domain-harness/exports/open-watchlist-diff-sentinel/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-entity-crosswalk-resolver",
+  "profile_id": "profile_entity_crosswalk_resolver",
+  "title": "OpenEntityCrosswalkResolver Official Registry ID Resolution Harness",
+  "alias": "open-entity-crosswalk-resolver",
+  "kind": "harness",
+  "summary": "Public-record entity crosswalk harness resolving organizations across SEC CIK, SAM UEI, DUNS, OSHA/DOL/EPA IDs, and state corporate filings with explicit provenance and zero speculative false merges.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "evidence_integrity_probe"
+  ],
+  "deliverables": [
+   "entity_crosswalk_dossier_json",
+   "provenance_graph_edges"
+  ],
+  "topic": "entity-resolution",
+  "allow_public_intel": false,
+  "source_url": "file://packages/universal-domain-harness/exports/open-entity-crosswalk-resolver/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-chronology-forensics",
+  "profile_id": "profile_chronology_reconstructor",
+  "title": "OpenChronologyForensics Bi-Temporal Timeline & Gap Reconstruction Harness",
+  "alias": "open-chronology-forensics",
+  "kind": "harness",
+  "summary": "Forensic chronology harness ordering documentary exhibits by exact ISO timestamps and effective dates, detecting timeline gaps, preserving superseded versions via newer_than, and auditing citation offsets.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "chronology_dossier_json",
+   "timeline_gap_receipt"
+  ],
+  "topic": "chronology-reconstruction",
+  "allow_public_intel": false,
+  "source_url": "file://packages/universal-domain-harness/exports/open-chronology-forensics/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-root-cause-debugger",
+  "profile_id": "profile_persistent_root_cause_debugger",
+  "title": "OpenRootCauseDebugger Multi-Hop Software Defect & Falsification Harness",
+  "alias": "open-root-cause-debugger",
+  "kind": "harness",
+  "summary": "Systematic multi-hop debugging harness refusing symptom patches until a minimal reproduction exists, competing root-cause hypotheses and H_null are tested against live traces, and regression tests verify the true root cause.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "root_cause_dossier_json",
+   "minimal_repro_test"
+  ],
+  "topic": "root-cause-debugging",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-root-cause-debugger/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-literature-meta-analyst",
+  "profile_id": "profile_evidence_meta_analyst",
+  "title": "OpenLiteratureMetaAnalyst Primary Study & Replication Synthesis Harness",
+  "alias": "open-literature-meta-analyst",
+  "kind": "harness",
+  "summary": "Systematic technical and scientific literature synthesis harness querying OpenAlex, arXiv, Crossref, and PubMed to triangulate primary empirical studies, surface failed replications via disagrees_with, and prevent cherry-picking.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "literature_synthesis_dossier_json",
+   "citation_matrix_json"
+  ],
+  "topic": "literature-meta-analysis",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-literature-meta-analyst/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-due-diligence-verifier",
+  "profile_id": "profile_vendor_due_diligence",
+  "title": "OpenDueDiligenceVerifier Multi-Source Vendor, OSS & Counterparty Harness",
+  "alias": "open-due-diligence-verifier",
+  "kind": "harness",
+  "summary": "Commercial and technical due-diligence harness triangulating pricing schedules, security advisories (CISA KEV/OSV), repository maintenance velocity, SPDX licenses, and contract clauses into one audited dossier.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "due_diligence_dossier_json",
+   "risk_matrix_receipt"
+  ],
+  "topic": "vendor-due-diligence",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-due-diligence-verifier/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-public-docket-tracker",
+  "profile_id": "profile_public_docket_tracker",
+  "title": "OpenPublicDocketTracker Regulatory Rulemaking & FOIA Clock Harness",
+  "alias": "open-public-docket-tracker",
+  "kind": "harness",
+  "summary": "Public regulatory and open-records tracking harness monitoring Federal Register rules, comment-period deadlines, agency reading rooms, and statutory 20-business-day FOIA response clocks with watchlist re-opening.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "public_records_request_probe"
+  ],
+  "deliverables": [
+   "docket_tracker_dossier_json",
+   "foia_deadline_schedule"
+  ],
+  "topic": "public-dockets-and-rulemaking",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-public-docket-tracker/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-abstain-calibrator",
+  "profile_id": "profile_epistemic_calibration_auditor",
+  "title": "OpenAbstainCalibrator 4-Axis Confidence & Honest-Abstention Harness",
+  "alias": "open-abstain-calibrator",
+  "kind": "harness",
+  "summary": "Epistemic calibration harness auditing 0-100 four-axis confidence scores (search_relevance, source_confidence, claim_support, permission_to_act) against actual evidence completeness, blocking overconfident conclusions and enforcing honest abstention.",
+  "verifiers": [
+   "investigation_persistence_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "calibration_audit_dossier_json",
+   "abstention_gate_receipt"
+  ],
+  "topic": "epistemic-calibration",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-abstain-calibrator/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-5w1h-timeline-engine",
+  "profile_id": "profile_spatiotemporal_5w1h_engine",
+  "title": "Open5W1HTimelineEngine Moment-in-Time Who/What/Where/When/Why/How Reconstructor",
+  "alias": "open-5w1h-timeline-engine",
+  "kind": "harness",
+  "summary": "Spatiotemporal world-state investigator modeling Who, What, Where (with WGS84 coords), When, Why (recorded vs inferred_lead), and How at every moment in time, automatically flagging overlapping bilocation and Haversine impossible-travel alibi conflicts and generating 6-axis Question Lattices.",
+  "verifiers": [
+   "spatiotemporal_5w1h_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "spatiotemporal_5w1h_ledger_json",
+   "five_w_one_h_question_lattice_json",
+   "world_state_snapshot_json"
+  ],
+  "topic": "spatiotemporal-5w1h-forensics",
+  "allow_public_intel": false,
+  "source_url": "file://packages/universal-domain-harness/exports/open-5w1h-timeline-engine/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-transcript-forensics-bench",
+  "profile_id": "profile_transcript_and_case_bench",
+  "title": "OpenTranscriptForensicsBench Public Criminal, Court & Multi-Industry Case Corpus Harness",
+  "alias": "open-transcript-forensics-bench",
+  "kind": "harness",
+  "summary": "Real-case benchmark and transcript-analysis harness built over lawful public criminal archives (FBI Vault, CourtListener RECAP, National Registry of Exonerations, Oyez, Yale Avalon historic trials, NTSB dockets, SEC Litigation, GovInfo hearings) compiling contamination-free 12-industry 5W1H evaluation suites with matched benign twins.",
+  "verifiers": [
+   "spatiotemporal_5w1h_probe",
+   "benchmark_suite_audit_probe"
+  ],
+  "deliverables": [
+   "multi_industry_5w1h_benchmark_manifest_json",
+   "transcript_5w1h_ledger_json"
+  ],
+  "topic": "real-case-benchmarks-and-transcripts",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-transcript-forensics-bench/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
   "id": "spider:stream_01_static_pricing_diff",
   "lane_id": "stream_01_static_pricing_diff",
   "title": "Stream 01 Static Pricing Diff",
@@ -2151,6 +2405,248 @@
   "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
   "provenance_tag": "recorded",
   "confidence": 85
+ },
+ {
+  "id": "spider:stream_21_persistent_investigator_watchdog",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "title": "Stream 21 Persistent Investigator Watchdog",
+  "kind": "spider",
+  "handler": "persistent_investigator_watchdog_stream",
+  "cadence": "00/6:45:00",
+  "summary": "Continuously polls persistent SQLite WAL investigation watchlists for SHA-256 diffs, auto-reopens cases on new evidence, compiles fresh-context CASE_WAKEUP_PACKET.md, and enforces Probe #29 anti-premature-closure gates.",
+  "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "bit:b_f4f9d0484b03d6ba8b9e",
+  "title": "dgunning/edgartools (Python, MIT): Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 73) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/dgunning/edgartools",
+  "provenance_tag": "recorded",
+  "confidence": 73
+ },
+ {
+  "id": "bit:b_931a439262baefd3c1e7",
+  "title": "FDA/openfda (Python, CC0-1.0): openFDA is an FDA project to provide open APIs, raw data downloads, documentation an",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 76) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/FDA/openfda",
+  "provenance_tag": "recorded",
+  "confidence": 76
+ },
+ {
+  "id": "bit:b_377579d3b62f4f1b4835",
+  "title": "log2timeline/plaso (Python, Apache-2.0): Super timeline all the things",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 75) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/log2timeline/plaso",
+  "provenance_tag": "recorded",
+  "confidence": 75
+ },
+ {
+  "id": "bit:b_5c4a7865c5c2a8fe1b88",
+  "title": "google/timesketch (Python, Apache-2.0): Collaborative forensic timeline analysis",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 75) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/google/timesketch",
+  "provenance_tag": "recorded",
+  "confidence": 75
+ },
+ {
+  "id": "bit:b_aacb983c2374440d6dac",
+  "title": "opensanctions/opensanctions (Python, MIT): An open database of international sanctions data, persons of interest an",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 72) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/opensanctions/opensanctions",
+  "provenance_tag": "recorded",
+  "confidence": 72
+ },
+ {
+  "id": "bit:b_fba9901df6fbc6bbcc8f",
+  "title": "opensanctions/followthemoney (Python, MIT): Data model and processing tools for investigative entity graphs. Used b",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 72) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/opensanctions/followthemoney",
+  "provenance_tag": "recorded",
+  "confidence": 72
+ },
+ {
+  "id": "bit:b_ea4565e58236e7d11161",
+  "title": "unitedstates/congress (Python, CC0-1.0): Public domain data collectors for the work of Congress, including legislat",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 75) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/unitedstates/congress",
+  "provenance_tag": "recorded",
+  "confidence": 75
+ },
+ {
+  "id": "bit:b_4a60c6dabf6a69a836aa",
+  "title": "freelawproject/recap-chrome (JavaScript, GPL-3.0): Home of the RECAP Chrome, Safari, and Firefox Extensions",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 78) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/freelawproject/recap-chrome",
+  "provenance_tag": "recorded",
+  "confidence": 78
+ },
+ {
+  "id": "bit:b_2d3a4b291ab23d2ce093",
+  "title": "freelawproject/juriscraper (HTML, BSD-2-Clause): An API to scrape American court websites for metadata.",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 75) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/freelawproject/juriscraper",
+  "provenance_tag": "recorded",
+  "confidence": 75
+ },
+ {
+  "id": "bit:b_61fea6861213c50adea0",
+  "title": "freelawproject/courtlistener (Python, NOASSERTION): A fully-searchable and accessible archive of court data includi",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 75) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/freelawproject/courtlistener",
+  "provenance_tag": "recorded",
+  "confidence": 75
+ },
+ {
+  "id": "bit:b_03ce2627a090c16efe3c",
+  "title": "facebook/pyre-check (MIT) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/facebook/pyre-check/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_96a716145fd2f1c4389a",
+  "title": "kubernetes/kubernetes (Apache-2.0) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 67) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/kubernetes/kubernetes/blob/master/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 67
+ },
+ {
+  "id": "bit:b_109650ff6ec0f29924b6",
+  "title": "apache/iceberg (Apache-2.0) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 71) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/apache/iceberg/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 71
+ },
+ {
+  "id": "bit:b_b6dd7b9d29bbbc84b8bb",
+  "title": "opentofu/opentofu (MPL-2.0) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/opentofu/opentofu/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_f632effd86350b220377",
+  "title": "ros2/ros2 (MIT) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 67) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/ros2/ros2/blob/rolling/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 67
+ },
+ {
+  "id": "bit:b_ef84871843d3b4edee23",
+  "title": "hashicorp/vault (Open-Source) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/hashicorp/vault/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_b3283712f084eec065ad",
+  "title": "kyverno/kyverno (Apache-2.0) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 71) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/kyverno/kyverno/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 71
+ },
+ {
+  "id": "bit:b_f000b45bd7804880bf70",
+  "title": "open-policy-agent/opa (Apache-2.0) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/open-policy-agent/opa/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_d92c7675918d49fd82de",
+  "title": "in-toto/in-toto (Open-Source) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 67) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/in-toto/in-toto/blob/develop/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 67
+ },
+ {
+  "id": "bit:b_321d2ffadc681bc108ba",
+  "title": "ossf/scorecard (Apache-2.0) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/ossf/scorecard/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_dff0b4757d1fdff31334",
+  "title": "alephdata/aleph (MIT) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/alephdata/aleph/blob/develop/README.rst",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_50704781824f1e2ea557",
+  "title": "opensanctions/yente (MIT) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 64) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/opensanctions/yente/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 64
+ },
+ {
+  "id": "bit:b_c575a6cf20efa3992569",
+  "title": "opensanctions/followthemoney (MIT) open source reference and usage guide",
+  "kind": "fact",
+  "lane_id": "stream_21_persistent_investigator_watchdog",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_21_persistent_investigator_watchdog.",
+  "source_url": "https://github.com/opensanctions/followthemoney/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
  },
  {
   "id": "bit:b_57471efc1d6019580456",
@@ -3921,235 +4417,5 @@
   "source_url": "https://github.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/blob/main/README.md",
   "provenance_tag": "recorded",
   "confidence": 61
- },
- {
-  "id": "bit:b_075f32a8f7b20eacd01a",
-  "title": "ai-image-generation-api-directory (MIT): Catalog of free & affordable AI image-generation API providers",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 73) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/ai-image-generation-api-directory/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 73
- },
- {
-  "id": "bit:b_621939cc8dba20b0b920",
-  "title": "mcp-servers-directory (MIT): Curated directory of Model Context Protocol (MCP) servers with a CLI to",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 83) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/mcp-servers-directory/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 83
- },
- {
-  "id": "bit:b_ee93ff9d9dd60d817c87",
-  "title": "ai-agent-tools-directory (MIT): Curated directory of AI agent tools, frameworks, and APIs with a Python",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 75) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/ai-agent-tools-directory/blob/master/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 75
- },
- {
-  "id": "bit:b_7e94dccf38c005b8e6d7",
-  "title": "smb-ai-operations-guides (MIT): 30 verified plain-English small-business AI operations guides, 2026",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_6f1caa31071f8aa2ff22",
-  "title": "slidesmith (MIT): Seeded slideshow decks \u2192 HTML \u2192 MP4: 13 themes, 20 packs, deterministic",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/slidesmith/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_f519a22f4faa16d8c8f8",
-  "title": "mathreel (MIT): Deterministic math-visualization reels: scene + seed \u2192 self-contained HTML \u2192 social",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/mathreel/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_0800fd624ece32f9d802",
-  "title": "canvas2d-loop-kit (MIT): Zero-dep deterministic HTML5 Canvas 2D simulation & game loop starter with",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 69) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/canvas2d-loop-kit/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 69
- },
- {
-  "id": "bit:b_4600186fd75ebe8e17af",
-  "title": "webgl3d-sandbox-kit (MIT): Zero-dep Three.js ESM 3D sandbox starter (voxel, isometric, orbit) with pure",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/webgl3d-sandbox-kit/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_bcf85337dbfdb4504050",
-  "title": "llm-safety-framework (MIT): Python framework and automated test suite for LLM safety evaluation and",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/llm-safety-framework/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_586a400bcb6dbe08fd38",
-  "title": "controlled-redteam-eval-forge (MIT): Reproducible 9-model controlled red-teaming suites (A-D) and",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_a92bcf5cff67674ddc31",
-  "title": "proof-carrying-media-bench (MIT): Formal proof-carrying procedural media benchmark comparing Verus",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 64) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/proof-carrying-media-bench/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 64
- },
- {
-  "id": "bit:b_26725f958cd7d126f31b",
-  "title": "polyglot-regeneration-bench (MIT): Controlled 9-cell blind zero-context polyglot ablation and 2-family",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/polyglot-regeneration-bench/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_72fcb74cea708e7b4a8a",
-  "title": "agent-spec-dsl-bench (MIT): 6-way AI-native agent specification DSL compiler, 16-keyword HumanLang",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 73) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/agent-spec-dsl-bench/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 73
- },
- {
-  "id": "bit:b_1f4168224f67baf900b1",
-  "title": "lobby-conduct (MIT): 175-task benchmark evaluating how 16 language models recreate game voice lobbies",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 68) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/lobby-conduct/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 68
- },
- {
-  "id": "bit:b_b6a1baa6b58ed9f521bc",
-  "title": "arXiv 2504.19413: Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 60) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://arxiv.org/abs/2504.19413",
-  "provenance_tag": "recorded",
-  "confidence": 60
- },
- {
-  "id": "bit:b_5215ac16c3389f41c5ce",
-  "title": "MongoDB Atlas cloud database and Vector Search pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 95) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.mongodb.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 95
- },
- {
-  "id": "bit:b_f94cfbfb6a8aa55eda95",
-  "title": "Convex reactive backend database pricing and free tier",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 92) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.convex.dev/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 92
- },
- {
-  "id": "bit:b_aaac7941ec435c76195d",
-  "title": "Weaviate Cloud vector database pricing and sandbox limits",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 95) via stream_01_static_pricing_diff.",
-  "source_url": "https://weaviate.io/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 95
- },
- {
-  "id": "bit:b_b16218a104e031f0e4f5",
-  "title": "huggingface/datatrove (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/huggingface/datatrove/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_8a3e51306abd6f1b3cdf",
-  "title": "FalkorDB/FalkorDB (Open-Source) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/FalkorDB/FalkorDB/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_bb2e5fa2ba3faa8c1879",
-  "title": "kuzudb/kuzu (MIT) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 64) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/kuzudb/kuzu/blob/master/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 64
- },
- {
-  "id": "bit:b_ff454ce2f11628170ad2",
-  "title": "lancedb/lancedb (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/lancedb/lancedb/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
- },
- {
-  "id": "bit:b_5eec012e1884c4a66953",
-  "title": "qdrant/qdrant (Apache-2.0) implementation guide and API reference",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/qdrant/qdrant/blob/master/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 70
  }
 ]

@@ -1,18 +1,18 @@
 {
  "schema_id": "universal.meta_learning_report.v1",
  "report_kind": "meta_learning_ledger",
- "generated_at": "2026-12-27T06:17:03Z",
+ "generated_at": "2026-12-27T06:54:43Z",
  "provenance_tag": "recorded",
  "stores_mined": {
   "fleet": {
    "available": true,
    "db_path": "packages/universal-intel-spiders/state/spider_fleet.sqlite",
-   "tracked_sources": 636,
-   "total_submissions": 352,
+   "tracked_sources": 649,
+   "total_submissions": 374,
    "submitted_states": {
     "refused": 1,
     "shown": 79,
-    "waiting": 272
+    "waiting": 294
    },
    "lane_yields": [
     {
@@ -79,6 +79,15 @@
      "acceptance_rate_0_100": 79
     },
     {
+     "lane_id": "stream_21_persistent_investigator_watchdog",
+     "total_attempts": 19,
+     "submitted": 13,
+     "shown": 0,
+     "refused_or_precheck_failed": 6,
+     "avg_check_score": 65.0,
+     "acceptance_rate_0_100": 68
+    },
+    {
      "lane_id": "stream_04_iterated_exemplar_miner",
      "total_attempts": 39,
      "submitted": 11,
@@ -97,6 +106,15 @@
      "acceptance_rate_0_100": 60
     },
     {
+     "lane_id": "wave_o_real_case_corpora",
+     "total_attempts": 12,
+     "submitted": 9,
+     "shown": 0,
+     "refused_or_precheck_failed": 3,
+     "avg_check_score": 74.8,
+     "acceptance_rate_0_100": 75
+    },
+    {
      "lane_id": "stream_12_harness_fork_scout",
      "total_attempts": 8,
      "submitted": 8,
@@ -104,34 +122,16 @@
      "refused_or_precheck_failed": 0,
      "avg_check_score": 67.6,
      "acceptance_rate_0_100": 100
-    },
-    {
-     "lane_id": "stream_03_release_and_breaking_changes",
-     "total_attempts": 18,
-     "submitted": 5,
-     "shown": 2,
-     "refused_or_precheck_failed": 13,
-     "avg_check_score": 74.4,
-     "acceptance_rate_0_100": 28
-    },
-    {
-     "lane_id": "stream_02_public_regulatory_api",
-     "total_attempts": 19,
-     "submitted": 4,
-     "shown": 1,
-     "refused_or_precheck_failed": 15,
-     "avg_check_score": 81.0,
-     "acceptance_rate_0_100": 21
     }
    ],
    "refusal_reasons": [
     {
      "reason": "low_score",
-     "count": 133
+     "count": 138
     },
     {
      "reason": "markup is in it",
-     "count": 17
+     "count": 20
     },
     {
      "reason": "[{'field': 'connections 1', 'why': 'it does not have the shape that work.txt describes'}]",
@@ -530,29 +530,29 @@
   "hybrid_rag_graph": {
    "available": true,
    "db_path": "packages/universal-domain-harness/state/hybrid_rag_graph.sqlite",
-   "total_nodes": 412,
-   "total_edges": 735,
+   "total_nodes": 413,
+   "total_edges": 748,
    "scopes": {
     "relation_atlas": 297,
     "live_harness_forks": 50,
     "jagged_frontier_memory": 25,
+    "meta_learning_memory": 20,
     "live_foia_rag": 19,
-    "meta_learning_memory": 19,
     "demo_foia_audit": 2
    },
    "edge_kinds": {
     "implemented_by": 93,
     "similar_to": 91,
     "measured_by": 87,
+    "derived_from": 83,
     "tangential_to": 75,
-    "derived_from": 71,
     "opposite_of": 68,
     "adjacent_to": 50,
     "conceptualizes": 49,
     "complements": 47,
     "built_on": 44,
     "belongs_to": 42,
-    "newer_than": 6,
+    "newer_than": 7,
     "transforms_to": 2,
     "replaces_cheaper": 2,
     "organizes": 2,
@@ -732,8 +732,8 @@
    "source_store": "spider_fleet.sqlite",
    "provenance_tag": "recorded",
    "confidence_0_100": 99,
-   "observed_occurrences": 352,
-   "summary": "Live fleet recorded 352 submissions across 636 sources (79 shown, 1 refused, 78 enrichments).",
+   "observed_occurrences": 374,
+   "summary": "Live fleet recorded 374 submissions across 649 sources (79 shown, 1 refused, 78 enrichments).",
    "rule_action": "Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.",
    "evidence_refs": [
     "packages/universal-intel-spiders/state/spider_fleet.sqlite",
@@ -789,8 +789,8 @@
    "source_store": "hybrid_rag_graph.sqlite",
    "provenance_tag": "recorded",
    "confidence_0_100": 85,
-   "observed_occurrences": 412,
-   "summary": "Hybrid RAG + Graph holds 412 nodes and 735 typed edges across 6 isolated scopes (feedback events: 0).",
+   "observed_occurrences": 413,
+   "summary": "Hybrid RAG + Graph holds 413 nodes and 748 typed edges across 6 isolated scopes (feedback events: 0).",
    "rule_action": "Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.",
    "evidence_refs": [
     "packages/universal-domain-harness/state/hybrid_rag_graph.sqlite",
@@ -817,12 +817,12 @@
   "learnings_count": 12,
   "rag_nodes_written": 13,
   "rag_edges_written": 13,
-  "tracked_sources": 636,
-  "total_submissions": 352,
+  "tracked_sources": 649,
+  "total_submissions": 374,
   "queued_graduations": 150,
   "kept_improver_passes": 4,
   "reverted_improver_passes": 1
  },
- "sha256": "a8941e98949b89c6195ac71702427f6fdc38712a7884c9803daa481a5ac6ead5",
+ "sha256": "24090e57fb2ae177d0e3e411d82098a15eb29448d221d97db40e52546c20bc69",
  "passed": true
 }

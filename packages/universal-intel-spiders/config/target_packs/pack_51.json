@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_51",
+  "pack_label": "Persistent Multi-Hop Investigation, Entity Resolution, Forensic Chronology & Public Dockets",
+  "domains": ["investigation", "entity-resolution", "forensics", "dockets", "transparency"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/opensanctions/followthemoney",
+    "https://github.com/opensanctions/yente",
+    "https://github.com/alephdata/aleph",
+    "https://github.com/freelawproject/courtlistener",
+    "https://github.com/muckrock/documentcloud",
+    "https://github.com/ossf/scorecard"
+  ],
+  "investigation_queries": [
+    "OpenSanctions FollowTheMoney Aleph Yente public entity resolution graph",
+    "CourtListener DocumentCloud OpenSSF Scorecard public docket and due diligence APIs"
+  ]
+}

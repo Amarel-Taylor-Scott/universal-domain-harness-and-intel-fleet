@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_53",
+  "pack_label": "Public Criminal Case Archives, Federal Dockets & Courtroom Transcript Corpora",
+  "domains": ["criminal-records", "court-dockets", "trial-transcripts", "public-justice", "forensics"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/freelawproject/courtlistener",
+    "https://github.com/freelawproject/juriscraper",
+    "https://github.com/freelawproject/recap-chrome",
+    "https://github.com/usgpo/bulk-data",
+    "https://github.com/unitedstates/congress",
+    "https://github.com/stanford-policylab/opp"
+  ],
+  "investigation_queries": [
+    "CourtListener RECAP Juriscraper federal criminal court docket and verbatim transcript extraction",
+    "US GPO GovInfo bulk data congressional hearing transcripts and public legal citations"
+  ]
+}

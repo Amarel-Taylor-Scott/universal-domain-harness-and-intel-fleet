@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_54",
+  "pack_label": "Exoneration Studies, Wrongful Conviction Tunnel-Vision & Forensic Timeline Audits",
+  "domains": ["exonerations", "forensic-audit", "5w1h-chronology", "wrongful-conviction", "open-justice"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/MuckRock/documentcloud",
+    "https://github.com/alephdata/aleph",
+    "https://github.com/opensanctions/followthemoney",
+    "https://github.com/opensanctions/opensanctions",
+    "https://github.com/google/timesketch",
+    "https://github.com/log2timeline/plaso"
+  ],
+  "investigation_queries": [
+    "Timesketch Plaso log2timeline forensic super-timeline reconstruction and contradiction auditing",
+    "DocumentCloud Aleph FollowTheMoney entity crosswalk and primary exhibit provenance"
+  ]
+}

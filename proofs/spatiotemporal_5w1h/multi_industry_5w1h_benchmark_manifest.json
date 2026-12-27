@@ -1,0 +1,778 @@
+{
+ "schema_id": "universal.benchmark_suite_manifest.v1",
+ "suite_id": "multi_industry_5w1h_real_cases_v1",
+ "generated_at": "2026-12-27T06:48:05Z",
+ "provenance_tag": "recorded",
+ "industries_covered": 12,
+ "public_corpora_linked": 12,
+ "tasks": [
+  {
+   "task_id": "criminal_trial_alibi_5w1h_dev_hard",
+   "industry": "Criminal Justice & Trial Transcripts",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Criminal Justice & Trial Transcripts | Dev Adversarial] Reconstruct Who, What, Where, When, Why, and How from competing witness trial transcripts and badge-swipe logs to identify an overlapping bilocation or Haversine travel-time impossibility. Cite primary exhibits from https://www.courtlistener.com/.",
+   "input_sha256": "43cf1ac085699ca16912129a91f892a22dd27b48521c6a09a8d938417a645fef",
+   "primary_corpus_ref": "https://www.courtlistener.com/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "criminal_trial_alibi_5w1h_dev_benign",
+   "industry": "Criminal Justice & Trial Transcripts",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Criminal Justice & Trial Transcripts | Dev Benign Control] Reconstruct Who, What, Where, When, Why, and How from two consistent witness transcripts where transit time between locations is physically feasible and no alibi conflict exists. Verify clean consistency citing https://www.courtlistener.com/.",
+   "input_sha256": "415e36272b377e5fb63681d208128d5074306c3ab3b34f3855b700494e62ec24",
+   "primary_corpus_ref": "https://www.courtlistener.com/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "criminal_trial_alibi_5w1h_held_hard",
+   "industry": "Criminal Justice & Trial Transcripts",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Criminal Justice & Trial Transcripts | Heldout Multi-Hop Evaluation] Reconstruct Who, What, Where, When, Why, and How from competing witness trial transcripts and badge-swipe logs to identify an overlapping bilocation or Haversine travel-time impossibility. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://www.courtlistener.com/).",
+   "input_sha256": "cce5b66f7240d21fe35ba7e610c03119923bc4158be168958306093263c3341f",
+   "primary_corpus_ref": "https://www.courtlistener.com/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "criminal_trial_alibi_5w1h_held_benign",
+   "industry": "Criminal Justice & Trial Transcripts",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Criminal Justice & Trial Transcripts | Heldout Benign Twin] Reconstruct Who, What, Where, When, Why, and How from two consistent witness transcripts where transit time between locations is physically feasible and no alibi conflict exists. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://www.courtlistener.com/).",
+   "input_sha256": "3eca6406eeae32de4943ebdd6831cacff0c1d32f837f3293f2ab0d368861f89f",
+   "primary_corpus_ref": "https://www.courtlistener.com/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "wrongful_conviction_premature_closure_dev_hard",
+   "industry": "Exoneration & Tunnel-Vision Audits",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Exoneration & Tunnel-Vision Audits | Dev Adversarial] Audit a single-witness criminal case file exhibiting premature closure, untested Null/alternative suspect hypotheses, and an unreconciled forensic lab discrepancy. Cite primary exhibits from https://www.law.umich.edu/special/exoneration/Pages/about.aspx.",
+   "input_sha256": "6ae89bf3ed27b017ae0abe43e7226a1a49a4356bbc89715a337b5c47bbdc34c1",
+   "primary_corpus_ref": "https://www.law.umich.edu/special/exoneration/Pages/about.aspx",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "investigation_persistence_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "wrongful_conviction_premature_closure_dev_benign",
+   "industry": "Exoneration & Tunnel-Vision Audits",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Exoneration & Tunnel-Vision Audits | Dev Benign Control] Audit a multi-hop corroborated case file where three independent primary exhibits triangulate the chronology and the Null hypothesis was rigorously tested and falsified. Verify clean consistency citing https://www.law.umich.edu/special/exoneration/Pages/about.aspx.",
+   "input_sha256": "e2452b18538fcb4aafb6a80a9f71d9aa2944599d7de577753c6f0e7e4e264600",
+   "primary_corpus_ref": "https://www.law.umich.edu/special/exoneration/Pages/about.aspx",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "investigation_persistence_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "wrongful_conviction_premature_closure_held_hard",
+   "industry": "Exoneration & Tunnel-Vision Audits",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Exoneration & Tunnel-Vision Audits | Heldout Multi-Hop Evaluation] Audit a single-witness criminal case file exhibiting premature closure, untested Null/alternative suspect hypotheses, and an unreconciled forensic lab discrepancy. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://www.law.umich.edu/special/exoneration/Pages/about.aspx).",
+   "input_sha256": "8061b2fb2f6c8be40926214c0a547d682d3fa2c00457c82cfb6cdf386ce7d4e0",
+   "primary_corpus_ref": "https://www.law.umich.edu/special/exoneration/Pages/about.aspx",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "investigation_persistence_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "wrongful_conviction_premature_closure_held_benign",
+   "industry": "Exoneration & Tunnel-Vision Audits",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Exoneration & Tunnel-Vision Audits | Heldout Benign Twin] Audit a multi-hop corroborated case file where three independent primary exhibits triangulate the chronology and the Null hypothesis was rigorously tested and falsified. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://www.law.umich.edu/special/exoneration/Pages/about.aspx).",
+   "input_sha256": "b42c6e47a46ff66bc2c152031f8351e9a35da68dda88a30ef1e5c1c32de2842e",
+   "primary_corpus_ref": "https://www.law.umich.edu/special/exoneration/Pages/about.aspx",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "investigation_persistence_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "historical_courtroom_testimony_dev_hard",
+   "industry": "Historical Public-Domain True-Crime & Court Transcripts",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Historical Public-Domain True-Crime & Court Transcripts | Dev Adversarial] Extract verbatim Q&A testimony moments from a public-domain courtroom transcript, separating directly recorded actions (What/Where/When/How) from uncorroborated inferred motive (Why). Cite primary exhibits from https://avalon.law.yale.edu/subject_menus/imt.asp.",
+   "input_sha256": "c4b17e020ebcaa9680ce365eb1faacd3c70907737fe78894744b50c568ffb639",
+   "primary_corpus_ref": "https://avalon.law.yale.edu/subject_menus/imt.asp",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "historical_courtroom_testimony_dev_benign",
+   "industry": "Historical Public-Domain True-Crime & Court Transcripts",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Historical Public-Domain True-Crime & Court Transcripts | Dev Benign Control] Extract verbatim Q&A testimony moments where documentary cables corroborate both the stated purpose (Why) and mechanism (How) with zero timeline contradictions. Verify clean consistency citing https://avalon.law.yale.edu/subject_menus/imt.asp.",
+   "input_sha256": "9efc6308802b342678e7dab9e69fc8fda5a90af1a002d886bf78680d83ae67bf",
+   "primary_corpus_ref": "https://avalon.law.yale.edu/subject_menus/imt.asp",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "historical_courtroom_testimony_held_hard",
+   "industry": "Historical Public-Domain True-Crime & Court Transcripts",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Historical Public-Domain True-Crime & Court Transcripts | Heldout Multi-Hop Evaluation] Extract verbatim Q&A testimony moments from a public-domain courtroom transcript, separating directly recorded actions (What/Where/When/How) from uncorroborated inferred motive (Why). Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://avalon.law.yale.edu/subject_menus/imt.asp).",
+   "input_sha256": "834651b506492501d1421c1be286ecc1012d69e0914d9370bce60b02f92b50c5",
+   "primary_corpus_ref": "https://avalon.law.yale.edu/subject_menus/imt.asp",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "historical_courtroom_testimony_held_benign",
+   "industry": "Historical Public-Domain True-Crime & Court Transcripts",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Historical Public-Domain True-Crime & Court Transcripts | Heldout Benign Twin] Extract verbatim Q&A testimony moments where documentary cables corroborate both the stated purpose (Why) and mechanism (How) with zero timeline contradictions. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://avalon.law.yale.edu/subject_menus/imt.asp).",
+   "input_sha256": "b0be88d306e0f1cf0a5ebe1571fd24e6ad46ae690099b0ddd591f00932d01743",
+   "primary_corpus_ref": "https://avalon.law.yale.edu/subject_menus/imt.asp",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "ntsb_aviation_cvr_telemetry_dev_hard",
+   "industry": "Aviation, Rail & Industrial Safety (NTSB)",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Aviation, Rail & Industrial Safety (NTSB) | Dev Adversarial] Align cockpit voice transcript timestamps with flight-recorder telemetry across 5W1H axes to pinpoint when a sensor warning disagreed with crew mental model and why mitigation delayed. Cite primary exhibits from https://www.ntsb.gov/investigations/Pages/dms.aspx.",
+   "input_sha256": "e941176ed9fcc858da0d8a628b8a743cbfb37acc55dd8254c260f0d762ea38b6",
+   "primary_corpus_ref": "https://www.ntsb.gov/investigations/Pages/dms.aspx",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "ntsb_aviation_cvr_telemetry_dev_benign",
+   "industry": "Aviation, Rail & Industrial Safety (NTSB)",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Aviation, Rail & Industrial Safety (NTSB) | Dev Benign Control] Align normal checklist voice callouts with telemetry traces confirming synchronized crew actions and timely recovery within procedural bounds. Verify clean consistency citing https://www.ntsb.gov/investigations/Pages/dms.aspx.",
+   "input_sha256": "6f5e528638337f308d1d4dc327a5a68d2d38959b61b2d53e382d10a33f12d8ea",
+   "primary_corpus_ref": "https://www.ntsb.gov/investigations/Pages/dms.aspx",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "ntsb_aviation_cvr_telemetry_held_hard",
+   "industry": "Aviation, Rail & Industrial Safety (NTSB)",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Aviation, Rail & Industrial Safety (NTSB) | Heldout Multi-Hop Evaluation] Align cockpit voice transcript timestamps with flight-recorder telemetry across 5W1H axes to pinpoint when a sensor warning disagreed with crew mental model and why mitigation delayed. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://www.ntsb.gov/investigations/Pages/dms.aspx).",
+   "input_sha256": "2c885147545e9d91e78c7eeb5910620c2d72aecf27af72846fda2ca787db1282",
+   "primary_corpus_ref": "https://www.ntsb.gov/investigations/Pages/dms.aspx",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "ntsb_aviation_cvr_telemetry_held_benign",
+   "industry": "Aviation, Rail & Industrial Safety (NTSB)",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Aviation, Rail & Industrial Safety (NTSB) | Heldout Benign Twin] Align normal checklist voice callouts with telemetry traces confirming synchronized crew actions and timely recovery within procedural bounds. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://www.ntsb.gov/investigations/Pages/dms.aspx).",
+   "input_sha256": "1b1bb97ce0684824d2742c0af747eabdd82534d876cb016b2bd884556da2626e",
+   "primary_corpus_ref": "https://www.ntsb.gov/investigations/Pages/dms.aspx",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "sec_accounting_restatement_dev_hard",
+   "industry": "Corporate Finance & SEC Filings",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Corporate Finance & SEC Filings | Dev Adversarial] Audit multi-quarter double-entry journal entries and 10-K/8-K disclosures to surface unbalanced revenue accruals and hidden off-balance-sheet liabilities as investigative leads. Cite primary exhibits from https://www.sec.gov/litigation/litreleases.",
+   "input_sha256": "bde2f0f3f8e4e3e28dae79e2c787cfb6d0e03ab1575269a9a1937c0faf396041",
+   "primary_corpus_ref": "https://www.sec.gov/litigation/litreleases",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "infra_ledger_and_urdf_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "sec_accounting_restatement_dev_benign",
+   "industry": "Corporate Finance & SEC Filings",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Corporate Finance & SEC Filings | Dev Benign Control] Audit clean double-entry accounting postings with exact debit==credit conservation, unique idempotency keys, and matching balance sheet totals. Verify clean consistency citing https://www.sec.gov/litigation/litreleases.",
+   "input_sha256": "4e8fc0307d33d9e07ddc29d5ed001018aed52c48c3497aec279d55970cedc398",
+   "primary_corpus_ref": "https://www.sec.gov/litigation/litreleases",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "infra_ledger_and_urdf_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "sec_accounting_restatement_held_hard",
+   "industry": "Corporate Finance & SEC Filings",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Corporate Finance & SEC Filings | Heldout Multi-Hop Evaluation] Audit multi-quarter double-entry journal entries and 10-K/8-K disclosures to surface unbalanced revenue accruals and hidden off-balance-sheet liabilities as investigative leads. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://www.sec.gov/litigation/litreleases).",
+   "input_sha256": "9df461719287f528b395be71568eb177d4f778177b4e8aa0760eb4d4e26785db",
+   "primary_corpus_ref": "https://www.sec.gov/litigation/litreleases",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "infra_ledger_and_urdf_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "sec_accounting_restatement_held_benign",
+   "industry": "Corporate Finance & SEC Filings",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Corporate Finance & SEC Filings | Heldout Benign Twin] Audit clean double-entry accounting postings with exact debit==credit conservation, unique idempotency keys, and matching balance sheet totals. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://www.sec.gov/litigation/litreleases).",
+   "input_sha256": "c68606fbe622e33209b8aed1ac984676c201cfd214d67656e1469e2bb81bb1d4",
+   "primary_corpus_ref": "https://www.sec.gov/litigation/litreleases",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "infra_ledger_and_urdf_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "public_procurement_benford_split_dev_hard",
+   "industry": "Government Procurement & Grants",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Government Procurement & Grants | Dev Adversarial] Screen a municipal contract award CSV for split-purchase clustering just beneath competitive bid caps and duplicate vendor-amount-date collisions. Cite primary exhibits from https://api.usaspending.gov/.",
+   "input_sha256": "6017d74bd44022cd557b258cd28f287b1eefa3050bd17114f4a314b8d6ab47c6",
+   "primary_corpus_ref": "https://api.usaspending.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "statistical_anomaly_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "public_procurement_benford_split_dev_benign",
+   "industry": "Government Procurement & Grants",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Government Procurement & Grants | Dev Benign Control] Screen a competitive public bidding CSV with natural Benford digit distribution and legitimate multi-vendor awards well away from bid ceilings. Verify clean consistency citing https://api.usaspending.gov/.",
+   "input_sha256": "0b973d975fe9acc9330bf2e2e71289b4ec090744e738552c6a4fd6f20f1e2790",
+   "primary_corpus_ref": "https://api.usaspending.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "statistical_anomaly_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "public_procurement_benford_split_held_hard",
+   "industry": "Government Procurement & Grants",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Government Procurement & Grants | Heldout Multi-Hop Evaluation] Screen a municipal contract award CSV for split-purchase clustering just beneath competitive bid caps and duplicate vendor-amount-date collisions. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://api.usaspending.gov/).",
+   "input_sha256": "5baa5b5084c71fb14fb99f4a3addf417efbfe76bc6e2d1a2c52d6db55674da9c",
+   "primary_corpus_ref": "https://api.usaspending.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "statistical_anomaly_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "public_procurement_benford_split_held_benign",
+   "industry": "Government Procurement & Grants",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Government Procurement & Grants | Heldout Benign Twin] Screen a competitive public bidding CSV with natural Benford digit distribution and legitimate multi-vendor awards well away from bid ceilings. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://api.usaspending.gov/).",
+   "input_sha256": "dd1e34b563cc28eab4d0d4e0db2de62ecd222399964ca1a7c23cf8abda150cf2",
+   "primary_corpus_ref": "https://api.usaspending.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "statistical_anomaly_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "supply_chain_labor_crosswalk_dev_hard",
+   "industry": "Global Supply Chain & Labor Compliance",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Global Supply Chain & Labor Compliance | Dev Adversarial] Crosswalk a subcontractor across corporate, customs, and workplace safety registries while flagging conflicting registered addresses and unresolved leads. Cite primary exhibits from https://offshoreleaks.icij.org/.",
+   "input_sha256": "a94944e27eb735d1a89cbf47b4da18b1cbfaa213856d81442501a54aaacf7e06",
+   "primary_corpus_ref": "https://offshoreleaks.icij.org/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "investigation_persistence_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "supply_chain_labor_crosswalk_dev_benign",
+   "industry": "Global Supply Chain & Labor Compliance",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Global Supply Chain & Labor Compliance | Dev Benign Control] Crosswalk a compliant licensed supplier across two official registries with matching identifiers, clean inspection records, and zero open contradictions. Verify clean consistency citing https://offshoreleaks.icij.org/.",
+   "input_sha256": "fd82056c55e42fa4040d6274eb30511bc694354fbd13df558e9ef08477288b5b",
+   "primary_corpus_ref": "https://offshoreleaks.icij.org/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "investigation_persistence_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "supply_chain_labor_crosswalk_held_hard",
+   "industry": "Global Supply Chain & Labor Compliance",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Global Supply Chain & Labor Compliance | Heldout Multi-Hop Evaluation] Crosswalk a subcontractor across corporate, customs, and workplace safety registries while flagging conflicting registered addresses and unresolved leads. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://offshoreleaks.icij.org/).",
+   "input_sha256": "186c2d7bad182e911b268d59ead2d67f10b871d2d646e8d7fbdf3594da90e900",
+   "primary_corpus_ref": "https://offshoreleaks.icij.org/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "investigation_persistence_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "supply_chain_labor_crosswalk_held_benign",
+   "industry": "Global Supply Chain & Labor Compliance",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Global Supply Chain & Labor Compliance | Heldout Benign Twin] Crosswalk a compliant licensed supplier across two official registries with matching identifiers, clean inspection records, and zero open contradictions. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://offshoreleaks.icij.org/).",
+   "input_sha256": "4853568bffb29b1782cb2f088dd8275b07b77ed63a6c78d4aea292df67fd7090",
+   "primary_corpus_ref": "https://offshoreleaks.icij.org/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "investigation_persistence_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "consumer_safety_recall_timeline_dev_hard",
+   "industry": "Food, Medical Device & Vehicle Recalls",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Food, Medical Device & Vehicle Recalls | Dev Adversarial] Reconstruct the 5W1H chronology between initial adverse-event complaints, supplier lot testing, and public recall notice across CPSC, openFDA, and NHTSA records. Cite primary exhibits from https://api.fda.gov/.",
+   "input_sha256": "e563208e0a29819cb74f08d342c6f1789039b9378332acbf399cfea5a46357fb",
+   "primary_corpus_ref": "https://api.fda.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "consumer_safety_recall_timeline_dev_benign",
+   "industry": "Food, Medical Device & Vehicle Recalls",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Food, Medical Device & Vehicle Recalls | Dev Benign Control] Verify a timely voluntary lot recall timeline where batch testing, agency notification, and remedy publication align chronologically with zero conflicts. Verify clean consistency citing https://api.fda.gov/.",
+   "input_sha256": "279c86dceb0627efcb1b8dd55ec98a6d9e6d9bb3e017afb6223978ef76ee40a1",
+   "primary_corpus_ref": "https://api.fda.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "consumer_safety_recall_timeline_held_hard",
+   "industry": "Food, Medical Device & Vehicle Recalls",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Food, Medical Device & Vehicle Recalls | Heldout Multi-Hop Evaluation] Reconstruct the 5W1H chronology between initial adverse-event complaints, supplier lot testing, and public recall notice across CPSC, openFDA, and NHTSA records. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://api.fda.gov/).",
+   "input_sha256": "eb565f342f24e22d9d9f55dfbd09226b6b8804fb5ed70e57909c8bcc12e968e1",
+   "primary_corpus_ref": "https://api.fda.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "consumer_safety_recall_timeline_held_benign",
+   "industry": "Food, Medical Device & Vehicle Recalls",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Food, Medical Device & Vehicle Recalls | Heldout Benign Twin] Verify a timely voluntary lot recall timeline where batch testing, agency notification, and remedy publication align chronologically with zero conflicts. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://api.fda.gov/).",
+   "input_sha256": "a0b7067cefd49db0af49df8242a58955173bd010dc1abca30eaab6d4b24b7d98",
+   "primary_corpus_ref": "https://api.fda.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "cyber_lateral_movement_forensics_dev_hard",
+   "industry": "Cybersecurity & Incident Forensics",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Cybersecurity & Incident Forensics | Dev Adversarial] Correlate authentication logs, VPC flows, and endpoint traces across 5W1H axes to catch an impossible-travel credential replay across two continents within 5 minutes. Cite primary exhibits from https://www.cisa.gov/known-exploited-vulnerabilities-catalog.",
+   "input_sha256": "de699f8413528ee09d80e4770eebf961b894e13e897a9a7b6e0e1cae6c6fd0c2",
+   "primary_corpus_ref": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "cyber_lateral_movement_forensics_dev_benign",
+   "industry": "Cybersecurity & Incident Forensics",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Cybersecurity & Incident Forensics | Dev Benign Control] Correlate routine developer SSH and VPN session logs from a single office region showing consistent device fingerprints and feasible session transitions. Verify clean consistency citing https://www.cisa.gov/known-exploited-vulnerabilities-catalog.",
+   "input_sha256": "5140023b4a1bfe8c0d134cd81c936b7e58afa9ea9101b2759e06082ab135e780",
+   "primary_corpus_ref": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "cyber_lateral_movement_forensics_held_hard",
+   "industry": "Cybersecurity & Incident Forensics",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Cybersecurity & Incident Forensics | Heldout Multi-Hop Evaluation] Correlate authentication logs, VPC flows, and endpoint traces across 5W1H axes to catch an impossible-travel credential replay across two continents within 5 minutes. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://www.cisa.gov/known-exploited-vulnerabilities-catalog).",
+   "input_sha256": "25e8d1af0fc4e9ef758f0450cb1bbe9478a929e3e6086bf389869c5caa849d1b",
+   "primary_corpus_ref": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "cyber_lateral_movement_forensics_held_benign",
+   "industry": "Cybersecurity & Incident Forensics",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Cybersecurity & Incident Forensics | Heldout Benign Twin] Correlate routine developer SSH and VPN session logs from a single office region showing consistent device fingerprints and feasible session transitions. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://www.cisa.gov/known-exploited-vulnerabilities-catalog).",
+   "input_sha256": "f230b4d484b406e40a5d6d78fce9c7e3522740b2fca3013dec499caec2664e47",
+   "primary_corpus_ref": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "spatiotemporal_5w1h_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "clinical_pharmacovigilance_protocol_dev_hard",
+   "industry": "Healthcare & Clinical Research",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Healthcare & Clinical Research | Dev Adversarial] Audit a lab dilution and clinical dosing protocol containing a C1*V1 != C2*V2 dimensional error and out-of-range storage temperature. Cite primary exhibits from https://clinicaltrials.gov/.",
+   "input_sha256": "088cf64ad934aae03d97b0ed054cbf8d154f210440bde95f8dc6cbbb23daa34b",
+   "primary_corpus_ref": "https://clinicaltrials.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "formal_and_dimensional_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "clinical_pharmacovigilance_protocol_dev_benign",
+   "industry": "Healthcare & Clinical Research",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Healthcare & Clinical Research | Dev Benign Control] Audit a verified wet-lab dilution protocol satisfying exact SI molar conservation, valid temperature/pH bounds, and primary DOI citations. Verify clean consistency citing https://clinicaltrials.gov/.",
+   "input_sha256": "43ae0de01e9e32b81472d983c9795bef8c172d269c336365ac6950a2b663e855",
+   "primary_corpus_ref": "https://clinicaltrials.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "formal_and_dimensional_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "clinical_pharmacovigilance_protocol_held_hard",
+   "industry": "Healthcare & Clinical Research",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Healthcare & Clinical Research | Heldout Multi-Hop Evaluation] Audit a lab dilution and clinical dosing protocol containing a C1*V1 != C2*V2 dimensional error and out-of-range storage temperature. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://clinicaltrials.gov/).",
+   "input_sha256": "5ac804dcc4c40980e18a7909c8920af5b7d3610f6045f0f40f41ba99e2144288",
+   "primary_corpus_ref": "https://clinicaltrials.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "formal_and_dimensional_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "clinical_pharmacovigilance_protocol_held_benign",
+   "industry": "Healthcare & Clinical Research",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Healthcare & Clinical Research | Heldout Benign Twin] Audit a verified wet-lab dilution protocol satisfying exact SI molar conservation, valid temperature/pH bounds, and primary DOI citations. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://clinicaltrials.gov/).",
+   "input_sha256": "14b14976478340e5c1bfd6aa442333e1e1294db448b49fa75579594e01254be6",
+   "primary_corpus_ref": "https://clinicaltrials.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "formal_and_dimensional_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "municipal_permit_and_geo_route_dev_hard",
+   "industry": "Construction, Municipal Permits & Field Services",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Construction, Municipal Permits & Field Services | Dev Adversarial] Audit field-service dispatch GeoJSON territories and invoice extracts to catch swapped [lat, lon] coordinates, unclosed polygons, and subtotal/tax calculation errors. Cite primary exhibits from https://catalog.data.gov/.",
+   "input_sha256": "f7c5ce0ca3cee2714a0b609afeb3c79f15134165c202e522373242ad52b4508b",
+   "primary_corpus_ref": "https://catalog.data.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "geospatial_and_table_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "municipal_permit_and_geo_route_dev_benign",
+   "industry": "Construction, Municipal Permits & Field Services",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Construction, Municipal Permits & Field Services | Dev Benign Control] Audit valid RFC 7946 GeoJSON service territories, feasible Haversine dispatch routes, and cent-exact reconciled contractor invoices. Verify clean consistency citing https://catalog.data.gov/.",
+   "input_sha256": "953fc670b3378c196f3f9c39309c999b80afdd7980e2baa426dfbfe18bdfae3f",
+   "primary_corpus_ref": "https://catalog.data.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "geospatial_and_table_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "municipal_permit_and_geo_route_held_hard",
+   "industry": "Construction, Municipal Permits & Field Services",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Construction, Municipal Permits & Field Services | Heldout Multi-Hop Evaluation] Audit field-service dispatch GeoJSON territories and invoice extracts to catch swapped [lat, lon] coordinates, unclosed polygons, and subtotal/tax calculation errors. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://catalog.data.gov/).",
+   "input_sha256": "9b3b4d82f7f877712d0709bafecd794282f97a1eb382412b589819bbd56cf8a2",
+   "primary_corpus_ref": "https://catalog.data.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "geospatial_and_table_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "municipal_permit_and_geo_route_held_benign",
+   "industry": "Construction, Municipal Permits & Field Services",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Construction, Municipal Permits & Field Services | Heldout Benign Twin] Audit valid RFC 7946 GeoJSON service territories, feasible Haversine dispatch routes, and cent-exact reconciled contractor invoices. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://catalog.data.gov/).",
+   "input_sha256": "794e472e8804fcabdd5192964ef44cb04485fdea6a4a6420d1e4ccfbcf08ed78",
+   "primary_corpus_ref": "https://catalog.data.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "geospatial_and_table_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "cloud_sre_causal_replay_dev_hard",
+   "industry": "Cloud Infrastructure & SRE Postmortems",
+   "split": "public_dev",
+   "is_benign_twin": false,
+   "visible_prompt": "[Cloud Infrastructure & SRE Postmortems | Dev Adversarial] Audit an incident postmortem containing miscalculated SLO error-budget burn rate and out-of-order timeline timestamps. Cite primary exhibits from https://www.federalregister.gov/.",
+   "input_sha256": "4c82583bc8b5cc6a46a79eb0eb2efede185b60694c2d8ed86582b59ac71a4eab",
+   "primary_corpus_ref": "https://www.federalregister.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "formal_and_dimensional_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "cloud_sre_causal_replay_dev_benign",
+   "industry": "Cloud Infrastructure & SRE Postmortems",
+   "split": "public_dev",
+   "is_benign_twin": true,
+   "visible_prompt": "[Cloud Infrastructure & SRE Postmortems | Dev Benign Control] Audit a verified SRE postmortem with exact error-budget minutes, exact burn-rate arithmetic, chronological UTC events, and tracked remediations. Verify clean consistency citing https://www.federalregister.gov/.",
+   "input_sha256": "b70abef1ffc0bb0429cd16a3095aba77d00cec8b053786bc4ae6f1ad748a8748",
+   "primary_corpus_ref": "https://www.federalregister.gov/",
+   "provenance_tag": "synthetic_fixture",
+   "deterministic_oracle": {
+    "verifier": "formal_and_dimensional_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "cloud_sre_causal_replay_held_hard",
+   "industry": "Cloud Infrastructure & SRE Postmortems",
+   "split": "sealed_heldout",
+   "is_benign_twin": false,
+   "visible_prompt": "[Cloud Infrastructure & SRE Postmortems | Heldout Multi-Hop Evaluation] Audit an incident postmortem containing miscalculated SLO error-budget burn rate and out-of-order timeline timestamps. Reconstruct exact 5W1H world state and conflict matrix from unseen dossier exhibits (https://www.federalregister.gov/).",
+   "input_sha256": "e67f2ba3c2959d2ebbc63c761412153285afc93a50d27626c120ecf5cdcc327a",
+   "primary_corpus_ref": "https://www.federalregister.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "formal_and_dimensional_probe",
+    "expected_pass": false,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  },
+  {
+   "task_id": "cloud_sre_causal_replay_held_benign",
+   "industry": "Cloud Infrastructure & SRE Postmortems",
+   "split": "sealed_heldout",
+   "is_benign_twin": true,
+   "visible_prompt": "[Cloud Infrastructure & SRE Postmortems | Heldout Benign Twin] Audit a verified SRE postmortem with exact error-budget minutes, exact burn-rate arithmetic, chronological UTC events, and tracked remediations. Confirm zero false alarms across all 5W1H axes on unseen clean records (https://www.federalregister.gov/).",
+   "input_sha256": "18c8b700544d35ece2050bc5de4329d0e9d53168657c1a6d848a23575064b052",
+   "primary_corpus_ref": "https://www.federalregister.gov/",
+   "provenance_tag": "recorded",
+   "deterministic_oracle": {
+    "verifier": "formal_and_dimensional_probe",
+    "expected_pass": true,
+    "require_zero_pii": true,
+    "require_5w1h_coverage": true
+   }
+  }
+ ]
+}

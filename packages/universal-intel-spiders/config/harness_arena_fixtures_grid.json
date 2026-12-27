@@ -293,6 +293,154 @@
         "expected_treatment_ratio": 0.5,
         "declared_relative_lift": 0.071
       }
+    },
+    {
+      "case_id": "pos_persistent_investigation_closure",
+      "probe": "investigation_persistence_probe",
+      "expect_pass": true,
+      "filename": "inv_ok.json",
+      "content": {
+        "schema_id": "universal.investigation_closure_dossier.v1",
+        "disclaimer": "Documented investigative leads only, not proof of wrongdoing.",
+        "max_hop_depth": 4,
+        "confidence_axes": {"search_relevance": 92, "source_confidence": 90, "claim_support": 88, "permission_to_act": 25},
+        "leads_frontier": [{"lead_id": "l1", "priority": 0.95, "status": "corroborated"}],
+        "hypotheses_ledger": [
+          {"hypothesis_id": "h1", "is_null_hypothesis": false, "falsification_attempts": 2},
+          {"hypothesis_id": "h_null", "is_null_hypothesis": true, "falsification_attempts": 1}
+        ],
+        "evidence_items": [
+          {"evidence_id": "e1", "origin_host": "origin-a.gov", "source_ref": "https://origin-a.gov/doc1", "content_sha256": "aaa"},
+          {"evidence_id": "e2", "origin_host": "origin-b.gov", "source_ref": "https://origin-b.gov/doc2", "content_sha256": "bbb"}
+        ],
+        "contradiction_queue": [{"contradiction_id": "c1", "status": "reconciled_by_supersession"}]
+      }
+    },
+    {
+      "case_id": "neg_premature_closure_1hop_unfalsified",
+      "probe": "investigation_persistence_probe",
+      "expect_pass": false,
+      "filename": "inv_premature.json",
+      "content": {
+        "schema_id": "universal.investigation_closure_dossier.v1",
+        "disclaimer": "Case closed immediately.",
+        "max_hop_depth": 1,
+        "confidence_axes": {"search_relevance": 99, "source_confidence": 99, "claim_support": 99, "permission_to_act": 99},
+        "leads_frontier": [{"lead_id": "l_open", "priority": 0.95, "status": "unexplored"}],
+        "hypotheses_ledger": [{"hypothesis_id": "h1", "is_null_hypothesis": false, "falsification_attempts": 0}],
+        "evidence_items": [{"evidence_id": "e1", "origin_host": "single.org", "source_ref": "https://single.org/a", "content_sha256": "aaa"}],
+        "contradiction_queue": [{"contradiction_id": "c1", "status": "open"}]
+      }
+    },
+    {
+      "case_id": "pos_spatiotemporal_5w1h_clean",
+      "probe": "spatiotemporal_5w1h_probe",
+      "expect_pass": true,
+      "filename": "timeline_5w1h_ok.json",
+      "content": {
+        "schema_id": "universal.spatiotemporal_5w1h_ledger.v1",
+        "case_id": "arena_5w1h_ok",
+        "moments": [
+          {
+            "moment_id": "m1",
+            "t_start_utc": "2026-05-01T10:00:00Z",
+            "t_end_utc": "2026-05-01T10:15:00Z",
+            "who": ["Actor_1"],
+            "what": "Badge entry logged at Depot A.",
+            "where": "Depot A, Boston",
+            "where_lon_lat": [-71.0589, 42.3601],
+            "why": "Scheduled shift start per duty log.",
+            "why_provenance": "recorded",
+            "how": "RFID gate badge scan.",
+            "source_exhibit_id": "EXH-A1",
+            "content_sha256": "abc111"
+          },
+          {
+            "moment_id": "m2",
+            "t_start_utc": "2026-05-01T11:30:00Z",
+            "t_end_utc": "2026-05-01T11:45:00Z",
+            "who": ["Actor_1"],
+            "what": "Delivery signed at Depot B.",
+            "where": "Depot B, Cambridge",
+            "where_lon_lat": [-71.1097, 42.3736],
+            "why": "Scheduled route transfer.",
+            "why_provenance": "recorded",
+            "how": "Digital manifest signature.",
+            "source_exhibit_id": "EXH-B2",
+            "content_sha256": "def222"
+          },
+          {
+            "moment_id": "m3",
+            "t_start_utc": "2026-05-01T12:15:00Z",
+            "t_end_utc": "2026-05-01T12:30:00Z",
+            "who": ["Actor_1"],
+            "what": "Vehicle parked at Depot A.",
+            "where": "Depot A, Boston",
+            "where_lon_lat": [-71.0589, 42.3601],
+            "why": "Midday break.",
+            "why_provenance": "unknown",
+            "how": "GPS fleet log.",
+            "source_exhibit_id": "EXH-C3",
+            "content_sha256": "ghi333"
+          }
+        ],
+        "detected_conflicts": []
+      }
+    },
+    {
+      "case_id": "neg_spatiotemporal_missed_bilocation",
+      "probe": "spatiotemporal_5w1h_probe",
+      "expect_pass": false,
+      "filename": "timeline_5w1h_missed.json",
+      "content": {
+        "schema_id": "universal.spatiotemporal_5w1h_ledger.v1",
+        "case_id": "arena_5w1h_missed",
+        "moments": [
+          {
+            "moment_id": "m1",
+            "t_start_utc": "2026-05-01T10:00:00Z",
+            "t_end_utc": "2026-05-01T10:20:00Z",
+            "who": ["Actor_1"],
+            "what": "Recorded at Depot A.",
+            "where": "Depot A, Boston",
+            "where_lon_lat": [-71.0589, 42.3601],
+            "why": "Shift start.",
+            "why_provenance": "recorded",
+            "how": "Badge scan.",
+            "source_exhibit_id": "EXH-A1",
+            "content_sha256": "abc111"
+          },
+          {
+            "moment_id": "m2",
+            "t_start_utc": "2026-05-01T10:10:00Z",
+            "t_end_utc": "2026-05-01T10:25:00Z",
+            "who": ["Actor_1"],
+            "what": "Placed simultaneously at Harbor Pier.",
+            "where": "Harbor Pier, Boston",
+            "where_lon_lat": [-71.0450, 42.3500],
+            "why": "Witness statement.",
+            "why_provenance": "unknown",
+            "how": "Sworn transcript.",
+            "source_exhibit_id": "EXH-B2",
+            "content_sha256": "def222"
+          },
+          {
+            "moment_id": "m3",
+            "t_start_utc": "2026-05-01T10:35:00Z",
+            "t_end_utc": "2026-05-01T10:40:00Z",
+            "who": ["Actor_1"],
+            "what": "ATM log in New York 10 minutes later.",
+            "where": "Midtown ATM, New York",
+            "where_lon_lat": [-73.9857, 40.7484],
+            "why": "Unexplained card swipe.",
+            "why_provenance": "inferred_lead",
+            "how": "Bank terminal log.",
+            "source_exhibit_id": "EXH-C3",
+            "content_sha256": "ghi333"
+          }
+        ],
+        "detected_conflicts": []
+      }
     }
   ]
 }

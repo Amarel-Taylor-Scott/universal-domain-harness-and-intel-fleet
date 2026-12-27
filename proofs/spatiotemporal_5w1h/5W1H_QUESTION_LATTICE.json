@@ -1,0 +1,246 @@
+{
+ "schema_id": "universal.five_w_one_h_question_lattice.v1",
+ "generated_at": "2026-12-27T06:48:05Z",
+ "case_id": "case_5w1h_public_trial_alibi_01",
+ "total_questions": 24,
+ "contradicted_questions": 6,
+ "open_unknown_questions": 1,
+ "detected_conflicts": [
+  {
+   "conflict_kind": "bilocation_overlap",
+   "actor": "Subject_B",
+   "moment_a": "M01",
+   "moment_b": "M02",
+   "where_a": "Pier 7 Cold Storage, Boston, MA",
+   "where_b": "South End Diner, Boston, MA",
+   "detail": "Actor Subject_B placed at distinct locations simultaneously."
+  },
+  {
+   "conflict_kind": "impossible_travel_speed",
+   "actor": "Subject_B",
+   "moment_a": "M02",
+   "moment_b": "M03",
+   "distance_km": 299.9463,
+   "required_kmh": 1384.3677,
+   "detail": "Actor Subject_B required 1384.3677 km/h across 299.9463 km."
+  }
+ ],
+ "questions": [
+  {
+   "moment_id": "M01",
+   "timestamp_utc": "2026-06-14T21:00:00Z",
+   "axis": "who",
+   "question": "At 2026-06-14T21:00:00Z, WHO applies to moment M01?",
+   "recorded_answer": "Witness_Alpha, Subject_B",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-001-BADGE-LOG"
+  },
+  {
+   "moment_id": "M01",
+   "timestamp_utc": "2026-06-14T21:00:00Z",
+   "axis": "what",
+   "question": "At 2026-06-14T21:00:00Z, WHAT applies to moment M01?",
+   "recorded_answer": "RFID badge scan and camera entry logged at Pier 7 Cold Storage Gate.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-001-BADGE-LOG"
+  },
+  {
+   "moment_id": "M01",
+   "timestamp_utc": "2026-06-14T21:00:00Z",
+   "axis": "where",
+   "question": "At 2026-06-14T21:00:00Z, WHERE applies to moment M01?",
+   "recorded_answer": "Pier 7 Cold Storage, Boston, MA",
+   "status": "contradicted_needs_reconciliation",
+   "source_exhibit_id": "EXH-001-BADGE-LOG"
+  },
+  {
+   "moment_id": "M01",
+   "timestamp_utc": "2026-06-14T21:00:00Z",
+   "axis": "when",
+   "question": "At 2026-06-14T21:00:00Z, WHEN applies to moment M01?",
+   "recorded_answer": "2026-06-14T21:00:00Z..2026-06-14T21:22:00Z",
+   "status": "contradicted_needs_reconciliation",
+   "source_exhibit_id": "EXH-001-BADGE-LOG"
+  },
+  {
+   "moment_id": "M01",
+   "timestamp_utc": "2026-06-14T21:00:00Z",
+   "axis": "why",
+   "question": "At 2026-06-14T21:00:00Z, WHY applies to moment M01?",
+   "recorded_answer": "Scheduled night inventory inspection per signed dispatch sheet.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-001-BADGE-LOG"
+  },
+  {
+   "moment_id": "M01",
+   "timestamp_utc": "2026-06-14T21:00:00Z",
+   "axis": "how",
+   "question": "At 2026-06-14T21:00:00Z, HOW applies to moment M01?",
+   "recorded_answer": "Proximity badge #8821 swiped on Gate B reader plus CCTV frame stamp.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-001-BADGE-LOG"
+  },
+  {
+   "moment_id": "M02",
+   "timestamp_utc": "2026-06-14T21:12:00Z",
+   "axis": "who",
+   "question": "At 2026-06-14T21:12:00Z, WHO applies to moment M02?",
+   "recorded_answer": "Subject_B",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-002-TRANSCRIPT"
+  },
+  {
+   "moment_id": "M02",
+   "timestamp_utc": "2026-06-14T21:12:00Z",
+   "axis": "what",
+   "question": "At 2026-06-14T21:12:00Z, WHAT applies to moment M02?",
+   "recorded_answer": "Sworn alibi witness testimony claims Subject_B remained continuously inside South End Diner.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-002-TRANSCRIPT"
+  },
+  {
+   "moment_id": "M02",
+   "timestamp_utc": "2026-06-14T21:12:00Z",
+   "axis": "where",
+   "question": "At 2026-06-14T21:12:00Z, WHERE applies to moment M02?",
+   "recorded_answer": "South End Diner, Boston, MA",
+   "status": "contradicted_needs_reconciliation",
+   "source_exhibit_id": "EXH-002-TRANSCRIPT"
+  },
+  {
+   "moment_id": "M02",
+   "timestamp_utc": "2026-06-14T21:12:00Z",
+   "axis": "when",
+   "question": "At 2026-06-14T21:12:00Z, WHEN applies to moment M02?",
+   "recorded_answer": "2026-06-14T21:12:00Z..2026-06-14T21:35:00Z",
+   "status": "contradicted_needs_reconciliation",
+   "source_exhibit_id": "EXH-002-TRANSCRIPT"
+  },
+  {
+   "moment_id": "M02",
+   "timestamp_utc": "2026-06-14T21:12:00Z",
+   "axis": "why",
+   "question": "At 2026-06-14T21:12:00Z, WHY applies to moment M02?",
+   "recorded_answer": "Unverified alibi testimony; motive for discrepancy not established.",
+   "status": "open_unknown_lead",
+   "source_exhibit_id": "EXH-002-TRANSCRIPT"
+  },
+  {
+   "moment_id": "M02",
+   "timestamp_utc": "2026-06-14T21:12:00Z",
+   "axis": "how",
+   "question": "At 2026-06-14T21:12:00Z, HOW applies to moment M02?",
+   "recorded_answer": "Verbatim trial transcript Q&A lines 412-438.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-002-TRANSCRIPT"
+  },
+  {
+   "moment_id": "M03",
+   "timestamp_utc": "2026-06-14T21:48:00Z",
+   "axis": "who",
+   "question": "At 2026-06-14T21:48:00Z, WHO applies to moment M03?",
+   "recorded_answer": "Subject_B",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-003-BANK-TOLL"
+  },
+  {
+   "moment_id": "M03",
+   "timestamp_utc": "2026-06-14T21:48:00Z",
+   "axis": "what",
+   "question": "At 2026-06-14T21:48:00Z, WHAT applies to moment M03?",
+   "recorded_answer": "Toll transponder and ATM cash withdrawal logged in Midtown Manhattan.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-003-BANK-TOLL"
+  },
+  {
+   "moment_id": "M03",
+   "timestamp_utc": "2026-06-14T21:48:00Z",
+   "axis": "where",
+   "question": "At 2026-06-14T21:48:00Z, WHERE applies to moment M03?",
+   "recorded_answer": "Midtown Bank ATM, New York, NY",
+   "status": "contradicted_needs_reconciliation",
+   "source_exhibit_id": "EXH-003-BANK-TOLL"
+  },
+  {
+   "moment_id": "M03",
+   "timestamp_utc": "2026-06-14T21:48:00Z",
+   "axis": "when",
+   "question": "At 2026-06-14T21:48:00Z, WHEN applies to moment M03?",
+   "recorded_answer": "2026-06-14T21:48:00Z..2026-06-14T21:52:00Z",
+   "status": "contradicted_needs_reconciliation",
+   "source_exhibit_id": "EXH-003-BANK-TOLL"
+  },
+  {
+   "moment_id": "M03",
+   "timestamp_utc": "2026-06-14T21:48:00Z",
+   "axis": "why",
+   "question": "At 2026-06-14T21:48:00Z, WHY applies to moment M03?",
+   "recorded_answer": "Possible cloned card or second-driver handoff requiring bank CCTV reconciliation.",
+   "status": "inferred_needs_corroboration",
+   "source_exhibit_id": "EXH-003-BANK-TOLL"
+  },
+  {
+   "moment_id": "M03",
+   "timestamp_utc": "2026-06-14T21:48:00Z",
+   "axis": "how",
+   "question": "At 2026-06-14T21:48:00Z, HOW applies to moment M03?",
+   "recorded_answer": "EMV chip card log plus electronic toll gantry capture.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-003-BANK-TOLL"
+  },
+  {
+   "moment_id": "M04",
+   "timestamp_utc": "2026-06-14T22:05:00Z",
+   "axis": "who",
+   "question": "At 2026-06-14T22:05:00Z, WHO applies to moment M04?",
+   "recorded_answer": "Witness_Alpha",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-004-SENSOR"
+  },
+  {
+   "moment_id": "M04",
+   "timestamp_utc": "2026-06-14T22:05:00Z",
+   "axis": "what",
+   "question": "At 2026-06-14T22:05:00Z, WHAT applies to moment M04?",
+   "recorded_answer": "Night supervisor filed cold-storage temperature excursion ticket.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-004-SENSOR"
+  },
+  {
+   "moment_id": "M04",
+   "timestamp_utc": "2026-06-14T22:05:00Z",
+   "axis": "where",
+   "question": "At 2026-06-14T22:05:00Z, WHERE applies to moment M04?",
+   "recorded_answer": "Pier 7 Cold Storage, Boston, MA",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-004-SENSOR"
+  },
+  {
+   "moment_id": "M04",
+   "timestamp_utc": "2026-06-14T22:05:00Z",
+   "axis": "when",
+   "question": "At 2026-06-14T22:05:00Z, WHEN applies to moment M04?",
+   "recorded_answer": "2026-06-14T22:05:00Z..2026-06-14T22:18:00Z",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-004-SENSOR"
+  },
+  {
+   "moment_id": "M04",
+   "timestamp_utc": "2026-06-14T22:05:00Z",
+   "axis": "why",
+   "question": "At 2026-06-14T22:05:00Z, WHY applies to moment M04?",
+   "recorded_answer": "Automated sensor alarm crossed +4C threshold.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-004-SENSOR"
+  },
+  {
+   "moment_id": "M04",
+   "timestamp_utc": "2026-06-14T22:05:00Z",
+   "axis": "how",
+   "question": "At 2026-06-14T22:05:00Z, HOW applies to moment M04?",
+   "recorded_answer": "HVAC telemetry portal timestamped ticket #T-9941.",
+   "status": "answered_recorded",
+   "source_exhibit_id": "EXH-004-SENSOR"
+  }
+ ]
+}

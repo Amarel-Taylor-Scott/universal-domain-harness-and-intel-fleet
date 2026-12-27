@@ -18,8 +18,10 @@ if str(PKG_ROOT) not in sys.path:
 
 from src.advanced_systems_probes import (
     run_infra_ledger_and_urdf_probe,
+    run_investigation_persistence_probe,
     run_ir_stats_and_differential_probe,
 )
+from src.persistent_investigator import InvestigationStateStore, evaluate_case_transition
 from src.domain_verification_probes import (
     run_accessibility_and_action_probe,
     run_commercial_arithmetic_probe,
@@ -55,6 +57,13 @@ from src.meta_learning_factory import (
     synthesize_validated_skills,
 )
 from src.relation_atlas import RelationLensRegistry, build_directory_atlas, explore_topic_relations
+from src.spatiotemporal_5w1h_engine import (
+    build_multi_industry_5w1h_benchmark_suite,
+    detect_spatiotemporal_conflicts,
+    generate_5w1h_question_lattice,
+    query_world_state_at,
+    run_spatiotemporal_5w1h_probe,
+)
 from src.variation_compiler import VariationAxisRegistry, compile_variation
 
 
@@ -469,6 +478,101 @@ TOOLS_MANIFEST: list[dict[str, Any]] = [
             "required": ["target_path"],
         },
     },
+    {
+        "name": "harness_case_init_and_add_lead",
+        "description": "Create or resume a crash-safe SQLite WAL persistent investigation case, seed competing + null hypotheses (ACH), and enqueue spawnable multi-hop leads.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "db_path": {"type": "string"},
+                "case_id": {"type": "string"},
+                "scope_id": {"type": "string"},
+                "title": {"type": "string"},
+                "question": {"type": "string"},
+                "hypotheses": {"type": "array"},
+                "leads": {"type": "array"},
+            },
+            "required": ["case_id", "title", "question"],
+        },
+    },
+    {
+        "name": "harness_case_record_evidence_and_contradiction",
+        "description": "Persist SHA-256 content-addressed exhibits, record hypothesis falsification attempts, log contradictions (auto-spawning reconciliation leads), or register dead ends.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "db_path": {"type": "string"},
+                "case_id": {"type": "string"},
+                "evidence_items": {"type": "array"},
+                "contradictions": {"type": "array"},
+                "dead_ends": {"type": "array"},
+            },
+            "required": ["case_id"],
+        },
+    },
+    {
+        "name": "harness_case_compile_wakeup_packet",
+        "description": "Compile a stateless fresh-context CASE_WAKEUP_PACKET.md from SQLite (top open frontier leads, ACH matrix, open contradictions, dead ends, and stall-recovery escalation rung).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "db_path": {"type": "string"},
+                "case_id": {"type": "string"},
+                "out_dir": {"type": "string"},
+                "stall_reason": {"type": "string"},
+            },
+            "required": ["case_id"],
+        },
+    },
+    {
+        "name": "harness_case_poll_watchlists",
+        "description": "Poll parked status=watching leads (local files or HTTPS URLs), detect SHA-256 diffs, append superseded_by evidence, and automatically reopen cases on new evidence.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "db_path": {"type": "string"},
+                "case_id": {"type": "string"},
+                "force_due": {"type": "boolean"},
+            },
+            "required": ["case_id"],
+        },
+    },
+    {
+        "name": "harness_audit_investigation_persistence",
+        "description": "Run Probe #29 anti-premature-closure gate (min hops, independent origins, null+rival falsification, drained frontier, reconciled contradictions, 4-axis confidence) and emit transition decision.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "db_path": {"type": "string"},
+                "case_id": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "harness_5w1h_world_state_and_audit",
+        "description": "Reconstruct exact Who/What/Where/When/Why/How world state at any UTC moment, detect bilocation & Haversine impossible-travel conflicts, build the 6-axis 5W1H question lattice, and run Probe #30.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "target_time_utc": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_build_multi_industry_5w1h_benchmark",
+        "description": "Compile a 48-task, 12-industry, zero-contamination 5W1H & real-case investigation benchmark suite (criminal transcripts, exonerations, NTSB, SEC, procurement, recalls, cyber, clinical, SRE) with benign twins.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "out_dir": {"type": "string"},
+            },
+        },
+    },
 ]
 
 
@@ -484,6 +588,8 @@ class HarnessMcpServer:
         self.meta_cfg = json.loads((PKG_ROOT / "config" / "meta_learning_grid.json").read_text(encoding="utf-8"))
         self.rubric_cfg = json.loads((PKG_ROOT / "config" / "jagged_frontier_rubrics_grid.json").read_text(encoding="utf-8"))
         self.spatial_cfg = json.loads((PKG_ROOT / "config" / "media_to_spatial_grid.json").read_text(encoding="utf-8"))
+        self.inv_persist_cfg = json.loads((PKG_ROOT / "config" / "investigation_persistence_grid.json").read_text(encoding="utf-8"))
+        self.real_case_corpus_cfg = json.loads((PKG_ROOT / "config" / "real_case_corpus_grid.json").read_text(encoding="utf-8"))
         self.engine = UniversalHarnessEngine(self.grid, self.registry)
         self.default_profile = os.environ.get("UNIVERSAL_HARNESS_DEFAULT_PROFILE", "teleion-harness")
 
@@ -747,6 +853,132 @@ class HarnessMcpServer:
         if name == "harness_audit_ir_ab_or_kernel":
             o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_domain_probes")))
             return run_ir_stats_and_differential_probe(Path(str(args["target_path"])), o_dir, self.grid)
+        if name == "harness_case_init_and_add_lead":
+            db_p = Path(str(args.get("db_path") or (PKG_ROOT / "state" / "persistent_cases.sqlite")))
+            store = InvestigationStateStore(db_p, self.grid)
+            try:
+                cid = str(args["case_id"])
+                case_rec = store.ensure_case(cid, str(args.get("scope_id") or f"case_{cid}"), str(args["title"]), str(args["question"]))
+                h_added = [
+                    store.add_hypothesis(
+                        cid,
+                        str(h["hypothesis_id"]),
+                        str(h["statement"]),
+                        is_null_hypothesis=bool(h.get("is_null_hypothesis", False)),
+                        support_score=h.get("support_score"),
+                        disconfirm_score=int(h.get("disconfirm_score") or 0),
+                        open_unknowns=int(h.get("open_unknowns") if h.get("open_unknowns") is not None else 1),
+                    )
+                    for h in list(args.get("hypotheses") or [])
+                ]
+                l_added = [
+                    store.add_lead(
+                        cid,
+                        str(l["lead_id"]),
+                        str(l.get("lead_kind") or "primary_source"),
+                        str(l["summary"]),
+                        target_ref=str(l.get("target_ref") or ""),
+                        parent_lead_id=str(l.get("parent_lead_id") or ""),
+                        hop_depth=int(l.get("hop_depth") or 1),
+                        priority=float(l.get("priority") or 1.0),
+                        status=str(l.get("status") or "unexplored"),
+                        watch_sha256=str(l.get("watch_sha256") or ""),
+                    )
+                    for l in list(args.get("leads") or [])
+                ]
+                return {"ok": True, "case": case_rec, "hypotheses_added": len(h_added), "leads_added": len(l_added)}
+            finally:
+                store.close()
+        if name == "harness_case_record_evidence_and_contradiction":
+            db_p = Path(str(args.get("db_path") or (PKG_ROOT / "state" / "persistent_cases.sqlite")))
+            store = InvestigationStateStore(db_p, self.grid)
+            try:
+                cid = str(args["case_id"])
+                ev_n = 0
+                for ev in list(args.get("evidence_items") or []):
+                    store.record_evidence(
+                        cid,
+                        str(ev["evidence_id"]),
+                        str(ev["source_ref"]),
+                        str(ev["statement"]),
+                        provenance_tag=str(ev.get("provenance_tag") or "recorded"),
+                        lead_id=str(ev.get("lead_id") or ""),
+                        excerpt_ref=str(ev.get("excerpt_ref") or ""),
+                        raw_content=str(ev.get("raw_content") or ""),
+                        supersedes_evidence_id=str(ev.get("supersedes_evidence_id") or ""),
+                        origin_host=str(ev.get("origin_host") or ""),
+                    )
+                    ev_n += 1
+                c_n = 0
+                for c in list(args.get("contradictions") or []):
+                    store.record_contradiction(
+                        cid,
+                        str(c["contradiction_id"]),
+                        str(c["evidence_a_id"]),
+                        str(c["evidence_b_id"]),
+                        str(c["description"]),
+                        hop_depth=int(c.get("hop_depth") or 1),
+                    )
+                    c_n += 1
+                d_n = 0
+                for d in list(args.get("dead_ends") or []):
+                    store.record_dead_end(
+                        cid,
+                        str(d["dead_end_id"]),
+                        str(d["query_or_target"]),
+                        str(d["reason"]),
+                        strategy_used=str(d.get("strategy_used") or ""),
+                        hop_depth=int(d.get("hop_depth") or 1),
+                    )
+                    d_n += 1
+                return {"ok": True, "evidence_recorded": ev_n, "contradictions_recorded": c_n, "dead_ends_recorded": d_n}
+            finally:
+                store.close()
+        if name == "harness_case_compile_wakeup_packet":
+            db_p = Path(str(args.get("db_path") or (PKG_ROOT / "state" / "persistent_cases.sqlite")))
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_case_wakeup")))
+            store = InvestigationStateStore(db_p, self.grid)
+            try:
+                return store.compile_wakeup_packet(
+                    str(args["case_id"]),
+                    o_dir,
+                    persistence_cfg=self.inv_persist_cfg,
+                    stall_reason=str(args.get("stall_reason") or ""),
+                )
+            finally:
+                store.close()
+        if name == "harness_case_poll_watchlists":
+            db_p = Path(str(args.get("db_path") or (PKG_ROOT / "state" / "persistent_cases.sqlite")))
+            store = InvestigationStateStore(db_p, self.grid)
+            try:
+                return store.poll_watchlist_targets(str(args["case_id"]), force_due=bool(args.get("force_due", False)))
+            finally:
+                store.close()
+        if name == "harness_audit_investigation_persistence":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_investigation_gate")))
+            if args.get("target_path"):
+                return run_investigation_persistence_probe(Path(str(args["target_path"])), o_dir, self.grid)
+            db_p = Path(str(args.get("db_path") or (PKG_ROOT / "state" / "persistent_cases.sqlite")))
+            store = InvestigationStateStore(db_p, self.grid)
+            try:
+                return evaluate_case_transition(store, str(args["case_id"]), o_dir, self.grid)
+            finally:
+                store.close()
+        if name == "harness_5w1h_world_state_and_audit":
+            tgt = Path(str(args["target_path"]))
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_5w1h_audit")))
+            doc = json.loads(tgt.read_text(encoding="utf-8"))
+            out: dict[str, Any] = {
+                "probe_result": run_spatiotemporal_5w1h_probe(tgt, o_dir, self.grid),
+                "detected_conflicts": detect_spatiotemporal_conflicts(doc, self.grid),
+                "question_lattice": generate_5w1h_question_lattice(doc, self.grid),
+            }
+            if args.get("target_time_utc"):
+                out["world_state_snapshot"] = query_world_state_at(doc, str(args["target_time_utc"]))
+            return out
+        if name == "harness_build_multi_industry_5w1h_benchmark":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "generated_artifacts" / "real_case_benchmarks")))
+            return build_multi_industry_5w1h_benchmark_suite(self.real_case_corpus_cfg, o_dir, self.grid)
         raise KeyError(f"Unknown tool: {name}")
 
     def serve_stdio(self) -> int:

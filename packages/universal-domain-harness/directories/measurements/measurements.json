@@ -252,6 +252,24 @@
   "confidence": 85
  },
  {
+  "id": "probe:investigation_persistence_probe",
+  "title": "Investigation Persistence Probe",
+  "kind": "verifier",
+  "summary": "Headless Maker != Checker verification measurement probe 'investigation_persistence_probe' for automated benchmark evaluation (Multi-day crash-safe investigator backed by InvestigationStateStore SQLite WAL (spawnable leads_frontier, ACH competing hypotheses + null hypothesis, SHA-256 exhibits, contradiction queue, dead-end registry, and stateless wakeup packets) gated by investigation_persistence_probe.).",
+  "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "probe:spatiotemporal_5w1h_probe",
+  "title": "Spatiotemporal 5W1H Probe",
+  "kind": "verifier",
+  "summary": "Headless Maker != Checker verification measurement probe 'spatiotemporal_5w1h_probe' for automated benchmark evaluation (Spatiotemporal world-state investigator modeling Who, What, Where (with WGS84 coords), When, Why (recorded vs inferred_lead), and How at every moment in time, automatically flagging overlapping bilocation and Haversine impossible-travel alibi conflicts and generating 6-axis Question Lattices.).",
+  "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
   "id": "metric_axis:http_timeout_seconds",
   "title": "Grid Metric Axis: http_timeout_seconds",
   "kind": "metric",
@@ -1930,6 +1948,150 @@
   "title": "Grid Metric Axis: kernel_max_abs_err",
   "kind": "metric",
   "summary": "Bounded float_range evaluation metric and measurement threshold: low=1e-06, active=0.001, high=0.05.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_min_hop_depth",
+  "title": "Grid Metric Axis: inv_min_hop_depth",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=2, active=3, high=12.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_min_independent_origins",
+  "title": "Grid Metric Axis: inv_min_independent_origins",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=2, active=2, high=6.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_min_hypotheses",
+  "title": "Grid Metric Axis: inv_min_hypotheses",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=2, active=2, high=10.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_min_falsification_attempts",
+  "title": "Grid Metric Axis: inv_min_falsification_attempts",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=1, active=1, high=10.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_high_priority_lead_floor",
+  "title": "Grid Metric Axis: inv_high_priority_lead_floor",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.5, active=0.7, high=1.0.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_wakeup_top_leads",
+  "title": "Grid Metric Axis: inv_wakeup_top_leads",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=3, active=8, high=25.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_lead_lease_seconds",
+  "title": "Grid Metric Axis: inv_lead_lease_seconds",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=60, active=1800, high=14400.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_default_watch_interval_seconds",
+  "title": "Grid Metric Axis: inv_default_watch_interval_seconds",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=300, active=86400, high=2592000.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_reconcile_lead_priority",
+  "title": "Grid Metric Axis: inv_reconcile_lead_priority",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.8, active=0.95, high=1.0.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_reopen_delta_priority",
+  "title": "Grid Metric Axis: inv_reopen_delta_priority",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.85, active=0.98, high=1.0.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_default_hypothesis_score",
+  "title": "Grid Metric Axis: inv_default_hypothesis_score",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=20, active=50, high=80.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:inv_max_dead_ends_in_wakeup",
+  "title": "Grid Metric Axis: inv_max_dead_ends_in_wakeup",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=5, active=15, high=50.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:seconds_per_hour",
+  "title": "Grid Metric Axis: seconds_per_hour",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=3600.0, active=3600.0, high=3600.0.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:five_w_one_h_min_moments",
+  "title": "Grid Metric Axis: five_w_one_h_min_moments",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=2, active=3, high=500.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:five_w_one_h_max_travel_kmh",
+  "title": "Grid Metric Axis: five_w_one_h_max_travel_kmh",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=80.0, active=900.0, high=1200.0.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:five_w_one_h_min_travel_gap_km",
+  "title": "Grid Metric Axis: five_w_one_h_min_travel_gap_km",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.5, active=5.0, high=100.0.",
   "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
   "provenance_tag": "recorded",
   "confidence": 70

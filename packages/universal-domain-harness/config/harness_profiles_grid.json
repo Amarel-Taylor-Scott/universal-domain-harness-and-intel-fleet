@@ -2156,6 +2156,282 @@
         "allow_private_tenant_leak": false,
         "default_topic": "vendor-contracts-and-slas"
       }
+    },
+    "profile_persistent_case_engine": {
+      "alias": "open-persistent-case-engine",
+      "display_name": "OpenPersistentCaseEngine Multi-Hop SQLite Frontier & ACH Investigator",
+      "summary": "Multi-day crash-safe investigator backed by InvestigationStateStore SQLite WAL (spawnable leads_frontier, ACH competing hypotheses + null hypothesis, SHA-256 exhibits, contradiction queue, dead-end registry, and stateless wakeup packets) gated by investigation_persistence_probe.",
+      "preflight_queries": [
+        "Analysis of Competing Hypotheses ACH falsification methodology",
+        "multi-hop investigation premature closure prevention PIU-Bench",
+        "SQLite WAL durable frontier queue crash recovery",
+        "primary source triangulation four-axis confidence calibration"
+      ],
+      "ask_template": "execute persistent multi-hop investigation for {task} maintaining SQLite lead frontier ACH matrix and anti-premature-closure verification",
+      "verifiers": ["investigation_persistence_probe", "policy_and_code_probe"],
+      "required_deliverables": ["investigation_closure_dossier_json", "case_wakeup_packet_md", "persistence_gate_receipt"],
+      "synthesis_rules": [
+        "Never close a case before reaching min_hop_depth, triangulating across >= 2 independent primary origins, testing H_null and rival hypotheses, draining high-priority leads, and reconciling contradictions.",
+        "Compile fresh-context CASE_WAKEUP_PACKET.md across multi-day passes so hop 100 never suffers context decay."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": false,
+        "allow_private_tenant_leak": false,
+        "default_topic": "persistent-case-investigation"
+      }
+    },
+    "profile_hypothesis_falsifier": {
+      "alias": "open-redteam-falsifier",
+      "display_name": "OpenRedTeamFalsifier Devil's Advocate & Contradiction Hunter Harness",
+      "summary": "Adversarial investigative specialist solely tasked with falsifying the current leading hypothesis, testing explicit Null/Opposite hypotheses, filing disagrees_with contradictions, and auto-spawning reconciliation leads.",
+      "preflight_queries": [
+        "red team falsification confirmation bias counter-evidence",
+        "disconfirming evidence contradiction graph disagrees_with",
+        "opposite hypothesis testing scientific skepticism",
+        "null hypothesis base rate comparison forensic review"
+      ],
+      "ask_template": "red-team and attempt to falsify leading hypotheses for {task} by hunting disconfirming primary records and contradictions",
+      "verifiers": ["investigation_persistence_probe", "policy_and_code_probe"],
+      "required_deliverables": ["falsification_ledger_json", "contradiction_queue_receipt"],
+      "synthesis_rules": [
+        "Actively seek primary sources that disprove the leading hypothesis rather than confirming it.",
+        "Record every failed falsification query in dead_end_registry so future hops try distinct angles."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": false,
+        "allow_private_tenant_leak": false,
+        "default_topic": "hypothesis-falsification"
+      }
+    },
+    "profile_temporal_watchlist_sentinel": {
+      "alias": "open-watchlist-diff-sentinel",
+      "display_name": "OpenWatchlistDiffSentinel Multi-Week SHA-256 Event Re-Opener Harness",
+      "summary": "Long-horizon temporal monitoring harness that parks waiting leads (dockets, pricing pages, filings, FOIA clocks, local folders) in status=watching, computes periodic SHA-256 diffs, records bi-temporal superseded_by evidence, and automatically re-opens cases when facts change.",
+      "preflight_queries": [
+        "bi-temporal evidence supersession SHA-256 diff monitoring",
+        "polite web change detection robots.txt conditional GET",
+        "FOIA 20 business day response clock tracking",
+        "event driven case reopening watchlist pipeline"
+      ],
+      "ask_template": "configure and audit multi-week watchlist monitoring and SHA-256 auto-reopen triggers for {task}",
+      "verifiers": ["investigation_persistence_probe", "policy_and_code_probe"],
+      "required_deliverables": ["watchlist_poll_receipt_json", "reopened_delta_leads"],
+      "synthesis_rules": [
+        "Strictly obey robots.txt and rate limits; never attempt auth, WAF, or CAPTCHA bypasses.",
+        "Record every observed change as an immutable SHA-256 exhibit linked via superseded_by without deleting prior snapshots."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": false,
+        "allow_private_tenant_leak": false,
+        "default_topic": "temporal-watchlist-monitoring"
+      }
+    },
+    "profile_entity_crosswalk_resolver": {
+      "alias": "open-entity-crosswalk-resolver",
+      "display_name": "OpenEntityCrosswalkResolver Official Registry ID Resolution Harness",
+      "summary": "Public-record entity crosswalk harness resolving organizations across SEC CIK, SAM UEI, DUNS, OSHA/DOL/EPA IDs, and state corporate filings with explicit provenance and zero speculative false merges.",
+      "preflight_queries": [
+        "OpenCorporates SEC CIK SAM.gov UEI entity resolution",
+        "USAspending DOL OSHA EPA public registry crosswalk",
+        "entity resolution precision false merge prevention",
+        "corporate registry provenance graph edges"
+      ],
+      "ask_template": "resolve and verify official registry identifiers and corporate crosswalks for {task} with zero speculative merges",
+      "verifiers": ["investigation_persistence_probe", "evidence_integrity_probe"],
+      "required_deliverables": ["entity_crosswalk_dossier_json", "provenance_graph_edges"],
+      "synthesis_rules": [
+        "Require matching official registry IDs, filings, or exact registered addresses before linking two entity names.",
+        "Keep all entity overlaps framed strictly as verifiable leads, never unverified accusations."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": false,
+        "allow_private_tenant_leak": false,
+        "default_topic": "entity-resolution"
+      }
+    },
+    "profile_chronology_reconstructor": {
+      "alias": "open-chronology-forensics",
+      "display_name": "OpenChronologyForensics Bi-Temporal Timeline & Gap Reconstruction Harness",
+      "summary": "Forensic chronology harness ordering documentary exhibits by exact ISO timestamps and effective dates, detecting timeline gaps, preserving superseded versions via newer_than, and auditing citation offsets.",
+      "preflight_queries": [
+        "bi-temporal database effective time transaction time timeline",
+        "chronological evidence binder SHA-256 exhibit numbering",
+        "documentary gap analysis forensic timeline reconstruction",
+        "supersession ordering newer_than audit trail"
+      ],
+      "ask_template": "reconstruct a bi-temporal cited chronology with explicit gap detection for {task}",
+      "verifiers": ["investigation_persistence_probe", "policy_and_code_probe"],
+      "required_deliverables": ["chronology_dossier_json", "timeline_gap_receipt"],
+      "synthesis_rules": [
+        "Distinguish event occurrence date, filing/publication date, and capture timestamp on every exhibit.",
+        "Surface missing date windows explicitly as open unknowns rather than interpolating undocumented events."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": false,
+        "allow_private_tenant_leak": false,
+        "default_topic": "chronology-reconstruction"
+      }
+    },
+    "profile_persistent_root_cause_debugger": {
+      "alias": "open-root-cause-debugger",
+      "display_name": "OpenRootCauseDebugger Multi-Hop Software Defect & Falsification Harness",
+      "summary": "Systematic multi-hop debugging harness refusing symptom patches until a minimal reproduction exists, competing root-cause hypotheses and H_null are tested against live traces, and regression tests verify the true root cause.",
+      "preflight_queries": [
+        "systematic root cause debugging competing hypotheses",
+        "minimal reproducible bug report regression test first",
+        "distributed trace log correlation fault localization",
+        "git bisect deterministic defect verification"
+      ],
+      "ask_template": "run a persistent multi-hop root-cause investigation for defect {task} testing rival failure hypotheses before patching",
+      "verifiers": ["investigation_persistence_probe", "policy_and_code_probe"],
+      "required_deliverables": ["root_cause_dossier_json", "minimal_repro_test"],
+      "synthesis_rules": [
+        "Test at least two competing root-cause explanations plus an environmental/input null hypothesis before declaring root cause.",
+        "Record ruled-out paths in dead_end_registry and verify every fix with an automated failing-first test."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "root-cause-debugging"
+      }
+    },
+    "profile_evidence_meta_analyst": {
+      "alias": "open-literature-meta-analyst",
+      "display_name": "OpenLiteratureMetaAnalyst Primary Study & Replication Synthesis Harness",
+      "summary": "Systematic technical and scientific literature synthesis harness querying OpenAlex, arXiv, Crossref, and PubMed to triangulate primary empirical studies, surface failed replications via disagrees_with, and prevent cherry-picking.",
+      "preflight_queries": [
+        "OpenAlex arXiv Crossref PubMed systematic literature synthesis",
+        "replication study contradiction synthesis meta-analysis",
+        "primary source DOI verification sample size denominators",
+        "publication bias opposite findings check"
+      ],
+      "ask_template": "conduct a multi-hop primary literature synthesis for {task} surfacing replications contradictions and exact denominators",
+      "verifiers": ["investigation_persistence_probe", "policy_and_code_probe"],
+      "required_deliverables": ["literature_synthesis_dossier_json", "citation_matrix_json"],
+      "synthesis_rules": [
+        "Verify every cited paper via primary DOI/arXiv/OpenAlex records and explicitly search for failed replications or opposite results.",
+        "Separate empirical recorded sample sizes from author extrapolations."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "literature-meta-analysis"
+      }
+    },
+    "profile_vendor_due_diligence": {
+      "alias": "open-due-diligence-verifier",
+      "display_name": "OpenDueDiligenceVerifier Multi-Source Vendor, OSS & Counterparty Harness",
+      "summary": "Commercial and technical due-diligence harness triangulating pricing schedules, security advisories (CISA KEV/OSV), repository maintenance velocity, SPDX licenses, and contract clauses into one audited dossier.",
+      "preflight_queries": [
+        "open source vendor due diligence security maintenance scorecard",
+        "OpenSSF Scorecard OSV CISA KEV software risk audit",
+        "SaaS vendor pricing TCO contract renewal due diligence",
+        "multi-source counterparty verification checklist"
+      ],
+      "ask_template": "run multi-source vendor or open-source due diligence for {task} triangulating pricing security maintenance and terms",
+      "verifiers": ["investigation_persistence_probe", "policy_and_code_probe"],
+      "required_deliverables": ["due_diligence_dossier_json", "risk_matrix_receipt"],
+      "synthesis_rules": [
+        "Triangulate marketing claims against independent primary registries (security advisories, commit velocity, public pricing, terms).",
+        "Score source confidence and claim support separately and flag missing disclosures explicitly."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "vendor-due-diligence"
+      }
+    },
+    "profile_public_docket_tracker": {
+      "alias": "open-public-docket-tracker",
+      "display_name": "OpenPublicDocketTracker Regulatory Rulemaking & FOIA Clock Harness",
+      "summary": "Public regulatory and open-records tracking harness monitoring Federal Register rules, comment-period deadlines, agency reading rooms, and statutory 20-business-day FOIA response clocks with watchlist re-opening.",
+      "preflight_queries": [
+        "Federal Register API rulemaking comment period deadlines",
+        "Regulations.gov public docket tracking API",
+        "FOIA 5 U.S.C. 552 20 business day statutory response clock",
+        "Data.gov agency transparency reading rooms"
+      ],
+      "ask_template": "track public regulatory dockets, rulemaking deadlines, and statutory open-records clocks for {task}",
+      "verifiers": ["investigation_persistence_probe", "public_records_request_probe"],
+      "required_deliverables": ["docket_tracker_dossier_json", "foia_deadline_schedule"],
+      "synthesis_rules": [
+        "Cite exact Federal Register document numbers, docket IDs, and statutory deadlines from primary agency endpoints.",
+        "Keep FOIA transparency tracking cleanly separated from investigative anomaly scoring."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "public-dockets-and-rulemaking"
+      }
+    },
+    "profile_epistemic_calibration_auditor": {
+      "alias": "open-abstain-calibrator",
+      "display_name": "OpenAbstainCalibrator 4-Axis Confidence & Honest-Abstention Harness",
+      "summary": "Epistemic calibration harness auditing 0-100 four-axis confidence scores (search_relevance, source_confidence, claim_support, permission_to_act) against actual evidence completeness, blocking overconfident conclusions and enforcing honest abstention.",
+      "preflight_queries": [
+        "calibrated confidence scoring honest abstention LLM evaluation",
+        "four-axis epistemic calibration search source support action",
+        "Brier score expected calibration error overconfidence prevention",
+        "non-over-halt calibrated investigation thresholds"
+      ],
+      "ask_template": "audit epistemic calibration, 4-axis 0-100 confidence scores, and honest abstention triggers for {task}",
+      "verifiers": ["investigation_persistence_probe", "policy_and_code_probe"],
+      "required_deliverables": ["calibration_audit_dossier_json", "abstention_gate_receipt"],
+      "synthesis_rules": [
+        "Never collapse retrieval relevance, source reliability, claim support, and permission to act into one opaque number.",
+        "Force explicit abstention whenever open unknowns or unreconciled contradictions exceed tolerance."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "epistemic-calibration"
+      }
+    },
+    "profile_spatiotemporal_5w1h_engine": {
+      "alias": "open-5w1h-timeline-engine",
+      "display_name": "Open5W1HTimelineEngine Moment-in-Time Who/What/Where/When/Why/How Reconstructor",
+      "summary": "Spatiotemporal world-state investigator modeling Who, What, Where (with WGS84 coords), When, Why (recorded vs inferred_lead), and How at every moment in time, automatically flagging overlapping bilocation and Haversine impossible-travel alibi conflicts and generating 6-axis Question Lattices.",
+      "preflight_queries": [
+        "5W1H spatiotemporal timeline reconstruction bilocation detection",
+        "NTSB accident docket chronological voice telemetry alignment",
+        "witness alibi travel speed Haversine verification",
+        "forensic question lattice who what where when why how"
+      ],
+      "ask_template": "reconstruct moment-by-moment Who, What, Where, When, Why, and How world state for {task} checking bilocation and travel-speed conflicts",
+      "verifiers": ["spatiotemporal_5w1h_probe", "policy_and_code_probe"],
+      "required_deliverables": ["spatiotemporal_5w1h_ledger_json", "five_w_one_h_question_lattice_json", "world_state_snapshot_json"],
+      "synthesis_rules": [
+        "Populate Who, What, Where, When, Why (tagged recorded, inferred_lead, or unknown), and How on every timestamped moment with SHA-256 exhibit linkage.",
+        "Flag every overlapping bilocation or physically impossible Haversine travel-speed transition explicitly in detected_conflicts."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": false,
+        "allow_private_tenant_leak": false,
+        "default_topic": "spatiotemporal-5w1h-forensics"
+      }
+    },
+    "profile_transcript_and_case_bench": {
+      "alias": "open-transcript-forensics-bench",
+      "display_name": "OpenTranscriptForensicsBench Public Criminal, Court & Multi-Industry Case Corpus Harness",
+      "summary": "Real-case benchmark and transcript-analysis harness built over lawful public criminal archives (FBI Vault, CourtListener RECAP, National Registry of Exonerations, Oyez, Yale Avalon historic trials, NTSB dockets, SEC Litigation, GovInfo hearings) compiling contamination-free 12-industry 5W1H evaluation suites with matched benign twins.",
+      "preflight_queries": [
+        "CourtListener RECAP federal criminal dockets transcripts API",
+        "National Registry of Exonerations wrongful conviction premature closure",
+        "FBI Vault GovInfo Congressional hearing transcripts public domain",
+        "multi-industry 5W1H investigation benchmark benign twins"
+      ],
+      "ask_template": "analyze public-record trial transcripts or compile multi-industry 5W1H investigation benchmarks for {task}",
+      "verifiers": ["spatiotemporal_5w1h_probe", "benchmark_suite_audit_probe"],
+      "required_deliverables": ["multi_industry_5w1h_benchmark_manifest_json", "transcript_5w1h_ledger_json"],
+      "synthesis_rules": [
+        "Use exclusively lawful public-domain or open-government records and keep personal/private case data strictly offline.",
+        "Pair every adversarial investigative trap (alibi conflict, premature closure, accounting imbalance) with a matched benign control twin."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "real-case-benchmarks-and-transcripts"
+      }
     }
   }
 }

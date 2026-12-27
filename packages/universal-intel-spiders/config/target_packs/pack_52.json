@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_52",
+  "pack_label": "Systematic Literature Meta-Analysis, Root-Cause Debugging, Epistemic Calibration & Provenance",
+  "domains": ["meta-analysis", "debugging", "calibration", "provenance", "benchmarks"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/ourresearch/openalex-guts",
+    "https://github.com/in-toto/in-toto",
+    "https://github.com/sigstore/cosign",
+    "https://github.com/open-policy-agent/opa",
+    "https://github.com/kyverno/kyverno",
+    "https://github.com/facebook/pyre-check"
+  ],
+  "investigation_queries": [
+    "in-toto Sigstore Cosign OPA Kyverno verifiable provenance and policy receipts",
+    "OpenAlex systematic literature synthesis replication contradiction tracking"
+  ]
+}

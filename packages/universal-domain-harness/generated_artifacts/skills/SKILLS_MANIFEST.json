@@ -1,76 +1,76 @@
 {
  "schema_id": "universal.meta_learning_report.v1",
  "report_kind": "skill_synthesis_manifest",
- "generated_at": "2026-12-27T06:17:03Z",
+ "generated_at": "2026-12-27T06:54:43Z",
  "provenance_tag": "recorded",
- "source_ledger_sha256": "a8941e98949b89c6195ac71702427f6fdc38712a7884c9803daa481a5ac6ead5",
+ "source_ledger_sha256": "24090e57fb2ae177d0e3e411d82098a15eb29448d221d97db40e52546c20bc69",
  "skills": [
   {
    "slug": "intel-grounded-submission-gate",
    "name": "intel-grounded-submission-gate",
    "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/intel-grounded-submission-gate/SKILL.md",
-   "version": "1.7.0",
-   "word_count": 570,
+   "version": "1.8.0",
+   "word_count": 581,
    "anti_patterns_embedded": 7,
    "provenance_tag": "recorded",
-   "sha256": "02093ad6ea99ce4530cceb96867fb58c78649e29725769126ffb89f02e43ef6f"
+   "sha256": "f8ca1a29a27a1b810b8ed51be205aecf1095bd4898871b8444120edc97e02f81"
   },
   {
    "slug": "iterative-visual-surface-polisher",
    "name": "iterative-visual-surface-polisher",
    "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/iterative-visual-surface-polisher/SKILL.md",
-   "version": "1.7.0",
-   "word_count": 394,
+   "version": "1.8.0",
+   "word_count": 405,
    "anti_patterns_embedded": 2,
    "provenance_tag": "recorded",
-   "sha256": "63169438c2be279e265cfcb078d028735926caddedf44beae9ee304c028040d9"
+   "sha256": "cf444d6d503df77d3245a177402f49120bffaecab60a34f32ee024f55d32deec"
   },
   {
    "slug": "multi-db-rag-graph-provisioner",
    "name": "multi-db-rag-graph-provisioner",
    "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/multi-db-rag-graph-provisioner/SKILL.md",
-   "version": "1.7.0",
-   "word_count": 366,
+   "version": "1.8.0",
+   "word_count": 377,
    "anti_patterns_embedded": 1,
    "provenance_tag": "recorded",
-   "sha256": "f5a224f9103f6395453a5cecdead15233a1e714172876051dcb16d4d5b9f0634"
+   "sha256": "b5050830e2c98ca6000bb914fceff335e40a674394d18e1af21f54c4c7be0731"
   },
   {
    "slug": "contamination-free-benchmark-author",
    "name": "contamination-free-benchmark-author",
    "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/contamination-free-benchmark-author/SKILL.md",
-   "version": "1.7.0",
-   "word_count": 340,
+   "version": "1.8.0",
+   "word_count": 351,
    "anti_patterns_embedded": 1,
    "provenance_tag": "recorded",
-   "sha256": "ee0af38a12f0998be61971525fed19d7104e40e46e239849613210c08a576afe"
+   "sha256": "8657458bbdb7e8001225520024cea01433a29eae1da069c6c67953865900cc87"
   },
   {
    "slug": "multi-lens-relation-explorer",
    "name": "multi-lens-relation-explorer",
    "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/multi-lens-relation-explorer/SKILL.md",
-   "version": "1.7.0",
-   "word_count": 332,
+   "version": "1.8.0",
+   "word_count": 343,
    "anti_patterns_embedded": 1,
    "provenance_tag": "recorded",
-   "sha256": "befc9a04c344d2ecf0251b00e47bf6c04c941c8627da5131c6cd831ae543700b"
+   "sha256": "cec25bb786b084fe6441d074e5c98055e810c353b228b9ffc9ee68d34d10473f"
   },
   {
    "slug": "autonomous-meta-learning-loop",
    "name": "autonomous-meta-learning-loop",
    "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/autonomous-meta-learning-loop/SKILL.md",
-   "version": "1.7.0",
-   "word_count": 797,
+   "version": "1.8.0",
+   "word_count": 808,
    "anti_patterns_embedded": 12,
    "provenance_tag": "recorded",
-   "sha256": "a1d4cac7cef8e0274e41db79cffc48a3c7fddc2bc73c0a0278ba3b6022aff476"
+   "sha256": "834eccdbff82459ddaa1a12d74ab0e05f4d36e85298f3df5f2c863d54802d3c5"
   }
  ],
  "metrics": {
   "skills_synthesized": 6,
-  "min_word_count": 332,
-  "max_word_count": 797
+  "min_word_count": 343,
+  "max_word_count": 808
  },
  "passed": true,
- "sha256": "1e1220e145449d5a618717bb6875c9e672bbbcf52c786f36774659818aa2ef1a"
+ "sha256": "2d809322376e8277f1f32bcaf97b3df4c24ef632e7dc59f78e4beedd96ec7ca2"
 }

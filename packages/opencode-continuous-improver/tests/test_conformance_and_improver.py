@@ -102,8 +102,11 @@ class ContinuousImproverUnitTests(unittest.TestCase):
             self.assertTrue((ws / ".opencode" / "agent" / "voice-eval-and-protocol-architect.md").exists())
             self.assertTrue((ws / ".opencode" / "agent" / "iac-ledger-and-urdf-guard.md").exists())
             self.assertTrue((ws / ".opencode" / "agent" / "ir-stats-and-kernel-prover.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "redteam-hypothesis-falsifier.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "watchlist-case-gatekeeper.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "spatiotemporal-5w1h-analyst.md").exists())
             self.assertTrue((ws / ".opencode" / "plugins" / "continuous-improver-guard.ts").exists())
-            self.assertEqual(len(self.tracks["profiles"]), 20)
+            self.assertEqual(len(self.tracks["profiles"]), 23)
             self.assertIn("continuous_meta_skill_factory", self.tracks["profiles"])
             self.assertIn("continuous_jagged_frontier_pusher", self.tracks["profiles"])
             self.assertIn("continuous_media_to_3d_reconstructor", self.tracks["profiles"])
@@ -116,6 +119,9 @@ class ContinuousImproverUnitTests(unittest.TestCase):
             self.assertIn("continuous_voice_eval_and_protocol_architect", self.tracks["profiles"])
             self.assertIn("continuous_iac_ledger_and_urdf_guard", self.tracks["profiles"])
             self.assertIn("continuous_ir_stats_and_kernel_prover", self.tracks["profiles"])
+            self.assertIn("continuous_redteam_hypothesis_falsifier", self.tracks["profiles"])
+            self.assertIn("continuous_watchlist_case_gatekeeper", self.tracks["profiles"])
+            self.assertIn("continuous_spatiotemporal_5w1h_analyst", self.tracks["profiles"])
 
             tracks = [{"track_id": "stalled_track"}, {"track_id": "winning_track"}]
             yields = {

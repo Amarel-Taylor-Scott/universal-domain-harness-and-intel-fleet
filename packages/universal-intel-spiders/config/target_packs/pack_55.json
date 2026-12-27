@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_55",
+  "pack_label": "Aviation, Rail, Financial, Recall & Multi-Industry Accident 5W1H Investigation Dockets",
+  "domains": ["aviation-safety", "financial-dockets", "consumer-recalls", "cyber-forensics", "regulatory-investigations"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/FDA/openfda",
+    "https://github.com/sec-edgar/sec-edgar",
+    "https://github.com/dgunning/edgartools",
+    "https://github.com/Velocidex/velociraptor",
+    "https://github.com/volatilityfoundation/volatility3",
+    "https://github.com/SigmaHQ/sigma"
+  ],
+  "investigation_queries": [
+    "Velociraptor Volatility3 SigmaHQ forensic incident timeline and impossible-travel detection",
+    "openFDA EdgarTools SEC filing accounting restatement and public recall chronology APIs"
+  ]
+}

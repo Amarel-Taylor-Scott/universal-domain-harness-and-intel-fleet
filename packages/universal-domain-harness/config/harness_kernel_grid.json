@@ -1136,6 +1136,102 @@
       "active": 0.001,
       "high": 0.05
     },
+    "inv_min_hop_depth": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 3,
+      "high": 12
+    },
+    "inv_min_independent_origins": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 2,
+      "high": 6
+    },
+    "inv_min_hypotheses": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 2,
+      "high": 10
+    },
+    "inv_min_falsification_attempts": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 1,
+      "high": 10
+    },
+    "inv_high_priority_lead_floor": {
+      "type": "float_range",
+      "low": 0.5,
+      "active": 0.7,
+      "high": 1.0
+    },
+    "inv_wakeup_top_leads": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 8,
+      "high": 25
+    },
+    "inv_lead_lease_seconds": {
+      "type": "integer_range",
+      "low": 60,
+      "active": 1800,
+      "high": 14400
+    },
+    "inv_default_watch_interval_seconds": {
+      "type": "integer_range",
+      "low": 300,
+      "active": 86400,
+      "high": 2592000
+    },
+    "inv_reconcile_lead_priority": {
+      "type": "float_range",
+      "low": 0.8,
+      "active": 0.95,
+      "high": 1.0
+    },
+    "inv_reopen_delta_priority": {
+      "type": "float_range",
+      "low": 0.85,
+      "active": 0.98,
+      "high": 1.0
+    },
+    "inv_default_hypothesis_score": {
+      "type": "integer_range",
+      "low": 20,
+      "active": 50,
+      "high": 80
+    },
+    "inv_max_dead_ends_in_wakeup": {
+      "type": "integer_range",
+      "low": 5,
+      "active": 15,
+      "high": 50
+    },
+    "seconds_per_hour": {
+      "type": "float_range",
+      "low": 3600.0,
+      "active": 3600.0,
+      "high": 3600.0
+    },
+    "five_w_one_h_min_moments": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 3,
+      "high": 500
+    },
+    "five_w_one_h_max_travel_kmh": {
+      "type": "float_range",
+      "low": 80.0,
+      "active": 900.0,
+      "high": 1200.0
+    },
+    "five_w_one_h_min_travel_gap_km": {
+      "type": "float_range",
+      "low": 0.5,
+      "active": 5.0,
+      "high": 100.0
+    },
     "allowed_spdx_licences": {
       "type": "choice",
       "values": [

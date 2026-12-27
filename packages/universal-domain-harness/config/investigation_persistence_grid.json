@@ -1,0 +1,43 @@
+{
+  "schema_id": "universal.investigation_persistence_grid.v1",
+  "version": "1.0.0",
+  "created_at": "2026-12-27",
+  "description": "Declarative persistence, competing-hypotheses (ACH), escalation-ladder, and anti-premature-closure configuration grid for multi-day investigations.",
+  "parameters": {
+    "inv_min_hop_depth": {"type": "integer_range", "low": 2, "active": 3, "high": 12},
+    "inv_min_independent_origins": {"type": "integer_range", "low": 2, "active": 2, "high": 6},
+    "inv_min_hypotheses": {"type": "integer_range", "low": 2, "active": 2, "high": 10},
+    "inv_min_falsification_attempts": {"type": "integer_range", "low": 1, "active": 1, "high": 10},
+    "inv_high_priority_lead_floor": {"type": "float_range", "low": 0.5, "active": 0.7, "high": 1.0},
+    "inv_wakeup_top_leads": {"type": "integer_range", "low": 3, "active": 8, "high": 25},
+    "inv_lead_lease_seconds": {"type": "integer_range", "low": 60, "active": 1800, "high": 14400},
+    "inv_default_watch_interval_seconds": {"type": "integer_range", "low": 300, "active": 86400, "high": 2592000},
+    "inv_foia_statutory_watch_days": {"type": "integer_range", "low": 10, "active": 20, "high": 60},
+    "inv_reconcile_lead_priority": {"type": "float_range", "low": 0.8, "active": 0.95, "high": 1.0},
+    "inv_reopen_delta_priority": {"type": "float_range", "low": 0.85, "active": 0.98, "high": 1.0},
+    "inv_default_hypothesis_score": {"type": "integer_range", "low": 20, "active": 50, "high": 80},
+    "inv_max_dead_ends_in_wakeup": {"type": "integer_range", "low": 5, "active": 15, "high": 50}
+  },
+  "escalation_ladder": {
+    "404_or_moved": {
+      "next_strategy": "sibling_official_registry",
+      "action": "Query sibling official registries (Federal Register, SEC EDGAR, USAspending, Data.gov, agency reading rooms) without bypassing auth or robots.txt."
+    },
+    "ambiguous_entity": {
+      "next_strategy": "registry_id_crosswalk",
+      "action": "Crosswalk legal entity via primary registry identifiers (CIK, UEI, DUNS, license ID, registered address) and verify exact filing matches."
+    },
+    "missing_public_record": {
+      "next_strategy": "draft_scoped_foia_and_park_watchlist",
+      "action": "Draft a narrowly scoped public-records request via open-foia (5 U.S.C. 552) and park the lead in status=watching with a 20-business-day clock."
+    },
+    "conflicting_claims": {
+      "next_strategy": "eight_lens_opposite_and_measurements_sweep",
+      "action": "Run harness_explore_relations across measurements and opposite lenses to retrieve an independent primary quantitative tie-breaker."
+    },
+    "rate_limited_or_blocked": {
+      "next_strategy": "deferred_backoff_watch",
+      "action": "Respect host rate limits and park the lead in status=watching with exponential backoff; never attempt CAPTCHA or access-control bypass."
+    }
+  }
+}

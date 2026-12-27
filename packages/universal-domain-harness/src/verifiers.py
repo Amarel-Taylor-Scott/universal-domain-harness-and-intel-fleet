@@ -1604,6 +1604,7 @@ def run_media_to_spatial_probe(target: Path, output_dir: Path, grid: NodeGrid) -
 
 from .advanced_systems_probes import (
     run_infra_ledger_and_urdf_probe,
+    run_investigation_persistence_probe,
     run_ir_stats_and_differential_probe,
 )
 from .domain_verification_probes import (
@@ -1620,6 +1621,7 @@ from .frontier_systems_probes import (
     run_realtime_eval_and_protocol_probe,
     run_supply_chain_and_ci_probe,
 )
+from .spatiotemporal_5w1h_engine import run_spatiotemporal_5w1h_probe
 
 VERIFIER_REGISTRY = {
     "web_visual_probe": run_web_visual_probe,
@@ -1650,4 +1652,6 @@ VERIFIER_REGISTRY = {
     "realtime_eval_and_protocol_probe": run_realtime_eval_and_protocol_probe,
     "infra_ledger_and_urdf_probe": run_infra_ledger_and_urdf_probe,
     "ir_stats_and_differential_probe": run_ir_stats_and_differential_probe,
+    "investigation_persistence_probe": run_investigation_persistence_probe,
+    "spatiotemporal_5w1h_probe": run_spatiotemporal_5w1h_probe,
 }
