@@ -1,16 +1,16 @@
 # Universal Persistent Spider Fleet Status
 
-Updated: `2026-12-27T06:54:49Z`
+Updated: `2026-12-27T07:00:01Z`
 
 ## Totals
 
 - Tracked sources in SQLite ledger: **649**
-- Total new/updated bits submitted: **376**
+- Total new/updated bits submitted: **381**
 - Total existing-bit enrichments submitted: **78**
 - Total verified raw artifacts attached: **0**
 - Active demand seeds harvested (`/wanted.json` + `/todo.json`): **65**
 - Total spider lane runs completed: **95**
-- Live remote submission states: `{"refused": 1, "shown": 79, "waiting": 296}`
+- Live remote submission states: `{"refused": 1, "shown": 79, "waiting": 301}`
 
 ## Persistent Lanes
 
