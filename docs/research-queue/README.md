@@ -41,3 +41,9 @@ When a hillshade tile stops at a boundary, clamping the missing neighbor changes
 Run `python3 hillshade.py` and compare the output with [hillshade.csv](hillshade.csv). The script checks every sample on both sides of each internal cut and counts differences greater than one grayscale level. On the 256 by 256 grid, 975 of 1,020 border samples crossed that threshold without overlap. One extra pixel reduced the maximum difference to zero. The same fix worked on the smaller grids, including the odd-width case.
 
 This is a deterministic test of this one-pixel stencil. It is not a benchmark of GDAL. Wider filters may need a larger border. Missing data inside a tile needs a separate policy. See the [GDAL edge handling documentation](https://gdal.org/en/stable/programs/gdaldem.html) for a related implementation. A useful counterexample for the next study is a two-pixel derivative with only a one-pixel border.
+
+## Follow-up studies
+
+[Three terrain checks](terrain/README.md) revisit the wider stencil, measure what a zero-only import loses, and compare a real HTTP window with a complete elevation file. The network example runs only when explicitly requested.
+
+[Worldsmith’s tile-order experiment](https://github.com/Amarel-Taylor-Scott/worldsmith/blob/b4470a538401c3f0fd97478e58fe56064b44eef8/studies/terrain_order/README.md) covers T01. It includes a deliberately broken control so that the comparison can detect an order-dependent terrain.
