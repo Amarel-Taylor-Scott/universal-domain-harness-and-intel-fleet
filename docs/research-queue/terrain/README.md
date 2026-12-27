@@ -64,3 +64,8 @@ The last command only prints usage. The following opt-in check reads about 6.25 
 python3 window.py --read-public-tile > local-window.json
 diff -u window.json local-window.json
 ```
+
+
+## Follow-up · Joining two levels of detail
+
+[The Rust edge study](edge-study/README.md) compares a full profile with samples taken every second and fourth point. On the four-way grid, bringing every fine edge vertex onto the coarse segment eliminated the measured gap but moved one sample by 132.05 m. A bounded refinement kept the worst edge displacement at 12 m or less by using 1,000 profile vertices in place of 516. The profiles include repeated corners. See the study notes for the exact source, controls and limits.
