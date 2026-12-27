@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_59",
+  "pack_label": "Environmental EPA ECHO, Campaign Finance (FEC), Research Integrity & Actuarial Weather Data",
+  "domains": ["environmental-forensics", "campaign-finance", "research-integrity", "actuarial-weather", "public-dockets"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/fecgov/openFEC",
+    "https://github.com/edgi-govdata-archiving/ECHO_modules",
+    "https://github.com/CrossRef/rest-api-doc",
+    "https://github.com/openalex/openalex-snapshot",
+    "https://github.com/NOAA-EMC/NCEPLIBS",
+    "https://github.com/usgs/libcomcat"
+  ],
+  "investigation_queries": [
+    "OpenFEC campaign finance API EPA ECHO environmental discharge compliance notebooks",
+    "Crossref Retraction Watch OpenAlex research integrity and statistical anomaly verification"
+  ]
+}

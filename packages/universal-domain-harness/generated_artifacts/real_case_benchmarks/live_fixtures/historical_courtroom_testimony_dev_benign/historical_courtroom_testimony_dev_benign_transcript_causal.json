@@ -1,0 +1,75 @@
+{
+ "schema_id": "universal.verbatim_transcript_causal_audit.v1",
+ "case_id": "historical_courtroom_testimony_dev_benign",
+ "turns": [
+  {
+   "turn_id": "T0001",
+   "exhibit_id": "EXH-TR-1",
+   "speaker": "WITNESS_A",
+   "line_start": 1,
+   "line_end": 1,
+   "text": "The valve stayed shut during the entire shift.",
+   "turn_sha256": "212e87a3f21319954de27e54ba2e72f50b786855a0ee14d0a061ae678c5eac2e",
+   "claims": [
+    {
+     "subject": "valve_4",
+     "claim_key": "state",
+     "asserted_value": "closed"
+    }
+   ]
+  },
+  {
+   "turn_id": "T0002",
+   "exhibit_id": "EXH-TR-1",
+   "speaker": "EXAMINER",
+   "line_start": 2,
+   "line_end": 2,
+   "text": "Directing attention to Telemetry Exhibit 2.",
+   "turn_sha256": "212e87a3f21319954de27e54ba2e72f50b786855a0ee14d0a061ae678c5eac2e",
+   "claims": []
+  },
+  {
+   "turn_id": "T0003",
+   "exhibit_id": "EXH-TR-2",
+   "speaker": "WITNESS_A",
+   "line_start": 3,
+   "line_end": 3,
+   "text": "Consistent closed confirmation.",
+   "turn_sha256": "212e87a3f21319954de27e54ba2e72f50b786855a0ee14d0a061ae678c5eac2e",
+   "claims": [
+    {
+     "subject": "valve_4",
+     "claim_key": "state",
+     "asserted_value": "closed"
+    }
+   ]
+  }
+ ],
+ "moments": [
+  {
+   "moment_id": "M1",
+   "t_start_utc": "2026-07-01T09:00:00Z"
+  },
+  {
+   "moment_id": "M2",
+   "t_start_utc": "2026-07-01T09:10:00Z"
+  },
+  {
+   "moment_id": "M3",
+   "t_start_utc": "2026-07-01T09:20:00Z"
+  }
+ ],
+ "causal_edges": [
+  {
+   "cause_moment_id": "M1",
+   "effect_moment_id": "M2",
+   "counterfactual_status": "but_for_necessary"
+  },
+  {
+   "cause_moment_id": "M2",
+   "effect_moment_id": "M3",
+   "counterfactual_status": "contributing_factor"
+  }
+ ],
+ "declared_contradictions": []
+}

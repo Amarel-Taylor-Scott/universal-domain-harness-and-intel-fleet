@@ -1,8 +1,8 @@
 {
   "schema_id": "universal.real_case_corpus_grid.v1",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "created_at": "2026-12-27",
-  "description": "Catalog of lawful public-record criminal case archives, verbatim trial transcripts, regulatory dockets, and 12 cross-industry 5W1H investigation benchmark archetypes.",
+  "description": "Catalog of 24 lawful public-record criminal case archives, verbatim trial transcripts, regulatory dockets, and 24 cross-industry 5W1H, impeachment, and causal investigation benchmark archetypes (96 tasks).",
   "public_corpora": [
     {"corpus_id": "fbi_vault", "name": "FBI Vault Declassified FOIA Criminal Files", "url": "https://vault.fbi.gov/", "kind": "criminal_case_files", "license_or_status": "US-Government-Public-Domain"},
     {"corpus_id": "courtlistener_recap", "name": "CourtListener & RECAP Federal Criminal/Civil Dockets", "url": "https://www.courtlistener.com/", "kind": "court_dockets_and_transcripts", "license_or_status": "Public-Court-Records"},
@@ -15,7 +15,19 @@
     {"corpus_id": "yale_avalon_nuremberg", "name": "Yale Avalon Project Nuremberg & Historic Trial Verbatim Transcripts", "url": "https://avalon.law.yale.edu/subject_menus/imt.asp", "kind": "historical_trial_transcripts", "license_or_status": "Public-Domain-Historical"},
     {"corpus_id": "fbi_crime_data_explorer", "name": "FBI Crime Data Explorer (NIBRS & UCR Public API)", "url": "https://cde.ucr.cjis.gov/", "kind": "criminal_statistics", "license_or_status": "US-Government-Public-Domain"},
     {"corpus_id": "stanford_open_policing", "name": "Stanford Open Policing Project Public Traffic Stop Dataset", "url": "https://openpolicing.stanford.edu/", "kind": "public_justice_dataset", "license_or_status": "Open-Research-Data"},
-    {"corpus_id": "icij_offshore_leaks", "name": "ICIJ Offshore Leaks Public Structured Entity Graph", "url": "https://offshoreleaks.icij.org/", "kind": "entity_graph_corpus", "license_or_status": "ODbL-Open-Database"}
+    {"corpus_id": "icij_offshore_leaks", "name": "ICIJ Offshore Leaks Public Structured Entity Graph", "url": "https://offshoreleaks.icij.org/", "kind": "entity_graph_corpus", "license_or_status": "ODbL-Open-Database"},
+    {"corpus_id": "noaa_marinecadastre_ais", "name": "NOAA MarineCadastre Public Vessel AIS & Maritime Traffic Corpus", "url": "https://marinecadastre.gov/ais/", "kind": "maritime_ais_telemetry", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "phmsa_pipeline_incidents", "name": "PHMSA Pipeline & Hazardous Materials Safety Incident Dockets", "url": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/distribution-transmission-gathering-lng-and-liquid-accident-and-incident-data", "kind": "energy_scada_dockets", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "epa_echo_enforcement", "name": "EPA ECHO Enforcement & Environmental Compliance History API", "url": "https://echo.epa.gov/tools/web-services", "kind": "environmental_dockets", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "openfec_campaign_finance", "name": "FEC OpenFEC Public Campaign Finance & Schedule A/B API", "url": "https://api.open.fec.gov/developers/", "kind": "campaign_finance_dockets", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "fda_warning_letters_cgmp", "name": "FDA Public cGMP Inspection Citations & Warning Letters Archive", "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters", "kind": "pharma_cgmp_dockets", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "ripe_ris_bgp_routing", "name": "RIPE RIS & RouteViews Public BGP Routing Chronology Archive", "url": "https://stat.ripe.net/docs/02.data-api/", "kind": "telecom_routing_chronology", "license_or_status": "Open-Network-Research"},
+    {"corpus_id": "gid_counterfeit_parts_alerts", "name": "GIDEP / CISA ICS Public Component & Hardware Advisory Feeds", "url": "https://www.cisa.gov/news-events/cybersecurity-advisories", "kind": "hardware_supply_advisories", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "usitc_hts_tariffs", "name": "USITC Harmonized Tariff Schedule & Customs Rulings (CROSS) Archive", "url": "https://rulings.cbp.gov/", "kind": "customs_tariff_rulings", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "crossref_retraction_watch", "name": "Crossref & Retraction Watch Open Research Integrity Dataset", "url": "https://api.crossref.org/", "kind": "research_integrity_corpus", "license_or_status": "CC0-Open-Metadata"},
+    {"corpus_id": "noaa_storm_events_insurance", "name": "NOAA NCEI Storm Events Public Actuarial Weather Verification Corpus", "url": "https://www.ncdc.noaa.gov/stormevents/", "kind": "actuarial_weather_records", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "epa_superfund_land_records", "name": "EPA Superfund SEMS & Public Land Remediation Dockets", "url": "https://www.epa.gov/superfund/search-superfund-sites-where-you-live", "kind": "land_remediation_dockets", "license_or_status": "US-Government-Public-Domain"},
+    {"corpus_id": "cftc_enforcement_microstructure", "name": "CFTC Public Market Manipulation & Spoofing Enforcement Orders", "url": "https://www.cftc.gov/LawRegulation/EnforcementActions/index.htm", "kind": "market_microstructure_dockets", "license_or_status": "US-Government-Public-Domain"}
   ],
   "industry_archetypes": [
     {
@@ -38,17 +50,17 @@
       "archetype_id": "historical_courtroom_testimony",
       "industry": "Historical Public-Domain True-Crime & Court Transcripts",
       "corpus_ref": "https://avalon.law.yale.edu/subject_menus/imt.asp",
-      "verifier": "spatiotemporal_5w1h_probe",
-      "hard_case_prompt": "Extract verbatim Q&A testimony moments from a public-domain courtroom transcript, separating directly recorded actions (What/Where/When/How) from uncorroborated inferred motive (Why).",
-      "benign_twin_prompt": "Extract verbatim Q&A testimony moments where documentary cables corroborate both the stated purpose (Why) and mechanism (How) with zero timeline contradictions."
+      "verifier": "verbatim_transcript_and_causal_probe",
+      "hard_case_prompt": "Extract verbatim Q&A testimony turns from a public-domain courtroom transcript, flagging a prior inconsistent statement on cross-examination and rejecting a backwards-in-time causal claim.",
+      "benign_twin_prompt": "Extract verbatim Q&A testimony turns where documentary cables corroborate speaker statements, line citations match SHA-256 exhibits, and the causal DAG obeys strict temporal order."
     },
     {
       "archetype_id": "ntsb_aviation_cvr_telemetry",
       "industry": "Aviation, Rail & Industrial Safety (NTSB)",
       "corpus_ref": "https://www.ntsb.gov/investigations/Pages/dms.aspx",
-      "verifier": "spatiotemporal_5w1h_probe",
-      "hard_case_prompt": "Align cockpit voice transcript timestamps with flight-recorder telemetry across 5W1H axes to pinpoint when a sensor warning disagreed with crew mental model and why mitigation delayed.",
-      "benign_twin_prompt": "Align normal checklist voice callouts with telemetry traces confirming synchronized crew actions and timely recovery within procedural bounds."
+      "verifier": "verbatim_transcript_and_causal_probe",
+      "hard_case_prompt": "Align cockpit voice transcript timestamps with flight-recorder telemetry to surface a checklist callout contradiction and verify the causal sequence from sensor fault to recovery.",
+      "benign_twin_prompt": "Align normal checklist voice callouts with telemetry traces confirming synchronized crew actions, zero contradictions, and valid forward causal steps."
     },
     {
       "archetype_id": "sec_accounting_restatement",
@@ -92,7 +104,7 @@
     },
     {
       "archetype_id": "clinical_pharmacovigilance_protocol",
-      "industry": "Healthcare & Clinical Research",
+      "industry": "Clinical Research & Pharmacovigilance",
       "corpus_ref": "https://clinicaltrials.gov/",
       "verifier": "formal_and_dimensional_probe",
       "hard_case_prompt": "Audit a lab dilution and clinical dosing protocol containing a C1*V1 != C2*V2 dimensional error and out-of-range storage temperature.",
@@ -113,6 +125,102 @@
       "verifier": "formal_and_dimensional_probe",
       "hard_case_prompt": "Audit an incident postmortem containing miscalculated SLO error-budget burn rate and out-of-order timeline timestamps.",
       "benign_twin_prompt": "Audit a verified SRE postmortem with exact error-budget minutes, exact burn-rate arithmetic, chronological UTC events, and tracked remediations."
+    },
+    {
+      "archetype_id": "maritime_ais_vessel_spoofing",
+      "industry": "Maritime, Shipping & Customs Manifests",
+      "corpus_ref": "https://marinecadastre.gov/ais/",
+      "verifier": "spatiotemporal_5w1h_probe",
+      "hard_case_prompt": "Analyze AIS transponder pings and port crane manifests across 5W1H axes to catch vessel GNSS spoofing jumping 950 km across open ocean in 20 minutes.",
+      "benign_twin_prompt": "Analyze coastal container ship AIS positions and port entry receipts showing physically feasible 18-knot steaming intervals and matching bills of lading."
+    },
+    {
+      "archetype_id": "energy_scada_pipeline_cascade",
+      "industry": "Energy Grid, Pipeline & Refinery Operations",
+      "corpus_ref": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/distribution-transmission-gathering-lng-and-liquid-accident-and-incident-data",
+      "verifier": "verbatim_transcript_and_causal_probe",
+      "hard_case_prompt": "Correlate control-room operator transcripts and SCADA pressure-relief valve logs to catch a contradictory lockout claim and verify the upstream-to-downstream fault chain.",
+      "benign_twin_prompt": "Correlate scheduled refinery maintenance transcripts and valve telemetry showing consistent lockout-tagout verification and acyclic chronological causal records."
+    },
+    {
+      "archetype_id": "insurance_subrogation_timeline",
+      "industry": "Insurance Claims & Actuarial Subrogation",
+      "corpus_ref": "https://www.ncdc.noaa.gov/stormevents/",
+      "verifier": "verbatim_transcript_and_causal_probe",
+      "hard_case_prompt": "Cross-examine recorded adjuster interview turns against NOAA storm radar timestamps and tow receipts to surface a contradictory loss-time statement as an investigative lead.",
+      "benign_twin_prompt": "Cross-examine verified hailstorm claim transcripts against NOAA radar records confirming exact event alignment and consistent damage causality."
+    },
+    {
+      "archetype_id": "property_title_and_remediation",
+      "industry": "Land Registry, Property Title & Environmental Remediation",
+      "corpus_ref": "https://www.epa.gov/superfund/search-superfund-sites-where-you-live",
+      "verifier": "investigation_persistence_probe",
+      "hard_case_prompt": "Trace parcel deed transfers and groundwater plume lab filings where an unrecorded industrial lien and contradictory well-sample lab sheet block clean closure.",
+      "benign_twin_prompt": "Trace an unbroken chain of recorded deeds corroborated by two county clerk archives and matching EPA remediation clearance letters."
+    },
+    {
+      "archetype_id": "pharma_cgmp_coldchain_audit",
+      "industry": "Pharmaceutical Manufacturing (cGMP) & Cold-Chain Logistics",
+      "corpus_ref": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
+      "verifier": "spatiotemporal_5w1h_probe",
+      "hard_case_prompt": "Audit sterile biologic batch release signatures and freezer telemetry logs across 5W1H axes to catch simultaneous sign-off bilocation by one QA officer across two plants.",
+      "benign_twin_prompt": "Audit compliant cGMP cold-chain shipment logs showing continuous 2C-8C storage telemetry and chronologically feasible QA sign-offs."
+    },
+    {
+      "archetype_id": "telecom_cdr_bgp_chronology",
+      "industry": "Telecommunications, Tower CDR & Network Routing",
+      "corpus_ref": "https://stat.ripe.net/docs/02.data-api/",
+      "verifier": "spatiotemporal_5w1h_probe",
+      "hard_case_prompt": "Analyze cell-tower sector handoffs and RIPE BGP route announcements across 5W1H axes to flag an impossible cross-country device handoff within 8 minutes.",
+      "benign_twin_prompt": "Analyze metropolitan commuter cell-tower handoffs and planned BGP peering maintenance windows showing physically consistent propagation timing."
+    },
+    {
+      "archetype_id": "semiconductor_counterfeit_bom",
+      "industry": "Semiconductor Fab & Hardware Supply Provenance",
+      "corpus_ref": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "verifier": "investigation_persistence_probe",
+      "hard_case_prompt": "Investigate mismatched aerospace IC lot codes across broker invoices and OEM foundry certificates where an untested Null explanation and open contradiction remain.",
+      "benign_twin_prompt": "Verify authorized distributor lot provenance corroborated by foundry wafer-map hashes and independent X-ray inspection certificates."
+    },
+    {
+      "archetype_id": "customs_tariff_transfer_ledger",
+      "industry": "Tax, Customs Tariff & Cross-Border Trade",
+      "corpus_ref": "https://rulings.cbp.gov/",
+      "verifier": "infra_ledger_and_urdf_probe",
+      "hard_case_prompt": "Reconcile intercompany customs entry journals and tariff duty postings to surface unbalanced VAT/duty entries and missing idempotency references.",
+      "benign_twin_prompt": "Reconcile balanced cross-border customs duty journals with exact debit==credit conservation, valid HTS ruling citations, and matched balance sheets."
+    },
+    {
+      "archetype_id": "research_integrity_srm_audit",
+      "industry": "Higher Education & Research Integrity Audits",
+      "corpus_ref": "https://api.crossref.org/",
+      "verifier": "ir_stats_and_differential_probe",
+      "hard_case_prompt": "Audit a published randomized trial summary table displaying severe Sample Ratio Mismatch (chi-square violation) and inconsistent treatment lift arithmetic.",
+      "benign_twin_prompt": "Audit a pre-registered randomized experiment exhibiting clean 50/50 allocation balance, exact relative-lift calculation, and reproducible statistics."
+    },
+    {
+      "archetype_id": "campaign_finance_fec_screening",
+      "industry": "Election Administration, Campaign Finance & Lobbying",
+      "corpus_ref": "https://api.open.fec.gov/developers/",
+      "verifier": "statistical_anomaly_probe",
+      "hard_case_prompt": "Screen public FEC disbursement CSV tables for split-payment clusters just below reporting thresholds and duplicate payee-date-amount records.",
+      "benign_twin_prompt": "Screen audited public campaign disbursement ledgers exhibiting natural transaction dispersion and clean unique invoice records."
+    },
+    {
+      "archetype_id": "environmental_epa_echo_forensics",
+      "industry": "Environmental Compliance, Water Quality & Wildfire Forensics",
+      "corpus_ref": "https://echo.epa.gov/tools/web-services",
+      "verifier": "geospatial_and_table_probe",
+      "hard_case_prompt": "Audit watershed sampling GeoJSON polygons and laboratory discharge invoices to catch invalid boundary coordinates and altered effluent lab totals.",
+      "benign_twin_prompt": "Audit valid RFC 7946 EPA watershed boundaries, feasible sampling truck Haversine tracks, and reconciled laboratory fee extracts."
+    },
+    {
+      "archetype_id": "market_microstructure_spoofing",
+      "industry": "Algorithmic Market Microstructure & Auction Auditing",
+      "corpus_ref": "https://www.cftc.gov/LawRegulation/EnforcementActions/index.htm",
+      "verifier": "verbatim_transcript_and_causal_probe",
+      "hard_case_prompt": "Correlate trading-desk chat transcripts and millisecond order-cancel bursts to flag a contradictory intent statement and verify causal quote-stuffing order.",
+      "benign_twin_prompt": "Correlate routine market-making desk logs and synchronized exchange fills confirming legitimate inventory hedging and clean causal sequence."
     }
   ]
 }

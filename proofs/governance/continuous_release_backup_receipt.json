@@ -1,15 +1,15 @@
 {
  "schema_id": "universal.continuous_release_backup_receipt.v1",
- "generated_at": "2026-12-27T06:18:17Z",
+ "generated_at": "2026-12-27T07:00:21Z",
  "lane_id": "stream_17_continuous_github_and_drive_sync",
  "provenance_tag": "recorded",
- "feed_bits_exported": 349,
+ "feed_bits_exported": 378,
  "sqlite_hot_backups": [
   {
    "name": "spider_fleet.sqlite",
-   "bytes": 3911680,
+   "bytes": 4075520,
    "integrity": "ok",
-   "sha256": "0964263d92165f0e7a98ba283a7f66277be6a3e1245658221a8fc47d66ff0114"
+   "sha256": "bbed3c5c4f5c7e283e2ea3b23d644538d668d7e0ffbeff261ad80d8ce8fe57ae"
   },
   {
    "name": "durable_queue.sqlite",
@@ -19,9 +19,9 @@
   },
   {
    "name": "hybrid_rag_graph.sqlite",
-   "bytes": 3026944,
+   "bytes": 3051520,
    "integrity": "ok",
-   "sha256": "4f35bc949dc532259eb060f00d518ccaf3135f121c26895c2302224e822e2074"
+   "sha256": "4c3cd05549fb5d8d8f23a665e5c076947bfe8d250449db92f69443e648306ab2"
   },
   {
    "name": "fox_improvement_ledger.sqlite",

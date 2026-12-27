@@ -1,0 +1,44 @@
+{
+ "schema_id": "universal.live_public_transcript_and_24industry_proof.v1",
+ "provenance_tag": "recorded",
+ "live_oyez_case": "Loper Bright Enterprises v. Raimondo",
+ "live_oyez_source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+ "live_oyez_turns_parsed": 11,
+ "live_oyez_speakers": [
+  "CLARENCE THOMAS",
+  "PAUL D. CLEMENT",
+  "SONIA SOTOMAYOR"
+ ],
+ "probe_31_live_oyez_passed": true,
+ "probe_31_live_oyez_score": 100,
+ "live_federal_register_moments": 4,
+ "live_federal_register_questions": 24,
+ "probe_30_live_fr_passed": true,
+ "probe_30_live_fr_score": 100,
+ "benchmark_24industry_tasks": 96,
+ "benchmark_24industry_industries": 24,
+ "benchmark_overall_metrics": {
+  "total_evaluated": 96,
+  "true_positives": 48,
+  "false_negatives": 0,
+  "true_negatives": 48,
+  "false_positives": 0,
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "accuracy": 1.0,
+  "brier_score": 0.0036,
+  "ece_score": 0.06,
+  "abstention_precision": 1.0
+ },
+ "probe_32_scorecard_passed": true,
+ "probe_32_scorecard_score": 100,
+ "benchmark_contamination_audit_passed": true,
+ "benchmark_contamination_audit_score": 100,
+ "artifacts": {
+  "live_oyez_audit": "packages/universal-domain-harness/runs/verbatim_causal_24industry_proof_2026_12_27/LIVE_OYEZ_SCOTUS_TRANSCRIPT_AUDIT.json",
+  "live_federal_register_5w1h": "packages/universal-domain-harness/runs/verbatim_causal_24industry_proof_2026_12_27/LIVE_FEDERAL_REGISTER_5W1H.json",
+  "scorecard_json": "packages/universal-domain-harness/generated_artifacts/real_case_benchmarks/REAL_CASE_24INDUSTRY_SCORECARD.json",
+  "scorecard_md": "packages/universal-domain-harness/generated_artifacts/real_case_benchmarks/REAL_CASE_24INDUSTRY_SCORECARD.md",
+  "manifest_json": "packages/universal-domain-harness/generated_artifacts/real_case_benchmarks/multi_industry_5w1h_benchmark_manifest.json"
+ }
+}

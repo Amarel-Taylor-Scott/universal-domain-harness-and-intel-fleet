@@ -2432,6 +2432,182 @@
         "allow_private_tenant_leak": false,
         "default_topic": "real-case-benchmarks-and-transcripts"
       }
+    },
+    "profile_verbatim_transcript_auditor": {
+      "alias": "open-verbatim-transcript-auditor",
+      "display_name": "OpenVerbatimTranscriptAuditor Speaker-Turn Lineage & Cross-Examination Impeachment Harness",
+      "summary": "Parses verbatim courtroom, congressional, and regulatory hearing transcripts into SHA-256 content-addressed line ranges, automatically surfacing prior inconsistent statements and cross-exhibit impeachments.",
+      "preflight_queries": [
+        "Oyez SCOTUS GovInfo verbatim courtroom transcript speaker turn parser",
+        "cross examination prior inconsistent statement impeachment detection",
+        "Yale Avalon historic trial verbatim testimony exhibits"
+      ],
+      "ask_template": "parse verbatim transcripts and detect cross-examination impeachments or prior inconsistent statements for {task}",
+      "verifiers": ["verbatim_transcript_and_causal_probe", "policy_and_code_probe"],
+      "required_deliverables": ["verbatim_transcript_causal_audit_json", "impeachment_matrix_md"],
+      "synthesis_rules": [
+        "Cite exact exhibit_id, line_start, line_end, speaker, and turn_sha256 for every extracted assertion.",
+        "Declare every detected prior_inconsistent_statement or cross_exhibit_impeachment conflict explicitly."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": false,
+        "allow_private_tenant_leak": false,
+        "default_topic": "verbatim-transcript-forensics"
+      }
+    },
+    "profile_causal_chain_verifier": {
+      "alias": "open-causal-chain-verifier",
+      "display_name": "OpenCausalChainVerifier Acyclic Temporal DAG & Counterfactual Necessity Auditor",
+      "summary": "Constructs and mechanically verifies directed causal chains across investigative timelines, blocking cyclic reasoning and backwards-in-time causal hallucinations while tagging but-for counterfactual necessity.",
+      "preflight_queries": [
+        "directed acyclic causal graph temporal causality verification",
+        "NTSB causal factor chain counterfactual but-for analysis",
+        "root cause causal tree verification benchmark"
+      ],
+      "ask_template": "verify directed causal DAG acyclicity, temporal ordering, and counterfactual necessity for {task}",
+      "verifiers": ["verbatim_transcript_and_causal_probe", "spatiotemporal_5w1h_probe"],
+      "required_deliverables": ["causal_dag_audit_json", "counterfactual_chain_md"],
+      "synthesis_rules": [
+        "Verify every causal edge obeys t_start(cause) <= t_start(effect) and zero directed cycles exist.",
+        "Tag every edge explicitly as but_for_necessary, contributing_factor, spurious_coincidence, or unknown."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "causal-chain-verification"
+      }
+    },
+    "profile_maritime_customs_forensics": {
+      "alias": "open-maritime-customs-forensics",
+      "display_name": "OpenMaritimeCustomsForensics AIS Vessel Tracking & Bill-of-Lading Audit Harness",
+      "summary": "Cross-checks vessel AIS transponder trajectories, Haversine steaming speeds, port crane timestamps, and customs manifests to detect GNSS spoofing, dark-ship transfers, and tariff ledger discrepancies.",
+      "preflight_queries": [
+        "NOAA MarineCadastre AIS vessel spoofing impossible speed detection",
+        "USITC Harmonized Tariff Schedule CROSS customs rulings verification",
+        "maritime dark ship AIS gap transfer detection"
+      ],
+      "ask_template": "audit maritime AIS trajectories, port timestamps, or customs tariff entries for {task}",
+      "verifiers": ["spatiotemporal_5w1h_probe", "infra_ledger_and_urdf_probe"],
+      "required_deliverables": ["maritime_5w1h_ledger_json", "customs_reconciliation_report"],
+      "synthesis_rules": [
+        "Detect physically impossible vessel displacements between consecutive AIS timestamps via Haversine speed bounds.",
+        "Frame all AIS gaps or manifest discrepancies strictly as investigative leads requiring port-authority corroboration."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "maritime-and-customs-forensics"
+      }
+    },
+    "profile_energy_scada_incident_lab": {
+      "alias": "open-energy-scada-incident-lab",
+      "display_name": "OpenEnergyScadaIncidentLab Grid, Pipeline & Refinery Causal Forensics Harness",
+      "summary": "Aligns PHMSA/EIA incident telemetry, SCADA valve state logs, and operator radio transcripts to verify lockout-tagout chronology and causal failure cascades.",
+      "preflight_queries": [
+        "PHMSA pipeline SCADA incident investigation telemetry chronology",
+        "CISA ICS-CERT energy substation operational technology forensics",
+        "refinery lockout tagout transcript causal chain audit"
+      ],
+      "ask_template": "reconstruct SCADA telemetry, operator transcripts, and causal cascade chronology for {task}",
+      "verifiers": ["verbatim_transcript_and_causal_probe", "spatiotemporal_5w1h_probe"],
+      "required_deliverables": ["scada_causal_audit_json", "operator_5w1h_timeline_json"],
+      "synthesis_rules": [
+        "Cross-check operator verbal lockout statements against physical sensor state telemetry with exact UTC timestamps.",
+        "Never skip upstream causal prerequisites or allow post-event timestamps to point backward."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "energy-scada-forensics"
+      }
+    },
+    "profile_pharma_coldchain_cgmp": {
+      "alias": "open-pharma-coldchain-cgmp",
+      "display_name": "OpenPharmaColdChainCGMP Batch Record, Temperature & QA Sign-Off Auditor",
+      "summary": "Audits cGMP pharmaceutical manufacturing batch records, cold-chain 2C-8C storage telemetry, molar dilution calculations, and QA sign-off chronologies for bilocation or dimensional errors.",
+      "preflight_queries": [
+        "FDA cGMP warning letters data integrity audit trail timestamping",
+        "cold chain 2C 8C temperature excursion pharmaceutical batch verification",
+        "laboratory dilution molar conservation SI dimensional audit"
+      ],
+      "ask_template": "audit cGMP batch records, cold-chain telemetry, and QA sign-off chronology for {task}",
+      "verifiers": ["spatiotemporal_5w1h_probe", "formal_and_dimensional_probe"],
+      "required_deliverables": ["cgmp_5w1h_audit_json", "dimensional_protocol_receipt"],
+      "synthesis_rules": [
+        "Verify every QA batch sign-off across plant locations obeys physical travel bounds and zero overlapping bilocation.",
+        "Verify every dilution and assay step satisfies exact SI conservation within bounded tolerance."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "pharma-cgmp-and-coldchain"
+      }
+    },
+    "profile_telecom_cdr_bgp_forensics": {
+      "alias": "open-telecom-cdr-bgp-forensics",
+      "display_name": "OpenTelecomCdrBgpForensics Tower Handoff & Autonomous Routing Timeline Harness",
+      "summary": "Audits cell-site sector handoffs, Haversine coverage feasibility, and RIPE RIS / RouteViews BGP routing announcements across 5W1H axes to surface impossible travel or prefix hijack sequences.",
+      "preflight_queries": [
+        "RIPE RIS RouteViews BGP hijack routing chronology API",
+        "cell tower sector handoff Haversine travel speed forensics",
+        "network routing incident 5W1H causal timeline reconstruction"
+      ],
+      "ask_template": "audit tower handoff chronologies or BGP prefix propagation timelines for {task}",
+      "verifiers": ["spatiotemporal_5w1h_probe", "policy_and_code_probe"],
+      "required_deliverables": ["telecom_5w1h_ledger_json", "routing_conflict_report"],
+      "synthesis_rules": [
+        "Compute Haversine displacement between consecutive tower or PoP coordinates before flagging anomalous handoffs.",
+        "Never include personal subscriber identifiers, phone numbers, or private IMEI/IMSI values in public artifacts."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "telecom-and-bgp-forensics"
+      }
+    },
+    "profile_epa_environmental_forensics": {
+      "alias": "open-epa-environmental-forensics",
+      "display_name": "OpenEpaEnvironmentalForensics Watershed GeoJSON, Effluent & Remediation Auditor",
+      "summary": "Verifies EPA ECHO discharge permits, Superfund land remediation timelines, RFC 7946 watershed sampling polygons, and laboratory testing invoice reconciliation.",
+      "preflight_queries": [
+        "EPA ECHO web services environmental compliance discharge data API",
+        "EPA Superfund SEMS site remediation public docket records",
+        "RFC 7946 watershed GeoJSON sampling coordinate verification"
+      ],
+      "ask_template": "audit EPA ECHO compliance records, watershed GeoJSON polygons, or lab extracts for {task}",
+      "verifiers": ["geospatial_and_table_probe", "investigation_persistence_probe"],
+      "required_deliverables": ["watershed_geojson_audit", "environmental_case_dossier"],
+      "synthesis_rules": [
+        "Enforce [longitude, latitude] ordering, polygon ring closure, and reconciled laboratory fee arithmetic.",
+        "Keep superseded groundwater lab samples via newer_than links instead of overwriting historical readings."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "environmental-compliance-forensics"
+      }
+    },
+    "profile_market_microstructure_auditor": {
+      "alias": "open-market-microstructure-auditor",
+      "display_name": "OpenMarketMicrostructureAuditor Order-Book Chronology, Transcript & Calibration Harness",
+      "summary": "Audits public market manipulation enforcement patterns, trading-desk transcript contradictions, millisecond causal order-cancel chains, and 24-industry benchmark calibration scorecards.",
+      "preflight_queries": [
+        "CFTC SEC market microstructure spoofing order book chronology",
+        "trading desk transcript cross examination contradiction audit",
+        "Brier score expected calibration error multi-industry evaluation scorecard"
+      ],
+      "ask_template": "audit market order-book causal chains, desk transcripts, or calibrated benchmark scorecards for {task}",
+      "verifiers": ["verbatim_transcript_and_causal_probe", "benchmark_execution_scorecard_probe"],
+      "required_deliverables": ["microstructure_causal_audit_json", "calibrated_benchmark_scorecard_json"],
+      "synthesis_rules": [
+        "Recompute sensitivity, specificity, Brier score, and ECE directly from raw task results with zero unverified claims.",
+        "Frame all anomalous order-cancel clusters strictly as investigative leads requiring exchange audit-trail corroboration."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "market-microstructure-and-calibration"
+      }
     }
   }
 }

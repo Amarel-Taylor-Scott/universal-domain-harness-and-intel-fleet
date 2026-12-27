@@ -1,0 +1,9 @@
+{
+ "schema_id": "universal.ab_experiment_audit.v1",
+ "control_samples": 1000,
+ "control_conversions": 100,
+ "treatment_samples": 1400,
+ "treatment_conversions": 100,
+ "expected_treatment_ratio": 0.5,
+ "declared_relative_lift": 0.0
+}

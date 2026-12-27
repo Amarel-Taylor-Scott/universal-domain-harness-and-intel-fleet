@@ -1,12 +1,12 @@
 {
  "schema_id": "universal.frontier_restore_drill_receipt.v1",
- "generated_at": "2026-12-27T06:54:33Z",
+ "generated_at": "2026-12-27T07:30:58Z",
  "lane_id": "stream_18_frontier_domain_and_restore_drill",
  "provenance_tag": "recorded",
  "all_passed": true,
- "profiles_audited": 102,
- "verifiers_registered": 30,
- "verifiers_used_by_profiles": 30,
+ "profiles_audited": 110,
+ "verifiers_registered": 32,
+ "verifiers_used_by_profiles": 32,
  "missing_probe_links": [],
  "restore_drills": [
   {
@@ -15,9 +15,9 @@
    "score": 100,
    "metrics": {
     "mode": "chaos_restore_drill",
-    "rows_recovered": 1978,
-    "rto_ms": 48.3306,
-    "backup_sha256": "8322e6aeb3bd31653372614ddad832e2f279ed6aaca54e3646c51af0ed413476"
+    "rows_recovered": 2044,
+    "rto_ms": 21.3826,
+    "backup_sha256": "aa0cc522040458aca65adfd6a9ea257838f29cd5cf9c573496ea50bef80fa782"
    }
   },
   {
@@ -27,7 +27,7 @@
    "metrics": {
     "mode": "chaos_restore_drill",
     "rows_recovered": 186,
-    "rto_ms": 1.702,
+    "rto_ms": 1.5637,
     "backup_sha256": "249d06bdca3d2dced1cc797ca8d2ec3eba14ba36724b7f2c2ce1daffe31f809f"
    }
   },
@@ -37,9 +37,9 @@
    "score": 100,
    "metrics": {
     "mode": "chaos_restore_drill",
-    "rows_recovered": 2585,
-    "rto_ms": 45.2683,
-    "backup_sha256": "4f35bc949dc532259eb060f00d518ccaf3135f121c26895c2302224e822e2074"
+    "rows_recovered": 2602,
+    "rto_ms": 24.1602,
+    "backup_sha256": "4c3cd05549fb5d8d8f23a665e5c076947bfe8d250449db92f69443e648306ab2"
    }
   },
   {
@@ -49,7 +49,7 @@
    "metrics": {
     "mode": "chaos_restore_drill",
     "rows_recovered": 12,
-    "rto_ms": 3.3806,
+    "rto_ms": 0.9937,
     "backup_sha256": "52890e203633c5c5071965a348f5c02bc51797d7ed45d300493ccf0ddc078eb9"
    }
   }

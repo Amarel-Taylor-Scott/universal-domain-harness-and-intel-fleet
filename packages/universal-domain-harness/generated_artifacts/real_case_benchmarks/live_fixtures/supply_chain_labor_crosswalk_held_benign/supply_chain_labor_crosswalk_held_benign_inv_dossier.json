@@ -1,0 +1,50 @@
+{
+ "schema_id": "universal.investigation_closure_dossier.v1",
+ "disclaimer": "Documented investigative leads only, not proof of wrongdoing.",
+ "max_hop_depth": 3,
+ "confidence_axes": {
+  "search_relevance": 85,
+  "source_confidence": 85,
+  "claim_support": 85,
+  "permission_to_act": 0
+ },
+ "leads_frontier": [
+  {
+   "lead_id": "l1",
+   "priority": 1.0,
+   "status": "corroborated"
+  }
+ ],
+ "hypotheses_ledger": [
+  {
+   "hypothesis_id": "h1",
+   "is_null_hypothesis": false,
+   "falsification_attempts": 1
+  },
+  {
+   "hypothesis_id": "h_null",
+   "is_null_hypothesis": true,
+   "falsification_attempts": 1
+  }
+ ],
+ "evidence_items": [
+  {
+   "evidence_id": "e1",
+   "origin_host": "origin-a.gov",
+   "source_ref": "https://origin-a.gov/a",
+   "content_sha256": "660d2564b514d4a3e30495ccd9254f59876ff68fce14ab9f92840ef9731ba529"
+  },
+  {
+   "evidence_id": "e2",
+   "origin_host": "origin-b.gov",
+   "source_ref": "https://origin-b.gov/b",
+   "content_sha256": "660d2564b514d4a3e30495ccd9254f59876ff68fce14ab9f92840ef9731ba529"
+  }
+ ],
+ "contradiction_queue": [
+  {
+   "contradiction_id": "c1",
+   "status": "reconciled_by_supersession"
+  }
+ ]
+}

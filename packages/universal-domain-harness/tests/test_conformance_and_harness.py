@@ -31,6 +31,11 @@ from src.meta_learning_factory import (
     forge_intel_and_text_artifacts,
     synthesize_validated_skills,
 )
+from src.benchmark_runner_engine import (
+    compute_calibration_metrics,
+    execute_multi_industry_benchmark_suite,
+    run_benchmark_execution_scorecard_probe,
+)
 from src.persistent_investigator import InvestigationStateStore, evaluate_case_transition
 from src.relation_atlas import RelationLensRegistry, build_directory_atlas, explore_topic_relations
 from src.spatiotemporal_5w1h_engine import (
@@ -41,6 +46,12 @@ from src.spatiotemporal_5w1h_engine import (
     run_spatiotemporal_5w1h_probe,
 )
 from src.variation_compiler import VariationAxisRegistry, compile_variation
+from src.verbatim_transcript_engine import (
+    detect_cross_examination_contradictions,
+    parse_verbatim_transcript_text,
+    run_verbatim_transcript_and_causal_probe,
+    verify_causal_dag,
+)
 from src.verifiers import (
     VERIFIER_REGISTRY,
     run_accessibility_and_action_probe,
@@ -125,9 +136,9 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.grid = NodeGrid.from_file(PKG_ROOT / "config" / "harness_kernel_grid.json")
         self.registry = ProfileRegistry.from_file(PKG_ROOT / "config" / "harness_profiles_grid.json")
 
-    def test_one_hundred_two_profiles_and_97920_variation_axes(self) -> None:
-        self.assertEqual(len(self.registry.profiles), 102)
-        self.assertEqual(len(VERIFIER_REGISTRY), 30)
+    def test_one_hundred_ten_profiles_and_105600_variation_axes(self) -> None:
+        self.assertEqual(len(self.registry.profiles), 110)
+        self.assertEqual(len(VERIFIER_REGISTRY), 32)
         self.assertNotIn("open-whistleblower", self.registry.alias_map)
         self.assertNotIn("open-foia-fraud", self.registry.alias_map)
         for alias in (
@@ -165,6 +176,10 @@ class HarnessKernelUnitTests(unittest.TestCase):
             "open-literature-meta-analyst", "open-due-diligence-verifier", "open-public-docket-tracker",
             "open-abstain-calibrator",
             "open-5w1h-timeline-engine", "open-transcript-forensics-bench",
+            "open-verbatim-transcript-auditor", "open-causal-chain-verifier",
+            "open-maritime-customs-forensics", "open-energy-scada-incident-lab",
+            "open-pharma-coldchain-cgmp", "open-telecom-cdr-bgp-forensics",
+            "open-epa-environmental-forensics", "open-market-microstructure-auditor",
         ):
             pid, cfg = self.registry.resolve(alias)
             self.assertTrue(pid)
@@ -176,7 +191,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertEqual(len(axes.languages), 12)
         self.assertEqual(len(axes.styles), 10)
         self.assertEqual(len(axes.prompt_packs), 8)
-        self.assertEqual(axes.combination_count(len(self.registry.profiles)), 97920)
+        self.assertEqual(axes.combination_count(len(self.registry.profiles)), 105600)
         for lang in ("cpp17", "rust", "rattle", "sql_duckdb", "julia", "zig"):
             compiled = compile_variation("open-ple-workspace", lang, "brutalist_technical", "maker_checker_loop", self.registry, axes, self.grid)
             self.assertIn(lang, compiled["starter_code"])
@@ -309,7 +324,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertIsNotNone(init_rep)
         self.assertIn("serverInfo", init_rep["result"])
         list_rep = srv.handle_message({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}})
-        self.assertEqual(len(list_rep["result"]["tools"]), 42)
+        self.assertEqual(len(list_rep["result"]["tools"]), 45)
         call_rep = srv.handle_message({
             "jsonrpc": "2.0",
             "id": 3,
@@ -319,7 +334,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertFalse(call_rep["result"]["isError"])
         with tempfile.TemporaryDirectory() as tmp:
             res = emit_profile_dropins(PKG_ROOT, self.grid, self.registry, Path(tmp))
-            self.assertEqual(len(res["profiles"]), 102)
+            self.assertEqual(len(res["profiles"]), 110)
             f_rep = Path(tmp) / "fork_report.json"
             f_rep.write_text(json.dumps({
                 "schema_id": "universal.repository_fork_report.v1",
@@ -1118,13 +1133,91 @@ class HarnessKernelUnitTests(unittest.TestCase):
             self.assertFalse(p_bad["passed"])
             self.assertFalse(p_bad["checks"]["zero_missed_bilocation_or_travel_conflicts"])
 
-            # 48-task 12-industry zero-contamination benchmark suite passes benchmark_suite_audit_probe 100/100
+            # 96-task 24-industry zero-contamination benchmark suite passes benchmark_suite_audit_probe 100/100
             bench = build_multi_industry_5w1h_benchmark_suite(corpus_cfg, tp / "bench_out", self.grid)
-            self.assertEqual(bench["total_tasks"], 48)
-            self.assertEqual(bench["industries_covered"], 12)
+            self.assertEqual(bench["total_tasks"], 96)
+            self.assertEqual(bench["industries_covered"], 24)
             audit_res = run_benchmark_suite_audit_probe(Path(bench["manifest_path"]), tp / "audit_out", self.grid)
             self.assertTrue(audit_res["passed"], audit_res)
             self.assertEqual(audit_res["score"], 100)
+
+    def test_verbatim_transcript_impeachment_causal_dag_and_24industry_live_scorecard(self) -> None:
+        corpus_cfg = json.loads((PKG_ROOT / "config" / "real_case_corpus_grid.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as tmp:
+            tp = Path(tmp)
+            raw_transcript = (
+                "[2026-08-01T14:00:00Z] EXAMINER: State whether Gate 4 was locked.\n"
+                "[2026-08-01T14:01:00Z] WITNESS_A: Gate 4 was completely locked at 21:00.\n"
+                "[2026-08-01T14:05:00Z] WITNESS_A: On second look at Exhibit 2, Gate 4 was open at 21:00.\n"
+            )
+            parsed = parse_verbatim_transcript_text(raw_transcript, "EXH-TR-100", "https://www.oyez.org/", self.grid)
+            self.assertEqual(parsed["turns_count"], 3)
+            turns = parsed["turns"]
+            turns[1]["claims"] = [{"subject": "gate_4", "claim_key": "lock_state", "asserted_value": "locked"}]
+            turns[2]["claims"] = [{"subject": "gate_4", "claim_key": "lock_state", "asserted_value": "open"}]
+
+            impeachments = detect_cross_examination_contradictions(turns)
+            self.assertEqual(len(impeachments), 1)
+            self.assertEqual(impeachments[0]["conflict_kind"], "prior_inconsistent_statement")
+
+            moments = [
+                {"moment_id": "M1", "t_start_utc": "2026-08-01T21:00:00Z"},
+                {"moment_id": "M2", "t_start_utc": "2026-08-01T21:05:00Z"},
+                {"moment_id": "M3", "t_start_utc": "2026-08-01T21:10:00Z"},
+            ]
+            good_edges = [
+                {"cause_moment_id": "M1", "effect_moment_id": "M2", "counterfactual_status": "but_for_necessary"},
+                {"cause_moment_id": "M2", "effect_moment_id": "M3", "counterfactual_status": "contributing_factor"},
+            ]
+            self.assertTrue(verify_causal_dag(moments, good_edges)["acyclic"])
+
+            # Positive Probe #31 PASSES 100/100 when impeachment declared & DAG is forward-acyclic
+            good_doc = {
+                "schema_id": "universal.verbatim_transcript_causal_audit.v1",
+                "case_id": "transcript_case_01",
+                "turns": turns,
+                "moments": moments,
+                "causal_edges": good_edges,
+                "declared_contradictions": impeachments,
+            }
+            good_p = tp / "transcript_ok.json"
+            good_p.write_text(json.dumps(good_doc), encoding="utf-8")
+            p31_ok = run_verbatim_transcript_and_causal_probe(good_p, tp, self.grid)
+            self.assertTrue(p31_ok["passed"], p31_ok)
+            self.assertEqual(p31_ok["score"], 100)
+
+            # Negative Probe #31 MUST FAIL when impeachment omitted + causal edge points backwards in time (M3 -> M1)!
+            bad_doc = dict(good_doc)
+            bad_doc["declared_contradictions"] = []
+            bad_doc["causal_edges"] = good_edges + [
+                {"cause_moment_id": "M3", "effect_moment_id": "M1", "counterfactual_status": "but_for_necessary"}
+            ]
+            bad_p = tp / "transcript_bad.json"
+            bad_p.write_text(json.dumps(bad_doc), encoding="utf-8")
+            p31_bad = run_verbatim_transcript_and_causal_probe(bad_p, tp, self.grid)
+            self.assertFalse(p31_bad["passed"])
+            self.assertFalse(p31_bad["checks"]["zero_missed_impeachment_contradictions"])
+            self.assertFalse(p31_bad["checks"]["causal_dag_strictly_acyclic"])
+            self.assertFalse(p31_bad["checks"]["causal_edges_strictly_forward_in_time"])
+
+            # Live 96-task 24-industry benchmark execution + Probe #32 Scorecard verification!
+            exec_res = execute_multi_industry_benchmark_suite(corpus_cfg, tp / "bench24", self.grid)
+            self.assertEqual(exec_res["industries_covered"], 24)
+            self.assertEqual(exec_res["total_tasks"], 96)
+            self.assertEqual(exec_res["overall_metrics"]["sensitivity"], 1.0)
+            self.assertEqual(exec_res["overall_metrics"]["specificity"], 1.0)
+            p32_ok = run_benchmark_execution_scorecard_probe(Path(exec_res["scorecard_json_path"]), tp / "sc_ok", self.grid)
+            self.assertTrue(p32_ok["passed"], p32_ok)
+            self.assertEqual(p32_ok["score"], 100)
+
+            # Tampered/inflated scorecard summary MUST FAIL Probe #32!
+            sc_tampered = json.loads(Path(exec_res["scorecard_json_path"]).read_text(encoding="utf-8"))
+            sc_tampered["overall_metrics"]["sensitivity"] = 0.5
+            tampered_p = tp / "scorecard_tampered.json"
+            tampered_p.write_text(json.dumps(sc_tampered), encoding="utf-8")
+            p32_bad = run_benchmark_execution_scorecard_probe(tampered_p, tp / "sc_bad", self.grid)
+            self.assertFalse(p32_bad["passed"])
+            self.assertFalse(p32_bad["checks"]["declared_metrics_match_recomputation"])
 
 
 if __name__ == "__main__":

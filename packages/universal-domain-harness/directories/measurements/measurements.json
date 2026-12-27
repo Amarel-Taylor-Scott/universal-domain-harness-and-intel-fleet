@@ -270,6 +270,24 @@
   "confidence": 85
  },
  {
+  "id": "probe:verbatim_transcript_and_causal_probe",
+  "title": "Verbatim Transcript And Causal Probe",
+  "kind": "verifier",
+  "summary": "Headless Maker != Checker verification measurement probe 'verbatim_transcript_and_causal_probe' for automated benchmark evaluation (Parses verbatim courtroom, congressional, and regulatory hearing transcripts into SHA-256 content-addressed line ranges, automatically surfacing prior inconsistent statements and cross-exhibit impeachments.).",
+  "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "probe:benchmark_execution_scorecard_probe",
+  "title": "Benchmark Execution Scorecard Probe",
+  "kind": "verifier",
+  "summary": "Headless Maker != Checker verification measurement probe 'benchmark_execution_scorecard_probe' for automated benchmark evaluation (Audits public market manipulation enforcement patterns, trading-desk transcript contradictions, millisecond causal order-cancel chains, and 24-industry benchmark calibration scorecards.).",
+  "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
   "id": "metric_axis:http_timeout_seconds",
   "title": "Grid Metric Axis: http_timeout_seconds",
   "kind": "metric",
@@ -2092,6 +2110,105 @@
   "title": "Grid Metric Axis: five_w_one_h_min_travel_gap_km",
   "kind": "metric",
   "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.5, active=5.0, high=100.0.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:verbatim_min_turns",
+  "title": "Grid Metric Axis: verbatim_min_turns",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=2, active=3, high=500.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:causal_min_edges",
+  "title": "Grid Metric Axis: causal_min_edges",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=1, active=2, high=200.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:benchmark_min_industries",
+  "title": "Grid Metric Axis: benchmark_min_industries",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=4, active=12, high=64.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:benchmark_min_sensitivity",
+  "title": "Grid Metric Axis: benchmark_min_sensitivity",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.7, active=0.9, high=1.0.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:benchmark_min_specificity",
+  "title": "Grid Metric Axis: benchmark_min_specificity",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.7, active=0.9, high=1.0.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:benchmark_max_brier_score",
+  "title": "Grid Metric Axis: benchmark_max_brier_score",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.01, active=0.15, high=0.4.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:benchmark_max_ece_score",
+  "title": "Grid Metric Axis: benchmark_max_ece_score",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.01, active=0.15, high=0.4.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:calibration_bin_count",
+  "title": "Grid Metric Axis: calibration_bin_count",
+  "kind": "metric",
+  "summary": "Bounded integer_range evaluation metric and measurement threshold: low=4, active=10, high=20.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:benchmark_prob_high_confidence",
+  "title": "Grid Metric Axis: benchmark_prob_high_confidence",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.8, active=0.94, high=0.99.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:benchmark_prob_low_confidence",
+  "title": "Grid Metric Axis: benchmark_prob_low_confidence",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.01, active=0.06, high=0.2.",
+  "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "metric_axis:benchmark_metric_tolerance",
+  "title": "Grid Metric Axis: benchmark_metric_tolerance",
+  "kind": "metric",
+  "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.0001, active=0.01, high=0.05.",
   "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
   "provenance_tag": "recorded",
   "confidence": 70

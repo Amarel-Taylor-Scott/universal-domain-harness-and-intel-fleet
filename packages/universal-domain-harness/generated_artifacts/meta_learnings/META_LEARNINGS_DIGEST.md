@@ -1,15 +1,15 @@
 # Grounded Meta-Learnings Digest
 
-- **Generated (UTC):** `2026-12-27T06:54:43Z`
+- **Generated (UTC):** `2026-12-27T07:31:06Z`
 - **Provenance:** `recorded`
 - **Total Extracted Meta-Learnings:** `12`
 - **Hybrid RAG Nodes / Edges Written (`meta_learning_memory`):** `13` / `13`
-- **SHA-256 Receipt:** `24090e57fb2ae177d0e3e411d82098a15eb29448d221d97db40e52546c20bc69`
+- **SHA-256 Receipt:** `fa9b261d0b75e5a8cf0c415e5411cd7903d1f8cda56a32f3a80416c2a6741c40`
 
 ## Live Store Snapshots
-- **Spider Fleet (`spider_fleet.sqlite`):** tracked sources=`649`, live submissions=`374`, enrichments=`78`, states=`{'refused': 1, 'shown': 79, 'waiting': 294}`
+- **Spider Fleet (`spider_fleet.sqlite`):** tracked sources=`649`, live submissions=`386`, enrichments=`90`, states=`{'refused': 1, 'shown': 79, 'waiting': 306}`
 - **Durable Queue (`durable_queue.sqlite`):** status counts=`{'done': 36, 'queued': 150}`
-- **Hybrid RAG + Graph (`hybrid_rag_graph.sqlite`):** nodes=`413`, edges=`748`, scopes=`6`
+- **Hybrid RAG + Graph (`hybrid_rag_graph.sqlite`):** nodes=`414`, edges=`761`, scopes=`6`
 - **Continuous Improver Ledgers:** campaigns=`1`, kept passes=`4`, automatic rollbacks=`1`
 
 ## Extracted Empirical Rules & Meta-Learnings
@@ -44,7 +44,7 @@
 - **Evidence:** `packages/universal-intel-spiders/state/spider_fleet.sqlite, refusal_pattern:refusal_address_in_attribute`
 
 ### `ml_fleet_checked_acceptance_rate` (fleet_yield, confidence 99/100, `recorded`)
-- **Observation:** Live fleet recorded 374 submissions across 649 sources (79 shown, 1 refused, 78 enrichments).
+- **Observation:** Live fleet recorded 386 submissions across 649 sources (79 shown, 1 refused, 90 enrichments).
 - **Actionable Rule:** Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.
 - **Evidence:** `packages/universal-intel-spiders/state/spider_fleet.sqlite, table:submission_history`
 
@@ -64,7 +64,7 @@
 - **Evidence:** `packages/opencode-continuous-improver/runs, track:pass_gameplay_ideas_and_storytelling`
 
 ### `ml_rag_graph_density_and_feedback` (knowledge_graph_memory, confidence 85/100, `recorded`)
-- **Observation:** Hybrid RAG + Graph holds 413 nodes and 748 typed edges across 6 isolated scopes (feedback events: 0).
+- **Observation:** Hybrid RAG + Graph holds 414 nodes and 761 typed edges across 6 isolated scopes (feedback events: 0).
 - **Actionable Rule:** Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.
 - **Evidence:** `packages/universal-domain-harness/state/hybrid_rag_graph.sqlite, table:graph_nodes, table:graph_edges`
 

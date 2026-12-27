@@ -1,0 +1,50 @@
+{
+ "disclaimer": "Statistical investigative lead, not proof of wrongdoing.",
+ "provenance_tag": "modeled",
+ "valid_amounts": 20,
+ "benford_mad": 0.056269447505631925,
+ "benford_lead_flagged": true,
+ "split_threshold_ceiling_usd": 50000.0,
+ "split_cluster_count": 0,
+ "duplicate_collision_count": 0,
+ "sha256": "97a680e42445675c6539b6ab916bc9b27cdb5f1fc6f873df241c226de291ecda",
+ "benford_digits": {
+  "1": {
+   "observed": 0.55,
+   "expected": 0.3010299956639812
+  },
+  "2": {
+   "observed": 0.1,
+   "expected": 0.17609125905568124
+  },
+  "3": {
+   "observed": 0.05,
+   "expected": 0.12493873660829992
+  },
+  "4": {
+   "observed": 0.05,
+   "expected": 0.09691001300805642
+  },
+  "5": {
+   "observed": 0.05,
+   "expected": 0.07918124604762482
+  },
+  "6": {
+   "observed": 0.05,
+   "expected": 0.06694678963061322
+  },
+  "7": {
+   "observed": 0.05,
+   "expected": 0.05799194697768673
+  },
+  "8": {
+   "observed": 0.05,
+   "expected": 0.05115252244738129
+  },
+  "9": {
+   "observed": 0.05,
+   "expected": 0.04575749056067514
+  }
+ },
+ "split_cluster_samples": []
+}

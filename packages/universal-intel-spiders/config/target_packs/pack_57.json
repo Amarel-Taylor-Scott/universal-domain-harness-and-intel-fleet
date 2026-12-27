@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_57",
+  "pack_label": "Maritime AIS Vessel Forensics, Customs Manifests & Global Trade Registries",
+  "domains": ["maritime-ais", "customs", "trade-tariffs", "supply-chain", "geospatial"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/GlobalFishingWatch/frontend",
+    "https://github.com/M0r13n/pyais",
+    "https://github.com/schwehr/libais",
+    "https://github.com/uncomtrade/comtradeapicall",
+    "https://github.com/open-contracting/standard",
+    "https://github.com/openownership/data-standard"
+  ],
+  "investigation_queries": [
+    "Global Fishing Watch pyais NOAA MarineCadastre AIS GNSS spoofing detection",
+    "Open Contracting Data Standard OpenOwnership beneficial ownership registries"
+  ]
+}

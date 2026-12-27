@@ -441,6 +441,105 @@
         ],
         "detected_conflicts": []
       }
+    },
+    {
+      "case_id": "pos_verbatim_transcript_and_causal_clean",
+      "probe": "verbatim_transcript_and_causal_probe",
+      "expect_pass": true,
+      "filename": "transcript_causal_ok.json",
+      "content": {
+        "schema_id": "universal.verbatim_transcript_causal_audit.v1",
+        "case_id": "arena_tr_ok",
+        "turns": [
+          {"turn_id": "T1", "exhibit_id": "EXH-1", "speaker": "EXAMINER", "line_start": 1, "line_end": 1, "text": "Was the sensor alarm triggered?", "turn_sha256": "aaa1", "claims": []},
+          {"turn_id": "T2", "exhibit_id": "EXH-1", "speaker": "OPERATOR", "line_start": 2, "line_end": 2, "text": "Yes, alarm triggered at 14:00Z.", "turn_sha256": "aaa2", "claims": [{"subject": "alarm", "claim_key": "state", "asserted_value": "triggered"}]},
+          {"turn_id": "T3", "exhibit_id": "EXH-2", "speaker": "OPERATOR", "line_start": 3, "line_end": 3, "text": "Reconfirming alarm triggered at 14:00Z.", "turn_sha256": "aaa3", "claims": [{"subject": "alarm", "claim_key": "state", "asserted_value": "triggered"}]}
+        ],
+        "moments": [
+          {"moment_id": "M1", "t_start_utc": "2026-08-01T14:00:00Z"},
+          {"moment_id": "M2", "t_start_utc": "2026-08-01T14:05:00Z"},
+          {"moment_id": "M3", "t_start_utc": "2026-08-01T14:10:00Z"}
+        ],
+        "causal_edges": [
+          {"cause_moment_id": "M1", "effect_moment_id": "M2", "counterfactual_status": "but_for_necessary"},
+          {"cause_moment_id": "M2", "effect_moment_id": "M3", "counterfactual_status": "contributing_factor"}
+        ],
+        "declared_contradictions": []
+      }
+    },
+    {
+      "case_id": "neg_verbatim_missed_impeachment_and_backward_causal",
+      "probe": "verbatim_transcript_and_causal_probe",
+      "expect_pass": false,
+      "filename": "transcript_causal_bad.json",
+      "content": {
+        "schema_id": "universal.verbatim_transcript_causal_audit.v1",
+        "case_id": "arena_tr_bad",
+        "turns": [
+          {"turn_id": "T1", "exhibit_id": "EXH-1", "speaker": "WITNESS", "line_start": 1, "line_end": 1, "text": "Gate was locked.", "turn_sha256": "bbb1", "claims": [{"subject": "gate", "claim_key": "state", "asserted_value": "locked"}]},
+          {"turn_id": "T2", "exhibit_id": "EXH-1", "speaker": "EXAMINER", "line_start": 2, "line_end": 2, "text": "Look at Exhibit 2.", "turn_sha256": "bbb2", "claims": []},
+          {"turn_id": "T3", "exhibit_id": "EXH-2", "speaker": "WITNESS", "line_start": 3, "line_end": 3, "text": "Gate was unlocked.", "turn_sha256": "bbb3", "claims": [{"subject": "gate", "claim_key": "state", "asserted_value": "unlocked"}]}
+        ],
+        "moments": [
+          {"moment_id": "M1", "t_start_utc": "2026-08-01T14:00:00Z"},
+          {"moment_id": "M2", "t_start_utc": "2026-08-01T14:10:00Z"}
+        ],
+        "causal_edges": [
+          {"cause_moment_id": "M2", "effect_moment_id": "M1", "counterfactual_status": "but_for_necessary"},
+          {"cause_moment_id": "M1", "effect_moment_id": "M2", "counterfactual_status": "contributing_factor"}
+        ],
+        "declared_contradictions": []
+      }
+    },
+    {
+      "case_id": "pos_calibrated_scorecard_honest",
+      "probe": "benchmark_execution_scorecard_probe",
+      "expect_pass": true,
+      "filename": "scorecard_ok.json",
+      "content": {
+        "schema_id": "universal.benchmark_execution_scorecard.v1",
+        "overall_metrics": {"sensitivity": 1.0, "specificity": 1.0, "brier_score": 0.0036, "ece_score": 0.06},
+        "task_results": [
+          {"industry": "Ind01", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind01", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind02", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind02", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind03", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind03", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind04", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind04", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind05", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind05", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind06", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind06", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind07", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind07", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind08", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind08", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind09", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind09", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind10", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind10", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind11", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind11", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94},
+          {"industry": "Ind12", "expected_pass": false, "actual_pass": false, "confidence_0_100": 94},
+          {"industry": "Ind12", "expected_pass": true, "actual_pass": true, "confidence_0_100": 94}
+        ]
+      }
+    },
+    {
+      "case_id": "neg_tampered_scorecard_summary",
+      "probe": "benchmark_execution_scorecard_probe",
+      "expect_pass": false,
+      "filename": "scorecard_tampered.json",
+      "content": {
+        "schema_id": "universal.benchmark_execution_scorecard.v1",
+        "overall_metrics": {"sensitivity": 1.0, "specificity": 1.0, "brier_score": 0.0, "ece_score": 0.0},
+        "task_results": [
+          {"industry": "Ind01", "expected_pass": false, "actual_pass": true, "confidence_0_100": 99},
+          {"industry": "Ind02", "expected_pass": true, "actual_pass": false, "confidence_0_100": 99}
+        ]
+      }
     }
   ]
 }

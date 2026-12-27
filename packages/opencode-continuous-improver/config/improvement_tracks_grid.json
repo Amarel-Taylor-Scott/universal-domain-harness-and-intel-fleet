@@ -495,6 +495,44 @@
           "focus": "Call harness_build_multi_industry_5w1h_benchmark and audit zero split contamination and benign-twin balance via benchmark_suite_audit_probe."
         }
       ]
+    },
+    "continuous_verbatim_transcript_impeacher": {
+      "display_name": "OpenCode Continuous Verbatim Transcript Impeacher & Temporal Causal Verifier",
+      "opencode_agent": "verbatim-transcript-impeacher",
+      "harness_profile": "open-verbatim-transcript-auditor",
+      "verifier_probe": "verbatim_transcript_and_causal_probe",
+      "summary": "Parses verbatim courtroom, hearing, and operator transcripts with exact SHA-256 line provenance, catches prior inconsistent statements, and verifies acyclic forward-in-time causal DAGs via Probe #31.",
+      "tracks": [
+        {
+          "track_id": "vt_speaker_turn_impeachment_scan",
+          "label": "Speaker-Turn Line Grounding & Cross-Examination Impeachment Audit",
+          "focus": "Call harness_parse_transcript_and_causal_audit to bind quotes to exhibit line ranges and surface every prior_inconsistent_statement and cross_exhibit_impeachment."
+        },
+        {
+          "track_id": "vt_causal_dag_temporal_verification",
+          "label": "Acyclic Forward-in-Time Causal DAG & Counterfactual Necessity Verification",
+          "focus": "Verify zero causal cycles, strict t_start(cause) <= t_start(effect) ordering, and explicit counterfactual_status tags."
+        }
+      ]
+    },
+    "continuous_multi_industry_benchmark_calibrator": {
+      "display_name": "OpenCode Continuous 24-Industry Benchmark Evaluator & Calibration Auditor",
+      "opencode_agent": "multi-industry-benchmark-calibrator",
+      "harness_profile": "open-market-microstructure-auditor",
+      "verifier_probe": "benchmark_execution_scorecard_probe",
+      "summary": "Executes the full 96-task 24-industry paired hard-case vs benign-twin benchmark suite and audits Sensitivity, Specificity, Brier Score, ECE calibration, and Abstention Precision via Probe #32.",
+      "tracks": [
+        {
+          "track_id": "cal_24industry_live_execution",
+          "label": "Live 96-Task 24-Industry Paired Hard/Benign Benchmark Execution",
+          "focus": "Call harness_run_24industry_benchmark_scorecard across all 24 investigative industries and inspect per-industry TPR and TNR."
+        },
+        {
+          "track_id": "cal_brier_ece_scorecard_audit",
+          "label": "Probe #32 Independent Brier, ECE & Anti-Inflation Scorecard Audit",
+          "focus": "Call harness_audit_benchmark_scorecard to recompute TPR, TNR, Brier, and ECE directly from raw task_results."
+        }
+      ]
     }
   }
 }

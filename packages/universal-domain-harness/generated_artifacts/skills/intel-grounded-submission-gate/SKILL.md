@@ -1,9 +1,9 @@
 ---
 name: intel-grounded-submission-gate
 description: Verify and submit primary-source intelligence bits to intel.teleionlabs.com using literal page grounding, date/length clamping, GitHub raw mapping, and zero-PII checks.
-version: 1.8.0
+version: 1.9.0
 provenance_tag: recorded
-generated_at: 2026-12-27T06:54:43Z
+generated_at: 2026-12-27T07:31:06Z
 grounded_learnings_count: 7
 ---
 
@@ -11,7 +11,7 @@ grounded_learnings_count: 7
 
 Verify and submit primary-source intelligence bits to intel.teleionlabs.com using literal page grounding, date/length clamping, GitHub raw mapping, and zero-PII checks.
 
-Grounded against live local telemetry on 2026-12-27: 374 fleet submissions, 413 RAG graph nodes, 4 kept / 1 reverted improver passes, 150 queued graduation jobs.
+Grounded against live local telemetry on 2026-12-27: 386 fleet submissions, 414 RAG graph nodes, 4 kept / 1 reverted improver passes, 150 queued graduation jobs.
 
 ## When To Use
 
@@ -33,7 +33,7 @@ Use before calling POST /bits or POST /bits/add on intel.teleionlabs.com, whenev
 - **ml_refusal_connections_shape** (recorded, confidence 100): Observed 15 refusal/precheck failures matching 'shape that work.txt describes'. Mitigation: Validate optional connections arrays against the live API schema contract or omit unverified connection objects before dispatching POST /bits.
 - **ml_refusal_hidden_invisible_unicode** (recorded, confidence 94): Observed 9 refusal/precheck failures matching 'hidden signs'. Mitigation: Strip all Unicode category Cf invisible format characters (zero-width spaces, soft hyphens, BOM) from title, short, text, and code examples before precheck.
 - **ml_refusal_address_in_attribute** (recorded, confidence 96): Observed 11 refusal/precheck failures matching 'only link belongs in link'. Mitigation: Keep URLs and www host addresses strictly inside the top-level link field (or explicitly typed raw_file fields), never inside prose or free-text attributes.
-- **ml_fleet_checked_acceptance_rate** (recorded, confidence 99): Live fleet recorded 374 submissions across 649 sources (79 shown, 1 refused, 78 enrichments). Mitigation: Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.
+- **ml_fleet_checked_acceptance_rate** (recorded, confidence 99): Live fleet recorded 386 submissions across 649 sources (79 shown, 1 refused, 90 enrichments). Mitigation: Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.
 
 ## Verification Gate
 
@@ -54,3 +54,4 @@ python3 packages/universal-intel-spiders/src/spider_runner.py --lane stream_15_m
 - `2026-12-27` (v6): Synthesized/updated from `4b8c71f3ecef` with 7 empirical anti-patterns (recorded).
 - `2026-12-27` (v7): Synthesized/updated from `a8941e98949b` with 7 empirical anti-patterns (recorded).
 - `2026-12-27` (v8): Synthesized/updated from `24090e57fb2a` with 7 empirical anti-patterns (recorded).
+- `2026-12-27` (v9): Synthesized/updated from `fa9b261d0b75` with 7 empirical anti-patterns (recorded).

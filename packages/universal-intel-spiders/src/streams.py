@@ -1088,6 +1088,7 @@ from .meta_governance_auditor import run_meta_governance_auditor_stream
 from .meta_learning_factory_stream import run_meta_learning_factory_stream
 from .persistent_investigator_watchdog_stream import run_persistent_investigator_watchdog_stream
 from .rag_quality_benchmark_stream import run_live_search_and_rag_benchmark_stream
+from .real_case_transcript_and_24industry_bench_stream import run_real_case_24industry_bench_stream
 from .system_integrator import run_ecosystem_integrator_stream
 
 STREAM_HANDLERS = {
@@ -1112,4 +1113,5 @@ STREAM_HANDLERS = {
     "self_testing_harness_arena_stream": run_self_testing_harness_arena_stream,
     "live_search_and_rag_benchmark_stream": run_live_search_and_rag_benchmark_stream,
     "persistent_investigator_watchdog_stream": run_persistent_investigator_watchdog_stream,
+    "real_case_24industry_bench_stream": run_real_case_24industry_bench_stream,
 }

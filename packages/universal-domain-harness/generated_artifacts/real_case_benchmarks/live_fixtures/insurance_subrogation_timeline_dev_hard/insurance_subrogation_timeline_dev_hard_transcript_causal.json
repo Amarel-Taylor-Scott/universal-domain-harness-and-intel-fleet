@@ -1,0 +1,75 @@
+{
+ "schema_id": "universal.verbatim_transcript_causal_audit.v1",
+ "case_id": "insurance_subrogation_timeline_dev_hard",
+ "turns": [
+  {
+   "turn_id": "T0001",
+   "exhibit_id": "EXH-TR-1",
+   "speaker": "WITNESS_A",
+   "line_start": 1,
+   "line_end": 1,
+   "text": "The valve stayed shut during the entire shift.",
+   "turn_sha256": "4f79e3b3d1ef28a4b1325823c2cb3f890f3ba779f636286090b7306ad8c47834",
+   "claims": [
+    {
+     "subject": "valve_4",
+     "claim_key": "state",
+     "asserted_value": "closed"
+    }
+   ]
+  },
+  {
+   "turn_id": "T0002",
+   "exhibit_id": "EXH-TR-1",
+   "speaker": "EXAMINER",
+   "line_start": 2,
+   "line_end": 2,
+   "text": "Directing attention to Telemetry Exhibit 2.",
+   "turn_sha256": "4f79e3b3d1ef28a4b1325823c2cb3f890f3ba779f636286090b7306ad8c47834",
+   "claims": []
+  },
+  {
+   "turn_id": "T0003",
+   "exhibit_id": "EXH-TR-2",
+   "speaker": "WITNESS_A",
+   "line_start": 3,
+   "line_end": 3,
+   "text": "Actually I opened valve 4 at 09:00.",
+   "turn_sha256": "4f79e3b3d1ef28a4b1325823c2cb3f890f3ba779f636286090b7306ad8c47834",
+   "claims": [
+    {
+     "subject": "valve_4",
+     "claim_key": "state",
+     "asserted_value": "open"
+    }
+   ]
+  }
+ ],
+ "moments": [
+  {
+   "moment_id": "M1",
+   "t_start_utc": "2026-07-01T09:00:00Z"
+  },
+  {
+   "moment_id": "M2",
+   "t_start_utc": "2026-07-01T09:10:00Z"
+  },
+  {
+   "moment_id": "M3",
+   "t_start_utc": "2026-07-01T09:20:00Z"
+  }
+ ],
+ "causal_edges": [
+  {
+   "cause_moment_id": "M1",
+   "effect_moment_id": "M2",
+   "counterfactual_status": "but_for_necessary"
+  },
+  {
+   "cause_moment_id": "M3",
+   "effect_moment_id": "M1",
+   "counterfactual_status": "contributing_factor"
+  }
+ ],
+ "declared_contradictions": []
+}

@@ -1621,7 +1621,9 @@ from .frontier_systems_probes import (
     run_realtime_eval_and_protocol_probe,
     run_supply_chain_and_ci_probe,
 )
+from .benchmark_runner_engine import run_benchmark_execution_scorecard_probe
 from .spatiotemporal_5w1h_engine import run_spatiotemporal_5w1h_probe
+from .verbatim_transcript_engine import run_verbatim_transcript_and_causal_probe
 
 VERIFIER_REGISTRY = {
     "web_visual_probe": run_web_visual_probe,
@@ -1654,4 +1656,6 @@ VERIFIER_REGISTRY = {
     "ir_stats_and_differential_probe": run_ir_stats_and_differential_probe,
     "investigation_persistence_probe": run_investigation_persistence_probe,
     "spatiotemporal_5w1h_probe": run_spatiotemporal_5w1h_probe,
+    "verbatim_transcript_and_causal_probe": run_verbatim_transcript_and_causal_probe,
+    "benchmark_execution_scorecard_probe": run_benchmark_execution_scorecard_probe,
 }

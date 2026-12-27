@@ -473,6 +473,13 @@
       "randomized_delay_sec": 180,
       "ttl_tier": "slow",
       "description": "Continuously polls persistent SQLite WAL investigation watchlists for SHA-256 diffs, auto-reopens cases on new evidence, compiles fresh-context CASE_WAKEUP_PACKET.md, and enforces Probe #29 anti-premature-closure gates."
+    },
+    "stream_22_real_case_24industry_bench": {
+      "handler": "real_case_24industry_bench_stream",
+      "cadence_calendar": "*-*-* 06:15:00",
+      "randomized_delay_sec": 180,
+      "ttl_tier": "slow",
+      "description": "Continuously executes the live 96-task 24-industry real-case benchmark suite against headless verifier probes and verifies Sensitivity, Specificity, Brier Score, and ECE Calibration via Probe #32."
     }
   }
 }

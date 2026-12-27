@@ -37,7 +37,7 @@ def _load_verifier_module(grid: NodeGrid) -> tuple[Any, Any]:
         pkg = types.ModuleType(pkg_alias)
         pkg.__path__ = [str(harness_root / "src")]
         sys.modules[pkg_alias] = pkg
-        for mod_name in ("grid_kernel", "domain_verification_probes", "frontier_systems_probes", "advanced_systems_probes", "spatiotemporal_5w1h_engine", "verifiers"):
+        for mod_name in ("grid_kernel", "domain_verification_probes", "frontier_systems_probes", "advanced_systems_probes", "spatiotemporal_5w1h_engine", "verbatim_transcript_engine", "benchmark_runner_engine", "verifiers"):
             spec = importlib.util.spec_from_file_location(
                 f"{pkg_alias}.{mod_name}",
                 harness_root / "src" / f"{mod_name}.py",

@@ -56,6 +56,10 @@ from src.meta_learning_factory import (
     forge_intel_and_text_artifacts,
     synthesize_validated_skills,
 )
+from src.benchmark_runner_engine import (
+    execute_multi_industry_benchmark_suite,
+    run_benchmark_execution_scorecard_probe,
+)
 from src.relation_atlas import RelationLensRegistry, build_directory_atlas, explore_topic_relations
 from src.spatiotemporal_5w1h_engine import (
     build_multi_industry_5w1h_benchmark_suite,
@@ -65,6 +69,12 @@ from src.spatiotemporal_5w1h_engine import (
     run_spatiotemporal_5w1h_probe,
 )
 from src.variation_compiler import VariationAxisRegistry, compile_variation
+from src.verbatim_transcript_engine import (
+    detect_cross_examination_contradictions,
+    parse_verbatim_transcript_text,
+    run_verbatim_transcript_and_causal_probe,
+    verify_causal_dag,
+)
 
 
 TOOLS_MANIFEST: list[dict[str, Any]] = [
@@ -565,12 +575,48 @@ TOOLS_MANIFEST: list[dict[str, Any]] = [
     },
     {
         "name": "harness_build_multi_industry_5w1h_benchmark",
-        "description": "Compile a 48-task, 12-industry, zero-contamination 5W1H & real-case investigation benchmark suite (criminal transcripts, exonerations, NTSB, SEC, procurement, recalls, cyber, clinical, SRE) with benign twins.",
+        "description": "Compile a 96-task, 24-industry, zero-contamination 5W1H, verbatim transcript & causal investigation benchmark suite with matched benign twins.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "out_dir": {"type": "string"},
             },
+        },
+    },
+    {
+        "name": "harness_parse_transcript_and_causal_audit",
+        "description": "Parse raw verbatim transcript text into SHA-256 line-numbered turns, detect cross-examination impeachments, verify causal DAG acyclicity & temporal arrow, or run Probe #31.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "raw_text": {"type": "string"},
+                "exhibit_id": {"type": "string"},
+                "source_url": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "harness_run_24industry_benchmark_scorecard",
+        "description": "Compile and live-execute all 96 tasks across 24 industries against registered headless probes, outputting Sensitivity, Specificity, Brier Score, ECE Calibration, and Abstention Precision.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "out_dir": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "harness_audit_benchmark_scorecard",
+        "description": "Run Probe #32 to independently recompute TPR, TNR, Brier Score, and ECE from raw task_results and block inflated or poorly calibrated benchmark scorecards.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
         },
     },
 ]
@@ -979,6 +1025,29 @@ class HarnessMcpServer:
         if name == "harness_build_multi_industry_5w1h_benchmark":
             o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "generated_artifacts" / "real_case_benchmarks")))
             return build_multi_industry_5w1h_benchmark_suite(self.real_case_corpus_cfg, o_dir, self.grid)
+        if name == "harness_parse_transcript_and_causal_audit":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_transcript_causal")))
+            if args.get("raw_text"):
+                parsed = parse_verbatim_transcript_text(
+                    str(args["raw_text"]),
+                    str(args.get("exhibit_id") or "EXH-001"),
+                    str(args.get("source_url") or ""),
+                    self.grid,
+                )
+                return parsed
+            tgt = Path(str(args["target_path"]))
+            doc = json.loads(tgt.read_text(encoding="utf-8"))
+            return {
+                "probe_result": run_verbatim_transcript_and_causal_probe(tgt, o_dir, self.grid),
+                "impeachment_contradictions": detect_cross_examination_contradictions(list(doc.get("turns") or [])),
+                "causal_dag_audit": verify_causal_dag(list(doc.get("moments") or []), list(doc.get("causal_edges") or [])),
+            }
+        if name == "harness_run_24industry_benchmark_scorecard":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "generated_artifacts" / "real_case_benchmarks")))
+            return execute_multi_industry_benchmark_suite(self.real_case_corpus_cfg, o_dir, self.grid)
+        if name == "harness_audit_benchmark_scorecard":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_scorecard_audit")))
+            return run_benchmark_execution_scorecard_probe(Path(str(args["target_path"])), o_dir, self.grid)
         raise KeyError(f"Unknown tool: {name}")
 
     def serve_stdio(self) -> int:

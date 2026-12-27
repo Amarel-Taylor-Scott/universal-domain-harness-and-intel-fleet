@@ -1,0 +1,17 @@
+{
+ "mcpServers": {
+  "teleion-intel": {
+   "type": "http",
+   "url": "https://intel.teleionlabs.com/mcp"
+  },
+  "open-telecom-cdr-bgp-forensics-verifier": {
+   "command": "python3",
+   "args": [
+    "packages/universal-domain-harness/src/mcp_server.py"
+   ],
+   "env": {
+    "UNIVERSAL_HARNESS_DEFAULT_PROFILE": "open-telecom-cdr-bgp-forensics"
+   }
+  }
+ }
+}

@@ -2,7 +2,7 @@
  "schema_id": "universal.search_engine_catalog_grid.v1",
  "version": "1.0.0",
  "updated_at": "2026-12-27",
- "total_engines": 320,
+ "total_engines": 340,
  "live_executable_adapters": 48,
  "investigation_strategies": [
   {
@@ -5083,6 +5083,306 @@
     "court-dockets",
     "court-transcripts",
     "criminal-records"
+   ]
+  },
+  {
+   "engine_id": "epa_echo_web_services_api",
+   "name": "EPA ECHO Enforcement & Compliance History API",
+   "category": "environmental_dockets",
+   "endpoint": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities",
+   "query_template": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities?output=JSON&p_fn={q}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "environmental",
+    "compliance",
+    "public-records"
+   ]
+  },
+  {
+   "engine_id": "openfec_campaign_finance_api",
+   "name": "FEC OpenFEC Campaign Finance & Disbursements API",
+   "category": "campaign_finance",
+   "endpoint": "https://api.open.fec.gov/v1/schedules/schedule_b/",
+   "query_template": "https://api.open.fec.gov/v1/committees/?q={q}",
+   "adapter": "catalog_reference",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "campaign-finance",
+    "elections",
+    "statistical-anomaly"
+   ]
+  },
+  {
+   "engine_id": "noaa_marinecadastre_ais_hub",
+   "name": "NOAA MarineCadastre Public Maritime AIS Corpus",
+   "category": "maritime_ais",
+   "endpoint": "https://marinecadastre.gov/ais/",
+   "query_template": "https://marinecadastre.gov/ais/",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "csv",
+   "domains": [
+    "maritime",
+    "ais",
+    "geospatial"
+   ]
+  },
+  {
+   "engine_id": "global_fishing_watch_public_api",
+   "name": "Global Fishing Watch Open Maritime Vessel API",
+   "category": "maritime_ais",
+   "endpoint": "https://gateway.api.globalfishingwatch.org/v3/vessels/search",
+   "query_template": "https://gateway.api.globalfishingwatch.org/v3/vessels/search?query={q}",
+   "adapter": "catalog_reference",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "maritime",
+    "ais",
+    "supply-chain"
+   ]
+  },
+  {
+   "engine_id": "phmsa_pipeline_incident_data",
+   "name": "US DOT PHMSA Pipeline & Hazmat Incident Dockets",
+   "category": "energy_scada",
+   "endpoint": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/source-data",
+   "query_template": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/source-data",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "csv",
+   "domains": [
+    "energy",
+    "pipeline",
+    "scada"
+   ]
+  },
+  {
+   "engine_id": "eia_open_energy_data_api",
+   "name": "US EIA Open Energy Generation & Grid Operations API",
+   "category": "energy_scada",
+   "endpoint": "https://api.eia.gov/v2/",
+   "query_template": "https://api.eia.gov/v2/",
+   "adapter": "catalog_reference",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "energy",
+    "grid",
+    "telemetry"
+   ]
+  },
+  {
+   "engine_id": "ripe_stat_bgp_routing_api",
+   "name": "RIPEstat & RIS Live BGP Routing Chronology API",
+   "category": "telecom_bgp",
+   "endpoint": "https://stat.ripe.net/data/routing-status/data.json",
+   "query_template": "https://stat.ripe.net/data/routing-status/data.json?resource={q}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "telecom",
+    "bgp",
+    "network-forensics"
+   ]
+  },
+  {
+   "engine_id": "caida_bgpstream_archive",
+   "name": "CAIDA BGPStream Historical Route Archive",
+   "category": "telecom_bgp",
+   "endpoint": "https://bgpstream.caida.org/",
+   "query_template": "https://bgpstream.caida.org/",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "telecom",
+    "bgp",
+    "timelines"
+   ]
+  },
+  {
+   "engine_id": "fda_cgmp_warning_letters",
+   "name": "FDA Public cGMP Inspection Warning Letters Archive",
+   "category": "pharma_cgmp",
+   "endpoint": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
+   "query_template": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "pharma",
+    "cgmp",
+    "cold-chain"
+   ]
+  },
+  {
+   "engine_id": "usitc_cross_customs_rulings",
+   "name": "CBP CROSS Harmonized Tariff & Customs Rulings Search",
+   "category": "customs_trade",
+   "endpoint": "https://rulings.cbp.gov/api/search",
+   "query_template": "https://rulings.cbp.gov/api/search?term={q}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "customs",
+    "tariffs",
+    "trade"
+   ]
+  },
+  {
+   "engine_id": "un_comtrade_public_api",
+   "name": "UN Comtrade International Merchandise Trade API",
+   "category": "customs_trade",
+   "endpoint": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+   "query_template": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "trade",
+    "customs",
+    "supply-chain"
+   ]
+  },
+  {
+   "engine_id": "retraction_watch_crossref_api",
+   "name": "Crossref & Retraction Watch Open Research Integrity API",
+   "category": "research_integrity",
+   "endpoint": "https://api.crossref.org/works",
+   "query_template": "https://api.crossref.org/works?query={q}&rows={limit}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "research-integrity",
+    "clinical",
+    "citations"
+   ]
+  },
+  {
+   "engine_id": "noaa_storm_events_database",
+   "name": "NOAA NCEI Public Storm Events Actuarial Archive",
+   "category": "actuarial_weather",
+   "endpoint": "https://www.ncdc.noaa.gov/stormevents/",
+   "query_template": "https://www.ncdc.noaa.gov/stormevents/",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "csv",
+   "domains": [
+    "insurance",
+    "weather",
+    "verification"
+   ]
+  },
+  {
+   "engine_id": "epa_superfund_sems_archive",
+   "name": "EPA Superfund SEMS Site Remediation Public Records",
+   "category": "environmental_dockets",
+   "endpoint": "https://www.epa.gov/superfund/search-superfund-sites-where-you-live",
+   "query_template": "https://www.epa.gov/superfund/search-superfund-sites-where-you-live",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "environmental",
+    "remediation",
+    "property"
+   ]
+  },
+  {
+   "engine_id": "cftc_enforcement_orders_index",
+   "name": "CFTC Market Manipulation & Spoofing Enforcement Index",
+   "category": "market_microstructure",
+   "endpoint": "https://www.cftc.gov/LawRegulation/EnforcementActions/index.htm",
+   "query_template": "https://www.cftc.gov/LawRegulation/EnforcementActions/index.htm",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "markets",
+    "microstructure",
+    "dockets"
+   ]
+  },
+  {
+   "engine_id": "sec_xbrl_companyfacts_api",
+   "name": "SEC EDGAR XBRL CompanyFacts Structured JSON API",
+   "category": "regulatory_dockets",
+   "endpoint": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "query_template": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "sec",
+    "accounting",
+    "finance"
+   ]
+  },
+  {
+   "engine_id": "uk_companies_house_open_api",
+   "name": "UK Companies House Beneficial Ownership & Filings API",
+   "category": "corporate_registry",
+   "endpoint": "https://api.company-information.service.gov.uk/search/companies",
+   "query_template": "https://api.company-information.service.gov.uk/search/companies?q={q}",
+   "adapter": "catalog_reference",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "corporate-registry",
+    "entity-crosswalk",
+    "due-diligence"
+   ]
+  },
+  {
+   "engine_id": "eu_ted_procurement_api",
+   "name": "EU Tenders Electronic Daily (TED) Public Procurement API",
+   "category": "procurement_dockets",
+   "endpoint": "https://api.ted.europa.eu/v3/notices/search",
+   "query_template": "https://api.ted.europa.eu/v3/notices/search",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "procurement",
+    "grants",
+    "statistical-anomaly"
+   ]
+  },
+  {
+   "engine_id": "cisa_ics_cert_advisories",
+   "name": "CISA ICS-CERT Industrial Control Systems Advisories",
+   "category": "energy_scada",
+   "endpoint": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+   "query_template": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "xml",
+   "domains": [
+    "ics",
+    "scada",
+    "hardware-security"
+   ]
+  },
+  {
+   "engine_id": "usgs_earthquake_geojson_api",
+   "name": "USGS Earthquake Hazards Real-Time GeoJSON Feed API",
+   "category": "geospatial_hazards",
+   "endpoint": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+   "query_template": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit={limit}",
+   "adapter": "catalog_reference",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "geospatial",
+    "actuarial",
+    "hazards"
    ]
   }
  ]

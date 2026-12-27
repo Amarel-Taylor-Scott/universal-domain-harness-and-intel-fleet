@@ -31,7 +31,7 @@ def _load_harness_arena_mods(harness_root: Path) -> tuple[Any, dict[str, Any]]:
         pkg = types.ModuleType(alias)
         pkg.__path__ = [str(harness_root / "src")]
         sys.modules[alias] = pkg
-        for mod_name in ("grid_kernel", "domain_verification_probes", "frontier_systems_probes", "advanced_systems_probes", "spatiotemporal_5w1h_engine", "verifiers"):
+        for mod_name in ("grid_kernel", "domain_verification_probes", "frontier_systems_probes", "advanced_systems_probes", "spatiotemporal_5w1h_engine", "verbatim_transcript_engine", "benchmark_runner_engine", "verifiers"):
             spec = importlib.util.spec_from_file_location(
                 f"{alias}.{mod_name}",
                 harness_root / "src" / f"{mod_name}.py",

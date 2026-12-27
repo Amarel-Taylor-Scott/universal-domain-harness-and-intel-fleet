@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_58",
+  "pack_label": "Energy Grid SCADA, Pipeline Safety (PHMSA), BGP Routing & Industrial OT Forensics",
+  "domains": ["energy-scada", "pipeline-safety", "bgp-routing", "ot-forensics", "causal-chains"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/CAIDA/libbgpstream",
+    "https://github.com/RIPE-NCC/ripestat-docs",
+    "https://github.com/open-energy-transition/open-tyndp",
+    "https://github.com/PyPSA/PyPSA",
+    "https://github.com/cisagov/ics-advisories",
+    "https://github.com/zeek/zeek"
+  ],
+  "investigation_queries": [
+    "CAIDA BGPStream RIPEstat BGP route hijack chronology and incident forensics",
+    "PyPSA energy grid SCADA telemetry CISA ICS advisories causal verification"
+  ]
+}

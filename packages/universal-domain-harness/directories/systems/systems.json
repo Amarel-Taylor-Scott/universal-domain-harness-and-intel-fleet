@@ -2167,6 +2167,174 @@
   "confidence": 85
  },
  {
+  "id": "harness:open-verbatim-transcript-auditor",
+  "profile_id": "profile_verbatim_transcript_auditor",
+  "title": "OpenVerbatimTranscriptAuditor Speaker-Turn Lineage & Cross-Examination Impeachment Harness",
+  "alias": "open-verbatim-transcript-auditor",
+  "kind": "harness",
+  "summary": "Parses verbatim courtroom, congressional, and regulatory hearing transcripts into SHA-256 content-addressed line ranges, automatically surfacing prior inconsistent statements and cross-exhibit impeachments.",
+  "verifiers": [
+   "verbatim_transcript_and_causal_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "verbatim_transcript_causal_audit_json",
+   "impeachment_matrix_md"
+  ],
+  "topic": "verbatim-transcript-forensics",
+  "allow_public_intel": false,
+  "source_url": "file://packages/universal-domain-harness/exports/open-verbatim-transcript-auditor/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-causal-chain-verifier",
+  "profile_id": "profile_causal_chain_verifier",
+  "title": "OpenCausalChainVerifier Acyclic Temporal DAG & Counterfactual Necessity Auditor",
+  "alias": "open-causal-chain-verifier",
+  "kind": "harness",
+  "summary": "Constructs and mechanically verifies directed causal chains across investigative timelines, blocking cyclic reasoning and backwards-in-time causal hallucinations while tagging but-for counterfactual necessity.",
+  "verifiers": [
+   "verbatim_transcript_and_causal_probe",
+   "spatiotemporal_5w1h_probe"
+  ],
+  "deliverables": [
+   "causal_dag_audit_json",
+   "counterfactual_chain_md"
+  ],
+  "topic": "causal-chain-verification",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-causal-chain-verifier/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-maritime-customs-forensics",
+  "profile_id": "profile_maritime_customs_forensics",
+  "title": "OpenMaritimeCustomsForensics AIS Vessel Tracking & Bill-of-Lading Audit Harness",
+  "alias": "open-maritime-customs-forensics",
+  "kind": "harness",
+  "summary": "Cross-checks vessel AIS transponder trajectories, Haversine steaming speeds, port crane timestamps, and customs manifests to detect GNSS spoofing, dark-ship transfers, and tariff ledger discrepancies.",
+  "verifiers": [
+   "spatiotemporal_5w1h_probe",
+   "infra_ledger_and_urdf_probe"
+  ],
+  "deliverables": [
+   "maritime_5w1h_ledger_json",
+   "customs_reconciliation_report"
+  ],
+  "topic": "maritime-and-customs-forensics",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-maritime-customs-forensics/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-energy-scada-incident-lab",
+  "profile_id": "profile_energy_scada_incident_lab",
+  "title": "OpenEnergyScadaIncidentLab Grid, Pipeline & Refinery Causal Forensics Harness",
+  "alias": "open-energy-scada-incident-lab",
+  "kind": "harness",
+  "summary": "Aligns PHMSA/EIA incident telemetry, SCADA valve state logs, and operator radio transcripts to verify lockout-tagout chronology and causal failure cascades.",
+  "verifiers": [
+   "verbatim_transcript_and_causal_probe",
+   "spatiotemporal_5w1h_probe"
+  ],
+  "deliverables": [
+   "scada_causal_audit_json",
+   "operator_5w1h_timeline_json"
+  ],
+  "topic": "energy-scada-forensics",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-energy-scada-incident-lab/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-pharma-coldchain-cgmp",
+  "profile_id": "profile_pharma_coldchain_cgmp",
+  "title": "OpenPharmaColdChainCGMP Batch Record, Temperature & QA Sign-Off Auditor",
+  "alias": "open-pharma-coldchain-cgmp",
+  "kind": "harness",
+  "summary": "Audits cGMP pharmaceutical manufacturing batch records, cold-chain 2C-8C storage telemetry, molar dilution calculations, and QA sign-off chronologies for bilocation or dimensional errors.",
+  "verifiers": [
+   "spatiotemporal_5w1h_probe",
+   "formal_and_dimensional_probe"
+  ],
+  "deliverables": [
+   "cgmp_5w1h_audit_json",
+   "dimensional_protocol_receipt"
+  ],
+  "topic": "pharma-cgmp-and-coldchain",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-pharma-coldchain-cgmp/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-telecom-cdr-bgp-forensics",
+  "profile_id": "profile_telecom_cdr_bgp_forensics",
+  "title": "OpenTelecomCdrBgpForensics Tower Handoff & Autonomous Routing Timeline Harness",
+  "alias": "open-telecom-cdr-bgp-forensics",
+  "kind": "harness",
+  "summary": "Audits cell-site sector handoffs, Haversine coverage feasibility, and RIPE RIS / RouteViews BGP routing announcements across 5W1H axes to surface impossible travel or prefix hijack sequences.",
+  "verifiers": [
+   "spatiotemporal_5w1h_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "telecom_5w1h_ledger_json",
+   "routing_conflict_report"
+  ],
+  "topic": "telecom-and-bgp-forensics",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-telecom-cdr-bgp-forensics/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-epa-environmental-forensics",
+  "profile_id": "profile_epa_environmental_forensics",
+  "title": "OpenEpaEnvironmentalForensics Watershed GeoJSON, Effluent & Remediation Auditor",
+  "alias": "open-epa-environmental-forensics",
+  "kind": "harness",
+  "summary": "Verifies EPA ECHO discharge permits, Superfund land remediation timelines, RFC 7946 watershed sampling polygons, and laboratory testing invoice reconciliation.",
+  "verifiers": [
+   "geospatial_and_table_probe",
+   "investigation_persistence_probe"
+  ],
+  "deliverables": [
+   "watershed_geojson_audit",
+   "environmental_case_dossier"
+  ],
+  "topic": "environmental-compliance-forensics",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-epa-environmental-forensics/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-market-microstructure-auditor",
+  "profile_id": "profile_market_microstructure_auditor",
+  "title": "OpenMarketMicrostructureAuditor Order-Book Chronology, Transcript & Calibration Harness",
+  "alias": "open-market-microstructure-auditor",
+  "kind": "harness",
+  "summary": "Audits public market manipulation enforcement patterns, trading-desk transcript contradictions, millisecond causal order-cancel chains, and 24-industry benchmark calibration scorecards.",
+  "verifiers": [
+   "verbatim_transcript_and_causal_probe",
+   "benchmark_execution_scorecard_probe"
+  ],
+  "deliverables": [
+   "microstructure_causal_audit_json",
+   "calibrated_benchmark_scorecard_json"
+  ],
+  "topic": "market-microstructure-and-calibration",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-market-microstructure-auditor/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
   "id": "spider:stream_01_static_pricing_diff",
   "lane_id": "stream_01_static_pricing_diff",
   "title": "Stream 01 Static Pricing Diff",
@@ -2417,6 +2585,128 @@
   "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
   "provenance_tag": "recorded",
   "confidence": 85
+ },
+ {
+  "id": "spider:stream_22_real_case_24industry_bench",
+  "lane_id": "stream_22_real_case_24industry_bench",
+  "title": "Stream 22 Real Case 24Industry Bench",
+  "kind": "spider",
+  "handler": "real_case_24industry_bench_stream",
+  "cadence": "*-*-* 06:15:00",
+  "summary": "Continuously executes the live 96-task 24-industry real-case benchmark suite against headless verifier probes and verifies Sensitivity, Specificity, Brier Score, and ECE Calibration via Probe #32.",
+  "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "bit:b_4de0371fcc64274e929f",
+  "title": "M0r13n/pyais (Python, MIT): AIS message decoding and encoding in Python (AIVDM/AIVDO)",
+  "kind": "fact",
+  "lane_id": "wave_p2_24industry_corpora",
+  "summary": "Verified fleet submission (waiting, score 68) via wave_p2_24industry_corpora.",
+  "source_url": "https://github.com/M0r13n/pyais",
+  "provenance_tag": "recorded",
+  "confidence": 68
+ },
+ {
+  "id": "bit:b_d57d664d7dad9457a53f",
+  "title": "promptfoo/promptfoo (TypeScript, MIT): Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability sc",
+  "kind": "fact",
+  "lane_id": "wave_p_24industry_corpora",
+  "summary": "Verified fleet submission (waiting, score 72) via wave_p_24industry_corpora.",
+  "source_url": "https://github.com/promptfoo/promptfoo",
+  "provenance_tag": "recorded",
+  "confidence": 72
+ },
+ {
+  "id": "bit:b_c20df6648cd65ed83c3c",
+  "title": "forecastingresearch/forecastbench (Python, MIT): Forecastbench is a dynamic, contamination-free benchmark of LLM fo",
+  "kind": "fact",
+  "lane_id": "wave_p_24industry_corpora",
+  "summary": "Verified fleet submission (waiting, score 77) via wave_p_24industry_corpora.",
+  "source_url": "https://github.com/forecastingresearch/forecastbench",
+  "provenance_tag": "recorded",
+  "confidence": 77
+ },
+ {
+  "id": "bit:b_bf24041e49a315ddbf79",
+  "title": "py-why/causal-learn (Python, MIT): Causal Discovery in Python. Learning causality from data.",
+  "kind": "fact",
+  "lane_id": "wave_p_24industry_corpora",
+  "summary": "Verified fleet submission (waiting, score 73) via wave_p_24industry_corpora.",
+  "source_url": "https://github.com/py-why/causal-learn",
+  "provenance_tag": "recorded",
+  "confidence": 73
+ },
+ {
+  "id": "bit:b_b42850e8367d17a26183",
+  "title": "zeek/zeek (C++, NOASSERTION): Zeek is a powerful network analysis framework that is much different from the typical",
+  "kind": "fact",
+  "lane_id": "wave_p_24industry_corpora",
+  "summary": "Verified fleet submission (waiting, score 78) via wave_p_24industry_corpora.",
+  "source_url": "https://github.com/zeek/zeek",
+  "provenance_tag": "recorded",
+  "confidence": 78
+ },
+ {
+  "id": "bit:b_43fe73b231cd59a1b282",
+  "title": "stanford-crfm/helm (Python, Apache-2.0): Holistic Evaluation of Language Models (HELM) is an open source Python fra",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 75) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/stanford-crfm/helm",
+  "provenance_tag": "recorded",
+  "confidence": 75
+ },
+ {
+  "id": "bit:b_8bcdf2ca8c2d0fbb5869",
+  "title": "allenai/olmes (Python, Apache-2.0): Reproducible, flexible LLM evaluations",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 74) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/allenai/olmes",
+  "provenance_tag": "recorded",
+  "confidence": 74
+ },
+ {
+  "id": "bit:b_9e80ad5a215dd995a433",
+  "title": "UKGovernmentBEIS/inspect_ai (Python, MIT): Inspect: A framework for large language model evaluations",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 75) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+  "provenance_tag": "recorded",
+  "confidence": 75
+ },
+ {
+  "id": "bit:b_dc5ccfc7b46d84808a35",
+  "title": "SigmaHQ/sigma (Python, NOASSERTION): Main Sigma Rule Repository",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 72) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/SigmaHQ/sigma",
+  "provenance_tag": "recorded",
+  "confidence": 72
+ },
+ {
+  "id": "bit:b_c0a0e5570d4b104cd52e",
+  "title": "volatilityfoundation/volatility3 (Python, NOASSERTION): Volatility 3.0 development",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 75) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/volatilityfoundation/volatility3",
+  "provenance_tag": "recorded",
+  "confidence": 75
+ },
+ {
+  "id": "bit:b_b87e2005f1a3a849ca85",
+  "title": "Velocidex/velociraptor (Go, NOASSERTION): Digging Deeper....",
+  "kind": "fact",
+  "lane_id": "wave_o_real_case_corpora",
+  "summary": "Verified fleet submission (waiting, score 78) via wave_o_real_case_corpora.",
+  "source_url": "https://github.com/Velocidex/velociraptor",
+  "provenance_tag": "recorded",
+  "confidence": 78
  },
  {
   "id": "bit:b_f4f9d0484b03d6ba8b9e",
@@ -4307,115 +4597,5 @@
   "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
   "provenance_tag": "recorded",
   "confidence": 93
- },
- {
-  "id": "bit:b_56786153707e5a67218e",
-  "title": "Fireworks AI serverless LLM and multimodal API pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 97) via stream_01_static_pricing_diff.",
-  "source_url": "https://fireworks.ai/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 97
- },
- {
-  "id": "bit:b_7ebb997bfe757c3580d7",
-  "title": "Together AI serverless LLM image and video API pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 87) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.together.ai/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 87
- },
- {
-  "id": "bit:b_4d1bc1e422d1a1c72ff4",
-  "title": "Perplexity Sonar API token and search request pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 97) via stream_01_static_pricing_diff.",
-  "source_url": "https://docs.perplexity.ai/getting-started/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 97
- },
- {
-  "id": "bit:b_32c32d40ba5ee6fb24a4",
-  "title": "Brave Search API pricing per 1000 queries and free tier limits",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 91) via stream_01_static_pricing_diff.",
-  "source_url": "https://brave.com/search/api/",
-  "provenance_tag": "recorded",
-  "confidence": 91
- },
- {
-  "id": "bit:b_840f9d915e99b8c0a10b",
-  "title": "Firecrawl web crawling and markdown extraction API pricing for AI agents",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.firecrawl.dev/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 93
- },
- {
-  "id": "bit:b_fa5b08dbd48d5d83f4c6",
-  "title": "Exa neural web search API pricing per 1000 searches for AI agents",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 90) via stream_01_static_pricing_diff.",
-  "source_url": "https://exa.ai/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 90
- },
- {
-  "id": "bit:b_023a62c8e1894345b11d",
-  "title": "Justworks PEO and payroll pricing per employee per month",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 95) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.justworks.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 95
- },
- {
-  "id": "bit:b_c9aab1445f92980697d6",
-  "title": "Homebase team scheduling and payroll pricing per location",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 98) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.joinhomebase.com/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 98
- },
- {
-  "id": "bit:b_490f0482e5f585edad4f",
-  "title": "Patriot Software small business payroll pricing per employee",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 99) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.patriotsoftware.com/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 99
- },
- {
-  "id": "bit:b_a72763e74b1e6da3e6cb",
-  "title": "OnPay small business payroll pricing per person and flat base fee",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (waiting, score 95) via stream_01_static_pricing_diff.",
-  "source_url": "https://onpay.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 95
- },
- {
-  "id": "bit:b_d3e5e88a795df7496398",
-  "title": "ai-startup-funding-and-credits-directory (MIT): Continuously updated open directory of AI startup",
-  "kind": "fact",
-  "lane_id": "stream_16_meta_learning_and_skill_factory",
-  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
-  "source_url": "https://github.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
  }
 ]

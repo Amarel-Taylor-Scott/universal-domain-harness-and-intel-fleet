@@ -1,6 +1,6 @@
 {
  "schema_id": "universal.relation_directory_manifest.v1",
- "generated_at": "2026-12-27T06:54:47Z",
+ "generated_at": "2026-12-27T07:31:09Z",
  "directories_root": "packages/universal-domain-harness/directories",
  "lenses_configured": [
   "similar",
@@ -14,22 +14,22 @@
  ],
  "lens_card_counts": {
   "similar": 241,
-  "systems": 148,
+  "systems": 156,
   "ideas": 32,
-  "measurements": 233,
-  "adjacent": 327,
+  "measurements": 246,
+  "adjacent": 347,
   "tangential": 30,
   "opposite": 28,
   "complementary": 10
  },
  "counts": {
-  "total_cards": 1049,
+  "total_cards": 1090,
   "dossiers": 13,
-  "harnesses": 102,
-  "search_engines": 320,
-  "measurements": 233,
-  "spider_lanes": 21,
-  "target_packs": 56,
+  "harnesses": 110,
+  "search_engines": 340,
+  "measurements": 246,
+  "spider_lanes": 22,
+  "target_packs": 60,
   "verified_bits": 200,
   "tangential_bridges": 12,
   "inversion_pairs": 12

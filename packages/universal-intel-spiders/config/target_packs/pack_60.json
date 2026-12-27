@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_60",
+  "pack_label": "Verbatim Courtroom Transcripts, Causal Graph Verification & Calibration Benchmarks",
+  "domains": ["verbatim-transcripts", "causal-dag", "calibration", "market-microstructure", "benchmarks"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/walkerdb/supreme_court_transcripts",
+    "https://github.com/py-why/dowhy",
+    "https://github.com/py-why/causal-learn",
+    "https://github.com/forecastingresearch/forecastbench",
+    "https://github.com/metaculus/metaculus",
+    "https://github.com/jpmorganchase/abides-jpmc-public"
+  ],
+  "investigation_queries": [
+    "DoWhy causal-learn directed acyclic causal graph counterfactual verification",
+    "ForecastBench Brier score expected calibration error and verbatim Supreme Court transcripts"
+  ]
+}

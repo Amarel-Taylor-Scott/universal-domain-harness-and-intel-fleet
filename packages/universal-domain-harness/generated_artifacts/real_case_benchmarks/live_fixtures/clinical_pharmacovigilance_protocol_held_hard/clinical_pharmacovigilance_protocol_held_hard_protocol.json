@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.scientific_protocol.v1",
+ "dilution_steps": [
+  {
+   "c1_molar": 1.0,
+   "v1_ml": 10.0,
+   "c2_molar": 1.0,
+   "v2_ml": 100.0,
+   "temp_c": -79.0,
+   "ph": 7.0
+  }
+ ],
+ "primary_references": [
+  "https://pubmed.ncbi.nlm.nih.gov/12345678/"
+ ]
+}

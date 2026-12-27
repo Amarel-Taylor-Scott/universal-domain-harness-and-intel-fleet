@@ -1,0 +1,24 @@
+{
+ "schema_id": "universal.real_case_24industry_receipt.v1",
+ "lane_id": "stream_22_real_case_24industry_bench",
+ "evaluated_at": "2026-12-27T07:31:04Z",
+ "provenance_tag": "benchmark",
+ "industries_covered": 24,
+ "total_tasks": 96,
+ "probe_32_passed": true,
+ "probe_32_score": 100,
+ "overall_metrics": {
+  "total_evaluated": 96,
+  "true_positives": 48,
+  "false_negatives": 0,
+  "true_negatives": 48,
+  "false_positives": 0,
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "accuracy": 1.0,
+  "brier_score": 0.0036,
+  "ece_score": 0.06,
+  "abstention_precision": 1.0
+ },
+ "scorecard_md": "packages/universal-intel-spiders/state/REAL_CASE_24INDUSTRY_SCORECARD.md"
+}

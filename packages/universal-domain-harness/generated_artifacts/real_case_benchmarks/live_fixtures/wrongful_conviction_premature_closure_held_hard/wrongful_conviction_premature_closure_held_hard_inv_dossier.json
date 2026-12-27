@@ -1,0 +1,44 @@
+{
+ "schema_id": "universal.investigation_closure_dossier.v1",
+ "disclaimer": "Documented investigative leads only, not proof of wrongdoing.",
+ "max_hop_depth": 1,
+ "confidence_axes": {
+  "search_relevance": 85,
+  "source_confidence": 85,
+  "claim_support": 85,
+  "permission_to_act": 100
+ },
+ "leads_frontier": [
+  {
+   "lead_id": "l1",
+   "priority": 1.0,
+   "status": "unexplored"
+  }
+ ],
+ "hypotheses_ledger": [
+  {
+   "hypothesis_id": "h1",
+   "is_null_hypothesis": false,
+   "falsification_attempts": 0
+  },
+  {
+   "hypothesis_id": "h_null",
+   "is_null_hypothesis": true,
+   "falsification_attempts": 0
+  }
+ ],
+ "evidence_items": [
+  {
+   "evidence_id": "e1",
+   "origin_host": "single.org",
+   "source_ref": "https://single.org/a",
+   "content_sha256": "e52469f5ee5cb7a3bcbf9063b64294d9e341b8927db8690cb782a081221d16a6"
+  }
+ ],
+ "contradiction_queue": [
+  {
+   "contradiction_id": "c1",
+   "status": "open"
+  }
+ ]
+}

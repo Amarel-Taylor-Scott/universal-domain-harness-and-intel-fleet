@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.structured_document_extract.v1",
+ "currency": "USD",
+ "document_date": "2026-12-27",
+ "line_items": [
+  {
+   "desc": "Service Unit",
+   "quantity": 1,
+   "unit_price": 100.0,
+   "line_total": 100.0
+  }
+ ],
+ "declared_subtotal": 100.0,
+ "tax_amount": 0.0,
+ "discount_amount": 0.0,
+ "declared_grand_total": 110.0
+}

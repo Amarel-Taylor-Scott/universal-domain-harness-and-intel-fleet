@@ -1,0 +1,25 @@
+{
+ "schema_id": "universal.double_entry_ledger.v1",
+ "journal_entries": [
+  {
+   "idempotency_key": "tx_sec_accounting_restatement_held_benign",
+   "postings": [
+    {
+     "account": "cash",
+     "debit": 100.0,
+     "credit": 0.0
+    },
+    {
+     "account": "revenue",
+     "debit": 0.0,
+     "credit": 100.0
+    }
+   ]
+  }
+ ],
+ "balance_sheet": {
+  "assets": 100.0,
+  "liabilities": 0.0,
+  "equity": 100.0
+ }
+}

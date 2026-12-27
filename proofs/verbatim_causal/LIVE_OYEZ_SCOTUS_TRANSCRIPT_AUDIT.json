@@ -1,0 +1,178 @@
+{
+ "schema_id": "universal.verbatim_transcript_causal_audit.v1",
+ "case_id": "live_oyez_scotus_22_451",
+ "case_name": "Loper Bright Enterprises v. Raimondo",
+ "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+ "provenance_tag": "recorded",
+ "exhibit_sha256": "681c66fbceedc3bad8ba8cc2b104e1ec29d78f366aec272c66dc623536e114f8",
+ "turns": [
+  {
+   "turn_id": "T0001",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "PAUL D. CLEMENT",
+   "timestamp_utc": "",
+   "line_start": 2,
+   "line_end": 2,
+   "text": "Mr. Chief Justice, and may it please the Court:  This case well illustrates the real-world costs of Chevron, which do not fall exclusively on the Chevrons of the world but injure small businesses and individuals as well. Commercial fishing is hard. Space onboard vehicle -- vessel",
+   "claims": [],
+   "turn_sha256": "64a1b413961c606800236dacc1d3cbec8bd2d98fc0d12c4e9f3d94e9e4acba40"
+  },
+  {
+   "turn_id": "T0002",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "CLARENCE THOMAS",
+   "timestamp_utc": "",
+   "line_start": 3,
+   "line_end": 3,
+   "text": "Mr. Clement, you heard the government's, the General  -- General's arguments with respect to the use of mandamus as a basis for sort of deference. Could you comment on that?  Because my understanding of mandamus is that a duty has to be clear before it actually lies, but I'd like",
+   "claims": [],
+   "turn_sha256": "70121f318d4ab38214a318a8b08a94fa4490d2e3b95b530ca7b8ba375442c1f0"
+  },
+  {
+   "turn_id": "T0003",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "PAUL D. CLEMENT",
+   "timestamp_utc": "",
+   "line_start": 4,
+   "line_end": 4,
+   "text": "Absolutely, Justice Thomas. So I think mandamus is a critical recognition of the fact that, of course, Congress can limit the remedies available in particular circumstances, and that's the right way to understand the mandamus standard. But that's quite different from telling the",
+   "claims": [],
+   "turn_sha256": "d9ca34ff41c38e9641c78fcedb9ed24f2d6fbd9beb31a7758ac58dc152bce6c3"
+  },
+  {
+   "turn_id": "T0004",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "SONIA SOTOMAYOR",
+   "timestamp_utc": "",
+   "line_start": 5,
+   "line_end": 5,
+   "text": "There's  --this is",
+   "claims": [],
+   "turn_sha256": "fdaa1d3f66db4e1f002dc7505aec1bba57496de710cef4d8d27d345ae76aaffc"
+  },
+  {
+   "turn_id": "T0005",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "PAUL D. CLEMENT",
+   "timestamp_utc": "",
+   "line_start": 6,
+   "line_end": 6,
+   "text": "--on the basis of separation of powers.",
+   "claims": [],
+   "turn_sha256": "27705a7ded333fcd54e6272000af9eeb045838193525d2c3cf1f13d3e1056a64"
+  },
+  {
+   "turn_id": "T0006",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "SONIA SOTOMAYOR",
+   "timestamp_utc": "",
+   "line_start": 7,
+   "line_end": 7,
+   "text": "There's such a tension in this. Interpretive authority, everybody seems to concede, means discretion. It means there's multiple meanings that you can take from something, and someone has to choose among those meanings. It seems like most people agree, if the court -- if the statu",
+   "claims": [],
+   "turn_sha256": "ad7b6d7dd213fbe69877faa8e094b4f542b92ddaf7d369116ce11bb158e29961"
+  },
+  {
+   "turn_id": "T0007",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "PAUL D. CLEMENT",
+   "timestamp_utc": "",
+   "line_start": 8,
+   "line_end": 8,
+   "text": "Well, let me try to clarify. I think there is a difference between recognizing discretion and recognizing delegation. There are certain statutory terms, as you yourself point out, that have  -- that -- that, properly construed by the courts definitively, would give the agency a r",
+   "claims": [],
+   "turn_sha256": "2fbdb8ea9b323c2e735fa7d38fb75e0a927b4ea66073f87abbfdb398bc8cc1c3"
+  },
+  {
+   "turn_id": "T0008",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "SONIA SOTOMAYOR",
+   "timestamp_utc": "",
+   "line_start": 9,
+   "line_end": 9,
+   "text": "Well, wait a minute. That's -- that's --",
+   "claims": [],
+   "turn_sha256": "8745ca2fac8a54effc67a3ac8cd274f7be9c7afeb938ab80da8c306adc7847b4"
+  },
+  {
+   "turn_id": "T0009",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "PAUL D. CLEMENT",
+   "timestamp_utc": "",
+   "line_start": 10,
+   "line_end": 10,
+   "text": "It's a binary question.",
+   "claims": [],
+   "turn_sha256": "94601dd295bb8334ec7b459c6d2a7f370a6fef96d4ebba46b636c34a5bb363cc"
+  },
+  {
+   "turn_id": "T0010",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "SONIA SOTOMAYOR",
+   "timestamp_utc": "",
+   "line_start": 11,
+   "line_end": 11,
+   "text": "-- that  --it may be binary to you, but I do know that with the development of technology and with the development of how that is implemented in terms of transmission and the Internet, that over time that's going to change.",
+   "claims": [],
+   "turn_sha256": "5a4e033d4d6189bbe898c346748788be3c92ee2028a4d02d4be9e2b23c7fcc7c"
+  },
+  {
+   "turn_id": "T0011",
+   "exhibit_id": "EXH-OYEZ-22-451",
+   "source_url": "https://api.oyez.org/case_media/oral_argument_audio/25560",
+   "speaker": "PAUL D. CLEMENT",
+   "timestamp_utc": "",
+   "line_start": 12,
+   "line_end": 12,
+   "text": "But, Justice Sotomayor",
+   "claims": [],
+   "turn_sha256": "d9b69033c1df9bf56ec4b7e6c89c499e496fbcc91699895bbaafb5b4d2f77d73"
+  }
+ ],
+ "moments": [
+  {
+   "moment_id": "ARG_01",
+   "t_start_utc": "2024-01-17T10:00:00Z"
+  },
+  {
+   "moment_id": "ARG_02",
+   "t_start_utc": "2024-01-17T10:02:00Z"
+  },
+  {
+   "moment_id": "ARG_03",
+   "t_start_utc": "2024-01-17T10:04:00Z"
+  },
+  {
+   "moment_id": "ARG_04",
+   "t_start_utc": "2024-01-17T10:06:00Z"
+  }
+ ],
+ "causal_edges": [
+  {
+   "cause_moment_id": "ARG_01",
+   "effect_moment_id": "ARG_02",
+   "counterfactual_status": "contributing_factor"
+  },
+  {
+   "cause_moment_id": "ARG_02",
+   "effect_moment_id": "ARG_03",
+   "counterfactual_status": "contributing_factor"
+  },
+  {
+   "cause_moment_id": "ARG_03",
+   "effect_moment_id": "ARG_04",
+   "counterfactual_status": "contributing_factor"
+  }
+ ],
+ "declared_contradictions": []
+}

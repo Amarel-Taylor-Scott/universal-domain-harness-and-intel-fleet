@@ -1232,6 +1232,72 @@
       "active": 5.0,
       "high": 100.0
     },
+    "verbatim_min_turns": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 3,
+      "high": 500
+    },
+    "causal_min_edges": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 2,
+      "high": 200
+    },
+    "benchmark_min_industries": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 12,
+      "high": 64
+    },
+    "benchmark_min_sensitivity": {
+      "type": "float_range",
+      "low": 0.7,
+      "active": 0.9,
+      "high": 1.0
+    },
+    "benchmark_min_specificity": {
+      "type": "float_range",
+      "low": 0.7,
+      "active": 0.9,
+      "high": 1.0
+    },
+    "benchmark_max_brier_score": {
+      "type": "float_range",
+      "low": 0.01,
+      "active": 0.15,
+      "high": 0.4
+    },
+    "benchmark_max_ece_score": {
+      "type": "float_range",
+      "low": 0.01,
+      "active": 0.15,
+      "high": 0.4
+    },
+    "calibration_bin_count": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 10,
+      "high": 20
+    },
+    "benchmark_prob_high_confidence": {
+      "type": "float_range",
+      "low": 0.8,
+      "active": 0.94,
+      "high": 0.99
+    },
+    "benchmark_prob_low_confidence": {
+      "type": "float_range",
+      "low": 0.01,
+      "active": 0.06,
+      "high": 0.2
+    },
+    "benchmark_metric_tolerance": {
+      "type": "float_range",
+      "low": 0.0001,
+      "active": 0.01,
+      "high": 0.05
+    },
     "allowed_spdx_licences": {
       "type": "choice",
       "values": [

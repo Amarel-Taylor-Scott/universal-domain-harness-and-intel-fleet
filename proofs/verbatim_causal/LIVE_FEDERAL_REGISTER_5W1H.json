@@ -1,0 +1,85 @@
+{
+ "schema_id": "universal.spatiotemporal_5w1h_ledger.v1",
+ "case_id": "live_federal_register_5w1h_ingest",
+ "provenance_tag": "recorded",
+ "source_api": "https://www.federalregister.gov/api/v1/documents.json?per_page=4&order=newest",
+ "moments": [
+  {
+   "moment_id": "FR_M01",
+   "t_start_utc": "2026-12-28T01:00:00Z",
+   "t_end_utc": "2026-12-28T01:15:00Z",
+   "who": [
+    "Federal Communications Commission"
+   ],
+   "what": "Published Federal Register Proposed Rule 2026-26380: Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+   "where": "Office of the Federal Register, Washington, DC",
+   "where_lon_lat": [
+    -77.0369,
+    38.9072
+   ],
+   "why": "Statutory public rulemaking or agency notice publication (Proposed Rule).",
+   "why_provenance": "recorded",
+   "how": "Official Federal Register publication record 2026-26380 (https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional).",
+   "source_exhibit_id": "2026-26380",
+   "content_sha256": "aa0a078f1f04363022a0a3348a0ae8e156edb89513bd545ab4d1481e4f212886"
+  },
+  {
+   "moment_id": "FR_M02",
+   "t_start_utc": "2026-12-28T02:00:00Z",
+   "t_end_utc": "2026-12-28T02:15:00Z",
+   "who": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "what": "Published Federal Register Notice 2026-26379: Agency Information Collection Activities: Proposed Collection Renewal; Comment Request",
+   "where": "Office of the Federal Register, Washington, DC",
+   "where_lon_lat": [
+    -77.0369,
+    38.9072
+   ],
+   "why": "Statutory public rulemaking or agency notice publication (Notice).",
+   "why_provenance": "recorded",
+   "how": "Official Federal Register publication record 2026-26379 (https://www.federalregister.gov/documents/2026/12/28/2026-26379/agency-information-collection-activities-proposed-collection-renewal-comment-request).",
+   "source_exhibit_id": "2026-26379",
+   "content_sha256": "1059a186d4eb7a7615d920272ebb292413df234b77ad8f0df40b82685cd5a728"
+  },
+  {
+   "moment_id": "FR_M03",
+   "t_start_utc": "2026-12-28T03:00:00Z",
+   "t_end_utc": "2026-12-28T03:15:00Z",
+   "who": [
+    "Postal Regulatory Commission"
+   ],
+   "what": "Published Federal Register Notice 2026-26366: Streamlined Option Rulemaking-Mid-Market-Non-Published Rates Negotiated Service Agreements",
+   "where": "Office of the Federal Register, Washington, DC",
+   "where_lon_lat": [
+    -77.0369,
+    38.9072
+   ],
+   "why": "Statutory public rulemaking or agency notice publication (Notice).",
+   "why_provenance": "recorded",
+   "how": "Official Federal Register publication record 2026-26366 (https://www.federalregister.gov/documents/2026/12/28/2026-26366/streamlined-option-rulemaking-mid-market-non-published-rates-negotiated-service-agreements).",
+   "source_exhibit_id": "2026-26366",
+   "content_sha256": "6a955d89563a9d69ee08ec1b8baab3df584cb83d4d23c4865f9b29b0c0bbeeca"
+  },
+  {
+   "moment_id": "FR_M04",
+   "t_start_utc": "2026-12-28T04:00:00Z",
+   "t_end_utc": "2026-12-28T04:15:00Z",
+   "who": [
+    "Social Security Administration"
+   ],
+   "what": "Published Federal Register Proposed Rule 2026-26365: Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+   "where": "Office of the Federal Register, Washington, DC",
+   "where_lon_lat": [
+    -77.0369,
+    38.9072
+   ],
+   "why": "Statutory public rulemaking or agency notice publication (Proposed Rule).",
+   "why_provenance": "recorded",
+   "how": "Official Federal Register publication record 2026-26365 (https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge).",
+   "source_exhibit_id": "2026-26365",
+   "content_sha256": "6f8c916a68bb0eb3e01191fa7ba96947581d3e2c25560c189fa2340724c9025c"
+  }
+ ],
+ "detected_conflicts": []
+}

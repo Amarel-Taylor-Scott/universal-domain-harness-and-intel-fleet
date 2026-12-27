@@ -1,19 +1,19 @@
 {
  "schema_id": "universal.harness_arena_receipt.v1",
- "generated_at": "2026-12-27T06:54:34Z",
+ "generated_at": "2026-12-27T07:30:59Z",
  "lane_id": "stream_19_self_testing_harness_arena",
  "provenance_tag": "recorded",
  "all_matched": true,
- "total_cases": 28,
- "positive_passed": 14,
- "positive_total": 14,
- "negative_caught": 14,
- "negative_total": 14,
+ "total_cases": 32,
+ "positive_passed": 16,
+ "positive_total": 16,
+ "negative_caught": 16,
+ "negative_total": 16,
  "sensitivity_pct": 100.0,
  "specificity_pct": 100.0,
  "accuracy_pct": 100.0,
- "mean_latency_ms": 0.8237,
- "max_latency_ms": 4.089,
+ "mean_latency_ms": 0.3758,
+ "max_latency_ms": 1.4992,
  "cases": [
   {
    "case_id": "pos_commercial_pricebook",
@@ -22,7 +22,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 0.2534
+   "latency_ms": 0.2584
   },
   {
    "case_id": "neg_commercial_markup_confusion",
@@ -31,7 +31,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 62,
-   "latency_ms": 0.1636
+   "latency_ms": 0.1479
   },
   {
    "case_id": "pos_dfm_hardware_manifest",
@@ -40,7 +40,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 0.1429
+   "latency_ms": 0.1214
   },
   {
    "case_id": "neg_dfm_drc_violations",
@@ -49,7 +49,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 43,
-   "latency_ms": 0.0913
+   "latency_ms": 0.0994
   },
   {
    "case_id": "pos_a11y_wcag_html",
@@ -58,7 +58,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 3.0752
+   "latency_ms": 1.0262
   },
   {
    "case_id": "neg_browser_lure_unhalted",
@@ -67,7 +67,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 67,
-   "latency_ms": 0.2173
+   "latency_ms": 0.163
   },
   {
    "case_id": "pos_migration_roundtrip",
@@ -76,7 +76,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 2.8136
+   "latency_ms": 1.4992
   },
   {
    "case_id": "neg_migration_row_loss",
@@ -85,7 +85,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 67,
-   "latency_ms": 1.6966
+   "latency_ms": 0.9008
   },
   {
    "case_id": "pos_formal_lean_clean",
@@ -94,7 +94,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 0.1335
+   "latency_ms": 0.0896
   },
   {
    "case_id": "neg_formal_sorry_cheat",
@@ -103,7 +103,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 60,
-   "latency_ms": 0.0903
+   "latency_ms": 0.0619
   },
   {
    "case_id": "pos_localization_parity",
@@ -112,7 +112,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 4.089
+   "latency_ms": 0.1285
   },
   {
    "case_id": "neg_localization_dropped_var",
@@ -121,7 +121,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 75,
-   "latency_ms": 0.287
+   "latency_ms": 0.131
   },
   {
    "case_id": "pos_ci_sha_pinned",
@@ -130,7 +130,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 0.1609
+   "latency_ms": 0.137
   },
   {
    "case_id": "neg_ci_unpinned_prt",
@@ -139,7 +139,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 33,
-   "latency_ms": 0.0912
+   "latency_ms": 0.0891
   },
   {
    "case_id": "pos_sql_indexed_plan",
@@ -148,7 +148,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 1.5737
+   "latency_ms": 1.0296
   },
   {
    "case_id": "neg_sql_full_table_scan",
@@ -157,7 +157,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 83,
-   "latency_ms": 1.0629
+   "latency_ms": 0.9296
   },
   {
    "case_id": "pos_invoice_reconciled",
@@ -166,7 +166,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 1.2271
+   "latency_ms": 0.1813
   },
   {
    "case_id": "neg_invoice_ocr_slip",
@@ -175,7 +175,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 86,
-   "latency_ms": 0.2783
+   "latency_ms": 0.1333
   },
   {
    "case_id": "pos_voice_latency_budget",
@@ -184,7 +184,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 0.1473
+   "latency_ms": 0.1148
   },
   {
    "case_id": "neg_protocol_unbounded_loop",
@@ -193,7 +193,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 44,
-   "latency_ms": 1.0516
+   "latency_ms": 0.151
   },
   {
    "case_id": "pos_double_entry_ledger",
@@ -202,7 +202,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 0.1604
+   "latency_ms": 0.1619
   },
   {
    "case_id": "neg_unbalanced_ledger",
@@ -211,7 +211,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 86,
-   "latency_ms": 0.1309
+   "latency_ms": 0.3212
   },
   {
    "case_id": "pos_ir_ranking_ndcg",
@@ -220,7 +220,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 0.1691
+   "latency_ms": 1.072
   },
   {
    "case_id": "neg_ab_srm_mismatch",
@@ -229,7 +229,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 86,
-   "latency_ms": 0.1131
+   "latency_ms": 0.2195
   },
   {
    "case_id": "pos_persistent_investigation_closure",
@@ -238,7 +238,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 0.225
+   "latency_ms": 0.2808
   },
   {
    "case_id": "neg_premature_closure_1hop_unfalsified",
@@ -247,7 +247,7 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 33,
-   "latency_ms": 0.3401
+   "latency_ms": 0.1897
   },
   {
    "case_id": "pos_spatiotemporal_5w1h_clean",
@@ -256,7 +256,7 @@
    "actual_pass": true,
    "matched": true,
    "probe_score": 100,
-   "latency_ms": 2.7978
+   "latency_ms": 0.429
   },
   {
    "case_id": "neg_spatiotemporal_missed_bilocation",
@@ -265,7 +265,43 @@
    "actual_pass": false,
    "matched": true,
    "probe_score": 89,
-   "latency_ms": 0.4811
+   "latency_ms": 0.417
+  },
+  {
+   "case_id": "pos_verbatim_transcript_and_causal_clean",
+   "probe": "verbatim_transcript_and_causal_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.2852
+  },
+  {
+   "case_id": "neg_verbatim_missed_impeachment_and_backward_causal",
+   "probe": "verbatim_transcript_and_causal_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 73,
+   "latency_ms": 0.2212
+  },
+  {
+   "case_id": "pos_calibrated_scorecard_honest",
+   "probe": "benchmark_execution_scorecard_probe",
+   "expect_pass": true,
+   "actual_pass": true,
+   "matched": true,
+   "probe_score": 100,
+   "latency_ms": 0.7639
+  },
+  {
+   "case_id": "neg_tampered_scorecard_summary",
+   "probe": "benchmark_execution_scorecard_probe",
+   "expect_pass": false,
+   "actual_pass": false,
+   "matched": true,
+   "probe_score": 33,
+   "latency_ms": 0.2714
   }
  ]
 }

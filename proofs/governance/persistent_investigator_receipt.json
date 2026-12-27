@@ -1,10 +1,10 @@
 {
  "schema_id": "universal.persistent_investigator_watchdog_receipt.v1",
- "generated_at": "2026-12-27T06:54:39Z",
+ "generated_at": "2026-12-27T07:31:04Z",
  "lane_id": "stream_21_persistent_investigator_watchdog",
  "provenance_tag": "recorded",
  "cases_monitored": 1,
- "total_watchlist_changes": 0,
+ "total_watchlist_changes": 3,
  "all_cases_verified": true,
  "cases": [
   {
@@ -13,7 +13,7 @@
    "probe_passed": true,
    "probe_score": 100,
    "watched_checked": 3,
-   "changes_detected": 0,
+   "changes_detected": 3,
    "wakeup_md_path": "packages/universal-intel-spiders/state/persistent_case_wakeup/case_fleet_continuous_quality/CASE_WAKEUP_PACKET.md"
   }
  ]

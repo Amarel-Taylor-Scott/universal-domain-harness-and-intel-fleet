@@ -1,6 +1,6 @@
 {
  "schema_id": "universal.rag_ranking_benchmark_receipt.v1",
- "generated_at": "2026-12-27T06:54:37Z",
+ "generated_at": "2026-12-27T07:31:03Z",
  "lane_id": "stream_20_live_search_and_rag_benchmark",
  "provenance_tag": "recorded",
  "passed": true,

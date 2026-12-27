@@ -1,0 +1,64 @@
+{
+ "schema_id": "universal.spatiotemporal_5w1h_ledger.v1",
+ "case_id": "maritime_ais_vessel_spoofing_held_benign",
+ "moments": [
+  {
+   "moment_id": "m1",
+   "t_start_utc": "2026-07-01T10:00:00Z",
+   "t_end_utc": "2026-07-01T10:20:00Z",
+   "who": [
+    "Subject_1"
+   ],
+   "what": "Verified entry log at Facility North.",
+   "where": "Facility North",
+   "where_lon_lat": [
+    -1.0,
+    0.0
+   ],
+   "why": "Scheduled operational log.",
+   "why_provenance": "recorded",
+   "how": "Electronic gate sensor.",
+   "source_exhibit_id": "EXH-1",
+   "content_sha256": "773cdddadcd694cb11da790aded9bac5ddb10ab16cdf1b342d4d88506ebf2676"
+  },
+  {
+   "moment_id": "m2",
+   "t_start_utc": "2026-07-01T11:30:00Z",
+   "t_end_utc": "2026-07-01T11:45:00Z",
+   "who": [
+    "Subject_1"
+   ],
+   "what": "Secondary observation at Facility South.",
+   "where": "Facility South",
+   "where_lon_lat": [
+    0.0,
+    1.0
+   ],
+   "why": "Scheduled inspection.",
+   "why_provenance": "recorded",
+   "how": "Sworn logbook entry.",
+   "source_exhibit_id": "EXH-2",
+   "content_sha256": "773cdddadcd694cb11da790aded9bac5ddb10ab16cdf1b342d4d88506ebf2676"
+  },
+  {
+   "moment_id": "m3",
+   "t_start_utc": "2026-07-01T13:00:00Z",
+   "t_end_utc": "2026-07-01T13:15:00Z",
+   "who": [
+    "Subject_1"
+   ],
+   "what": "Closing checkpoint recorded.",
+   "where": "Facility North",
+   "where_lon_lat": [
+    -1.0,
+    0.0
+   ],
+   "why": "Shift completion.",
+   "why_provenance": "recorded",
+   "how": "Signed electronic receipt.",
+   "source_exhibit_id": "EXH-3",
+   "content_sha256": "773cdddadcd694cb11da790aded9bac5ddb10ab16cdf1b342d4d88506ebf2676"
+  }
+ ],
+ "detected_conflicts": []
+}

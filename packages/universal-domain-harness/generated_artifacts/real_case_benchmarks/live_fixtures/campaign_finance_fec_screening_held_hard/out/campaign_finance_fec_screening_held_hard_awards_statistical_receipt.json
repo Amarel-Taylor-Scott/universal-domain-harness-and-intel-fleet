@@ -1,0 +1,13 @@
+{
+ "disclaimer": "Statistical investigative lead, not proof of wrongdoing.",
+ "provenance_tag": "modeled",
+ "valid_amounts": 0,
+ "benford_mad": 0.0,
+ "benford_lead_flagged": false,
+ "split_threshold_ceiling_usd": 50000.0,
+ "split_cluster_count": 0,
+ "duplicate_collision_count": 0,
+ "sha256": "36b91dbaf887b0226a7da66e9b8e8fb0c09ea87fed76e3d46e21709b9f509771",
+ "benford_digits": {},
+ "split_cluster_samples": []
+}

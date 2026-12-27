@@ -1,0 +1,17 @@
+{
+ "mcpServers": {
+  "teleion-intel": {
+   "type": "http",
+   "url": "https://intel.teleionlabs.com/mcp"
+  },
+  "open-pharma-coldchain-cgmp-verifier": {
+   "command": "python3",
+   "args": [
+    "packages/universal-domain-harness/src/mcp_server.py"
+   ],
+   "env": {
+    "UNIVERSAL_HARNESS_DEFAULT_PROFILE": "open-pharma-coldchain-cgmp"
+   }
+  }
+ }
+}
