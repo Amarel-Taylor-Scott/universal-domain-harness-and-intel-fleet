@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-ple-workspace__python__brutalist_technical__maker_checker_loop",
+ "profile_id": "profile_long_horizon_eval",
+ "alias": "open-ple-workspace",
+ "language": "python",
+ "style": "brutalist_technical",
+ "prompt_pack": "maker_checker_loop",
+ "build_command": "python3 -m py_compile src/*.py",
+ "test_command": "python3 -m unittest discover -s tests -v",
+ "verifiers": [
+  "policy_and_code_probe",
+  "numeric_kernel_probe"
+ ],
+ "starter_file": "starter.py"
+}

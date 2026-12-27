@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-sim__rust__brutalist_technical__maker_checker_loop",
+ "profile_id": "profile_numerical_sim",
+ "alias": "open-sim",
+ "language": "rust",
+ "style": "brutalist_technical",
+ "prompt_pack": "maker_checker_loop",
+ "build_command": "cargo build --release",
+ "test_command": "cargo test",
+ "verifiers": [
+  "numeric_kernel_probe",
+  "policy_and_code_probe"
+ ],
+ "starter_file": "starter.rs"
+}

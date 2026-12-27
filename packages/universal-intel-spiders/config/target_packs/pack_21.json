@@ -1,0 +1,19 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_21",
+  "pack_label": "Physical AI, Robotics Multi-Physics Simulation (Genesis, MuJoCo MJX/Menagerie, LeRobot, ROS 2) & Wet-Lab Automation (PyLabRobot)",
+  "domains": ["robotics", "physical-ai", "simulation", "physics", "lab-automation"],
+  "browser_and_sitemap_urls": [
+    "https://genesis-world.readthedocs.io/en/latest/",
+    "https://mujoco.org/",
+    "https://github.com/google-deepmind/mujoco_menagerie",
+    "https://github.com/huggingface/lerobot",
+    "https://docs.pylabrobot.org/"
+  ],
+  "investigation_queries": [
+    "Genesis Embodied AI multi-physics rigid FEM MPM fluid GPU simulation",
+    "MuJoCo MJX Menagerie robot XML humanoid quadruped benchmark",
+    "HuggingFace LeRobot ACT VLA robot learning dataset",
+    "PyLabRobot open source Python liquid handling lab automation"
+  ]
+}

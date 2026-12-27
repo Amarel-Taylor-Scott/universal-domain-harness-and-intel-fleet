@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bridge:bridge_spatial_indexing",
+  "title": "Spatial Hashing & BVH Isomorphism (Graphics <-> Robotics <-> Logistics <-> Vector Search)",
+  "kind": "bridge",
+  "category": "Real-time 3D Graphics & Game Physics -> Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases",
+  "summary": "Bounding Volume Hierarchies (BVH), octrees, and spatial hash grids accelerate ray-triangle intersection using the exact same space-partitioning principle used by autonomous robot obstacle avoidance, city-scale delivery dispatch, and approximate nearest-neighbor retrieval. Key measurement: Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations.",
+  "source_url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_stage_lighting_pbr",
+  "title": "Theatrical & Architectural Photometry -> Real-Time PBR Lighting",
+  "kind": "bridge",
+  "category": "Stage Cinematography & Building Photometry (IES Profiles) -> WebGL/WebGPU PBR Scene Composition and Automated Visual QA",
+  "summary": "Three-point key/fill/rim lighting ratios, physical IES luminaire falloff curves, and Ansel Adams Zone System histogram spreads map directly to verifiable Shannon entropy, dynamic range, and ACES filmic tone-mapping gates. Key measurement: Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS.",
+  "source_url": "https://en.wikipedia.org/wiki/Physically_based_rendering",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_control_theory_autotuning",
+  "title": "Closed-Loop Control Theory (PID / MPC) -> Self-Tuning Harnesses & Spider Fleets",
+  "kind": "bridge",
+  "category": "Aerospace & Industrial Process Control Engineering -> Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning",
+  "summary": "Treating submission throughput, retrieval weights, and retry budgets as bounded state variables with anti-windup clamping (ParameterBounds) prevents oscillation and runaway amplification just like flight controllers and chemical plant regulators. Key measurement: Settling time, overshoot percent, steady-state error, and stability margin under burst load.",
+  "source_url": "https://en.wikipedia.org/wiki/Model_predictive_control",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_immune_anomaly_screening",
+  "title": "Adaptive Immune Negative Selection -> Statistical Anomaly & Integrity Auditing",
+  "kind": "bridge",
+  "category": "Immunology & Signal Detection Theory (Neyman-Pearson) -> Public Procurement Screening, Prompt-Injection Guards, and Financial Forensics",
+  "summary": "Distinguishing baseline self-distributions (Benford first-digit curves, normal vendor cadence) from non-self anomalies separates investigative triage signals from legal proof using explicit false-positive / false-negative ROC tradeoffs. Key measurement: Benford MAD, Precision-Recall AUC, false-discovery rate, and citation coverage ratio.",
+  "source_url": "https://en.wikipedia.org/wiki/Receiver_operating_characteristic",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_double_entry_determinism",
+  "title": "Double-Entry Accounting & Conservation Laws -> Deterministic Verification Receipts",
+  "kind": "bridge",
+  "category": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics -> Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers",
+  "summary": "Every state transition must conserve an invariant (debits equal credits; total Hamiltonian energy drift bounded; input SHA-256 matches output artifact SHA-256) so silent corruption becomes mathematically detectable. Key measurement: Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual.",
+  "source_url": "https://en.wikipedia.org/wiki/Symplectic_integrator",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_broadcast_newsroom_media",
+  "title": "Broadcast Engineering (EBU R128 / SMPTE Safe Zones) -> Automated Short-Form Video Pipelines",
+  "kind": "bridge",
+  "category": "Television Broadcast Engineering & Acoustic Mastering -> Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing",
+  "summary": "Decades-old broadcast loudness standards (-14 LUFS integrated, -1 dBTP true peak) and television title-safe action zones directly prevent silent audio clipping and platform-UI caption overlap on vertical mobile feeds. Key measurement: Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin.",
+  "source_url": "https://en.wikipedia.org/wiki/EBU_R_128",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_library_science_rag",
+  "title": "Faceted Library Classification (Ranganathan Colon Classification) -> Multi-Lens Knowledge Graphs",
+  "kind": "bridge",
+  "category": "Library & Information Science (1933 Faceted Classification) -> Hybrid FTS5 + Vector + Typed Graph Retrieval and Multi-Perspective Directories",
+  "summary": "Instead of forcing every artifact into one rigid folder hierarchy, faceted classification indexes each item along orthogonal relations (entity, mechanism, metric, context, contrast) so novel cross-cuts emerge dynamically. Key measurement: Recall@K, Mean Reciprocal Rank (MRR), conflict surfacing rate, and stale-node supersession latency.",
+  "source_url": "https://en.wikipedia.org/wiki/Faceted_classification",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_ecological_foraging_spiders",
+  "title": "Optimal Foraging Theory (Information Foraging) -> Adaptive Multi-Stream Web Spiders",
+  "kind": "bridge",
+  "category": "Behavioral Ecology & HCI Information Foraging Theory -> Polite Multi-Stream Crawlers and Autonomous Demand-Driven Discovery Fleets",
+  "summary": "Just as organisms switch patches when marginal energy intake drops below travel cost, an autotuned spider fleet reallocates crawl budget toward high-acceptance sources and retires noisy patches based on marginal yield. Key measurement: Checker acceptance rate (%), novel bits per 100 fetches, duplicate skip ratio, and bytes per verified fact.",
+  "source_url": "https://en.wikipedia.org/wiki/Information_foraging",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_compiler_cad_game_ecs",
+  "title": "Compiler AST & Constraint Solvers -> Code-First 3D CAD, OpenBIM & Data-Oriented Game ECS",
+  "kind": "bridge",
+  "category": "Programming Language Compilers & SAT/SMT Constraint Solvers -> LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds",
+  "summary": "Representing 3D geometry and game state as typed declarative graphs (instead of opaque mouse clicks or unstructured triangle soup) lets LLMs diff, parameterize, unit-test, and mathematically prove manifold geometry and collision reachability. Key measurement: Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match.",
+  "source_url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_thermodynamics_grid_robotics",
+  "title": "Process Control & Digital Twins -> Physical AI Sim-to-Real, Battery Dispatch & Precision Ag",
+  "kind": "bridge",
+  "category": "Chemical Process Control & Power Systems Engineering -> Multi-Physics Robotics Training (Genesis/MuJoCo), Utility LFP Storage Arbitrage, and Precision Agriculture",
+  "summary": "Coupling high-speed physics/energy state-space simulators with empirical sensor feedback loops lets controllers test extreme failure regimes in milliseconds before actuating physical robots, inverters, or irrigation valves. Key measurement: Sim-to-real transfer gap (%), round-trip energy efficiency (%), LCOE ($/MWh), and safety-constraint violation count.",
+  "source_url": "https://en.wikipedia.org/wiki/Digital_twin",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_wavelet_compression_neural_shaders",
+  "title": "Implicit Neural Fields & Fast-Weight Synaptic Plasticity -> Neural Shaders & Continuously Adaptive Engines",
+  "kind": "bridge",
+  "category": "Signal Compression Theory & Synaptic Fast-Weight Neuroscience -> NVIDIA NTC Texture Decoders, Weight-Space LoRA Material Sliders, and TTT Adaptive Game Directors",
+  "summary": "Storing high-frequency surface fields in tiny per-material MLP weights (instead of 4K pixel grids) mirrors biological fast-weight memory: tiny low-rank deltas (LoRA / TTT updates) continuously edit appearance, lighting, or enemy behavior in milliseconds without retraining or shipping gigabytes. Key measurement: VRAM compression ratio vs BC7/ASTC, MLP eval time (ms/frame), PSNR/SSIM fidelity, and long-horizon drift error.",
+  "source_url": "https://en.wikipedia.org/wiki/Implicit_neural_representation",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ },
+ {
+  "id": "bridge:bridge_print_poster_hierarchy_reels",
+  "title": "Swiss Editorial Grid & Airport Wayfinding -> 9:16 Reels Safe Zones & OpenAPI Endpoint Contracts",
+  "kind": "bridge",
+  "category": "Typography Hierarchy, Signage Wayfinding, and Electrical Interface Standards -> Mute-Readable 9:16 Split-Screen VS Reels, High-CTR Thumbnails, and Self-Describing OpenAPI / RapidAPI Catalogs",
+  "summary": "Both high-retention mobile video frames and machine-readable API catalogs win by eliminating ambiguity in under 300 milliseconds: strict spatial safe zones keep focal text off OS chrome, while OpenAPI schemas turn heterogeneous services into plug-and-play typed connectors. Key measurement: 3-second hold rate (%), safe-zone collision count (must be 0), thumbnail contrast ratio, and OpenAPI schema validity (%).",
+  "source_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+  "provenance_tag": "modeled",
+  "confidence": 85
+ }
+]

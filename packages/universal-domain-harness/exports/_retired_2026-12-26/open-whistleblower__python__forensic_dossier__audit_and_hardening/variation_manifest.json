@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-whistleblower__python__forensic_dossier__audit_and_hardening",
+ "profile_id": "profile_whistleblower_opsec",
+ "alias": "open-whistleblower",
+ "language": "python",
+ "style": "forensic_dossier",
+ "prompt_pack": "audit_and_hardening",
+ "build_command": "python3 -m py_compile src/*.py",
+ "test_command": "python3 -m unittest discover -s tests -v",
+ "verifiers": [
+  "evidence_integrity_probe",
+  "policy_and_code_probe"
+ ],
+ "starter_file": "starter.py"
+}

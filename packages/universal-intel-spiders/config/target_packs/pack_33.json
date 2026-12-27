@@ -1,0 +1,21 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_33",
+  "pack_label": "Video-to-3D Reconstruction, Multi-View Geometry, Neural Depth & 3D/4D Gaussian Splatting",
+  "domains": ["video-to-3d", "gaussian-splatting", "photogrammetry", "depth", "3d", "webgpu"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/facebookresearch/vggt",
+    "https://github.com/naver/dust3r",
+    "https://github.com/naver/mast3r",
+    "https://github.com/DepthAnything/Depth-Anything-V2",
+    "https://github.com/nerfstudio-project/nerfstudio",
+    "https://github.com/microsoft/TRELLIS",
+    "https://github.com/playcanvas/supersplat",
+    "https://github.com/mkkellogg/GaussianSplats3D"
+  ],
+  "investigation_queries": [
+    "VGGT DUSt3R MASt3R feed-forward video to 3D point cloud mesh reconstruction",
+    "3D Gaussian Splatting Nerfstudio Splatfacto Brush PlayCanvas SuperSplat WebGPU",
+    "Depth Anything V2 TRELLIS TripoSR video to Three.js glTF scene recreation"
+  ]
+}

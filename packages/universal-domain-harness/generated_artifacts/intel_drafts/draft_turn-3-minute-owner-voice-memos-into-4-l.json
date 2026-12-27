@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "todo-bc-create-laminated-bilingual-truck-sops-4ac08cee7e",
+ "priority_score": 1.0,
+ "title": "Turn 3-minute owner voice memos into 4 laminated English/Spanish truck-door SOP checklists",
+ "short": "Primary-source verification brief for Turn 3-minute owner voice memos into 4 laminated English/Spanish",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "turn-3-minute-owner-voice-memo",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

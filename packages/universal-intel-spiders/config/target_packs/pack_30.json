@@ -1,0 +1,21 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_30",
+  "pack_label": "Bi-Temporal GraphRAG, Agentic Tiered Memory, Hippocampal Indexing & Verifiable Self-Play Knowledge Synthesis",
+  "domains": ["graphrag", "memory", "knowledge-graph", "retrieval", "synthetic-data", "ai"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/getzep/graphiti",
+    "https://github.com/HKUDS/LightRAG",
+    "https://github.com/OSU-NLP-Group/HippoRAG",
+    "https://github.com/letta-ai/letta",
+    "https://github.com/mem0ai/mem0",
+    "https://github.com/topoteretes/cognee",
+    "https://github.com/microsoft/graphrag"
+  ],
+  "investigation_queries": [
+    "Graphiti Zep bi-temporal knowledge graph edge invalidation agent memory",
+    "LightRAG HippoRAG 2 dual-level hippocampal associative graph retrieval",
+    "Letta MemGPT Mem0 Cognee LongMemEval LoCoMo memory benchmark",
+    "Absolute Zero RLVR verifiable self-play synthetic textbook Cosmopedia FineWeb-Edu"
+  ]
+}

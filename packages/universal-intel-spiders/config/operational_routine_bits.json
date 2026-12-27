@@ -1,0 +1,154 @@
+{
+  "schema_id": "universal.operational_routine_bits.v1",
+  "created_at": "2026-12-26",
+  "description": "Primary-source-backed operational routine, polite collection, swarm scheduling, and multi-language harness pattern bits (Python, Playwright, SQLite WAL, systemd timers, llms.txt, C++, Rust Cargo, Rattle/R) designed for live Intel verification.",
+  "bits": [
+    {
+      "title": "Python urllib.robotparser robots.txt parser for polite web crawlers",
+      "short": "Standard library RobotFileParser for checking robots.txt permissions before crawling",
+      "text": "The urllib.robotparser module provides RobotFileParser to read and parse robots.txt files and answer whether a specific user agent can fetch a URL with can_fetch and crawl_delay methods.",
+      "link": "https://docs.python.org/3/library/urllib.robotparser.html",
+      "kind": "routine",
+      "topic": "polite-web-collection",
+      "level": 75,
+      "categories": ["development", "tools", "operations"],
+      "labels": ["robots-txt", "python", "crawler", "polite-scraping"],
+      "asked_as": [
+        "how to check robots.txt in Python standard library before scraping",
+        "Python RobotFileParser can_fetch and crawl_delay usage"
+      ],
+      "attributes": {
+        "language": "Python",
+        "cadence": "per-host-cached",
+        "free": true
+      },
+      "example_lang": "python",
+      "example": "import urllib.robotparser\nrp = urllib.robotparser.RobotFileParser()\nrp.set_url('https://example.org/robots.txt')\nrp.read()\nallowed = rp.can_fetch('*', 'https://example.org/pricing')"
+    },
+    {
+      "title": "SQLite Write-Ahead Logging WAL mode for concurrent persistent spiders",
+      "short": "SQLite WAL journaling allows concurrent readers and writers across scheduled jobs",
+      "text": "SQLite Write-Ahead Logging WAL mode improves concurrency so readers do not block writers and writers do not block readers while writing changes to a separate WAL file before checkpointing.",
+      "link": "https://www.sqlite.org/wal.html",
+      "kind": "routine",
+      "topic": "persistent-swarm-state",
+      "level": 75,
+      "categories": ["database", "development", "operations"],
+      "labels": ["sqlite", "wal", "concurrency", "state-ledger"],
+      "asked_as": [
+        "how to enable SQLite WAL mode for concurrent cron jobs and spiders",
+        "avoid SQLite database is locked errors across persistent timers"
+      ],
+      "attributes": {
+        "language": "SQL",
+        "free": true,
+        "cadence": "continuous"
+      },
+      "example_lang": "sql",
+      "example": "PRAGMA journal_mode=WAL;\nPRAGMA busy_timeout=30000;\nPRAGMA synchronous=NORMAL;"
+    },
+    {
+      "title": "systemd.timer persistent scheduled service units with OnCalendar and RandomizedDelaySec",
+      "short": "Configure persistent Linux systemd timer units with calendar schedules and jitter",
+      "text": "systemd.timer units control activation of service units on monotonic or calendar schedules using OnCalendar, Persistent, and RandomizedDelaySec so missed runs catch up cleanly after downtime.",
+      "link": "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html",
+      "kind": "setup_script",
+      "topic": "persistent-swarm-scheduling",
+      "level": 75,
+      "categories": ["operations", "tools", "linux"],
+      "labels": ["systemd", "timer", "cron", "scheduling"],
+      "asked_as": [
+        "how to set up persistent Linux systemd timers with OnCalendar and jitter",
+        "systemd timer Persistent true and RandomizedDelaySec configuration"
+      ],
+      "attributes": {
+        "cadence": "scheduled",
+        "free": true
+      },
+      "example_lang": "ini",
+      "example": "[Timer]\nOnCalendar=00/4:15:00\nRandomizedDelaySec=240\nPersistent=true\n[Install]\nWantedBy=timers.target"
+    },
+    {
+      "title": "llms.txt standard markdown file for machine-readable site documentation discovery",
+      "short": "Standard /llms.txt markdown index helping bots find official docs and pages fast",
+      "text": "The llms.txt proposal defines a standard markdown file placed at /llms.txt on websites to provide LLM-friendly summaries and curated links to primary documentation pages.",
+      "link": "https://llmstxt.org/",
+      "kind": "guide",
+      "topic": "polite-web-collection",
+      "level": 75,
+      "categories": ["documentation", "tools", "development"],
+      "labels": ["llms-txt", "discovery", "markdown", "crawling"],
+      "asked_as": [
+        "what is the llms.txt standard for AI agents and web crawlers",
+        "how to discover official documentation links using llms.txt"
+      ],
+      "attributes": {
+        "free": true,
+        "source_type": "specification"
+      }
+    },
+    {
+      "title": "Rattle CRAN package graphical and reproducible R data mining interface",
+      "short": "Rattle R package for data mining, statistical exploration, and reproducible R script logs",
+      "text": "Rattle (R Analytical Tool To Learn Easily) on CRAN provides a data mining interface in R covering data exploration, transformations, clustering, decision trees, random forests, and exportable reproducible R code logs.",
+      "link": "https://cran.r-project.org/web/packages/rattle/index.html",
+      "kind": "tool",
+      "topic": "rattle-and-r-harnesses",
+      "level": 75,
+      "categories": ["data", "science", "tools"],
+      "labels": ["rattle", "cran", "r-language", "data-mining"],
+      "asked_as": [
+        "what is the Rattle CRAN package for R data mining and reproducible scripts",
+        "how to use Rattle with R for statistical workflows and modeling"
+      ],
+      "attributes": {
+        "language": "R",
+        "package_manager": "cran",
+        "free": true
+      },
+      "example_lang": "r",
+      "example": "install.packages('rattle')\nlibrary(rattle)\nset.seed(42)"
+    },
+    {
+      "title": "Rust Cargo package manager and build system for deterministic release builds",
+      "short": "Official Rust Cargo book for building, testing, and managing crates and workspaces",
+      "text": "Cargo is the Rust package manager that handles downloading dependencies, compiling packages, running tests with cargo test, and managing multi-crate workspaces cleanly.",
+      "link": "https://doc.rust-lang.org/cargo/index.html",
+      "kind": "build_kit",
+      "topic": "rust-harnesses",
+      "level": 75,
+      "categories": ["development", "tools", "systems"],
+      "labels": ["rust", "cargo", "build-kit", "workspaces"],
+      "asked_as": [
+        "how to build and test Rust crates and workspaces using Cargo",
+        "Rust Cargo official documentation for release builds and dependencies"
+      ],
+      "attributes": {
+        "language": "Rust",
+        "package_manager": "cargo",
+        "free": true
+      },
+      "example_lang": "bash",
+      "example": "cargo build --release\ncargo test"
+    },
+    {
+      "title": "Schema.org Offer structured JSON-LD vocabulary for extracting product and service prices",
+      "short": "Schema.org Offer type for reading machine-readable prices, currencies, and availability",
+      "text": "Schema.org Offer defines structured properties including price, priceCurrency, availability, seller, and itemOffered embedded in JSON-LD so compliant crawlers can read pricing accurately.",
+      "link": "https://schema.org/Offer",
+      "kind": "guide",
+      "topic": "polite-web-collection",
+      "level": 75,
+      "categories": ["business", "data", "tools"],
+      "labels": ["json-ld", "schema-org", "pricing", "extraction"],
+      "asked_as": [
+        "how to extract structured pricing from JSON-LD Schema.org Offer blocks",
+        "Schema.org Offer price and priceCurrency fields for web scrapers"
+      ],
+      "attributes": {
+        "free": true,
+        "source_type": "vocabulary"
+      }
+    }
+  ]
+}

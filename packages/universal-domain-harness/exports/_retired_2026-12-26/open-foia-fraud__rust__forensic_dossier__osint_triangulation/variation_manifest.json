@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-foia-fraud__rust__forensic_dossier__osint_triangulation",
+ "profile_id": "profile_foia_anomaly_audit",
+ "alias": "open-foia-fraud",
+ "language": "rust",
+ "style": "forensic_dossier",
+ "prompt_pack": "osint_triangulation",
+ "build_command": "cargo build --release",
+ "test_command": "cargo test",
+ "verifiers": [
+  "evidence_integrity_probe",
+  "numeric_kernel_probe"
+ ],
+ "starter_file": "starter.rs"
+}

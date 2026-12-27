@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "w_383a553a57afcfaf",
+ "priority_score": 2.0,
+ "title": "rechecks of small business software prices older than 30 days with cost traps",
+ "short": "Primary-source verification brief for rechecks of small business software prices older than 30 days with",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "rechecks-of-small-business-sof",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

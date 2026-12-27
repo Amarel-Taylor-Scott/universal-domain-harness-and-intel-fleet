@@ -1,0 +1,21 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_34",
+  "pack_label": "Livestream Clipping, Scene Cut Detection, Whisper/VAD Alignment & Automated Vertical Reels",
+  "domains": ["stream-clipping", "video-editing", "whisper", "ffmpeg", "reels", "creators"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/Breakthrough/PySceneDetect",
+    "https://github.com/SYSTRAN/faster-whisper",
+    "https://github.com/snakers4/silero-vad",
+    "https://github.com/yt-dlp/yt-dlp",
+    "https://github.com/remotion-dev/remotion",
+    "https://github.com/mifi/lossless-cut",
+    "https://github.com/streamlink/streamlink",
+    "https://github.com/obsproject/obs-studio"
+  ],
+  "investigation_queries": [
+    "PySceneDetect faster-whisper silero-vad automated livestream highlight clipping pipeline",
+    "FFmpeg 9:16 vertical reframing smart crop loudnorm caption safe zones",
+    "Remotion LosslessCut Streamlink OBS open source video clipping workflows"
+  ]
+}

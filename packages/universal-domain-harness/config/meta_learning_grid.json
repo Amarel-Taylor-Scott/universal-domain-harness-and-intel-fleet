@@ -1,0 +1,244 @@
+{
+  "schema_id": "universal.meta_learning_grid.v1",
+  "generation": 1,
+  "created_at": "2026-12-27",
+  "description": "Declarative meta-learning extraction rules, refusal-to-invariant distillation mappings, executable SKILL.md blueprints, and primary-source-grounded field guide templates.",
+  "required_skill_sections": [
+    "## When To Use",
+    "## Execution Steps",
+    "## Empirical Failure Anti-Patterns",
+    "## Verification Gate",
+    "## Append-Only Evolution Log"
+  ],
+  "allowed_provenance_tags": [
+    "recorded",
+    "benchmark",
+    "modeled",
+    "synthetic_fixture"
+  ],
+  "refusal_pattern_rules": [
+    {
+      "pattern_id": "refusal_page_missing_words",
+      "match_substring": "does not say enough",
+      "category": "grounding_hygiene",
+      "rule_action": "Ground every claim sentence in literal phrases printed on the fetched public backing page, and map GitHub blob URLs to raw.githubusercontent.com before local word-overlap evaluation."
+    },
+    {
+      "pattern_id": "refusal_page_missing_numbers",
+      "match_substring": "does not have these numbers",
+      "category": "numeric_grounding",
+      "rule_action": "Verify that every numeric scalar, version tag, and dollar figure in the bit draft appears verbatim in the fetched raw page text; drop unverified numbers rather than extrapolating."
+    },
+    {
+      "pattern_id": "refusal_short_length_bounds",
+      "match_substring": "too long, too short",
+      "category": "schema_bounds",
+      "rule_action": "Clamp the short summary field strictly below 110 characters via sanitize_plain_prose and guarantee a non-empty plain-text title and body before precheck."
+    },
+    {
+      "pattern_id": "refusal_future_date_clamp",
+      "match_substring": "not lie ahead",
+      "category": "temporal_hygiene",
+      "rule_action": "Clamp every document publication date (at) strictly to UTC today or earlier so advance-filed regulatory notices never fail temporal prechecks."
+    },
+    {
+      "pattern_id": "refusal_connections_shape",
+      "match_substring": "shape that work.txt describes",
+      "category": "payload_schema",
+      "rule_action": "Validate optional connections arrays against the live API schema contract or omit unverified connection objects before dispatching POST /bits."
+    },
+    {
+      "pattern_id": "refusal_hidden_invisible_unicode",
+      "match_substring": "hidden signs",
+      "category": "unicode_hygiene",
+      "rule_action": "Strip all Unicode category Cf invisible format characters (zero-width spaces, soft hyphens, BOM) from title, short, text, and code examples before precheck."
+    },
+    {
+      "pattern_id": "refusal_address_in_attribute",
+      "match_substring": "only link belongs in link",
+      "category": "attribute_hygiene",
+      "rule_action": "Keep URLs and www host addresses strictly inside the top-level link field (or explicitly typed raw_file fields), never inside prose or free-text attributes."
+    }
+  ],
+  "skill_blueprints": [
+    {
+      "slug": "intel-grounded-submission-gate",
+      "name": "intel-grounded-submission-gate",
+      "description": "Verify and submit primary-source intelligence bits to intel.teleionlabs.com using literal page grounding, date/length clamping, GitHub raw mapping, and zero-PII checks.",
+      "focus_store": "fleet",
+      "when_to_use": "Use before calling POST /bits or POST /bits/add on intel.teleionlabs.com, whenever adding new target packs, or when auditing spider lane refusal rates.",
+      "execution_steps": [
+        "Fetch the public HTTPS backing page with PoliteHttpClient (mapping GitHub /blob/ links to raw.githubusercontent.com and attaching GitHub auth tokens for api.github.com).",
+        "Extract literal grounded sentences and verify every numeric value appears verbatim in the backing text.",
+        "Sanitize title, short (strictly <= 105 characters), categories, and labels (<= 3 on enrichments), removing angle brackets, URLs in prose, and em dashes.",
+        "Clamp the at date to <= UTC today and run LocalBitEvaluator before calling POST /bits/check.",
+        "Dispatch POST /bits only when remote_check_score meets the lane floor and record the receipt in spider_fleet.sqlite."
+      ],
+      "verification_commands": [
+        "python3 -m unittest discover -s packages/universal-intel-spiders/tests -v",
+        "python3 packages/universal-intel-spiders/src/spider_runner.py --lane stream_15_meta_governance_auditor"
+      ]
+    },
+    {
+      "slug": "iterative-visual-surface-polisher",
+      "name": "iterative-visual-surface-polisher",
+      "description": "Iteratively upgrade low-poly interactive 3D scenes, shaders, and web apps across geometry, PBR materials, lighting, motion, and gameplay tracks with headless visual probing and automatic git rollback.",
+      "focus_store": "improver",
+      "when_to_use": "Use when persistently polishing a 3D interactive scene, game prototype, or visual web app across multiple focused passes without allowing silent visual or runtime regressions.",
+      "execution_steps": [
+        "Initialize a clean git checkpoint and record the Pass 0 baseline using headless web_visual_probe (entropy, edge density, dynamic range, luminance, and zero console/page errors).",
+        "Select the next improvement track adaptively using select_next_track_adaptive so stalled tracks yield automatically to higher-yield tracks.",
+        "Apply one focused, cohesive upgrade (for example silhouettes, procedural PBR textures, ACES tone mapping + PMREM IBL, kinematics, or gameplay HUD).",
+        "Re-run headless web_visual_probe and enforce monotonic keep/revert gating: immediately run git rollback if page errors appear or composite quality regresses.",
+        "Append the kept or reverted lesson to improvement_ledger.sqlite and render a before/after progression contact sheet."
+      ],
+      "verification_commands": [
+        "python3 -m unittest discover -s packages/opencode-continuous-improver/tests -v",
+        "python3 packages/universal-domain-harness/src/harness_cli.py verify --profile open-gamedesign --target <scene.html> --out /tmp/scene_probe"
+      ]
+    },
+    {
+      "slug": "multi-db-rag-graph-provisioner",
+      "name": "multi-db-rag-graph-provisioner",
+      "description": "Provision, isolate, and benchmark a 4-tier database stack (SQLite WAL FTS5 + Vector + Typed Graph, Governance SQLite, DuckDB + Parquet warehouse, and Postgres + pgvector RLS DDL).",
+      "focus_store": "rag",
+      "when_to_use": "Use whenever standing up a new agent memory store, upgrading retrieval fusion weights, enforcing tenant scope isolation, or verifying bi-temporal supersession and conflict surfacing.",
+      "execution_steps": [
+        "Provision the 4-tier database stack via harness_cli.py setup-db-stack so SQLite WAL, Governance DB, DuckDB Parquet exports, and Postgres/pgvector RLS DDL are emitted deterministically.",
+        "Verify PRAGMA integrity_check == ok, WAL journal mode, and strict tenant scope_id firewall isolation across concurrent scopes.",
+        "Model evolving facts using explicit newer_than supersession edges and disagrees_with conflict edges instead of destructive overwrites.",
+        "Benchmark query latency across configured trials and confirm P95 latency stays below db_p95_latency_budget_ms.",
+        "Validate the emitted db_stack_health_receipt.json with database_and_governance_probe."
+      ],
+      "verification_commands": [
+        "python3 packages/universal-domain-harness/src/harness_cli.py setup-db-stack --out /tmp/db_stack_check --scope check_tenant",
+        "python3 packages/universal-domain-harness/src/harness_cli.py verify --profile open-rag-graph-db-architect --target /tmp/db_stack_check/db_stack_health_receipt.json --out /tmp/db_verify"
+      ]
+    },
+    {
+      "slug": "contamination-free-benchmark-author",
+      "name": "contamination-free-benchmark-author",
+      "description": "Design, de-contaminate, and audit deterministic evaluation suites with SHA-256 public_dev vs sealed_heldout split isolation, benign twins, objective oracles, and zero answer leaks.",
+      "focus_store": "governance",
+      "when_to_use": "Use when building new agent benchmarks, verifying held-out evaluation splits, auditing against shortcut gaming, or publishing reproducible leaderboard receipts.",
+      "execution_steps": [
+        "Author tasks under schema universal.benchmark_suite_manifest.v1 with unique task IDs and explicit provenance tags (recorded, benchmark, modeled, or synthetic_fixture).",
+        "Partition tasks into public_dev and sealed_heldout splits and check normalized SHA-256 prompt hashes for zero cross-split collisions.",
+        "Include matched benign-twin / negative-control items meeting benchmark_min_benign_twin_ratio so constant-refusal or constant-flag strategies fail.",
+        "Attach an objective deterministic_oracle to every task and scan visible_prompt fields to verify zero leaked expected answers.",
+        "Run benchmark_suite_audit_probe and report raw exact counts alongside analog 0-100 scores."
+      ],
+      "verification_commands": [
+        "python3 packages/universal-domain-harness/src/harness_cli.py verify --profile open-benchmark-creator --target <manifest.json> --out /tmp/bench_audit"
+      ]
+    },
+    {
+      "slug": "multi-lens-relation-explorer",
+      "name": "multi-lens-relation-explorer",
+      "description": "Map any technical topic across 8 relational lenses (similar, systems, ideas, measurements, adjacent, tangential, opposite, complementary) and persist typed edges into the Directory Atlas.",
+      "focus_store": "queue",
+      "when_to_use": "Use when scouting unfamiliar industries, searching for architectural opposites and tangential cross-domain mechanisms, or refreshing the interactive Directory Atlas.",
+      "execution_steps": [
+        "Invoke harness_cli.py explore-relations with the target topic and category to populate all 8 relational lenses without cross-lens duplicates.",
+        "Ensure systems, measurements, tangential bridges, and opposite architectural inversions all receive grounded entries.",
+        "Persist typed graph edges into hybrid_rag_graph.sqlite under scope relation_atlas.",
+        "Rebuild the Markdown, JSON, and interactive HTML Directory Atlas via harness_cli.py build-directories.",
+        "Verify the manifest and dossiers using relation_directory_probe."
+      ],
+      "verification_commands": [
+        "python3 packages/universal-domain-harness/src/harness_cli.py build-directories",
+        "python3 packages/universal-domain-harness/src/harness_cli.py verify --profile open-relation-atlas --target packages/universal-domain-harness/directories/directory_manifest.json --out /tmp/atlas_verify"
+      ]
+    },
+    {
+      "slug": "autonomous-meta-learning-loop",
+      "name": "autonomous-meta-learning-loop",
+      "description": "Mine local SQLite telemetry, refusal feedback, rollback lessons, and durable queues to emit grounded meta-learnings, incremental SKILL.md updates, and primary-source field guides.",
+      "focus_store": "all",
+      "when_to_use": "Use on a recurring schedule or after major campaign batches to convert raw execution telemetry into reusable skills, field guides, and target pack graduations without ungrounded self-critique.",
+      "execution_steps": [
+        "Run extract-meta-learnings to mine spider_fleet.sqlite, durable_queue.sqlite, hybrid_rag_graph.sqlite, and all improvement_ledger.sqlite campaign logs.",
+        "Persist distilled meta_learning nodes and derived_from edges into hybrid_rag_graph.sqlite under scope meta_learning_memory with newer_than supersession over prior digests.",
+        "Run synthesize-skills to generate or append incremental evolution entries to verified SKILL.md files rather than rewriting history from scratch.",
+        "Run forge-intel-text to produce primary-source-grounded field guides, ready-to-check Intel bit drafts, and durable-queue graduation proposals.",
+        "Verify every generated skill and ledger receipt using meta_artifact_and_skill_probe before promoting."
+      ],
+      "verification_commands": [
+        "python3 packages/universal-domain-harness/src/harness_cli.py extract-meta-learnings",
+        "python3 packages/universal-domain-harness/src/harness_cli.py synthesize-skills",
+        "python3 packages/universal-domain-harness/src/harness_cli.py forge-intel-text"
+      ]
+    }
+  ],
+  "field_guide_blueprints": [
+    {
+      "slug": "grounded-meta-learning-and-skill-evolution",
+      "title": "Grounded Agent Meta-Learning and Incremental Skill Evolution",
+      "subtitle": "Avoiding the coherence trap and context collapse with execution-verified delta updates",
+      "focus": "meta_learning",
+      "core_principles": [
+        "Never optimize prompts or skills purely via ungrounded self-critique; require an objective external oracle (unit tests, AST gates, live HTTP verification, or visual probe scores).",
+        "Prefer append-only incremental patches and structured evolution logs over wholesale rewriting so domain-specific edge cases do not disappear over generations.",
+        "Preserve every reverted mutation in an immutable rollback ledger so future passes do not repeat known regressions.",
+        "Clamp every self-tuning parameter inside explicit NodeGrid bounds and only auto-expand ceilings after recorded empirical saturation."
+      ],
+      "reference_frameworks": [
+        {"name": "DSPy Declarative Prompt & Program Optimization", "url": "https://github.com/stanfordnlp/dspy"},
+        {"name": "TextGrad Automatic Differentiation via Text", "url": "https://github.com/zou-group/textgrad"},
+        {"name": "Inspect AI Deterministic Evaluation Framework", "url": "https://github.com/UKGovernmentBEIS/inspect_ai"}
+      ]
+    },
+    {
+      "slug": "bi-temporal-graph-rag-and-hybrid-memory",
+      "title": "Bi-Temporal GraphRAG and Multi-Database Agent Memory",
+      "subtitle": "Combining lexical FTS5, deterministic vectors, typed supersession edges, and analytical Parquet stores",
+      "focus": "rag_graph",
+      "core_principles": [
+        "Fuse lexical BM25 (FTS5), hashed token/ngram cosine similarity, and multi-hop typed graph traversal inside one ACID SQLite WAL store for $0 local operation.",
+        "Resolve stale facts through explicit newer_than supersession edges and surface contradictions via disagrees_with edges rather than silently deleting prior records.",
+        "Enforce strict tenant scope_id partitioning across every table and mirror isolation in PostgreSQL Row-Level Security (RLS) migrations.",
+        "Export analytical telemetry to DuckDB and Parquet so offline aggregations never contend with live operational writers."
+      ],
+      "reference_frameworks": [
+        {"name": "Graphiti Bi-Temporal Knowledge Graph Memory", "url": "https://github.com/getzep/graphiti"},
+        {"name": "LightRAG Dual-Level Graph Retrieval", "url": "https://github.com/HKUDS/LightRAG"},
+        {"name": "HippoRAG 2 Hippocampal Associative Indexing", "url": "https://github.com/OSU-NLP-Group/HippoRAG"},
+        {"name": "Letta OS-Style Tiered Agent Memory", "url": "https://github.com/letta-ai/letta"}
+      ]
+    },
+    {
+      "slug": "verified-intelligence-harvesting-playbook",
+      "title": "Primary-Source Intelligence Harvesting and Refusal Prevention",
+      "subtitle": "Empirical lessons from live multi-stream polite crawling and strict grounding verification",
+      "focus": "fleet_intel",
+      "core_principles": [
+        "Attach authenticated GitHub tokens automatically on API routes while respecting robots.txt and per-host cooldown budgets on public domains.",
+        "Require literal word and numeric overlap between every draft claim and the exact public page the verifier fetches.",
+        "Separate distinct public domains cleanly (such as FOIA legal request procedures vs statistical procurement anomaly screening) and always frame statistical flags as leads, never proof.",
+        "Use live demand seeds (/wanted.json and /todo.json) plus durable SQLite queues to prioritize high-gap topics automatically."
+      ],
+      "reference_frameworks": [
+        {"name": "Teleion Intel Public Knowledge Specification", "url": "https://intel.teleionlabs.com/work"},
+        {"name": "Microsoft GraphRAG Structured Indexing", "url": "https://github.com/microsoft/graphrag"},
+        {"name": "Cognee Semantic Memory Pipeline", "url": "https://github.com/topoteretes/cognee"}
+      ]
+    },
+    {
+      "slug": "monotonic-iterative-improvement-playbook",
+      "title": "Monotonic Continuous Improvement with Headless Probes and Git Rollback",
+      "subtitle": "Upgrading 3D scenes, shaders, benchmarks, and codebases pass by pass without regressions",
+      "focus": "improver",
+      "core_principles": [
+        "Measure Pass 0 quantitatively before making any edit, capturing both pass/fail safety invariants (zero console/page errors) and continuous quality metrics.",
+        "Commit every winning pass to an isolated git checkpoint and automatically hard-reset any pass that introduces runtime errors or lowers composite quality.",
+        "Track per-track keep/revert yield statistics in SQLite and pivot adaptively away from stalled tracks toward higher-yield improvement dimensions.",
+        "Enforce Maker != Checker separation so independent review and constitutional rule probes gate every promotion."
+      ],
+      "reference_frameworks": [
+        {"name": "Mem0 Scalable Long-Term Agent Memory", "url": "https://github.com/mem0ai/mem0"},
+        {"name": "NVIDIA tiny-cuda-nn High-Speed Micro-MLPs", "url": "https://github.com/NVlabs/tiny-cuda-nn"},
+        {"name": "Slang Shading Language & Neural Cooperative Vectors", "url": "https://github.com/shader-slang/slang"}
+      ]
+    }
+  ]
+}

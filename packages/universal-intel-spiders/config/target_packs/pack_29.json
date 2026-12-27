@@ -1,0 +1,20 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_29",
+  "pack_label": "Self-Improving Agent Meta-Learning, Executable Skill Libraries, Prompt Optimizers & Grounded Execution Feedback",
+  "domains": ["meta-learning", "skills", "agents", "prompt-optimization", "self-improvement", "ai"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/stanfordnlp/dspy",
+    "https://github.com/zou-group/textgrad",
+    "https://github.com/MineDojo/Voyager",
+    "https://github.com/UKGovernmentBEIS/inspect_ai",
+    "https://github.com/jennyzzt/dgm",
+    "https://github.com/anthropics/skills"
+  ],
+  "investigation_queries": [
+    "DSPy MIPROv2 GEPA declarative prompt program optimization benchmark",
+    "TextGrad textual gradient feedback agent self-improvement",
+    "Agentic Context Engineering ACE incremental delta skill evolution context collapse",
+    "Darwin Godel Machine HyperAgents self-improving coding agent verification"
+  ]
+}

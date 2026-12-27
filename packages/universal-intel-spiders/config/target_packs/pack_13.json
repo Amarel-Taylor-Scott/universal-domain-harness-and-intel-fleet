@@ -1,0 +1,16 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_13",
+  "pack_label": "Public Financial Filings, Corporate Governance, and Regulatory Forensics",
+  "domains": ["finance", "accounting", "compliance", "legal"],
+  "browser_and_sitemap_urls": [
+    "https://www.sec.gov/edgar/sec-api-documentation",
+    "https://pcaobus.org/oversight/inspections"
+  ],
+  "investigation_queries": [
+    "SEC EDGAR public company filings",
+    "Federal Register securities disclosure rule",
+    "PCAOB audit inspection standard",
+    "FDA clinical enforcement recall"
+  ]
+}

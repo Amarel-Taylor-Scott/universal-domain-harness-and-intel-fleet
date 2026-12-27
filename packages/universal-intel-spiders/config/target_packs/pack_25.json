@@ -1,0 +1,22 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_25",
+  "pack_label": "API & Endpoint Hubs: APIs.guru OpenAPI Directory, RapidAPI Categories, Public-APIs, Gaming/Media/AI/Cloud REST Endpoints",
+  "domains": ["api", "openapi", "rapidapi", "endpoints", "gaming-api", "media-api", "ai-api"],
+  "browser_and_sitemap_urls": [
+    "https://apis.guru/",
+    "https://rapidapi.com/hub",
+    "https://publicapis.dev/",
+    "https://www.postman.com/explore",
+    "https://openrouter.ai/models",
+    "https://fal.ai/pricing",
+    "https://replicate.com/pricing",
+    "https://rawg.io/apidocs"
+  ],
+  "investigation_queries": [
+    "APIs.guru OpenAPI 3.0 machine readable REST directory list.json",
+    "RapidAPI hub free tier gaming video media AI endpoints limits",
+    "IGDB RAWG OpenCritic Steam Web API game metadata free tier",
+    "fal.ai Replicate OpenRouter Deepgram ElevenLabs API pricing per unit"
+  ]
+}

@@ -1,0 +1,119 @@
+--- a/packages/opencode/src/agent/agent.ts
++++ b/packages/opencode/src/agent/agent.ts
+@@ -179,6 +179,116 @@
+             mode: "primary",
+             native: true,
+           },
++          "surface-polisher": {
++            name: "surface-polisher",
++            description:
++              "Persistent 3D, shader, texture, polygon, lighting, audio, and game-feel continuous improver backed by headless verification and git rollback.",
++            options: {},
++            color: "#34D399",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "continuous-investigator": {
++            name: "continuous-investigator",
++            description:
++              "Persistent multi-hop codebase, dataset, and root-cause investigator enforcing triangulation, contradiction hunting, and 0-100 analog confidence.",
++            options: {},
++            color: "#38BDF8",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "continuous-improver": {
++            name: "continuous-improver",
++            description:
++              "Persistent iterative software architect enforcing zero hardcoded magic literals, bounded NodeGrids, and monotonic regression-tested commits.",
++            options: {},
++            color: "#FBBF24",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "lateral-ideator": {
++            name: "lateral-ideator",
++            description:
++              "Persistent 8-lens lateral explorer (similar, systems, ideas, measurements, adjacent, tangential, opposite, complementary) prototyping worktree mutations.",
++            options: {},
++            color: "#F472B6",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "benchmark-architect": {
++            name: "benchmark-architect",
++            description:
++              "Persistent benchmark creation, contamination auditing, benign-twin pairing, and deterministic oracle architect.",
++            options: {},
++            color: "#A78BFA",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "peer-reviewer": {
++            name: "peer-reviewer",
++            description:
++              "Independent Maker != Checker reviewer auditing diffs, AST invariants, PII hygiene, benchmarks, and visual outputs before promotion.",
++            options: {},
++            color: "#FB7185",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "db-rag-architect": {
++            name: "db-rag-architect",
++            description:
++              "Multi-database RAG, Typed Graph, DuckDB/Parquet, and Postgres/pgvector setup, isolation, and latency verification architect.",
++            options: {},
++            color: "#2DD4BF",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "rule-hierarchy-enforcer": {
++            name: "rule-hierarchy-enforcer",
++            description:
++              "Constitutional rule enforcer and multi-tier hierarchy DAG verifier ensuring acyclicity, permission ceilings, and separation of duties.",
++            options: {},
++            color: "#F97316",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "meta-skill-synthesizer": {
++            name: "meta-skill-synthesizer",
++            description:
++              "Persistent meta-learning, executable SKILL.md synthesizer, and grounded field-guide/intel factory backed by telemetry and append-only evolution logs.",
++            options: {},
++            color: "#14B8A6",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "jagged-frontier-pusher": {
++            name: "jagged-frontier-pusher",
++            description:
++              "Persistent Jagged-Frontier pusher combining live Intel rubrics, wanted demand gaps, 8-axis frontier scoring, and contamination-free benchmark synthesis.",
++            options: {},
++            color: "#EC4899",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "media-to-3d-reconstructor": {
++            name: "media-to-3d-reconstructor",
++            description:
++              "Persistent stream-clipping, video-to-3D glTF/3DGS reconstruction, and video-to-Three.js interactive scene recreation agent with visual and mesh verification.",
++            options: {},
++            color: "#8B5CF6",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
+           general: {
+             name: "general",
+             description: `General-purpose agent for researching complex questions and executing multi-step tasks. Use this agent to execute multiple units of work in parallel.`,

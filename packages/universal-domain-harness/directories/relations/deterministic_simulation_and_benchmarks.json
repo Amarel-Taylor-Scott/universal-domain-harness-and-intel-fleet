@@ -1,0 +1,399 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:08:32Z",
+ "seed_topic": "Deterministic physics simulation and reproducible evaluation benchmarks",
+ "slug": "deterministic_simulation_and_benchmarks",
+ "category": "Simulation & Measurement",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 28,
+ "nodes_persisted": 28,
+ "edges_persisted": 28,
+ "graph_stats": {
+  "nodes": 368,
+  "edges": 620,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-sim",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenSimulation Harness",
+    "kind": "harness",
+    "summary": "Physics, digital-twin, and scientific simulation harness (MuJoCo, Rapier, Taichi, Mesa, WebGL2 CFD/FEA) enforcing empirical parameter sourcing, conservation invariants, finite stability, and deterministic replay.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-sim/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-robotics-physical-ai",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenRoboticsPhysicalAI Harness",
+    "kind": "harness",
+    "summary": "Physical AI, multi-physics robotics simulation, and wet-lab automation harness (Genesis, MuJoCo MJX/Menagerie, HuggingFace LeRobot, ROS 2, PyLabRobot) enforcing empirical actuator/mass bounds, conservation invariants, and deterministic sim-to-real verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-robotics-physical-ai/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-media-remix",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMediaRemix Harness",
+    "kind": "harness",
+    "summary": "Rights-gated, deterministic local FFmpeg media remix harness covering beat syncing, reframing, cutaway splicing, caption safe-zones, and loudness QC.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-media-remix/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-secguard",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenSecurityGuard Harness",
+    "kind": "harness",
+    "summary": "Deterministic prompt-injection, invisible-Unicode, DOM-stealth, lure, and PII firewall harness emitting 0 to 100 quarantine scores and JCS receipts.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-secguard/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-pacer",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenPACER AdaptiveML Harness",
+    "kind": "harness",
+    "summary": "Continual learning, scenario pacing, and multi-axis evaluation harness enforcing headroom pre-gates, distinct-weight SHA-256 minting, and zero-forgetting checks.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-pacer/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:open_meteo_weather_and_climate_api",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Open-Meteo Weather and Climate API",
+    "kind": "engine",
+    "summary": "Public geophysical data index (catalog_only, json) covering simulation, trades, agriculture, construction.",
+    "source_url": "https://api.open-meteo.com/v1/forecast",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:melonwithglasses/melon3d",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "MelonWithGlasses/Melon3D (9 stars, MIT)",
+    "kind": "repository",
+    "summary": "A compact, dependency-free 3D rigid body physics engine for games, built on Position-Based Dynamics (XPBD). Zero rest penetration, deterministic multithreading with graph-colored SIMD solving, and transparent head-to-head benchmarks against Erin Catto's box3d. Language: C++. License: MIT.",
+    "source_url": "https://github.com/MelonWithGlasses/Melon3D",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:vaixlns/vaixlns",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "VAIXLNS/VAIXLNS (9 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u0623\u0631\u0649 \u0623\u0646 \u0647\u0630\u0627 \u0623\u0635\u0628\u062d \u0623\u0642\u0631\u0628 \u0625\u0644\u0649 Blueprint \u0633\u064a\u0627\u062f\u064a \u0648\u0644\u064a\u0633 \u0645\u062c\u0631\u062f \u0645\u062e\u0637\u0637 \u0646\u0638\u0627\u0645. \u0648\u0645\u0639 \u0630\u0644\u0643\u060c \u0625\u0630\u0627 \u0643\u0627\u0646 \u0627\u0644\u0647\u062f\u0641 \u0623\u0646 \u064a\u0643\u0648\u0646 \u0647\u0630\u0627 \u0627\u0644\u0631\u0633\u0645 \u0627\u0644\u0645\u0631\u062c\u0639\u064a \u0627\u0644\u0646\u0647\u0627\u0626\u064a (Master Architecture Blueprint) \u0641\u0644\u0627 \u062a\u0632\u0627\u0644 \u0647\u0646\u0627\u0643 \u0641\u062c\u0648\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u0648\u0627\u062d\u062f\u0629 \u0641\u0642\u0637 \u062a\u0645\u0646\u0639 \u0627\u0643\u062a\u0645\u0627\u0644\u0647 \u0628\u0646\u0633\u0628\u0629 \u0639\u0627\u0644\u064a\u0629: \u0645\u0627 \u0632\u0644\u062a \u062a\u0645\u062b\u0644 \u0627\u0644\u0637\u0628\u0642\u0627\u062a\u060c \u0644\u0643\u0646 \u0644\u0627 \u062a\u0645\u062b\u0644 \u201c\u0627\u0644\u0623\u0628\u0639\u0627\u062f\u201d \u0627\u0644\u062a\u064a \u062a\u0639\u0628\u0631 \u062c\u0645\u064a\u0639 \u0627\u0644\u0637\u0628\u0642\u0627\u062a. \u0623\u064a \u0623\u0646 \u0627\u0644\u0631\u0633\u0645 \u0627\u0644\u062d\u0627\u0644\u064a \u064a\u062c\u064a\u0628 \u0639\u0644\u0649 \u0633\u0624\u0627\u0644 \u201c\u0645\u0627\u0630\u0627 \u064a\u0648\u062c Language: Python. License: NOASSERTION.",
+    "source_url": "https://github.com/VAIXLNS/VAIXLNS",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [],
+  "measurements": [
+   {
+    "id": "probe:numeric_kernel_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Numeric Kernel Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'numeric_kernel_probe' for automated benchmark evaluation (Physics, digital-twin, and scientific simulation harness (MuJoCo, Rapier, Taichi, Mesa, WebGL2 CFD/FEA) enforcing empirical parameter sourcing, conservation invariants, finite stability, and deterministic replay.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:state_graph_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "State Graph Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:statistical_anomaly_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Statistical Anomaly Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'statistical_anomaly_probe' for automated benchmark evaluation (Deterministic statistical and accounting anomaly screening harness over public contracts, grants, checkbooks, and ledgers using Benford's Law, split-threshold clustering, and duplicate detection.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:mesh_asset_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Mesh Asset Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'mesh_asset_probe' for automated benchmark evaluation (3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "engine:genesis_embodied_ai_docs",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Genesis Multi-Physics Robotics Simulation Docs",
+    "kind": "engine",
+    "summary": "Public robotics sim index (catalog_only, html) covering robotics, physical-ai, physics, simulation.",
+    "source_url": "https://genesis-world.readthedocs.io/en/latest/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_03_release_and_breaking_changes",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 03 Release And Breaking Changes",
+    "kind": "spider",
+    "summary": "Monitors official GitHub Releases, PyPI, and npm registries across 3D engines, simulation kernels, databases, web runtimes, and AI tools.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_14_lateral_relation_explorer",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 14 Lateral Relation Explorer",
+    "kind": "spider",
+    "summary": "Explores similar alternatives, concrete systems, scholarly ideas, quantitative measurements/benchmarks, adjacent workflows, tangential cross-domain bridges, and opposite architectural approaches across public GitHub and OpenAlex APIs.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_11_ecosystem_integrator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 11 Ecosystem Integrator",
+    "kind": "spider",
+    "summary": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:crates_io_rust_registry_search",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "crates.io Rust Registry Search",
+    "kind": "engine",
+    "summary": "Public package registry index (crates_io, json) covering software, games, simulation, graphics, systems.",
+    "source_url": "https://crates.io/api/v1/crates",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_double_entry_determinism",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Double-Entry Accounting & Conservation Laws -> Deterministic Verification Receipts",
+    "kind": "bridge",
+    "summary": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics -> Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers: Every state transition must conserve an invariant (debits equal credits; total Hamiltonian energy drift bounded; input SHA-256 matches output artifact SHA-256) so silent corruption becomes mathematically detectable. Measurement: Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual.",
+    "source_url": "https://en.wikipedia.org/wiki/Symplectic_integrator",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics",
+     "to_domain": "Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers",
+     "measurement_metric": "Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual"
+    }
+   },
+   {
+    "id": "bridge:bridge_control_theory_autotuning",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Closed-Loop Control Theory (PID / MPC) -> Self-Tuning Harnesses & Spider Fleets",
+    "kind": "bridge",
+    "summary": "Aerospace & Industrial Process Control Engineering -> Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning: Treating submission throughput, retrieval weights, and retry budgets as bounded state variables with anti-windup clamping (ParameterBounds) prevents oscillation and runaway amplification just like flight controllers and chemical plant regulators. Measurement: Settling time, overshoot percent, steady-state error, and stability margin under burst load.",
+    "source_url": "https://en.wikipedia.org/wiki/Model_predictive_control",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Aerospace & Industrial Process Control Engineering",
+     "to_domain": "Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning",
+     "measurement_metric": "Settling time, overshoot percent, steady-state error, and stability margin under burst load"
+    }
+   },
+   {
+    "id": "bridge:bridge_spatial_indexing",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Spatial Hashing & BVH Isomorphism (Graphics <-> Robotics <-> Logistics <-> Vector Search)",
+    "kind": "bridge",
+    "summary": "Real-time 3D Graphics & Game Physics -> Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases: Bounding Volume Hierarchies (BVH), octrees, and spatial hash grids accelerate ray-triangle intersection using the exact same space-partitioning principle used by autonomous robot obstacle avoidance, city-scale delivery dispatch, and approximate nearest-neighbor retrieval. Measurement: Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations.",
+    "source_url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Real-time 3D Graphics & Game Physics",
+     "to_domain": "Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases",
+     "measurement_metric": "Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations"
+    }
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_real_time_sim_vs_closed_form_analytical",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Fine-Grained Time-Stepped Numerical Simulation (FEA / CFD / Particle Solvers) vs. Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models",
+    "kind": "inversion",
+    "summary": "Opposite: Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models. Why: Running dense numerical solvers without analytical sanity bounds hides discretization instabilities and wastes orders of magnitude of compute; closed-form approximations give instant bounds and unit-check references. Wins when: Early parameter sweeps, real-time interactive previews, safety-margin sanity checks, and embedded edge hardware. Compare via: Relative error against exact analytical benchmark, compute FLOPs per sweep, and CFL numerical stability margin.",
+    "source_url": "https://en.wikipedia.org/wiki/Dimensional_analysis",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Fine-Grained Time-Stepped Numerical Simulation (FEA / CFD / Particle Solvers)",
+     "opposite_paradigm": "Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models",
+     "when_opposite_wins": "Early parameter sweeps, real-time interactive previews, safety-margin sanity checks, and embedded edge hardware.",
+     "measurement_comparison": "Relative error against exact analytical benchmark, compute FLOPs per sweep, and CFL numerical stability margin"
+    }
+   },
+   {
+    "id": "inversion:inv_monolithic_game_engine_vs_decoupled_ecs_middleware",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Monolithic Batteries-Included GUI Game Engine (Tightly Coupled Editor & Runtime) vs. Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON)",
+    "kind": "inversion",
+    "summary": "Opposite: Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON). Why: Visual scene-tree editors maximize solo-artist prototyping velocity, whereas decoupled code-first ECS stacks with JSON-backed level and narrative formats maximize simulation throughput, deterministic testing, and LLM code-generation reliability. Wins when: Dense simulation games (100k+ entities), deterministic multiplayer/replay verification, and AI-assisted code-driven studio pipelines. Compare via: Entity update throughput (entities/ms), Wasm payload size (MB), cold build time (s), and automated test coverage (%).",
+    "source_url": "https://en.wikipedia.org/wiki/Entity_component_system",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Monolithic Batteries-Included GUI Game Engine (Tightly Coupled Editor & Runtime)",
+     "opposite_paradigm": "Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON)",
+     "when_opposite_wins": "Dense simulation games (100k+ entities), deterministic multiplayer/replay verification, and AI-assisted code-driven studio pipelines.",
+     "measurement_comparison": "Entity update throughput (entities/ms), Wasm payload size (MB), cold build time (s), and automated test coverage (%)"
+    }
+   }
+  ],
+  "complementary": [
+   {
+    "id": "repo:hewei603/beamweft-benchmarks",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "Hewei603/beamweft-benchmarks (1 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "Public physics verification benchmarks, analytical cross-checks, and desensitized .beamweft laser simulation examples for BeamWeft (64 deterministic solvers + 13 MCP tools, <= 8e-16 vs reZonator2) Language: Python. License: NOASSERTION.",
+    "source_url": "https://github.com/Hewei603/beamweft-benchmarks",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:fireside25a-beep/d_2d_wave_equation_solver",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "fireside25a-beep/D_2d_wave_equation_solver (1 stars, MIT)",
+    "kind": "repository",
+    "summary": "Deterministic implementation of the classical 2D wave equation using an explicit finite-difference method with leapfrog integration and periodic boundaries. Built as a lightweight scientific computing reference for numerical simulation, computational physics, software verification, benchmarking, reproducible execution and finite-difference methods. Language: Python. License: MIT.",
+    "source_url": "https://github.com/fireside25a-beep/D_2d_wave_equation_solver",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:pavitra-dev24/gravity-slingshot",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "Pavitra-dev24/Gravity-Slingshot (1 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "Gravity Slingshot is a daily gravity-assist puzzle game with procedurally generated levels and a server-verified leaderboard. The server replays each shot with a shared deterministic physics simulation to block cheating. Built with vanilla JS/Canvas and a Node/Express REST API, deployed on Vercel and Render. Language: JavaScript. License: NOASSERTION.",
+    "source_url": "https://github.com/Pavitra-dev24/Gravity-Slingshot",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ]
+ }
+}

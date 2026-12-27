@@ -1,0 +1,15 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "teleion-harness__python__plain_operator__org_brain_connector",
+ "profile_id": "profile_org_brain_ops",
+ "alias": "teleion-harness",
+ "language": "python",
+ "style": "plain_operator",
+ "prompt_pack": "org_brain_connector",
+ "build_command": "python3 -m py_compile src/*.py",
+ "test_command": "python3 -m unittest discover -s tests -v",
+ "verifiers": [
+  "policy_and_code_probe"
+ ],
+ "starter_file": "starter.py"
+}

@@ -1,0 +1,45 @@
+{
+ "schema_id": "universal.stream_clip_plan.v1",
+ "generated_at": "2026-12-27T04:40:01Z",
+ "provenance_tag": "recorded",
+ "source_media": {
+  "path": "packages/universal-domain-harness/runs/media_to_spatial_proof_2026_12_27/source_stream_demo.mp4",
+  "duration_seconds": 10.0,
+  "width": 640,
+  "height": 360,
+  "fps": 24.0,
+  "video_codec": "h264",
+  "has_audio": true,
+  "audio_codec": "aac",
+  "byte_size": 2174904
+ },
+ "frames_analyzed": 10,
+ "highlights": [
+  {
+   "clip_index": 1,
+   "start_sec": 1.0,
+   "end_sec": 7.0,
+   "duration_sec": 6.0,
+   "peak_time_sec": 4.0,
+   "highlight_score_0_100": 30.6,
+   "motion_delta": 0.1091,
+   "edge_complexity": 0.0214
+  }
+ ],
+ "rendered_clips": [
+  "packages/universal-domain-harness/runs/media_to_spatial_proof_2026_12_27/clips/highlight_01_vertical.mp4"
+ ],
+ "artifacts": {
+  "render_script": "packages/universal-domain-harness/runs/media_to_spatial_proof_2026_12_27/clips/render_clips.sh",
+  "creator_preflight_json": "packages/universal-domain-harness/runs/media_to_spatial_proof_2026_12_27/clips/creator_publish_preflight.json",
+  "sample_vertical_clip": "packages/universal-domain-harness/runs/media_to_spatial_proof_2026_12_27/clips/highlight_01_vertical.mp4"
+ },
+ "metrics": {
+  "frames_analyzed": 10,
+  "highlights_selected": 1,
+  "rendered_clips_count": 1,
+  "top_highlight_score": 30.6
+ },
+ "passed": true,
+ "sha256": "94fa4eb998ad24d376ae5e918a54130f5b76541437d45fac51456ebd76f91eb0"
+}

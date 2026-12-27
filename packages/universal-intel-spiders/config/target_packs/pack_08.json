@@ -1,0 +1,31 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_08",
+ "pack_label": "Software, Cloud Infrastructure, and AI APIs",
+ "domains": [
+  "software",
+  "cloud",
+  "ai",
+  "security"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://developers.cloudflare.com/workers/platform/pricing/",
+  "https://developers.cloudflare.com/d1/platform/pricing/",
+  "https://developers.cloudflare.com/r2/pricing/",
+  "https://developers.cloudflare.com/queues/platform/pricing/",
+  "https://developers.cloudflare.com/vectorize/platform/pricing/",
+  "https://fly.io/docs/about/pricing/",
+  "https://neon.com/pricing",
+  "https://supabase.com/pricing",
+  "https://resend.com/pricing",
+  "https://deepgram.com/pricing",
+  "https://postmarkapp.com/pricing",
+  "https://www.twilio.com/en-us/pricing"
+ ],
+ "investigation_queries": [
+  "serverless SQLite database pricing",
+  "object storage zero egress pricing",
+  "AI speech API cost",
+  "CISA exploited vulnerability"
+ ]
+}

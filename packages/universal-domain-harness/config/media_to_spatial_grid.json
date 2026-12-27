@@ -1,0 +1,46 @@
+{
+  "schema_id": "universal.media_to_spatial_grid.v1",
+  "generation": 1,
+  "created_at": "2026-12-27",
+  "description": "Declarative configuration for deterministic stream highlight clipping, video-to-3D glTF reconstruction, interactive WebGL2/Three.js scene recreation, and neural Gaussian Splatting upgrade recipes.",
+  "clip_scoring_weights": {
+    "motion_delta_weight": 0.45,
+    "edge_complexity_weight": 0.35,
+    "luminance_contrast_weight": 0.20
+  },
+  "default_publish_policy": {
+    "publish_state": "staged_for_owner_review",
+    "altered_or_synthetic_disclosure": true,
+    "caption_safe_margin_px": 160,
+    "require_rights_manifest": true
+  },
+  "reconstruction_tiers": [
+    {
+      "tier_id": "tier_1_local_deterministic_relief",
+      "cost_usd": 0.0,
+      "runtime": "CPU pure Python + FFmpeg + NumPy + PIL",
+      "outputs": ["reconstructed_surface.gltf", "recreated_interactive_scene.html", "recreated_threejs_module.mjs"],
+      "description": "Extracts keyframes, dominant color palette, key-light direction vector, optical pan trajectory, and multi-frame luminance/gradient depth relief into a verified glTF 2.0 mesh and live WebGL2/Three.js recreation."
+    },
+    {
+      "tier_id": "tier_2_neural_depth_and_sfm",
+      "cost_usd": 0.0,
+      "runtime": "GPU PyTorch / COLMAP",
+      "tools": ["Depth-Anything-V2", "VGGT", "DUSt3R", "MASt3R", "COLMAP"],
+      "command_template": "python3 vggt_infer.py --frames {keyframes_dir} --export-glb {out_dir}/vggt_scene.glb"
+    },
+    {
+      "tier_id": "tier_3_gaussian_splatting_and_4d",
+      "cost_usd": 0.0,
+      "runtime": "GPU CUDA / WebGPU",
+      "tools": ["Nerfstudio Splatfacto", "PlayCanvas SuperSplat", "Brush", "GaussianSplats3D", "TRELLIS"],
+      "command_template": "ns-train splatfacto --data {colmap_dir} && ns-export gaussian-splat --output-dir {out_dir}/splats"
+    }
+  ],
+  "camera_motion_scale": {
+    "pan_radians_max": 0.65,
+    "tilt_radians_max": 0.35,
+    "orbit_radius_factor": 1.35,
+    "fov_degrees": 48.0
+  }
+}

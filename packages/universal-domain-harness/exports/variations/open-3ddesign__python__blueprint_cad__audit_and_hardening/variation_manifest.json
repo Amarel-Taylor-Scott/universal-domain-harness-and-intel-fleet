@@ -1,0 +1,15 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-3ddesign__python__blueprint_cad__audit_and_hardening",
+ "profile_id": "profile_spatial_assets",
+ "alias": "open-3ddesign",
+ "language": "python",
+ "style": "blueprint_cad",
+ "prompt_pack": "audit_and_hardening",
+ "build_command": "python3 -m py_compile src/*.py",
+ "test_command": "python3 -m unittest discover -s tests -v",
+ "verifiers": [
+  "mesh_asset_probe"
+ ],
+ "starter_file": "starter.py"
+}

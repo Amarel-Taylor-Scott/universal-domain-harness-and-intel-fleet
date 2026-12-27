@@ -1,0 +1,464 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:07:40Z",
+ "seed_topic": "Neural shaders NVIDIA NTC Slang weight space LoRA textures and continuously adaptive TTT AI game engines",
+ "slug": "neural_shaders_weight_space_adaptive_engines",
+ "category": "Neural Shaders & Adaptive AI Games",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 32,
+ "nodes_persisted": 32,
+ "edges_persisted": 32,
+ "graph_stats": {
+  "nodes": 308,
+  "edges": 485,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-neural-gamedev-engine",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenNeuralGameDev & Weight-Space Shader Harness",
+    "kind": "harness",
+    "summary": "Specialized harness for neural shaders (NVIDIA NTC, Slang cooperative vectors, SIREN/MLP pixel shaders), weight-space LoRA physical texture editing, small specialist game models (MicroShaderNet, WeightEditTextureNet, AdaptiveDirectorNet), and continuously adaptive AI game engines (deterministic ECS + fast-weight TTT/PACER adaptation).",
+    "source_url": "file://packages/universal-domain-harness/exports/open-neural-gamedev-engine/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "bit:b_3318e8e7c2dc9c92ef64",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "slang open source neural shaders and adaptive engines (NOASSERTION)",
+    "kind": "fact",
+    "summary": "Verified fleet submission (waiting, score 64) via stream_14_lateral_relation_explorer.",
+    "source_url": "https://github.com/shader-slang/slang/blob/master/README.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 64
+   },
+   {
+    "id": "bit:b_a8a43fab7cf6b8011adc",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "RTXNTC open source neural shaders and adaptive engines (NOASSERTION)",
+    "kind": "fact",
+    "summary": "Verified fleet submission (waiting, score 69) via stream_14_lateral_relation_explorer.",
+    "source_url": "https://github.com/NVIDIA-RTX/RTXNTC/blob/main/README.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 69
+   },
+   {
+    "id": "harness:open-pacer",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenPACER AdaptiveML Harness",
+    "kind": "harness",
+    "summary": "Continual learning, scenario pacing, and multi-axis evaluation harness enforcing headroom pre-gates, distinct-weight SHA-256 minting, and zero-forgetting checks.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-pacer/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "bit:b_e66fd0125dfc5b282081",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "awesome-ai-game-dev-skills-and-frameworks: 27 short skills, six small frameworks and a",
+    "kind": "fact",
+    "summary": "Verified fleet submission (waiting, score 66) via stream_14_lateral_relation_explorer.",
+    "source_url": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/README.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 66
+   },
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:nvidia_rtxntc_neural_textures",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "NVIDIA RTX Neural Texture Compression (RTXNTC)",
+    "kind": "engine",
+    "summary": "Public neural graphics index (catalog_only, html) covering neural-shaders, textures, 3d, games, gpu.",
+    "source_url": "https://github.com/NVIDIA-RTX/RTXNTC",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:diamond_world_model_engine",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "DIAMOND Diffusion World Model Game Engine",
+    "kind": "engine",
+    "summary": "Public adaptive game ai index (catalog_only, html) covering adaptive-game-engine, world-models, games, ai.",
+    "source_url": "https://github.com/eloialonso/diamond",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:shader_slang_cooperative_vectors",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Slang Shading Language & Neural Cooperative Vectors",
+    "kind": "engine",
+    "summary": "Public neural graphics index (catalog_only, html) covering neural-shaders, shaders, vulkan, directx, games.",
+    "source_url": "https://shader-slang.org/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [
+   {
+    "id": "paper:https_openalex_org_w4383815568",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "DeepFlame: A deep learning empowered open-source platform for reacting flow simulations (2023, 99 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2023), cited 99 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1016/j.cpc.2023.108842",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4283575111",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Modernizing the NEURON Simulator for Sustainability, Portability, and Performance (2022, 62 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2022), cited 62 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.3389/fninf.2022.884046",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4385275578",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Random-Access Neural Compression of Material Textures (2023, 58 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2023), cited 58 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1145/3592407",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4380841400",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Improved Training of Physics-Informed Neural Networks for Parabolic Differential Equations with Sharply Perturbed Initial Conditions (2023, 39 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2023), cited 39 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1016/j.cma.2023.116125",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "measurements": [
+   {
+    "id": "probe:state_graph_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "State Graph Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:mesh_asset_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Mesh Asset Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'mesh_asset_probe' for automated benchmark evaluation (3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "metric_axis:preflight_weight_percent",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: preflight_weight_percent",
+    "kind": "metric",
+    "summary": "Bounded integer_range evaluation metric and measurement threshold: low=10, active=25, high=50.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "metric_axis:verification_weight_percent",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: verification_weight_percent",
+    "kind": "metric",
+    "summary": "Bounded integer_range evaluation metric and measurement threshold: low=50, active=75, high=90.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "spider:stream_03_release_and_breaking_changes",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 03 Release And Breaking Changes",
+    "kind": "spider",
+    "summary": "Monitors official GitHub Releases, PyPI, and npm registries across 3D engines, simulation kernels, databases, web runtimes, and AI tools.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:godot_asset_library_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Godot Asset Library Public JSON API",
+    "kind": "engine",
+    "summary": "Public game directory index (godot_asset_lib, json) covering games, 3d, 2d, physics, shaders.",
+    "source_url": "https://godotengine.org/asset-library/api/asset",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:tiny_cuda_nn_neural_fields",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "NVlabs tiny-cuda-nn High-Speed Micro-MLPs",
+    "kind": "engine",
+    "summary": "Public neural graphics index (catalog_only, html) covering neural-shaders, tiny-mlp, cuda, 3d.",
+    "source_url": "https://github.com/NVlabs/tiny-cuda-nn",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_wavelet_compression_neural_shaders",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Implicit Neural Fields & Fast-Weight Synaptic Plasticity -> Neural Shaders & Continuously Adaptive Engines",
+    "kind": "bridge",
+    "summary": "Signal Compression Theory & Synaptic Fast-Weight Neuroscience -> NVIDIA NTC Texture Decoders, Weight-Space LoRA Material Sliders, and TTT Adaptive Game Directors: Storing high-frequency surface fields in tiny per-material MLP weights (instead of 4K pixel grids) mirrors biological fast-weight memory: tiny low-rank deltas (LoRA / TTT updates) continuously edit appearance, lighting, or enemy behavior in milliseconds without retraining or shipping gigabytes. Measurement: VRAM compression ratio vs BC7/ASTC, MLP eval time (ms/frame), PSNR/SSIM fidelity, and long-horizon drift error.",
+    "source_url": "https://en.wikipedia.org/wiki/Implicit_neural_representation",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Signal Compression Theory & Synaptic Fast-Weight Neuroscience",
+     "to_domain": "NVIDIA NTC Texture Decoders, Weight-Space LoRA Material Sliders, and TTT Adaptive Game Directors",
+     "measurement_metric": "VRAM compression ratio vs BC7/ASTC, MLP eval time (ms/frame), PSNR/SSIM fidelity, and long-horizon drift error"
+    }
+   },
+   {
+    "id": "bridge:bridge_spatial_indexing",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Spatial Hashing & BVH Isomorphism (Graphics <-> Robotics <-> Logistics <-> Vector Search)",
+    "kind": "bridge",
+    "summary": "Real-time 3D Graphics & Game Physics -> Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases: Bounding Volume Hierarchies (BVH), octrees, and spatial hash grids accelerate ray-triangle intersection using the exact same space-partitioning principle used by autonomous robot obstacle avoidance, city-scale delivery dispatch, and approximate nearest-neighbor retrieval. Measurement: Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations.",
+    "source_url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Real-time 3D Graphics & Game Physics",
+     "to_domain": "Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases",
+     "measurement_metric": "Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations"
+    }
+   },
+   {
+    "id": "bridge:bridge_stage_lighting_pbr",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Theatrical & Architectural Photometry -> Real-Time PBR Lighting",
+    "kind": "bridge",
+    "summary": "Stage Cinematography & Building Photometry (IES Profiles) -> WebGL/WebGPU PBR Scene Composition and Automated Visual QA: Three-point key/fill/rim lighting ratios, physical IES luminaire falloff curves, and Ansel Adams Zone System histogram spreads map directly to verifiable Shannon entropy, dynamic range, and ACES filmic tone-mapping gates. Measurement: Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS.",
+    "source_url": "https://en.wikipedia.org/wiki/Physically_based_rendering",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Stage Cinematography & Building Photometry (IES Profiles)",
+     "to_domain": "WebGL/WebGPU PBR Scene Composition and Automated Visual QA",
+     "measurement_metric": "Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS"
+    }
+   },
+   {
+    "id": "bridge:bridge_compiler_cad_game_ecs",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Compiler AST & Constraint Solvers -> Code-First 3D CAD, OpenBIM & Data-Oriented Game ECS",
+    "kind": "bridge",
+    "summary": "Programming Language Compilers & SAT/SMT Constraint Solvers -> LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds: Representing 3D geometry and game state as typed declarative graphs (instead of opaque mouse clicks or unstructured triangle soup) lets LLMs diff, parameterize, unit-test, and mathematically prove manifold geometry and collision reachability. Measurement: Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match.",
+    "source_url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Programming Language Compilers & SAT/SMT Constraint Solvers",
+     "to_domain": "LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds",
+     "measurement_metric": "Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w7150862628",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Growth kinetics of individual carbon nanotubes studied by in situ optical microscopy (2021, 4 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2021), cited 4 times. Primary venue/type: dissertation.",
+    "source_url": "https://doi.org/10.70675/ff3af857z618ez43e9za2b5zfb2a1c62568e",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w7223456131",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Recommendation system-inspired learning of crossmodal interaction patterns between chromatin accessibility and gene expression (2026, 0 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2026), cited 0 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1038/s41467-026-78646-y",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_static_bitmap_textures_vs_weight_space_neural_shaders",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Static Baked 4K/8K BC7 Bitmap Texture Atlases & Frozen Game Logic vs. Neural Shaders (NTC / SIREN MLPs), LoRA Weight-Space Texture Editing & Continuously Adaptive TTT Game Engines",
+    "kind": "inversion",
+    "summary": "Opposite: Neural Shaders (NTC / SIREN MLPs), LoRA Weight-Space Texture Editing & Continuously Adaptive TTT Game Engines. Why: Static bitmaps eat 50-70% of VRAM and cannot morph physically without shipping new assets, whereas neural decoders cut VRAM 80-90% and tiny LoRA/TTT weight deltas adapt materials and world dynamics continuously at runtime. Wins when: Memory-constrained 4K PBR scenes, dynamic weathering/aging materials, compact UGC mods, and player-adaptive procedural worlds. Compare via: VRAM footprint (MB), shader eval latency (ms), PSNR/SSIM vs uncompressed ground truth, and adaptation stability over 10k frames.",
+    "source_url": "https://en.wikipedia.org/wiki/Neural_radiance_field",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Static Baked 4K/8K BC7 Bitmap Texture Atlases & Frozen Game Logic",
+     "opposite_paradigm": "Neural Shaders (NTC / SIREN MLPs), LoRA Weight-Space Texture Editing & Continuously Adaptive TTT Game Engines",
+     "when_opposite_wins": "Memory-constrained 4K PBR scenes, dynamic weathering/aging materials, compact UGC mods, and player-adaptive procedural worlds.",
+     "measurement_comparison": "VRAM footprint (MB), shader eval latency (ms), PSNR/SSIM vs uncompressed ground truth, and adaptation stability over 10k frames"
+    }
+   },
+   {
+    "id": "inversion:inv_monolithic_game_engine_vs_decoupled_ecs_middleware",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Monolithic Batteries-Included GUI Game Engine (Tightly Coupled Editor & Runtime) vs. Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON)",
+    "kind": "inversion",
+    "summary": "Opposite: Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON). Why: Visual scene-tree editors maximize solo-artist prototyping velocity, whereas decoupled code-first ECS stacks with JSON-backed level and narrative formats maximize simulation throughput, deterministic testing, and LLM code-generation reliability. Wins when: Dense simulation games (100k+ entities), deterministic multiplayer/replay verification, and AI-assisted code-driven studio pipelines. Compare via: Entity update throughput (entities/ms), Wasm payload size (MB), cold build time (s), and automated test coverage (%).",
+    "source_url": "https://en.wikipedia.org/wiki/Entity_component_system",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Monolithic Batteries-Included GUI Game Engine (Tightly Coupled Editor & Runtime)",
+     "opposite_paradigm": "Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON)",
+     "when_opposite_wins": "Dense simulation games (100k+ entities), deterministic multiplayer/replay verification, and AI-assisted code-driven studio pipelines.",
+     "measurement_comparison": "Entity update throughput (entities/ms), Wasm payload size (MB), cold build time (s), and automated test coverage (%)"
+    }
+   },
+   {
+    "id": "inversion:inv_client_webgl_vs_pixel_streaming",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Client-Side Real-Time WebGL/WebGPU Rasterization vs. Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+    "kind": "inversion",
+    "summary": "Opposite: Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection). Why: Client-side WebGL scales cheaply per viewer and works offline, whereas server-side path tracing wins photorealism on weak GPUs and pure 2D SVG/Canvas wins clarity, accessibility, and battery life when 3D depth adds no information. Wins when: Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison. Compare via: First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer.",
+    "source_url": "https://en.wikipedia.org/wiki/Path_tracing",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Client-Side Real-Time WebGL/WebGPU Rasterization",
+     "opposite_paradigm": "Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+     "when_opposite_wins": "Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison.",
+     "measurement_comparison": "First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer"
+    }
+   },
+   {
+    "id": "inversion:inv_neural_mesh_gen_vs_parametric_code_cad",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation vs. Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+    "kind": "inversion",
+    "summary": "Opposite: Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP. Why: Neural 3D generators produce organic silhouettes rapidly but suffer from non-manifold topology, melted dimensions, and uneditable meshes; parametric Code-CAD produces exact millimeter tolerances, clean git diffs, and instant mechanical iteration. Wins when: 3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits. Compare via: Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time.",
+    "source_url": "https://en.wikipedia.org/wiki/Parametric_design",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation",
+     "opposite_paradigm": "Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+     "when_opposite_wins": "3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits.",
+     "measurement_comparison": "Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time"
+    }
+   }
+  ],
+  "complementary": []
+ }
+}

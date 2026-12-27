@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_27",
+  "pack_label": "Short-Form Reels/Shorts Formats, VS Split-Screen Comparison Cards, YouTube Thumbnails, Fact Carousels, Unit-Scale & Faceless Video Blueprints",
+  "domains": ["video-formats", "reels", "youtube", "thumbnails", "vs-comparison", "safe-zones", "ffmpeg", "remotion"],
+  "browser_and_sitemap_urls": [
+    "https://www.remotion.dev/docs/",
+    "https://ffmpeg.org/ffmpeg-filters.html",
+    "https://opentimelineio.readthedocs.io/en/latest/",
+    "https://tech.ebu.ch/publications/r128"
+  ],
+  "investigation_queries": [
+    "9:16 Reels Shorts TikTok UI safe zone pixels bottom caption overlay",
+    "split screen VS comparison video layout timing cards rating bar",
+    "YouTube thumbnail 1280x720 high contrast focal geometry CTR rules",
+    "FFmpeg filtergraph split screen scale crop overlay EBU R128 loudnorm"
+  ]
+}

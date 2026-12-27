@@ -1,0 +1,120 @@
+{
+  "schema_id": "universal.video_format_blueprints_grid.v1",
+  "generation": 1,
+  "created_at": "2026-12-26",
+  "description": "Declarative reusable video, reel, thumbnail, and comparison format blueprints distilled from local PC production skills and platform UI safe-zone measurements.",
+  "safe_zones_9x16_1080x1920": {
+    "canvas_width": 1080,
+    "canvas_height": 1920,
+    "top_header_clearance_px": 150,
+    "bottom_caption_and_handle_clearance_px": 340,
+    "right_action_rail_clearance_px": 140,
+    "left_margin_px": 48,
+    "target_integrated_lufs": -14.0,
+    "max_true_peak_dbfs": -1.0
+  },
+  "formats": [
+    {
+      "format_id": "reel_vs_split_comparison_9x16",
+      "label": "9:16 Diagonal Split-Screen VS Comparison Reel",
+      "aspect": "9:16",
+      "duration_seconds_range": [12, 28],
+      "frame_0_hook": "Full-bleed diagonal split (~8 deg neon beam), centered diamond VS badge, warm vs cool color coding, zero text clutter on frame 0.",
+      "beat_structure": [
+        {"beat": 1, "window_sec": [0.0, 2.2], "shot": "Full diagonal split establishing hook with pulsing diamond VS emblem"},
+        {"beat": 2, "window_sec": [2.2, 6.5], "shot": "Camera pan/zoom to Subject A (75% width), animated crown/badge pop, translucent glass stat card (4 structured facts)"},
+        {"beat": 3, "window_sec": [6.5, 10.8], "shot": "Smooth horizontal camera whip-pan to Subject B (75% width), mirrored color-coded glass stat card (matching 4 facts)"},
+        {"beat": 4, "window_sec": [10.8, 15.5], "shot": "Pull back to full split-screen showing both stat cards + animated 5-star rating and 0-100 score bars"},
+        {"beat": 5, "window_sec": [15.5, 19.0], "shot": "Winner CTA prompt ('WHO IS YOUR WINNER?') placed strictly ABOVE y=1560px so it never collides behind platform bottom captions"}
+      ],
+      "applicable_verticals": ["GPUs & hardware", "cars & EVs", "game engines", "historical figures", "athletes", "public figures", "cities", "AI models", "tools"],
+      "common_failure_prevented": "Bottom CTA colliding with Facebook Reels / TikTok / YouTube Shorts handle and description overlay; unlabelled synthetic visuals."
+    },
+    {
+      "format_id": "reel_rapid_fact_cards_9x16",
+      "label": "9:16 Rapid Fact / Stat Card Carousel Reel",
+      "aspect": "9:16",
+      "duration_seconds_range": [15, 45],
+      "frame_0_hook": "High-contrast subject cutout + bold 3-word curiosity headline + animated counter tick on Frame 0.",
+      "beat_structure": [
+        {"beat": 1, "window_sec": [0.0, 2.0], "shot": "Curiosity hook + visual subject reveal"},
+        {"beat": 2, "window_sec": [2.0, 28.0], "shot": "4 to 6 rapid stat cards (3.5s each) with kinetic progress bar, mute-readable typography, and micro-SFX chime"},
+        {"beat": 3, "window_sec": [28.0, 32.0], "shot": "Summary comparison card + safe-zone CTA"}
+      ],
+      "applicable_verticals": ["science facts", "business benchmarks", "game lore", "public-figure trivia", "product specs"],
+      "common_failure_prevented": "Text too dense to read on mute or obscured by right-hand like/comment icons."
+    },
+    {
+      "format_id": "short_unit_scale_comparison_9x16",
+      "label": "9:16 Procedural Unit-Scale Comparison Short",
+      "aspect": "9:16",
+      "duration_seconds_range": [20, 55],
+      "frame_0_hook": "Immediate visual scale anchor (1x human silhouette vs massive object) + spinning numeric odometer.",
+      "beat_structure": [
+        {"beat": 1, "window_sec": [0.0, 3.0], "shot": "Baseline scale anchor with readable unit badge"},
+        {"beat": 2, "window_sec": [3.0, 45.0], "shot": "Logarithmic zoom-out progression through 6 to 10 verified real-world scales with synchronized synthesized audio pitch rise"},
+        {"beat": 3, "window_sec": [45.0, 50.0], "shot": "Final jaw-drop scale comparison + loopable cut back to frame 0"}
+      ],
+      "local_pc_skill_ref": "unit-scale-shorts-maker",
+      "applicable_verticals": ["astronomy", "architecture", "finance", "engineering", "biology", "game maps"],
+      "common_failure_prevented": "Unverified scale ratios or flat static slides with zero inter-frame motion."
+    },
+    {
+      "format_id": "youtube_longform_explainer_16x9",
+      "label": "16:9 YouTube High-Retention Documentary / Technical Explainer",
+      "aspect": "16:9",
+      "duration_seconds_range": [360, 1200],
+      "frame_0_hook": "Visual proof or surprising concrete number in first 5 seconds; zero slow logo intros; chapter roadmap by 0:25.",
+      "beat_structure": [
+        {"beat": 1, "window_sec": [0.0, 30.0], "shot": "Cold open visual proof + stakes + 3-part promise"},
+        {"beat": 2, "window_sec": [30.0, 480.0], "shot": "Pattern-interrupt visual reset every 12-25s (diagram -> live demo -> B-roll -> chart -> code/3D cutaway)"},
+        {"beat": 3, "window_sec": [480.0, 540.0], "shot": "Synthesized decision matrix + next-video curiosity bridge"}
+      ],
+      "local_pc_skill_ref": "mute-readable-cinema-producer",
+      "applicable_verticals": ["deep technical teardowns", "game dev devlogs", "investigative essays", "benchmark shootouts"],
+      "common_failure_prevented": "First-30-second retention cliff from generic intro chatter."
+    },
+    {
+      "format_id": "youtube_thumbnail_high_ctr_16x9",
+      "label": "16:9 High-CTR Thumbnail Geometry Spec (1280x720)",
+      "aspect": "16:9",
+      "duration_seconds_range": [0, 0],
+      "frame_0_hook": "Maximum 3 visual focal elements (subject + contrast object/delta + 2-4 huge words), legible at 168x94 mobile preview scale.",
+      "beat_structure": [
+        {"beat": 1, "window_sec": [0.0, 0.0], "shot": "WCAG >= 7:1 text contrast, bottom-right 220x80px cleared for YouTube duration badge, complementary warm/cool split"}
+      ],
+      "applicable_verticals": ["all YouTube 16:9 channels"],
+      "common_failure_prevented": "Microscopic text unreadable on phones or text hidden behind the bottom-right timestamp pill."
+    },
+    {
+      "format_id": "stickman_3act_contrast_explainer",
+      "label": "3-Act IK Stickman High-Contrast Explainer",
+      "aspect": "16:9 or 9:16",
+      "duration_seconds_range": [30, 180],
+      "frame_0_hook": "Immediate kinetic 2-bone IK character pose showing conflict/contrast on clean WCAG-checked backdrop.",
+      "beat_structure": [
+        {"beat": 1, "window_sec": [0.0, 10.0], "shot": "Act 1: Relatable broken status quo"},
+        {"beat": 2, "window_sec": [10.0, 45.0], "shot": "Act 2: Visual mechanism reveal with animated props and counter"},
+        {"beat": 3, "window_sec": [45.0, 60.0], "shot": "Act 3: Before/after measurable payoff"}
+      ],
+      "local_pc_skill_ref": "ik-stickman-contrast-animator",
+      "applicable_verticals": ["economics", "productivity", "coding concepts", "psychology", "business ops"],
+      "common_failure_prevented": "Low-contrast strokes and lifeless static poses."
+    },
+    {
+      "format_id": "faceless_microdrama_motion_comic",
+      "label": "Faceless Microdrama & Parallax Motion Comic",
+      "aspect": "9:16",
+      "duration_seconds_range": [45, 120],
+      "frame_0_hook": "Mid-action dialogue hook + 2.5D layered parallax push-in + dramatic Foley hit.",
+      "beat_structure": [
+        {"beat": 1, "window_sec": [0.0, 4.0], "shot": "In-medias-res emotional hook panel"},
+        {"beat": 2, "window_sec": [4.0, 50.0], "shot": "Multi-panel kinetic comic reveals with beat-synced cuts, depth blur, and character caption color coding"},
+        {"beat": 3, "window_sec": [50.0, 60.0], "shot": "Cliffhanger twist / Part 2 hook"}
+      ],
+      "local_pc_skill_ref": "faceless-microdrama-and-motion-comic-studio",
+      "applicable_verticals": ["fiction shorts", "historical drama", "true-story recreations", "game lore"],
+      "common_failure_prevented": "Repetitive static slideshow demonetization risk; audio clipping on dialogue peaks."
+    }
+  ]
+}

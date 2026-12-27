@@ -1,0 +1,26 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_09",
+ "pack_label": "3D Graphics, Game Engines, and Creative Media",
+ "domains": [
+  "3d",
+  "games",
+  "rendering",
+  "motion"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://threejs.org/",
+  "https://www.babylonjs.com/",
+  "https://pixijs.com/",
+  "https://godotengine.org/",
+  "https://bevyengine.org/",
+  "https://www.remotion.dev/pricing"
+ ],
+ "investigation_queries": [
+  "three.js WebGL PBR HDRLoader",
+  "Babylon.js ShadowGenerator PBR",
+  "PixiJS v8 WebGL 2D game",
+  "Godot 4 procedural generation",
+  "Remotion programmatic video"
+ ]
+}

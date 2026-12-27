@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "w_0b5edfe1474b9653",
+ "priority_score": 2.0,
+ "title": "payroll software pricing per employee for small businesses compared",
+ "short": "Primary-source verification brief for payroll software pricing per employee for small businesses compared",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "payroll-software-pricing-per-e",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

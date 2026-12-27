@@ -1,0 +1,20 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_24",
+  "pack_label": "OpenBIM Architecture (Bonsai/IfcOpenShell), Precision Agriculture (farmOS) & Rights-Gated Creator/AI Video Media Pipelines",
+  "domains": ["bim", "architecture", "agriculture", "media", "video", "creator"],
+  "browser_and_sitemap_urls": [
+    "https://bonsaibim.org/",
+    "https://ifcopenshell.org/",
+    "https://farmos.org/",
+    "https://www.remotion.dev/",
+    "https://opentimelineio.readthedocs.io/en/latest/",
+    "https://opengameart.org/"
+  ],
+  "investigation_queries": [
+    "Bonsai BlenderBIM IfcOpenShell IfcTester IDS OpenBIM workflow",
+    "farmOS open source farm management precision agriculture API",
+    "AI video generation API pricing per second limits Veo Runway Kling Wan",
+    "EBU R128 loudness caption safe zones FFmpeg Remotion OpenTimelineIO"
+  ]
+}

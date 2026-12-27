@@ -1,0 +1,19 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_26",
+  "pack_label": "Weight-Space Editing, Neural Shaders (NVIDIA NTC, Slang Cooperative Vectors, Neural BRDF), LoRA Physical Textures & Continuously Adaptive AI Game Engines",
+  "domains": ["neural-shaders", "weight-editing", "lora", "textures", "world-models", "adaptive-game-engine", "ttt"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/NVIDIA-RTX/RTXNTC",
+    "https://shader-slang.org/",
+    "https://github.com/eloialonso/diamond",
+    "https://github.com/huggingface/peft",
+    "https://github.com/NVlabs/tiny-cuda-nn"
+  ],
+  "investigation_queries": [
+    "NVIDIA Neural Texture Compression RTXNTC cooperative vectors Slang shader",
+    "weight space editing LoRA textures PBR material adapters neural BRDF",
+    "DIAMOND GameNGen Oasis Genie neural world model game engine",
+    "test time training TTT fast weights continuously adaptive small models game design"
+  ]
+}

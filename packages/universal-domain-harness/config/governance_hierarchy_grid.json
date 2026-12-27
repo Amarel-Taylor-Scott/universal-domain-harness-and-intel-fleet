@@ -1,0 +1,164 @@
+{
+  "schema_id": "universal.governance_hierarchy_grid.v1",
+  "generation": 1,
+  "created_at": "2026-12-26",
+  "description": "Declarative multi-tier agent hierarchy, permission ceilings, escalation policies, rule enforcement policies, and multi-database provisioning specifications.",
+  "database_stack_defaults": {
+    "sqlite_journal_mode": "WAL",
+    "sqlite_foreign_keys": true,
+    "duckdb_parquet_export": true,
+    "postgres_vector_index_kind": "hnsw",
+    "postgres_enable_rls": true
+  },
+  "rules": [
+    {
+      "rule_id": "rule_zero_hardcoded_magic_literals",
+      "tier": 0,
+      "severity": "blocker",
+      "description": "Operational Python source modules under src/ may only contain canonical numeric identities {0, 1, -1, 0.0, 1.0}; every behavioral threshold must come from a declarative NodeGrid."
+    },
+    {
+      "rule_id": "rule_domain_agnostic_naming",
+      "tier": 0,
+      "severity": "blocker",
+      "description": "Filenames, schema IDs, and Python classes/functions must use universal computational primitives rather than single-industry or vendor names."
+    },
+    {
+      "rule_id": "rule_zero_pii_or_secrets",
+      "tier": 0,
+      "severity": "blocker",
+      "description": "Never store raw emails, API keys, private tokens, or personal identifiers inside public corpora, configs, or receipts."
+    },
+    {
+      "rule_id": "rule_zero_em_dash_plain_words",
+      "tier": 1,
+      "severity": "blocker",
+      "description": "Prohibit em-dash characters in generated docs, manifests, and public text; keep prose plain and direct."
+    },
+    {
+      "rule_id": "rule_maker_checker_separation",
+      "tier": 0,
+      "severity": "blocker",
+      "description": "No builder or spider role may self-approve production promotion without an independent reviewer or headless verification gate."
+    },
+    {
+      "rule_id": "rule_provenance_and_analog_confidence",
+      "tier": 1,
+      "severity": "blocker",
+      "description": "Tag every metric recorded, benchmark, modeled, or synthetic_fixture and report analog 0-100 confidence."
+    }
+  ],
+  "default_hierarchy": {
+    "schema_id": "universal.governance_hierarchy.v1",
+    "name": "Teleion Multi-Tier Autonomous Engineering & Knowledge Hierarchy",
+    "tiers": [
+      {
+        "role_id": "tier_0_constitution",
+        "tier_level": 0,
+        "parent_role": "",
+        "role_kind": "constitution",
+        "description": "Immutable owner rules, zero-deletion policy, privacy/PII boundaries, spend limits, and blind-verifier firewalls.",
+        "allowed_permissions": [
+          "define_invariants",
+          "route_work",
+          "read_all_scopes",
+          "review_and_approve",
+          "promote_verified_release",
+          "author_changes",
+          "run_headless_probes",
+          "query_public_web",
+          "provision_databases"
+        ],
+        "escalation_target": "",
+        "min_confidence_floor": 95
+      },
+      {
+        "role_id": "tier_1_executive_coordinator",
+        "tier_level": 1,
+        "parent_role": "tier_0_constitution",
+        "role_kind": "coordinator",
+        "description": "Routes campaigns, schedules persistent timers, manages budget caps, and escalates policy conflicts to the owner.",
+        "allowed_permissions": [
+          "route_work",
+          "read_all_scopes",
+          "promote_verified_release",
+          "provision_databases",
+          "run_headless_probes"
+        ],
+        "escalation_target": "tier_0_constitution",
+        "min_confidence_floor": 85
+      },
+      {
+        "role_id": "tier_2_independent_reviewer",
+        "tier_level": 2,
+        "parent_role": "tier_1_executive_coordinator",
+        "role_kind": "reviewer",
+        "description": "Maker != Checker auditor running headless visual, AST, benchmark contamination, DB integrity, and rule-enforcement probes before any promotion.",
+        "allowed_permissions": [
+          "read_all_scopes",
+          "review_and_approve",
+          "run_headless_probes"
+        ],
+        "escalation_target": "tier_1_executive_coordinator",
+        "min_confidence_floor": 80
+      },
+      {
+        "role_id": "tier_2_db_and_governance_architect",
+        "tier_level": 2,
+        "parent_role": "tier_1_executive_coordinator",
+        "role_kind": "architect",
+        "description": "Provisions and tunes SQLite WAL/FTS5/Vector/Graph, DuckDB/Parquet, and Postgres/pgvector DDL stacks and enforces tenant scope firewalls.",
+        "allowed_permissions": [
+          "read_all_scopes",
+          "provision_databases",
+          "run_headless_probes"
+        ],
+        "escalation_target": "tier_1_executive_coordinator",
+        "min_confidence_floor": 80
+      },
+      {
+        "role_id": "tier_3_continuous_improver_builder",
+        "tier_level": 3,
+        "parent_role": "tier_1_executive_coordinator",
+        "role_kind": "builder",
+        "description": "OpenCode-forked iterative builders (surface-polisher, continuous-improver, benchmark-architect, lateral-ideator) editing isolated git checkpoints without self-approval.",
+        "allowed_permissions": [
+          "author_changes",
+          "run_headless_probes"
+        ],
+        "escalation_target": "tier_2_independent_reviewer",
+        "min_confidence_floor": 70
+      },
+      {
+        "role_id": "tier_3_autonomous_spider_fleet",
+        "tier_level": 3,
+        "parent_role": "tier_1_executive_coordinator",
+        "role_kind": "collector",
+        "description": "Persistent polite spider streams scanning public sources, verifying locally against backing pages, and submitting to Intel without modifying core production rules.",
+        "allowed_permissions": [
+          "query_public_web",
+          "run_headless_probes"
+        ],
+        "escalation_target": "tier_2_independent_reviewer",
+        "min_confidence_floor": 70
+      },
+      {
+        "role_id": "tier_4_sandboxed_leaf_probes",
+        "tier_level": 4,
+        "parent_role": "tier_2_independent_reviewer",
+        "role_kind": "probe",
+        "description": "Read-only deterministic headless probes (Playwright visual, glTF mesh, FFmpeg media, Benford stats, AST gate, DB health).",
+        "allowed_permissions": [
+          "run_headless_probes"
+        ],
+        "escalation_target": "tier_2_independent_reviewer",
+        "min_confidence_floor": 70
+      }
+    ]
+  },
+  "forbidden_domain_terms": [
+    "hvac", "plumbing", "real_estate", "realestate", "mortgage", "healthcare",
+    "hospitality", "ecommerce", "fintech", "threejs", "babylon", "godot",
+    "pixijs", "blender", "remotion", "mujoco", "shopify", "stripe", "cloudflare"
+  ]
+}

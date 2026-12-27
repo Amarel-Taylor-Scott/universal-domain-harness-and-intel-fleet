@@ -1,0 +1,817 @@
+{
+ "schema_id": "universal.meta_learning_report.v1",
+ "report_kind": "meta_learning_ledger",
+ "generated_at": "2026-12-27T04:51:50Z",
+ "provenance_tag": "recorded",
+ "stores_mined": {
+  "fleet": {
+   "available": true,
+   "db_path": "packages/universal-intel-spiders/state/spider_fleet.sqlite",
+   "tracked_sources": 422,
+   "total_submissions": 230,
+   "submitted_states": {
+    "refused": 1,
+    "shown": 79,
+    "waiting": 150
+   },
+   "lane_yields": [
+    {
+     "lane_id": "stream_16_meta_learning_and_skill_factory",
+     "total_attempts": 160,
+     "submitted": 113,
+     "shown": 0,
+     "refused_or_precheck_failed": 47,
+     "avg_check_score": 65.6,
+     "acceptance_rate_0_100": 71
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "total_attempts": 52,
+     "submitted": 41,
+     "shown": 15,
+     "refused_or_precheck_failed": 11,
+     "avg_check_score": 93.5,
+     "acceptance_rate_0_100": 79
+    },
+    {
+     "lane_id": "stream_14_lateral_relation_explorer",
+     "total_attempts": 78,
+     "submitted": 31,
+     "shown": 30,
+     "refused_or_precheck_failed": 48,
+     "avg_check_score": 67.4,
+     "acceptance_rate_0_100": 40
+    },
+    {
+     "lane_id": "stream_13_directory_and_catalog_spider",
+     "total_attempts": 33,
+     "submitted": 12,
+     "shown": 12,
+     "refused_or_precheck_failed": 21,
+     "avg_check_score": 64.0,
+     "acceptance_rate_0_100": 36
+    },
+    {
+     "lane_id": "stream_09_federated_search_investigator",
+     "total_attempts": 15,
+     "submitted": 9,
+     "shown": 9,
+     "refused_or_precheck_failed": 6,
+     "avg_check_score": 77.2,
+     "acceptance_rate_0_100": 60
+    },
+    {
+     "lane_id": "stream_04_iterated_exemplar_miner",
+     "total_attempts": 30,
+     "submitted": 6,
+     "shown": 6,
+     "refused_or_precheck_failed": 24,
+     "avg_check_score": 62.0,
+     "acceptance_rate_0_100": 20
+    },
+    {
+     "lane_id": "stream_03_release_and_breaking_changes",
+     "total_attempts": 18,
+     "submitted": 5,
+     "shown": 2,
+     "refused_or_precheck_failed": 13,
+     "avg_check_score": 74.4,
+     "acceptance_rate_0_100": 28
+    },
+    {
+     "lane_id": "stream_02_public_regulatory_api",
+     "total_attempts": 19,
+     "submitted": 4,
+     "shown": 1,
+     "refused_or_precheck_failed": 15,
+     "avg_check_score": 81.0,
+     "acceptance_rate_0_100": 21
+    },
+    {
+     "lane_id": "stream_05_cc0_assets_and_sim_reference",
+     "total_attempts": 4,
+     "submitted": 3,
+     "shown": 0,
+     "refused_or_precheck_failed": 1,
+     "avg_check_score": 80.0,
+     "acceptance_rate_0_100": 75
+    },
+    {
+     "lane_id": "stream_12_harness_fork_scout",
+     "total_attempts": 3,
+     "submitted": 3,
+     "shown": 3,
+     "refused_or_precheck_failed": 0,
+     "avg_check_score": 71.7,
+     "acceptance_rate_0_100": 100
+    },
+    {
+     "lane_id": "stream_08_browser_and_sitemap_investigator",
+     "total_attempts": 12,
+     "submitted": 2,
+     "shown": 0,
+     "refused_or_precheck_failed": 10,
+     "avg_check_score": 96.5,
+     "acceptance_rate_0_100": 17
+    },
+    {
+     "lane_id": "operational_routine_pack",
+     "total_attempts": 6,
+     "submitted": 1,
+     "shown": 1,
+     "refused_or_precheck_failed": 5,
+     "avg_check_score": 73.0,
+     "acceptance_rate_0_100": 17
+    }
+   ],
+   "refusal_reasons": [
+    {
+     "reason": "low_score",
+     "count": 114
+    },
+    {
+     "reason": "[{'field': 'connections 1', 'why': 'it does not have the shape that work.txt describes'}]",
+     "count": 15
+    },
+    {
+     "reason": "markup is in it",
+     "count": 11
+    },
+    {
+     "reason": "[{'field': 'short', 'why': 'it is too long, too short or not of the kind asked for'}]",
+     "count": 10
+    },
+    {
+     "reason": "the page does not say enough of this",
+     "count": 9
+    },
+    {
+     "reason": "the day must be written YYYY-MM-DD and not lie ahead",
+     "count": 9
+    },
+    {
+     "reason": "[{'field': 'example', 'why': \"it gives orders to a reader's AI\"}]",
+     "count": 8
+    },
+    {
+     "reason": "[{'field': 'asked_as 1', 'why': 'an address is in the text; the only link belongs in link'}, {'field': 'attributes 1', 'why': 'an address is in the text; the only link belongs in link'}]",
+     "count": 7
+    },
+    {
+     "reason": "hidden signs are in it",
+     "count": 7
+    },
+    {
+     "reason": "this is already on the site",
+     "count": 5
+    },
+    {
+     "reason": "[{'field': 'example', 'why': 'markup is in it'}]",
+     "count": 4
+    },
+    {
+     "reason": "an address is in the text; the only link belongs in link",
+     "count": 4
+    }
+   ],
+   "top_shown_bits": [
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_4848291117e6b34149b5",
+     "title": "Cloudflare Workers compute pricing and included quotas",
+     "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+     "score": 97,
+     "created_at": "2026-12-26T23:10:02Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_11105f95b0072086e854",
+     "title": "Jobber field service CRM and dispatch pricing",
+     "url": "https://www.getjobber.com/pricing/",
+     "score": 96,
+     "created_at": "2026-12-26T19:58:43Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_2a1d4e4ff717b2c7e23f",
+     "title": "Resend transactional email API pricing and monthly limits",
+     "url": "https://resend.com/pricing",
+     "score": 95,
+     "created_at": "2026-12-26T23:10:35Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_0824d9e0c1aba95b9efc",
+     "title": "Shopify ecommerce store plan and transaction pricing",
+     "url": "https://www.shopify.com/pricing",
+     "score": 95,
+     "created_at": "2026-12-26T23:09:57Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_fb0c5e14f278ec3a285e",
+     "title": "Stripe payment processing card and ACH fee schedule",
+     "url": "https://stripe.com/pricing",
+     "score": 95,
+     "created_at": "2026-12-26T23:09:52Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_643e43962483a8ddcc0b",
+     "title": "Supabase Postgres backend and auth plan pricing",
+     "url": "https://supabase.com/pricing",
+     "score": 94,
+     "created_at": "2026-12-26T23:10:30Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_68f4f40456acfad8ea9a",
+     "title": "Cloudflare R2 object storage pricing and zero egress terms",
+     "url": "https://developers.cloudflare.com/r2/pricing/",
+     "score": 94,
+     "created_at": "2026-12-26T23:10:08Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_e2491c097ad2b596b143",
+     "title": "Cloudflare D1 SQLite database pricing and row read billing",
+     "url": "https://developers.cloudflare.com/d1/platform/pricing/",
+     "score": 94,
+     "created_at": "2026-12-26T23:10:05Z"
+    },
+    {
+     "lane_id": "stream_14_lateral_relation_explorer",
+     "bit_id": "b_617895e82edf526980c4",
+     "title": "ai-media-api-cost-index: Live-verified 2026 AI image, video, and voice API unit-cost",
+     "url": "https://github.com/Amarel-Taylor-Scott/ai-media-api-cost-index/blob/main/README.md",
+     "score": 92,
+     "created_at": "2026-12-27T03:06:10Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_c49b666cc82df8f6714a",
+     "title": "Deepgram speech-to-text and text-to-speech API pricing",
+     "url": "https://deepgram.com/pricing",
+     "score": 92,
+     "created_at": "2026-12-26T23:10:40Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_b02121289a90cd192d3c",
+     "title": "Cloudflare Vectorize vector database pricing and dimensions",
+     "url": "https://developers.cloudflare.com/vectorize/platform/pricing/",
+     "score": 92,
+     "created_at": "2026-12-26T23:10:16Z"
+    },
+    {
+     "lane_id": "stream_01_static_pricing_diff",
+     "bit_id": "b_0ce32add6bc155cb2a79",
+     "title": "Cloudflare Queues message operations pricing and billing",
+     "url": "https://developers.cloudflare.com/queues/platform/pricing/",
+     "score": 92,
+     "created_at": "2026-12-26T23:10:11Z"
+    }
+   ],
+   "top_demand_seeds": [
+    {
+     "seed_key": "w_0b5edfe1474b9653",
+     "source_kind": "wanted",
+     "topic_text": "payroll software pricing per employee for small businesses compared",
+     "priority_score": 2.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "w_383a553a57afcfaf",
+     "source_kind": "wanted",
+     "topic_text": "rechecks of small business software prices older than 30 days with cost traps",
+     "priority_score": 2.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "w_fee1aba29b12aa2d",
+     "source_kind": "wanted",
+     "topic_text": "vector database pricing and free tiers for agent semantic search",
+     "priority_score": 2.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-audit-markup-vs-margin-and-28hr-labor-floor-0db6c0c35e",
+     "source_kind": "todo",
+     "topic_text": "Audit a trade shop's pricebook for markup-vs-margin leaks and 28 billable-hour labor recovery",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-build-25-local-commercial-pm-prospect-list-4f694bdfc4",
+     "source_kind": "todo",
+     "topic_text": "Build a 25-prospect local commercial maintenance list and 1-page PM pitches using Grok Bot Template #4",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-build-flat-rate-menu-book-template-09-e5e8eb7520",
+     "source_kind": "todo",
+     "topic_text": "Build a Good/Better/Best flat-rate repair menu for top 15 trade jobs using Grok Bot Template #9",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-create-laminated-bilingual-truck-sops-4ac08cee7e",
+     "source_kind": "todo",
+     "topic_text": "Turn 3-minute owner voice memos into 4 laminated English/Spanish truck-door SOP checklists",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-deploy-change-order-shield-template-14-b767bf41ad",
+     "source_kind": "todo",
+     "topic_text": "Test Grok Bot Template #14 on 5 real 'while you are here' job add-ons to stop scope-creep leaks",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-revive-50-dead-estimates-this-week-a2aa403008",
+     "source_kind": "todo",
+     "topic_text": "Run Grok Bot Template #3 on 50 unconverted trade estimates from the past year ($0 revenue revival)",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-run-20min-daily-ai-prospecting-week-05ae046f37",
+     "source_kind": "todo",
+     "topic_text": "Run the 20-minute Mon-Fri blue-collar AI prospecting routine for 1 full week ($0 ad spend)",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-run-530pm-night-shift-office-replacer-53213072fd",
+     "source_kind": "todo",
+     "topic_text": "Run Grok Bot Template #8 at 5:30 PM for 5 workdays to cut nightly trade admin from 2 hours to 15 min",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    },
+    {
+     "seed_key": "todo-bc-setup-rain-delay-rescheduler-template-11-7dbbb54b65",
+     "source_kind": "todo",
+     "topic_text": "Pre-load a lawn/landscaping weekly route into Grok Bot Template #11 for 90-second rain-day recovery",
+     "priority_score": 1.0,
+     "asked_count": 1,
+     "existing_bits": 0
+    }
+   ],
+   "total_enrichments": 66
+  },
+  "durable_queue": {
+   "available": true,
+   "db_path": "packages/universal-intel-spiders/state/durable_queue.sqlite",
+   "status_counts": {
+    "done": 24,
+    "queued": 88
+   },
+   "kind_status_counts": [
+    {
+     "job_kind": "integrate_lateral_discovery",
+     "status": "queued",
+     "count": 56
+    },
+    {
+     "job_kind": "integrate_local_project",
+     "status": "queued",
+     "count": 25
+    },
+    {
+     "job_kind": "integrate_public_system",
+     "status": "done",
+     "count": 15
+    },
+    {
+     "job_kind": "integrate_directory_entry",
+     "status": "queued",
+     "count": 7
+    },
+    {
+     "job_kind": "integrate_local_project",
+     "status": "done",
+     "count": 5
+    },
+    {
+     "job_kind": "integrate_active_fork",
+     "status": "done",
+     "count": 4
+    }
+   ],
+   "graduation_candidates": [
+    {
+     "job_id": 21,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "canvas2d-loop-kit",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 22,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "caption-geometry-engine",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 23,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "case-binder-engine",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 24,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "claim-consistency-auditor",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 25,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "cloud-ask",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 26,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "cloud-drive-atlas",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 27,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "colab-24d-massive-arena",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 28,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "colab-nano-ensemble-arena",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 29,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "colab-whitebox-scaling",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 30,
+     "job_kind": "integrate_local_project",
+     "priority": 1.0,
+     "label": "content-remix-studio",
+     "url": "",
+     "origin": "local_workspace",
+     "created_at": "2026-12-26T20:30:09Z"
+    },
+    {
+     "job_id": 35,
+     "job_kind": "integrate_directory_entry",
+     "priority": 1.0,
+     "label": "Context Loss & Preloading",
+     "url": "https://medium.com/@mattdesl/non-intrusive-webgl-cebd176c281d#.gyc6h9mr5",
+     "origin": "",
+     "created_at": "2026-12-26T20:43:09Z"
+    },
+    {
+     "job_id": 36,
+     "job_kind": "integrate_directory_entry",
+     "priority": 1.0,
+     "label": "WebGL Off the Main Thread",
+     "url": "https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/",
+     "origin": "",
+     "created_at": "2026-12-26T20:43:11Z"
+    }
+   ]
+  },
+  "hybrid_rag_graph": {
+   "available": true,
+   "db_path": "packages/universal-domain-harness/state/hybrid_rag_graph.sqlite",
+   "total_nodes": 392,
+   "total_edges": 653,
+   "scopes": {
+    "relation_atlas": 297,
+    "live_harness_forks": 50,
+    "live_foia_rag": 19,
+    "meta_learning_memory": 15,
+    "jagged_frontier_memory": 9,
+    "demo_foia_audit": 2
+   },
+   "edge_kinds": {
+    "implemented_by": 93,
+    "similar_to": 91,
+    "measured_by": 87,
+    "tangential_to": 75,
+    "opposite_of": 68,
+    "adjacent_to": 50,
+    "conceptualizes": 49,
+    "complements": 47,
+    "built_on": 42,
+    "belongs_to": 26,
+    "derived_from": 23,
+    "related_to": 1,
+    "newer_than": 1
+   },
+   "feedback_events": 0,
+   "weight_adaptations": 0
+  },
+  "improver_ledgers": {
+   "available": true,
+   "ledgers_found": 1,
+   "total_campaigns": 1,
+   "kept_passes": 4,
+   "reverted_passes": 1,
+   "track_stats": [
+    {
+     "track_id": "baseline",
+     "kept": 0,
+     "reverted": 0
+    },
+    {
+     "track_id": "pass_gameplay_ideas_and_storytelling",
+     "kept": 1,
+     "reverted": 0
+    },
+    {
+     "track_id": "pass_lighting_shadows_and_atmosphere",
+     "kept": 1,
+     "reverted": 0
+    },
+    {
+     "track_id": "pass_motion_feel_and_audio",
+     "kept": 0,
+     "reverted": 1
+    },
+    {
+     "track_id": "pass_silhouette_and_polygons",
+     "kept": 1,
+     "reverted": 0
+    },
+    {
+     "track_id": "pass_surface_pbr_and_textures",
+     "kept": 1,
+     "reverted": 0
+    }
+   ],
+   "lessons": [
+    {
+     "campaign_id": "fox_lowpoly_5pass_proof",
+     "track_id": "pass_gameplay_ideas_and_storytelling",
+     "outcome": "kept",
+     "lesson_text": "Pass 5 improved score 78->89 (composite 116.3->129.5): Added collectible star shards, animated gait/tail kinematics, WASD movement, and telemetry HUD.",
+     "created_at": "2026-12-27T03:35:33Z"
+    },
+    {
+     "campaign_id": "fox_lowpoly_5pass_proof",
+     "track_id": "pass_motion_feel_and_audio",
+     "outcome": "reverted",
+     "lesson_text": "Pass 4 reverted (regression_zero_page_errors): score 78->33; diagnostics=[\"Fix uncaught page errors: ['Simulated broken shader compile regression']\", 'Visual entropy is below floor: add PBR surface variation, richer geometry, and calibrated environment lighting.', 'Edge density is below floor: replace flat primitives with detailed structural silhouettes and procedural textures.', 'Dynamic range is flat: introduce directional key lighting, soft shadows, and ACES filmic tone mapping.', 'Highlight clipping detected: raise bloom threshold and rebalance key and environment intensities.', 'Frame luminance is out of bounds: check camera framing, exposure, and scene lighting.']",
+     "created_at": "2026-12-27T03:33:57Z"
+    },
+    {
+     "campaign_id": "fox_lowpoly_5pass_proof",
+     "track_id": "pass_lighting_shadows_and_atmosphere",
+     "outcome": "kept",
+     "lesson_text": "Pass 3 improved score 78->78 (composite 110.0->116.3): Added ACESFilmicToneMapping, PMREM IBL, golden-hour PCF soft shadows, sky dome, fog, and fireflies.",
+     "created_at": "2026-12-27T03:33:49Z"
+    },
+    {
+     "campaign_id": "fox_lowpoly_5pass_proof",
+     "track_id": "pass_surface_pbr_and_textures",
+     "outcome": "kept",
+     "lesson_text": "Pass 2 improved score 78->78 (composite 107.4->110.0): Added procedural Canvas2D PBR textures (grass/lichen, stone masonry, bark, fox fur) and reflective stream.",
+     "created_at": "2026-12-27T03:32:54Z"
+    },
+    {
+     "campaign_id": "fox_lowpoly_5pass_proof",
+     "track_id": "pass_silhouette_and_polygons",
+     "outcome": "kept",
+     "lesson_text": "Pass 1 improved score 67->78 (composite 79.8->107.4): Upgraded flat primitives to articulated 3D fox, contoured terrain mesh, ruins, and 3-tier pines.",
+     "created_at": "2026-12-27T03:32:33Z"
+    }
+   ]
+  }
+ },
+ "learnings": [
+  {
+   "learning_id": "ml_refusal_page_missing_words",
+   "category": "grounding_hygiene",
+   "source_store": "spider_fleet.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 94,
+   "observed_occurrences": 9,
+   "summary": "Observed 9 refusal/precheck failures matching 'does not say enough'.",
+   "rule_action": "Ground every claim sentence in literal phrases printed on the fetched public backing page, and map GitHub blob URLs to raw.githubusercontent.com before local word-overlap evaluation.",
+   "evidence_refs": [
+    "packages/universal-intel-spiders/state/spider_fleet.sqlite",
+    "refusal_pattern:refusal_page_missing_words"
+   ]
+  },
+  {
+   "learning_id": "ml_refusal_short_length_bounds",
+   "category": "schema_bounds",
+   "source_store": "spider_fleet.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 95,
+   "observed_occurrences": 10,
+   "summary": "Observed 10 refusal/precheck failures matching 'too long, too short'.",
+   "rule_action": "Clamp the short summary field strictly below 110 characters via sanitize_plain_prose and guarantee a non-empty plain-text title and body before precheck.",
+   "evidence_refs": [
+    "packages/universal-intel-spiders/state/spider_fleet.sqlite",
+    "refusal_pattern:refusal_short_length_bounds"
+   ]
+  },
+  {
+   "learning_id": "ml_refusal_future_date_clamp",
+   "category": "temporal_hygiene",
+   "source_store": "spider_fleet.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 94,
+   "observed_occurrences": 9,
+   "summary": "Observed 9 refusal/precheck failures matching 'not lie ahead'.",
+   "rule_action": "Clamp every document publication date (at) strictly to UTC today or earlier so advance-filed regulatory notices never fail temporal prechecks.",
+   "evidence_refs": [
+    "packages/universal-intel-spiders/state/spider_fleet.sqlite",
+    "refusal_pattern:refusal_future_date_clamp"
+   ]
+  },
+  {
+   "learning_id": "ml_refusal_connections_shape",
+   "category": "payload_schema",
+   "source_store": "spider_fleet.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 100,
+   "observed_occurrences": 15,
+   "summary": "Observed 15 refusal/precheck failures matching 'shape that work.txt describes'.",
+   "rule_action": "Validate optional connections arrays against the live API schema contract or omit unverified connection objects before dispatching POST /bits.",
+   "evidence_refs": [
+    "packages/universal-intel-spiders/state/spider_fleet.sqlite",
+    "refusal_pattern:refusal_connections_shape"
+   ]
+  },
+  {
+   "learning_id": "ml_refusal_hidden_invisible_unicode",
+   "category": "unicode_hygiene",
+   "source_store": "spider_fleet.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 92,
+   "observed_occurrences": 7,
+   "summary": "Observed 7 refusal/precheck failures matching 'hidden signs'.",
+   "rule_action": "Strip all Unicode category Cf invisible format characters (zero-width spaces, soft hyphens, BOM) from title, short, text, and code examples before precheck.",
+   "evidence_refs": [
+    "packages/universal-intel-spiders/state/spider_fleet.sqlite",
+    "refusal_pattern:refusal_hidden_invisible_unicode"
+   ]
+  },
+  {
+   "learning_id": "ml_refusal_address_in_attribute",
+   "category": "attribute_hygiene",
+   "source_store": "spider_fleet.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 96,
+   "observed_occurrences": 11,
+   "summary": "Observed 11 refusal/precheck failures matching 'only link belongs in link'.",
+   "rule_action": "Keep URLs and www host addresses strictly inside the top-level link field (or explicitly typed raw_file fields), never inside prose or free-text attributes.",
+   "evidence_refs": [
+    "packages/universal-intel-spiders/state/spider_fleet.sqlite",
+    "refusal_pattern:refusal_address_in_attribute"
+   ]
+  },
+  {
+   "learning_id": "ml_fleet_checked_acceptance_rate",
+   "category": "fleet_yield",
+   "source_store": "spider_fleet.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 99,
+   "observed_occurrences": 230,
+   "summary": "Live fleet recorded 230 submissions across 422 sources (79 shown, 1 refused, 66 enrichments).",
+   "rule_action": "Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.",
+   "evidence_refs": [
+    "packages/universal-intel-spiders/state/spider_fleet.sqlite",
+    "table:submission_history"
+   ]
+  },
+  {
+   "learning_id": "ml_monotonic_git_rollback_protection",
+   "category": "continuous_improvement",
+   "source_store": "improvement_ledger.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 85,
+   "observed_occurrences": 5,
+   "summary": "Continuous improver recorded 4 kept passes and 1 automatic git rollbacks across 1 campaigns.",
+   "rule_action": "Always pair headless visual/code probes with automatic git rollback so runtime regressions revert cleanly while keeping verified structural gains.",
+   "evidence_refs": [
+    "packages/opencode-continuous-improver/runs",
+    "table:iterations",
+    "table:lessons_learned"
+   ]
+  },
+  {
+   "learning_id": "ml_rollback_guard_pass-motion-feel-and-audio",
+   "category": "regression_guard",
+   "source_store": "improvement_ledger.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 85,
+   "observed_occurrences": 1,
+   "summary": "Track pass_motion_feel_and_audio triggered automatic rollback: Pass 4 reverted (regression_zero_page_errors): score 78-33; diagnostics=[\"Fix uncaught page errors: ['Simulated broken shader compile regression']\", 'Visual entropy is below floor: add PBR surface variation, richer geometry, and calibrated environment lighting.', 'Edge density is below floor:",
+   "rule_action": "Run console/page error checks immediately after shader or runtime motion edits and reject any pass with non-zero runtime errors.",
+   "evidence_refs": [
+    "packages/opencode-continuous-improver/runs",
+    "track:pass_motion_feel_and_audio"
+   ]
+  },
+  {
+   "learning_id": "ml_winning_track_pass-gameplay-ideas-and-storytelling",
+   "category": "winning_pattern",
+   "source_store": "improvement_ledger.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 85,
+   "observed_occurrences": 4,
+   "summary": "High-yield track pass_gameplay_ideas_and_storytelling: Pass 5 improved score 78-89 (composite 116.3-129.5): Added collectible star shards, animated gait/tail kinematics, WASD movement, and telemetry HUD.",
+   "rule_action": "Sequence silhouette geometry, procedural PBR materials, calibrated lighting, and gameplay telemetry passes in isolated git checkpoints.",
+   "evidence_refs": [
+    "packages/opencode-continuous-improver/runs",
+    "track:pass_gameplay_ideas_and_storytelling"
+   ]
+  },
+  {
+   "learning_id": "ml_rag_graph_density_and_feedback",
+   "category": "knowledge_graph_memory",
+   "source_store": "hybrid_rag_graph.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 85,
+   "observed_occurrences": 392,
+   "summary": "Hybrid RAG + Graph holds 392 nodes and 653 typed edges across 6 isolated scopes (feedback events: 0).",
+   "rule_action": "Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.",
+   "evidence_refs": [
+    "packages/universal-domain-harness/state/hybrid_rag_graph.sqlite",
+    "table:graph_nodes",
+    "table:graph_edges"
+   ]
+  },
+  {
+   "learning_id": "ml_durable_queue_graduation_backlog",
+   "category": "ecosystem_growth",
+   "source_store": "durable_queue.sqlite",
+   "provenance_tag": "recorded",
+   "confidence_0_100": 85,
+   "observed_occurrences": 88,
+   "summary": "Durable queue holds 88 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.",
+   "rule_action": "Drain highest-priority queued discoveries into declarative target packs, Relation Atlas entries, or verified skill blueprints on each Stream 16 cycle.",
+   "evidence_refs": [
+    "packages/universal-intel-spiders/state/durable_queue.sqlite",
+    "table:durable_jobs"
+   ]
+  }
+ ],
+ "metrics": {
+  "learnings_count": 12,
+  "rag_nodes_written": 13,
+  "rag_edges_written": 13,
+  "tracked_sources": 422,
+  "total_submissions": 230,
+  "queued_graduations": 88,
+  "kept_improver_passes": 4,
+  "reverted_improver_passes": 1
+ },
+ "sha256": "bea277afe56a826795c1d0cf07a90ea8bcdf998194e9fc254e10e9e1ceefab29",
+ "passed": true
+}

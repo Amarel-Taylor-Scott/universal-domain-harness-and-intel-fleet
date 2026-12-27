@@ -1,0 +1,131 @@
+{
+  "schema_id": "universal.jagged_frontier_rubrics_grid.v1",
+  "generation": 1,
+  "created_at": "2026-12-27",
+  "description": "Declarative 7-dimension Intel value rubric mirror (from live intel.teleionlabs.com /work.txt) paired with an 8-axis Jagged Frontier capability rubric, live Intel query seeds, official typed connections, and automated benchmark/playbook synthesis blueprints.",
+  "intel_value_rubric": {
+    "source_url": "https://intel.teleionlabs.com/work.txt",
+    "substance_cap_delta": 15,
+    "substance_dimensions": [
+      "beyond_search",
+      "concrete_and_verifiable",
+      "ready_to_act_on"
+    ],
+    "dimensions": {
+      "beyond_search": {"weight": 24, "description": "Net value beyond basic search or base model training: dated figures, exact pricing, limits, primary sources, and niche specifics."},
+      "concrete_and_verifiable": {"weight": 16, "description": "Specific verifiable numbers, units, jurisdictions, dates, or named versions rather than vague prose."},
+      "ready_to_act_on": {"weight": 15, "description": "Ready for a person or bot to decide or act right away with exact costs, terms, eligibility, limits, or endpoints."},
+      "primary_source_backing": {"weight": 13, "description": "Links to the exact primary public page, names the originating publisher or dataset, and carries an honest confidence level."},
+      "business_market_fit": {"weight": 12, "description": "Practical value for small and medium businesses across many industries and their AI agents."},
+      "fresh_and_current": {"weight": 10, "description": "Reflects recent dates and active sources rather than stale or archived entries."},
+      "findable_and_structured": {"weight": 10, "description": "Clear descriptive title, distinct short summary, everyday asked_as questions, structured attributes, labels, categories, and typed connections."}
+    },
+    "high_value_floor": 85,
+    "useful_floor": 60,
+    "background_ceiling": 40
+  },
+  "official_connection_kinds": [
+    "belongs_to", "related_to", "near", "alternative_to", "built_on",
+    "same_as", "looks_like", "links_to", "newer_than", "sounds_like",
+    "disagrees_with", "transforms_to", "compatible_with", "replaces_cheaper",
+    "compiles_to", "organizes", "scaffolds"
+  ],
+  "jagged_frontier_axes": [
+    {
+      "axis_id": "jf_formal_verification_and_proofs",
+      "title": "Formal Verification, SMT & Proof-Carrying Code",
+      "intel_query": "formal verification Lean Verus theorem prover Z3",
+      "target_harness": "open-peer-reviewer",
+      "verifier_probe": "policy_and_code_probe",
+      "preferred_connection": "compiles_to",
+      "failure_mode": "Frontier models frequently produce syntactically plausible code that fails invariant proofs, boundary overflows, or SMT constraint checks.",
+      "improvement_recipe": "Pair code generation with executable theorem provers or deterministic AST/SMT gates and keep only formally checked diffs.",
+      "dev_task_prompt": "Verify a bounded configuration parser against numeric identity invariants and overflow guards using deterministic AST checks.",
+      "heldout_task_prompt": "Prove termination and zero magic-literal leakage on a multi-stage workflow validator without weakening parameter bounds."
+    },
+    {
+      "axis_id": "jf_spatial_3d_and_shader_geometry",
+      "title": "Spatial 3D Geometry, PBR Materials & Shaders",
+      "intel_query": "three.js shader WebGPU PBR glTF",
+      "target_harness": "open-gamedesign",
+      "verifier_probe": "web_visual_probe",
+      "preferred_connection": "scaffolds",
+      "failure_mode": "Blind 3D generation suffers from collapsed primitives, flat uncalibrated lighting, missing normals/UVs, and uncaught runtime shader errors.",
+      "improvement_recipe": "Run multi-pass headless visual telemetry (entropy, edge density, dynamic range, zero console errors) with automatic git rollback.",
+      "dev_task_prompt": "Render a self-contained PBR interactive 3D scene with calibrated ACES tone mapping, soft shadows, and zero console errors.",
+      "heldout_task_prompt": "Upgrade a low-poly articulated terrain scene with procedural textures and verify monotonic composite visual gain via headless Chromium."
+    },
+    {
+      "axis_id": "jf_long_horizon_stateful_debugging",
+      "title": "Long-Horizon Stateful Debugging & Monotonic Rollback",
+      "intel_query": "coding agent harness git rollback continuous debugging",
+      "target_harness": "opencode-continuous-improver",
+      "verifier_probe": "policy_and_code_probe",
+      "preferred_connection": "built_on",
+      "failure_mode": "Multi-step edits silently regress earlier passing tests, introduce stale hardcoded constants, or stall in repetitive repair loops.",
+      "improvement_recipe": "Checkpoint every pass in git, measure objective probes before and after, revert regressions automatically, and pivot stalled tracks adaptively.",
+      "dev_task_prompt": "Execute a two-pass repository refactor where pass one resolves a blocker defect and pass two's injected regression rolls back cleanly.",
+      "heldout_task_prompt": "Adaptively pivot away from a repeatedly reverted optimization track toward a verified higher-yield track using SQLite ledger stats."
+    },
+    {
+      "axis_id": "jf_epistemic_calibration_and_abstention",
+      "title": "Epistemic Calibration, Abstention & Anti-Sycophancy",
+      "intel_query": "rubric evaluation scoring benchmark grader calibration",
+      "target_harness": "open-benchmark-creator",
+      "verifier_probe": "benchmark_suite_audit_probe",
+      "preferred_connection": "disagrees_with",
+      "failure_mode": "Models overstate certainty, hallucinate citations not present on backing pages, or game binary evaluators via constant refusal/flagging.",
+      "improvement_recipe": "Require literal backing-page overlap, analog 0-100 confidence, matched benign-twin controls, and explicit provenance tags.",
+      "dev_task_prompt": "Audit a multi-claim dossier for 100% primary-source citation coverage and flag unsupported numeric assertions as unverified.",
+      "heldout_task_prompt": "Distinguish a benign-twin control record from an anomalous record while reporting calibrated 0-100 analog confidence."
+    },
+    {
+      "axis_id": "jf_bitemporal_memory_and_graph_conflict",
+      "title": "Bi-Temporal GraphRAG & Contradiction Surfacing",
+      "intel_query": "GraphRAG temporal knowledge graph memory",
+      "target_harness": "open-rag-graph-db-architect",
+      "verifier_probe": "database_and_governance_probe",
+      "preferred_connection": "newer_than",
+      "failure_mode": "Flat vector RAG retrieves superseded pricing or conflicting rules side by side without tenant isolation or temporal resolution.",
+      "improvement_recipe": "Combine SQLite WAL FTS5, cosine vectors, and typed graph edges (newer_than, disagrees_with) with strict scope_id isolation.",
+      "dev_task_prompt": "Query a scoped hybrid graph store containing both a 2024 and superseding 2026 rule and return only the active rule while surfacing conflicts.",
+      "heldout_task_prompt": "Verify zero cross-tenant leakage across concurrent SQLite WAL scopes while keeping P95 hybrid query latency below budget."
+    },
+    {
+      "axis_id": "jf_real_world_pricing_and_cost_traps",
+      "title": "Real-World Software Pricing, Limits & Cost-Trap Auditing",
+      "intel_query": "small business payroll software pricing cost traps",
+      "target_harness": "teleion-harness",
+      "verifier_probe": "statistical_anomaly_probe",
+      "preferred_connection": "replaces_cheaper",
+      "failure_mode": "Base model weights hold stale SaaS pricing and miss hidden per-seat add-ons, minimum monthly fees, or API credit overages.",
+      "improvement_recipe": "Fetch live primary pricing pages, extract verbatim numeric tiers with dates and units, link wanted topic IDs, and flag cheaper alternatives.",
+      "dev_task_prompt": "Compare two verified 2026 software pricing pages with exact base plus per-user fees and compute break-even headcount.",
+      "heldout_task_prompt": "Detect a hidden platform minimum or per-transaction surcharge from primary pricing terms and emit a replaces_cheaper connection."
+    },
+    {
+      "axis_id": "jf_adversarial_benchmark_integrity",
+      "title": "Contamination-Free Benchmark Authoring & Oracle Auditing",
+      "intel_query": "benchmark contamination benign twin oracle harness",
+      "target_harness": "open-adversarial-bench-forge",
+      "verifier_probe": "benchmark_suite_audit_probe",
+      "preferred_connection": "organizes",
+      "failure_mode": "Evaluations leak expected answers into prompts, share overlapping items between dev and test splits, or rely on noisy LLM-as-a-judge scores.",
+      "improvement_recipe": "Enforce SHA-256 split separation, answer-leak scanning, objective headless verifier oracles, and raw exact denominator reporting.",
+      "dev_task_prompt": "Validate a benchmark suite manifest for zero dev-vs-heldout SHA-256 collisions and zero expected-answer substrings inside prompts.",
+      "heldout_task_prompt": "Reject a contaminated evaluation manifest carrying duplicate heldout prompts and missing benign-twin negative controls."
+    },
+    {
+      "axis_id": "jf_recursive_skill_evolution",
+      "title": "Execution-Grounded Meta-Learning & Skill Evolution",
+      "intel_query": "meta learning skill evolution routine workflow SOP",
+      "target_harness": "open-skill-synthesizer",
+      "verifier_probe": "meta_artifact_and_skill_probe",
+      "preferred_connection": "transforms_to",
+      "failure_mode": "Wholesale prompt rewriting triggers context collapse and brevity bias, erasing hard-won edge-case rules over iterations.",
+      "improvement_recipe": "Mine real SQLite refusal and rollback logs, append incremental deltas to versioned SKILL.md logs, and gate every artifact with deterministic probes.",
+      "dev_task_prompt": "Synthesize a valid SKILL.md file from refusal telemetry and verify frontmatter, required sections, word budget, and zero PII.",
+      "heldout_task_prompt": "Evolve an existing SKILL.md package across two runs while proving prior Append-Only Evolution Log entries remain intact."
+    }
+  ]
+}

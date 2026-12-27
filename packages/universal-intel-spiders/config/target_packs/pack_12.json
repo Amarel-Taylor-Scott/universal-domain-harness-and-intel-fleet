@@ -1,0 +1,22 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_12",
+ "pack_label": "Grants, Credits, Open Datasets, and Procurement",
+ "domains": [
+  "grants",
+  "procurement",
+  "data",
+  "business"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://www.cloudflare.com/forstartups/",
+  "https://aws.amazon.com/startups/credits",
+  "https://www.sba.gov/funding-programs/grants"
+ ],
+ "investigation_queries": [
+  "small business SBA grant program",
+  "startup cloud credits eligibility",
+  "federal procurement open dataset",
+  "rural business development grant"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-gamedesign__gdscript__retro_lowpoly_crt__system_bootstrap",
+ "profile_id": "profile_interactive_games",
+ "alias": "open-gamedesign",
+ "language": "gdscript",
+ "style": "retro_lowpoly_crt",
+ "prompt_pack": "system_bootstrap",
+ "build_command": "godot --headless --check-only --script src/main.gd",
+ "test_command": "godot --headless --script tests/run_tests.gd",
+ "verifiers": [
+  "state_graph_probe",
+  "web_visual_probe"
+ ],
+ "starter_file": "starter.gd"
+}

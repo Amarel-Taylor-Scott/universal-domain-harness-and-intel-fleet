@@ -1,0 +1,513 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:07:19Z",
+ "seed_topic": "Claude 3D building Blender MCP build123d CadQuery OpenSCAD and Gaussian Splatting",
+ "slug": "claude_3d_building_mcp_cad",
+ "category": "AI 3D Building",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 37,
+ "nodes_persisted": 37,
+ "edges_persisted": 37,
+ "graph_stats": {
+  "nodes": 270,
+  "edges": 416,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-claude-3d-builder",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenClaude3DBuilder Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first AI 3D construction harness spanning Blender MCP, parametric Code-CAD (build123d, CadQuery, OpenSCAD), OpenBIM (IfcOpenShell/Bonsai), Gaussian Splatting (SuperSplat), and interactive Three.js/WebGPU browser viewers with headless mesh + visual verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-claude-3d-builder/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-3ddesign",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "Open3DDesign Harness",
+    "kind": "harness",
+    "summary": "3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-3ddesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-harness-fork-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenHarnessForkScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-cpp-cinema",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenCinemaC++ Harness",
+    "kind": "harness",
+    "summary": "Procedural C++17 3D cinema and SDF raymarching film harness generating HD multi-shot reels with Frame-0 hooks, crossfades, and clip-safe PCM audio.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-cpp-cinema/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-procforge",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenProceduralForge Harness",
+    "kind": "harness",
+    "summary": "Grid-governed procedural 2D/3D sandbox, surface/PBR generator, and 2-bone IK animation harness with headless deterministic kernels and visual verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-procforge/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-municipal-watch",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMunicipalWatch Harness",
+    "kind": "harness",
+    "summary": "County and city open-data harness tracking building permits, health inspections, zoning variances, and local RFP bid thresholds.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-municipal-watch/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:blender_extensions_catalog",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Blender Extensions Official Catalog",
+    "kind": "engine",
+    "summary": "Public 3d directory index (catalog_only, html) covering 3d, blender, cad, mcp, rendering.",
+    "source_url": "https://extensions.blender.org/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:playcanvas_supersplat_portal",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "PlayCanvas SuperSplat Gaussian Splatting Editor",
+    "kind": "engine",
+    "summary": "Public 3d directory index (catalog_only, html) covering 3d, gaussian-splatting, webgpu, rendering.",
+    "source_url": "https://superspl.at/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_12_harness_fork_scout",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Stream 12 Harness Fork Scout",
+    "kind": "spider",
+    "summary": "Scans open-source agent harnesses, coding CLIs, MCP toolkits, and their active diverged SPDX forks, submits verified fork intelligence with built_on edges, and enqueues discoveries into the durable queue.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:mifsopo1/mifbridge-field-manual",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "mifsopo1/MifBridge-Field-Manual (1 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "Building Games With AI Agents: a free book on running AI agents in Unreal Engine, Blender, Unity, Roblox Studio, Godot and UEFN with MifBridge. PDF, EPUB and an AI edition. CC BY-NC-ND 4.0. Language: multi. License: NOASSERTION.",
+    "source_url": "https://github.com/mifsopo1/MifBridge-Field-Manual",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:yi00it/blender-asset-mcp",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "yi00it/blender-asset-mcp (0 stars, MIT)",
+    "kind": "repository",
+    "summary": "MCP server for building game assets in Blender. The agent renders its work, checks it and fixes it, then validates against engine budgets and exports GLB/FBX. Language: Python. License: MIT.",
+    "source_url": "https://github.com/yi00it/blender-asset-mcp",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [
+   {
+    "id": "paper:https_openalex_org_w7129030749",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions (2026, 1236 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2026), cited 1236 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1145/3796519",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w7129079999",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks (2026, 558 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2026), cited 558 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2602.12670",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4415240829",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers (2025, 175 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 175 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2508.14704",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4416097713",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Perception, Reason, Think, and Plan: A Survey on Large Multimodal Reasoning Models (2025, 163 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 163 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2505.04921",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "measurements": [
+   {
+    "id": "probe:mesh_asset_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Mesh Asset Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'mesh_asset_probe' for automated benchmark evaluation (3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:harness_fork_audit_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Harness Fork Audit Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'harness_fork_audit_probe' for automated benchmark evaluation (Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:state_graph_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "State Graph Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "spider:stream_11_ecosystem_integrator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 11 Ecosystem Integrator",
+    "kind": "spider",
+    "summary": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:three_js_official_website_and_showcase",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Three.js Official Website and Showcase",
+    "kind": "engine",
+    "summary": "Public 3d website index (catalog_only, html) covering 3d, webgl, webgpu, rendering.",
+    "source_url": "https://threejs.org/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:poimandres_react_three_fiber_and_drei_docs",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Poimandres React Three Fiber and Drei Docs",
+    "kind": "engine",
+    "summary": "Public 3d website index (catalog_only, html) covering 3d, webgl, react, rendering.",
+    "source_url": "https://r3f.docs.pmnd.rs/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:build123d_cad_docs",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "build123d Parametric Python CAD Docs",
+    "kind": "engine",
+    "summary": "Public cad directory index (catalog_only, html) covering 3d, cad, manufacturing, python.",
+    "source_url": "https://build123d.readthedocs.io/en/latest/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_compiler_cad_game_ecs",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Compiler AST & Constraint Solvers -> Code-First 3D CAD, OpenBIM & Data-Oriented Game ECS",
+    "kind": "bridge",
+    "summary": "Programming Language Compilers & SAT/SMT Constraint Solvers -> LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds: Representing 3D geometry and game state as typed declarative graphs (instead of opaque mouse clicks or unstructured triangle soup) lets LLMs diff, parameterize, unit-test, and mathematically prove manifold geometry and collision reachability. Measurement: Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match.",
+    "source_url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Programming Language Compilers & SAT/SMT Constraint Solvers",
+     "to_domain": "LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds",
+     "measurement_metric": "Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match"
+    }
+   },
+   {
+    "id": "bridge:bridge_spatial_indexing",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Spatial Hashing & BVH Isomorphism (Graphics <-> Robotics <-> Logistics <-> Vector Search)",
+    "kind": "bridge",
+    "summary": "Real-time 3D Graphics & Game Physics -> Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases: Bounding Volume Hierarchies (BVH), octrees, and spatial hash grids accelerate ray-triangle intersection using the exact same space-partitioning principle used by autonomous robot obstacle avoidance, city-scale delivery dispatch, and approximate nearest-neighbor retrieval. Measurement: Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations.",
+    "source_url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Real-time 3D Graphics & Game Physics",
+     "to_domain": "Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases",
+     "measurement_metric": "Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations"
+    }
+   },
+   {
+    "id": "bridge:bridge_stage_lighting_pbr",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Theatrical & Architectural Photometry -> Real-Time PBR Lighting",
+    "kind": "bridge",
+    "summary": "Stage Cinematography & Building Photometry (IES Profiles) -> WebGL/WebGPU PBR Scene Composition and Automated Visual QA: Three-point key/fill/rim lighting ratios, physical IES luminaire falloff curves, and Ansel Adams Zone System histogram spreads map directly to verifiable Shannon entropy, dynamic range, and ACES filmic tone-mapping gates. Measurement: Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS.",
+    "source_url": "https://en.wikipedia.org/wiki/Physically_based_rendering",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Stage Cinematography & Building Photometry (IES Profiles)",
+     "to_domain": "WebGL/WebGPU PBR Scene Composition and Automated Visual QA",
+     "measurement_metric": "Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w7222349417",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Towards Agentic Robots: Model, Data, Environment, and Harness (2026, 18 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2026), cited 18 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2610.20442",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w7252898291",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Digital Twins for Chemical Engineering Research, Education, and Outreach (2026, 0 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2026), cited 0 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2612.27644",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w7225346831",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "HAMLET D6.1 - Training Material (2026, 0 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2026), cited 0 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.5281/zenodo.23980144",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_neural_mesh_gen_vs_parametric_code_cad",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation vs. Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+    "kind": "inversion",
+    "summary": "Opposite: Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP. Why: Neural 3D generators produce organic silhouettes rapidly but suffer from non-manifold topology, melted dimensions, and uneditable meshes; parametric Code-CAD produces exact millimeter tolerances, clean git diffs, and instant mechanical iteration. Wins when: 3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits. Compare via: Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time.",
+    "source_url": "https://en.wikipedia.org/wiki/Parametric_design",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation",
+     "opposite_paradigm": "Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+     "when_opposite_wins": "3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits.",
+     "measurement_comparison": "Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time"
+    }
+   },
+   {
+    "id": "inversion:inv_client_webgl_vs_pixel_streaming",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Client-Side Real-Time WebGL/WebGPU Rasterization vs. Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+    "kind": "inversion",
+    "summary": "Opposite: Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection). Why: Client-side WebGL scales cheaply per viewer and works offline, whereas server-side path tracing wins photorealism on weak GPUs and pure 2D SVG/Canvas wins clarity, accessibility, and battery life when 3D depth adds no information. Wins when: Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison. Compare via: First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer.",
+    "source_url": "https://en.wikipedia.org/wiki/Path_tracing",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Client-Side Real-Time WebGL/WebGPU Rasterization",
+     "opposite_paradigm": "Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+     "when_opposite_wins": "Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison.",
+     "measurement_comparison": "First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer"
+    }
+   },
+   {
+    "id": "inversion:inv_autonomy_vs_maker_checker_gates",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Unconstrained Free-Form Agent Autonomy (Single-Pass Prompting) vs. Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification",
+    "kind": "inversion",
+    "summary": "Opposite: Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification. Why: Open-ended single-pass agents drift, hallucinate completion, and break edge cases; rigid deterministic verification gates sacrifice speed on trivial drafts in exchange for verifiable, repeatable correctness. Wins when: Production deploys, financial/public-integrity audits, reproducible benchmarks, and multi-hour autonomous runs without human supervision. Compare via: First-pass defect escape rate, headless probe pass rate (%), rollback frequency, and end-to-end wall-clock time.",
+    "source_url": "https://en.wikipedia.org/wiki/Design_by_contract",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Unconstrained Free-Form Agent Autonomy (Single-Pass Prompting)",
+     "opposite_paradigm": "Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification",
+     "when_opposite_wins": "Production deploys, financial/public-integrity audits, reproducible benchmarks, and multi-hour autonomous runs without human supervision.",
+     "measurement_comparison": "First-pass defect escape rate, headless probe pass rate (%), rollback frequency, and end-to-end wall-clock time"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w4415368556",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Internet of Agents: Fundamentals, Applications, and Challenges (2025, 154 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 154 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1109/tccn.2025.3623369",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4417357635",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "LL3M: Large Language 3D Modelers (2025, 87 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 87 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2508.08228",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w7160927852",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning (2026, 42 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2026), cited 42 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2605.09423",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "complementary": []
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_07",
+ "pack_label": "E-Commerce, Manufacturing, and Supply Chain",
+ "domains": [
+  "commerce",
+  "manufacturing",
+  "retail"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://www.shopify.com/pricing",
+  "https://woocommerce.com/pricing/",
+  "https://www.shipstation.com/pricing/",
+  "https://www.shipbob.com/pricing/"
+ ],
+ "investigation_queries": [
+  "ecommerce platform transaction fees",
+  "shipping fulfillment software pricing",
+  "CPSC product recall safety",
+  "tariff customs trade rule"
+ ]
+}

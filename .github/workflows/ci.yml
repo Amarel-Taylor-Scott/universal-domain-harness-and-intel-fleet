@@ -1,0 +1,24 @@
+name: Conformance and Unit Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install lightweight test dependencies
+        run: python3 -m pip install --upgrade pip pillow numpy duckdb
+      - name: Run Universal Domain Harness tests
+        run: python3 -m unittest discover -s packages/universal-domain-harness/tests -v
+      - name: Run Universal Intel Spiders tests
+        run: python3 -m unittest discover -s packages/universal-intel-spiders/tests -v
+      - name: Run OpenCode Continuous Improver tests
+        run: python3 -m unittest discover -s packages/opencode-continuous-improver/tests -v

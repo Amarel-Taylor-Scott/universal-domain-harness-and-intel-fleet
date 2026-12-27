@@ -1,0 +1,77 @@
+# 8-Lens Relation Dossier: Autonomous coding agent harnesses MCP and verification loops
+
+- **Category:** Agent Systems
+- **Generated (UTC):** `2026-12-27T03:08:17Z`
+- **Lenses Covered:** `7 / 8`
+- **Total Discovered Entries:** `30` (persisted `30` typed edges into Hybrid RAG + Graph)
+
+## Similar & Homologs (`similar` -> edge `similar_to`)
+
+_Direct equivalents, competing implementations, peer libraries, forks, and drop-in alternatives solving the same core problem._
+
+- **[OpenHarnessForkScout Harness](file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md)** (`harness`, `local_inventory`, `recorded`, confidence `85/100`): Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.
+- **[OpenClaude3DBuilder Harness](file://packages/universal-domain-harness/exports/open-claude-3d-builder/AGENTS.md)** (`harness`, `local_inventory`, `recorded`, confidence `85/100`): Retrieval-first AI 3D construction harness spanning Blender MCP, parametric Code-CAD (build123d, CadQuery, OpenSCAD), OpenBIM (IfcOpenShell/Bonsai), Gaussian Splatting (SuperSplat), and interactive Three.js/WebGPU browser viewers with headless mesh + visual verification.
+- **[TeleionLabs Harness](file://packages/universal-domain-harness/exports/teleion-harness/AGENTS.md)** (`harness`, `local_inventory`, `recorded`, confidence `85/100`): Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.
+- **[OpenProceduralForge Harness](file://packages/universal-domain-harness/exports/open-procforge/AGENTS.md)** (`harness`, `local_inventory`, `recorded`, confidence `85/100`): Grid-governed procedural 2D/3D sandbox, surface/PBR generator, and 2-bone IK animation harness with headless deterministic kernels and visual verification.
+- **[OpenBenchmarkArena Harness](file://packages/universal-domain-harness/exports/open-benchmark-arena/AGENTS.md)** (`harness`, `local_inventory`, `recorded`, confidence `85/100`): Head-to-head A/B/N shootout harness comparing custom harnesses, forks, models, and NodeGrid generations with exact input hashes, latency/cost receipts, and zero contamination.
+- **[OpenRoboticsPhysicalAI Harness](file://packages/universal-domain-harness/exports/open-robotics-physical-ai/AGENTS.md)** (`harness`, `local_inventory`, `recorded`, confidence `85/100`): Physical AI, multi-physics robotics simulation, and wet-lab automation harness (Genesis, MuJoCo MJX/Menagerie, HuggingFace LeRobot, ROS 2, PyLabRobot) enforcing empirical actuator/mass bounds, conservation invariants, and deterministic sim-to-real verification.
+
+## Concrete Systems & Runtimes (`systems` -> edge `implemented_by`)
+
+_Runnable software systems, engines, protocols, harnesses, APIs, CLI tools, and production open-source codebases._
+
+- **[Stream 12 Harness Fork Scout](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (`spider`, `local_inventory`, `recorded`, confidence `85/100`): Scans open-source agent harnesses, coding CLIs, MCP toolkits, and their active diverged SPDX forks, submits verified fork intelligence with built_on edges, and enqueues discoveries into the durable queue.
+- **[OpenEnergyClimateSim Harness](file://packages/universal-domain-harness/exports/open-energy-climate-sim/AGENTS.md)** (`harness`, `local_inventory`, `recorded`, confidence `85/100`): Empirical energy grid, solar/LFP battery storage, microgrid, and climate modeling harness backed by NREL ATB, EIA Open Data, OpenEMS, and Open-Meteo irradiance feeds with conservation and sensitivity verification.
+- **[OpenGameDesign Harness](file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md)** (`harness`, `local_inventory`, `recorded`, confidence `85/100`): Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.
+- **[epicsagas/epic-harness (23 stars, Apache-2.0)](https://github.com/epicsagas/epic-harness)** (`repository`, `local_rag`, `recorded`, confidence `70/100`): Multi-tool AI agent harness , 22 skills, self-evolving engine, unified memory, autonomous spec-to-PR pipeline. Works with Claude Code, Codex, Cursor, OpenCode, and Cline. Language: Rust. License: Apache-2.0.
+- **[tr4m0ryp/shor (16 stars, NOASSERTION)](https://github.com/tr4m0ryp/shor)** (`repository`, `local_rag`, `recorded`, confidence `70/100`): Autonomous web-app pentest engine , a multi-agent pipeline wielding 30+ offensive-security tools as skills, PoC-validated findings. Built on Anthropic's defending-code harness + Building Effective Agents. Language: TypeScript. License: NOASSERTION.
+- **[PlevanTem/ui-reverse-engineer (3 stars, NOASSERTION)](https://github.com/PlevanTem/ui-reverse-engineer)** (`repository`, `github_repos`, `recorded`, confidence `85/100`): From URL to Code, Through Verifiable Self-Iteration. An environment-driven agent harness that reconstructs complex interactive websites through autonomous generation, multimodal evaluation, and iterative refinement. Traceable, measurable, and reproducible. Language: JavaScript. License: NOASSERTION.
+
+## Ideas, Principles & Papers (`ideas` -> edge `conceptualizes`)
+
+_Underlying algorithms, mental models, architectural principles, RFCs, design theories, and peer-reviewed research papers._
+
+- No entries recorded for this lens yet.
+
+## Measurements, Benchmarks & Rubrics (`measurements` -> edge `measured_by`)
+
+_Quantitative metrics, evaluation harnesses, public datasets, SLAs, physical invariants, verification probes, and scoring rubrics._
+
+- **[Harness Fork Audit Probe](file://packages/universal-domain-harness/src/verifiers.py)** (`verifier`, `local_inventory`, `recorded`, confidence `85/100`): Headless Maker != Checker verification measurement probe 'harness_fork_audit_probe' for automated benchmark evaluation (Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.).
+- **[Web Visual Probe](file://packages/universal-domain-harness/src/verifiers.py)** (`verifier`, `local_inventory`, `recorded`, confidence `85/100`): Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).
+- **[Policy And Code Probe](file://packages/universal-domain-harness/src/verifiers.py)** (`verifier`, `local_inventory`, `recorded`, confidence `85/100`): Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).
+- **[State Graph Probe](file://packages/universal-domain-harness/src/verifiers.py)** (`verifier`, `local_inventory`, `recorded`, confidence `85/100`): Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).
+- **[Mesh Asset Probe](file://packages/universal-domain-harness/src/verifiers.py)** (`verifier`, `local_inventory`, `recorded`, confidence `85/100`): Headless Maker != Checker verification measurement probe 'mesh_asset_probe' for automated benchmark evaluation (3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.).
+- **[Media Stream Probe](file://packages/universal-domain-harness/src/verifiers.py)** (`verifier`, `local_inventory`, `recorded`, confidence `85/100`): Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).
+
+## Adjacent Workflows & Neighbors (`adjacent` -> edge `adjacent_to`)
+
+_Immediate upstream inputs, downstream consumers, sibling subsystems, and integration surfaces one hop away._
+
+- **[Stream 11 Ecosystem Integrator](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (`spider`, `local_inventory`, `recorded`, confidence `85/100`): Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.
+- **[Stream 10 Grid Autotuner](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (`spider`, `local_inventory`, `recorded`, confidence `85/100`): Closed-loop autonomous governor that analyzes /mine.json live acceptance rates, refusal feedback, host cooldowns, and demand seeds to tune spider_fleet_grid.json safely within ParameterBounds.
+- **[Stream 13 Directory And Catalog Spider](file://packages/universal-intel-spiders/config/spider_targets_grid.json)** (`spider`, `local_inventory`, `recorded`, confidence `85/100`): Indexes official Three.js examples/files.json, Khronos glTF-Sample-Assets model-index.json, Three.js/Babylon/Godot Discourse JSON forums, Sketchfab CC0 3D models, and curated Awesome WebGL/Creative-Coding/Godot/MagicTools directories.
+- **[Open-Meteo Weather and Climate API](https://api.open-meteo.com/v1/forecast)** (`engine`, `local_inventory`, `recorded`, confidence `85/100`): Public geophysical data index (catalog_only, json) covering simulation, trades, agriculture, construction.
+- **[GitHub issue and pull request search](https://api.github.com/search/issues)** (`engine`, `local_inventory`, `recorded`, confidence `85/100`): Public where to search index (catalog_only, json) covering github, code, rest, search.
+
+## Tangential & Cross-Domain Bridges (`tangential` -> edge `tangential_to`)
+
+_Structurally isomorphic mechanisms from unrelated industries and sciences that solve an analogous mathematical or operational problem._
+
+- **[Closed-Loop Control Theory (PID / MPC) -> Self-Tuning Harnesses & Spider Fleets](https://en.wikipedia.org/wiki/Model_predictive_control)** (`bridge`, `cross_domain_bridges`, `modeled`, confidence `85/100`): Aerospace & Industrial Process Control Engineering -> Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning: Treating submission throughput, retrieval weights, and retry budgets as bounded state variables with anti-windup clamping (ParameterBounds) prevents oscillation and runaway amplification just like flight controllers and chemical plant regulators. Measurement: Settling time, overshoot percent, steady-state error, and stability margin under burst load.
+- **[Double-Entry Accounting & Conservation Laws -> Deterministic Verification Receipts](https://en.wikipedia.org/wiki/Symplectic_integrator)** (`bridge`, `cross_domain_bridges`, `modeled`, confidence `85/100`): Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics -> Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers: Every state transition must conserve an invariant (debits equal credits; total Hamiltonian energy drift bounded; input SHA-256 matches output artifact SHA-256) so silent corruption becomes mathematically detectable. Measurement: Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual.
+
+## Opposites, Inversions & Contrarians (`opposite` -> edge `opposite_of`)
+
+_Direct architectural inversions, competing philosophies, trade-off opposites, counter-patterns, and adversarial stress tests._
+
+- **[Unconstrained Free-Form Agent Autonomy (Single-Pass Prompting) vs. Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification](https://en.wikipedia.org/wiki/Design_by_contract)** (`inversion`, `inversion_pairs`, `modeled`, confidence `85/100`): Opposite: Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification. Why: Open-ended single-pass agents drift, hallucinate completion, and break edge cases; rigid deterministic verification gates sacrifice speed on trivial drafts in exchange for verifiable, repeatable correctness. Wins when: Production deploys, financial/public-integrity audits, reproducible benchmarks, and multi-hour autonomous runs without human supervision. Compare via: First-pass defect escape rate, headless probe pass rate (%), rollback frequency, and end-to-end wall-clock time.
+- **[Client-Side Real-Time WebGL/WebGPU Rasterization vs. Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)](https://en.wikipedia.org/wiki/Path_tracing)** (`inversion`, `inversion_pairs`, `modeled`, confidence `70/100`): Opposite: Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection). Why: Client-side WebGL scales cheaply per viewer and works offline, whereas server-side path tracing wins photorealism on weak GPUs and pure 2D SVG/Canvas wins clarity, accessibility, and battery life when 3D depth adds no information. Wins when: Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison. Compare via: First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer.
+
+## Complementary Force Multipliers (`complementary` -> edge `complements`)
+
+_Pairings, verification layers, monitoring substrates, and lineage upgrades that multiply reliability or output quality._
+
+- **[inclusionAI/Ling-Harness (81 stars, MIT)](https://github.com/inclusionAI/Ling-Harness)** (`repository`, `github_repos`, `recorded`, confidence `85/100`): Long-horizon terminal coding agent harness built on pi: deterministic output guards, compaction fidelity, and verification loops for hours-long autonomous coding tasks. Language: TypeScript. License: MIT.
+- **[sruja-ai/sruja-agent (25 stars, Apache-2.0)](https://github.com/sruja-ai/sruja-agent)** (`repository`, `github_repos`, `recorded`, confidence `85/100`): A CLI-first autonomous coding agent where the actor never grades itself. Every edit is grounded in your repo's real topology and verified by an independent deterministic grader (drift, lint, verify-task, intent) before it ships. Closed-loop: comprehend → plan → execute → critique → replan. Also a passive MCP harness. Language: Rust. License: Apache-2.0.
+- **[KonstantinEgorenko/LocalExecute (4 stars, Apache-2.0)](https://github.com/KonstantinEgorenko/LocalExecute)** (`repository`, `github_repos`, `recorded`, confidence `85/100`): Experimental local-first autonomous agent harness for coding tasks, deterministic verification, and durable execution. Language: Python. License: Apache-2.0.

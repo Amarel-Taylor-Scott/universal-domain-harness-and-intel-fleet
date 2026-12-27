@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "todo-bc-revive-50-dead-estimates-this-week-a2aa403008",
+ "priority_score": 1.0,
+ "title": "Run Grok Bot Template #3 on 50 unconverted trade estimates from the past year ($0 revenue revival)",
+ "short": "Primary-source verification brief for Run Grok Bot Template #3 on 50 unconverted trade estimates from",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "run-grok-bot-template-3-on-50-",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

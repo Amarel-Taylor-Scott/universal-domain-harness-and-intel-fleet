@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-supplychain-audit__go__osint_graph_brief__osint_triangulation",
+ "profile_id": "profile_supplychain_audit",
+ "alias": "open-supplychain-audit",
+ "language": "go",
+ "style": "osint_graph_brief",
+ "prompt_pack": "osint_triangulation",
+ "build_command": "go build ./...",
+ "test_command": "go test -race ./...",
+ "verifiers": [
+  "evidence_integrity_probe",
+  "numeric_kernel_probe"
+ ],
+ "starter_file": "starter.go"
+}

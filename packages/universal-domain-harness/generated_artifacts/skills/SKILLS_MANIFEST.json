@@ -1,0 +1,76 @@
+{
+ "schema_id": "universal.meta_learning_report.v1",
+ "report_kind": "skill_synthesis_manifest",
+ "generated_at": "2026-12-27T04:51:50Z",
+ "provenance_tag": "recorded",
+ "source_ledger_sha256": "bea277afe56a826795c1d0cf07a90ea8bcdf998194e9fc254e10e9e1ceefab29",
+ "skills": [
+  {
+   "slug": "intel-grounded-submission-gate",
+   "name": "intel-grounded-submission-gate",
+   "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/intel-grounded-submission-gate/SKILL.md",
+   "version": "1.3.0",
+   "word_count": 526,
+   "anti_patterns_embedded": 7,
+   "provenance_tag": "recorded",
+   "sha256": "fbea99638b9810ac708adcfc9837617c10961c56898097346ce33aaa88b9bcb3"
+  },
+  {
+   "slug": "iterative-visual-surface-polisher",
+   "name": "iterative-visual-surface-polisher",
+   "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/iterative-visual-surface-polisher/SKILL.md",
+   "version": "1.3.0",
+   "word_count": 350,
+   "anti_patterns_embedded": 2,
+   "provenance_tag": "recorded",
+   "sha256": "57a27c0db814066c9f32372e1fbfe1dace331ae5bc003d8f1bfb4496b18adb08"
+  },
+  {
+   "slug": "multi-db-rag-graph-provisioner",
+   "name": "multi-db-rag-graph-provisioner",
+   "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/multi-db-rag-graph-provisioner/SKILL.md",
+   "version": "1.3.0",
+   "word_count": 322,
+   "anti_patterns_embedded": 1,
+   "provenance_tag": "recorded",
+   "sha256": "aa298a63b460c58750ddb75dd1d7712c4f99cf83d2036f845df3014404372aba"
+  },
+  {
+   "slug": "contamination-free-benchmark-author",
+   "name": "contamination-free-benchmark-author",
+   "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/contamination-free-benchmark-author/SKILL.md",
+   "version": "1.3.0",
+   "word_count": 296,
+   "anti_patterns_embedded": 1,
+   "provenance_tag": "recorded",
+   "sha256": "786f1d6b1adf24495c6b062562e855af14a0d8b6c14971327fcb5f50d81f3c93"
+  },
+  {
+   "slug": "multi-lens-relation-explorer",
+   "name": "multi-lens-relation-explorer",
+   "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/multi-lens-relation-explorer/SKILL.md",
+   "version": "1.3.0",
+   "word_count": 288,
+   "anti_patterns_embedded": 1,
+   "provenance_tag": "recorded",
+   "sha256": "08dcd2f4b882dd1ffff84f05e7b181db22ccafbde1c01c5a31af72c42fb8d0b6"
+  },
+  {
+   "slug": "autonomous-meta-learning-loop",
+   "name": "autonomous-meta-learning-loop",
+   "skill_path": "packages/universal-domain-harness/generated_artifacts/skills/autonomous-meta-learning-loop/SKILL.md",
+   "version": "1.3.0",
+   "word_count": 753,
+   "anti_patterns_embedded": 12,
+   "provenance_tag": "recorded",
+   "sha256": "73866a2d58be73d5d70440a85192fcac71de23c2c63080e39362fd612acd6205"
+  }
+ ],
+ "metrics": {
+  "skills_synthesized": 6,
+  "min_word_count": 288,
+  "max_word_count": 753
+ },
+ "passed": true,
+ "sha256": "a45dc2ec5a5bfed4247ca20918a4c8e8c13f2f63fe9a8bb2dc8992791bd6a141"
+}

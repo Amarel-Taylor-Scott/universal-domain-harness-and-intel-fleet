@@ -1,0 +1,23 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_02",
+ "pack_label": "Clinics, Dental, Medical, and Vet Care",
+ "domains": [
+  "clinics",
+  "medical",
+  "compliance"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://squareup.com/us/en/appointments/pricing",
+  "https://www.acuityscheduling.com/pricing",
+  "https://www.simplepractice.com/pricing/",
+  "https://jane.app/pricing",
+  "https://www.vagaro.com/pro/pricing"
+ ],
+ "investigation_queries": [
+  "clinic appointment software pricing",
+  "FDA medical device recall",
+  "telehealth compliance regulation",
+  "HIPAA BAA software"
+ ]
+}

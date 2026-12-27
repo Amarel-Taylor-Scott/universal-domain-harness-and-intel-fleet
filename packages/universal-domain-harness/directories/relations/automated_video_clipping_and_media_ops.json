@@ -1,0 +1,478 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-26T21:00:30Z",
+ "seed_topic": "Automated video clipping faceless YouTube and broadcast media pipelines",
+ "slug": "automated_video_clipping_and_media_ops",
+ "category": "Media & Creator Systems",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 35,
+ "nodes_persisted": 35,
+ "edges_persisted": 35,
+ "graph_stats": {
+  "nodes": 246,
+  "edges": 372,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-media-remix",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMediaRemix Harness",
+    "kind": "harness",
+    "summary": "Rights-gated, deterministic local FFmpeg media remix harness covering beat syncing, reframing, cutaway splicing, caption safe-zones, and loudness QC.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-media-remix/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-motion",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMotionAnimation Harness",
+    "kind": "harness",
+    "summary": "Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-motion/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-harness-fork-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenHarnessForkScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:teleion-harness",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "TeleionLabs Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/teleion-harness/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-threejs",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenThreeJS Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-threejs/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:youtube_data_api_search_list",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "YouTube Data API search.list",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering video, youtube, search.",
+    "source_url": "https://youtube.googleapis.com/youtube/v3/search",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_04_iterated_exemplar_miner",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Stream 04 Iterated Exemplar Miner",
+    "kind": "spider",
+    "summary": "Discovers large, already-iterated open-source exemplar files under permissive SPDX licenses, extracts verified API symbols, line counts, byte sizes, and technique checklists, and links raw GitHub blob URLs.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:dev_to_articles_search_api",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Dev.to Articles Search API",
+    "kind": "engine",
+    "summary": "",
+    "source_url": "",
+    "channel": "local_rag",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "engine:musicbrainz_open_music_search",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "MusicBrainz Open Music Search",
+    "kind": "engine",
+    "summary": "",
+    "source_url": "",
+    "channel": "local_rag",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   }
+  ],
+  "ideas": [
+   {
+    "id": "bridge:bridge_broadcast_newsroom_media",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Broadcast Engineering (EBU R128 / SMPTE Safe Zones) -> Automated Short-Form Video Pipelines",
+    "kind": "bridge",
+    "summary": "Television Broadcast Engineering & Acoustic Mastering -> Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing: Decades-old broadcast loudness standards (-14 LUFS integrated, -1 dBTP true peak) and television title-safe action zones directly prevent silent audio clipping and platform-UI caption overlap on vertical mobile feeds. Measurement: Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin.",
+    "source_url": "https://en.wikipedia.org/wiki/EBU_R_128",
+    "channel": "local_rag",
+    "provenance_tag": "modeled",
+    "confidence": 70
+   },
+   {
+    "id": "paper:https_openalex_org_w3135347465",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "When Machine Learning Meets Privacy: A Survey and Outlook (2021, 806 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2021), cited 806 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1145/3436755",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4220796575",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Everyday Automation: Experiencing and Anticipating Emerging Technologies (2022, 119 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2022), cited 119 times. Primary venue/type: book.",
+    "source_url": "https://doi.org/10.4324/9781003170884",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w3139271045",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "DP-Image: Differential Privacy for Image Data in Feature Space (2021, 64 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2021), cited 64 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2103.07073",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4220887418",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Everyday Automation (2022, 45 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2022), cited 45 times. Primary venue/type: book-chapter.",
+    "source_url": "https://doi.org/10.4324/9781003170884-1",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "measurements": [
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:state_graph_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "State Graph Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:mesh_asset_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Mesh Asset Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'mesh_asset_probe' for automated benchmark evaluation (3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:numeric_kernel_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Numeric Kernel Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'numeric_kernel_probe' for automated benchmark evaluation (Physics, digital-twin, and scientific simulation harness (MuJoCo, Rapier, Taichi, Mesa, WebGL2 CFD/FEA) enforcing empirical parameter sourcing, conservation invariants, finite stability, and deterministic replay.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "spider:stream_11_ecosystem_integrator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 11 Ecosystem Integrator",
+    "kind": "spider",
+    "summary": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:archive_org_advanced_search_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Archive.org Advanced Search API",
+    "kind": "engine",
+    "summary": "Public digital archive index (archive_org, json) covering media, datasets, reference, audio, books.",
+    "source_url": "https://archive.org/advancedsearch.php",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:homebrew_formulae_public_json",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Homebrew Formulae Public JSON",
+    "kind": "engine",
+    "summary": "Public package registry index (catalog_only, json) covering software, tools, media.",
+    "source_url": "https://formulae.brew.sh/api/formula.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:open_meteo_weather_and_climate_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Open-Meteo Weather and Climate API",
+    "kind": "engine",
+    "summary": "Public geophysical data index (catalog_only, json) covering simulation, trades, agriculture, construction.",
+    "source_url": "https://api.open-meteo.com/v1/forecast",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_stage_lighting_pbr",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Theatrical & Architectural Photometry -> Real-Time PBR Lighting",
+    "kind": "bridge",
+    "summary": "Stage Cinematography & Building Photometry (IES Profiles) -> WebGL/WebGPU PBR Scene Composition and Automated Visual QA: Three-point key/fill/rim lighting ratios, physical IES luminaire falloff curves, and Ansel Adams Zone System histogram spreads map directly to verifiable Shannon entropy, dynamic range, and ACES filmic tone-mapping gates. Measurement: Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS.",
+    "source_url": "https://en.wikipedia.org/wiki/Physically_based_rendering",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Stage Cinematography & Building Photometry (IES Profiles)",
+     "to_domain": "WebGL/WebGPU PBR Scene Composition and Automated Visual QA",
+     "measurement_metric": "Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS"
+    }
+   },
+   {
+    "id": "bridge:bridge_spatial_indexing",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Spatial Hashing & BVH Isomorphism (Graphics <-> Robotics <-> Logistics <-> Vector Search)",
+    "kind": "bridge",
+    "summary": "Real-time 3D Graphics & Game Physics -> Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases: Bounding Volume Hierarchies (BVH), octrees, and spatial hash grids accelerate ray-triangle intersection using the exact same space-partitioning principle used by autonomous robot obstacle avoidance, city-scale delivery dispatch, and approximate nearest-neighbor retrieval. Measurement: Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations.",
+    "source_url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 70,
+    "extra": {
+     "from_domain": "Real-time 3D Graphics & Game Physics",
+     "to_domain": "Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases",
+     "measurement_metric": "Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w2576496213",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Animal ethics and contemporary art : an exploration of the intersections between ethics and aesthetics, humans and animals, human and animal injustices (2016, 4 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2016), cited 4 times. Primary venue/type: dissertation.",
+    "source_url": "https://openalex.org/W2576496213",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w1961936755",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "The taxation of e-commerce : an examination of the impact and challenges posed by electronic commerce on the existing tax regime. (2003, 4 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2003), cited 4 times. Primary venue/type: dissertation.",
+    "source_url": "https://openalex.org/W1961936755",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4401832422",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Existentialism, Authenticity, and Social Media (2024, 2 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2024), cited 2 times. Primary venue/type: dissertation.",
+    "source_url": "https://doi.org/10.26686/wgtn.26815459",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w1592611293",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Distributed cinema: Interactive, networked spectatorship in the age of digital media (2010, 2 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2010), cited 2 times. Primary venue/type: dissertation.",
+    "source_url": "https://openalex.org/W1592611293",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_high_volume_clipping_vs_high_trust_craft",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "High-Volume Automated Clipping & Faceless Programmatic Output vs. Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+    "kind": "inversion",
+    "summary": "Opposite: Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft. Why: Automated high-cadence pipelines maximize distribution testing and topic discovery speed, while platform monetization policies increasingly penalize repetitive synthetic content in favor of original human editorial voice. Wins when: Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks. Compare via: Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate.",
+    "source_url": "https://en.wikipedia.org/wiki/Attention_economy",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "High-Volume Automated Clipping & Faceless Programmatic Output",
+     "opposite_paradigm": "Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+     "when_opposite_wins": "Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks.",
+     "measurement_comparison": "Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate"
+    }
+   },
+   {
+    "id": "inversion:inv_client_webgl_vs_pixel_streaming",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Client-Side Real-Time WebGL/WebGPU Rasterization vs. Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+    "kind": "inversion",
+    "summary": "Opposite: Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection). Why: Client-side WebGL scales cheaply per viewer and works offline, whereas server-side path tracing wins photorealism on weak GPUs and pure 2D SVG/Canvas wins clarity, accessibility, and battery life when 3D depth adds no information. Wins when: Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison. Compare via: First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer.",
+    "source_url": "https://en.wikipedia.org/wiki/Path_tracing",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 70,
+    "extra": {
+     "dominant_paradigm": "Client-Side Real-Time WebGL/WebGPU Rasterization",
+     "opposite_paradigm": "Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+     "when_opposite_wins": "Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison.",
+     "measurement_comparison": "First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w4382601061",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "The Stuff Games Are Made Of (2023, 26 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2023), cited 26 times. Primary venue/type: book.",
+    "source_url": "https://doi.org/10.7551/mitpress/14495.001.0001",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w2611198532",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Where's the Fair Use? The Takedown of Let's Play and Reaction Videos on YouTube and the Need for Comprehensive DMCA Reform (2017, 18 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2017), cited 18 times. Primary venue/type: article.",
+    "source_url": "https://openalex.org/W2611198532",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "complementary": []
+ }
+}

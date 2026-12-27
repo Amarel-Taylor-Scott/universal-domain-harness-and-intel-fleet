@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_16",
+  "pack_label": "Emerging Open-Source Systems, MCP Servers, and Multi-Language Tooling",
+  "domains": ["software", "ai", "3d", "simulation", "tools"],
+  "browser_and_sitemap_urls": [
+    "https://modelcontextprotocol.io/",
+    "https://llmstxt.org/",
+    "https://julialang.org/",
+    "https://ziglang.org/"
+  ],
+  "investigation_queries": [
+    "Model Context Protocol MCP server specification",
+    "Rust Bevy Rapier game physics crate",
+    "DuckDB SQLite FTS5 hybrid search",
+    "Julia Zig scientific and systems release"
+  ]
+}

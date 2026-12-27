@@ -1,0 +1,15 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-motion__typescript__editorial_minimal__one_shot_architect",
+ "profile_id": "profile_motion_media",
+ "alias": "open-motion",
+ "language": "typescript",
+ "style": "editorial_minimal",
+ "prompt_pack": "one_shot_architect",
+ "build_command": "npx tsc --noEmit",
+ "test_command": "node --test",
+ "verifiers": [
+  "media_stream_probe"
+ ],
+ "starter_file": "starter.ts"
+}

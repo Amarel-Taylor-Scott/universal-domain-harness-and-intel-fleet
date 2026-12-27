@@ -1,0 +1,459 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:07:48Z",
+ "seed_topic": "Physical AI robotics simulation Genesis MuJoCo Menagerie LeRobot and PyLabRobot",
+ "slug": "physical_ai_robotics_simulation",
+ "category": "Robotics & Physical AI",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 33,
+ "nodes_persisted": 33,
+ "edges_persisted": 33,
+ "graph_stats": {
+  "nodes": 325,
+  "edges": 518,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-robotics-physical-ai",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenRoboticsPhysicalAI Harness",
+    "kind": "harness",
+    "summary": "Physical AI, multi-physics robotics simulation, and wet-lab automation harness (Genesis, MuJoCo MJX/Menagerie, HuggingFace LeRobot, ROS 2, PyLabRobot) enforcing empirical actuator/mass bounds, conservation invariants, and deterministic sim-to-real verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-robotics-physical-ai/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-sim",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenSimulation Harness",
+    "kind": "harness",
+    "summary": "Physics, digital-twin, and scientific simulation harness (MuJoCo, Rapier, Taichi, Mesa, WebGL2 CFD/FEA) enforcing empirical parameter sourcing, conservation invariants, finite stability, and deterministic replay.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-sim/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-neural-gamedev-engine",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenNeuralGameDev & Weight-Space Shader Harness",
+    "kind": "harness",
+    "summary": "Specialized harness for neural shaders (NVIDIA NTC, Slang cooperative vectors, SIREN/MLP pixel shaders), weight-space LoRA physical texture editing, small specialist game models (MicroShaderNet, WeightEditTextureNet, AdaptiveDirectorNet), and continuously adaptive AI game engines (deterministic ECS + fast-weight TTT/PACER adaptation).",
+    "source_url": "file://packages/universal-domain-harness/exports/open-neural-gamedev-engine/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-harness-fork-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenHarnessForkScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-claude-3d-builder",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenClaude3DBuilder Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first AI 3D construction harness spanning Blender MCP, parametric Code-CAD (build123d, CadQuery, OpenSCAD), OpenBIM (IfcOpenShell/Bonsai), Gaussian Splatting (SuperSplat), and interactive Three.js/WebGPU browser viewers with headless mesh + visual verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-claude-3d-builder/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-api-endpoint-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenAPIEndpointScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, audits, and catalogs REST/GraphQL/WebSocket endpoints across APIs.guru OpenAPI specs, RapidAPI hubs, Public-APIs, gaming/media/AI/cloud APIs, recording exact auth schemes, free-tier quotas, per-unit pricing, and live schema verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-api-endpoint-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:mujoco_menagerie_models",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "DeepMind MuJoCo Menagerie Robot Models",
+    "kind": "engine",
+    "summary": "Public robotics sim index (catalog_only, html) covering robotics, physical-ai, simulation, xml.",
+    "source_url": "https://github.com/google-deepmind/mujoco_menagerie",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:genesis_embodied_ai_docs",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Genesis Multi-Physics Robotics Simulation Docs",
+    "kind": "engine",
+    "summary": "Public robotics sim index (catalog_only, html) covering robotics, physical-ai, physics, simulation.",
+    "source_url": "https://genesis-world.readthedocs.io/en/latest/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:huggingface_lerobot_hub",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "HuggingFace LeRobot Open Robotics Hub",
+    "kind": "engine",
+    "summary": "Public robotics sim index (catalog_only, html) covering robotics, physical-ai, datasets, ai.",
+    "source_url": "https://github.com/huggingface/lerobot",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [
+   {
+    "id": "paper:https_openalex_org_w2084744129",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "The Shuttle Radar Topography Mission (2007, 10664 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2007), cited 10664 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1029/2005rg000183",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4242918116",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Data Feminism (2020, 2387 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2020), cited 2387 times. Primary venue/type: book.",
+    "source_url": "https://doi.org/10.21428/cb6ab371.95cefa5b",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4386075660",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Objaverse: A Universe of Annotated 3D Objects (2023, 2372 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2023), cited 2372 times. Primary venue/type: conference-paper.",
+    "source_url": "https://doi.org/10.1109/cvpr52729.2023.01263",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w3091614728",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Blockchain technology in supply chain operations: Applications, challenges and research opportunities (2020, 2067 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2020), cited 2067 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1016/j.tre.2020.102067",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "measurements": [
+   {
+    "id": "probe:numeric_kernel_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Numeric Kernel Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'numeric_kernel_probe' for automated benchmark evaluation (Physics, digital-twin, and scientific simulation harness (MuJoCo, Rapier, Taichi, Mesa, WebGL2 CFD/FEA) enforcing empirical parameter sourcing, conservation invariants, finite stability, and deterministic replay.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:state_graph_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "State Graph Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:mesh_asset_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Mesh Asset Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'mesh_asset_probe' for automated benchmark evaluation (3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "spider:stream_03_release_and_breaking_changes",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 03 Release And Breaking Changes",
+    "kind": "spider",
+    "summary": "Monitors official GitHub Releases, PyPI, and npm registries across 3D engines, simulation kernels, databases, web runtimes, and AI tools.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:openalex_scholarly_works_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "OpenAlex Scholarly Works API",
+    "kind": "engine",
+    "summary": "Public academic science index (openalex, json) covering simulation, science, medical, engineering, ai, economics.",
+    "source_url": "https://api.openalex.org/works",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:arxiv_query_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "arXiv Query API",
+    "kind": "engine",
+    "summary": "Public academic science index (arxiv_atom, xml) covering simulation, graphics, ai, science.",
+    "source_url": "https://export.arxiv.org/api/query",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_thermodynamics_grid_robotics",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Process Control & Digital Twins -> Physical AI Sim-to-Real, Battery Dispatch & Precision Ag",
+    "kind": "bridge",
+    "summary": "Chemical Process Control & Power Systems Engineering -> Multi-Physics Robotics Training (Genesis/MuJoCo), Utility LFP Storage Arbitrage, and Precision Agriculture: Coupling high-speed physics/energy state-space simulators with empirical sensor feedback loops lets controllers test extreme failure regimes in milliseconds before actuating physical robots, inverters, or irrigation valves. Measurement: Sim-to-real transfer gap (%), round-trip energy efficiency (%), LCOE ($/MWh), and safety-constraint violation count.",
+    "source_url": "https://en.wikipedia.org/wiki/Digital_twin",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Chemical Process Control & Power Systems Engineering",
+     "to_domain": "Multi-Physics Robotics Training (Genesis/MuJoCo), Utility LFP Storage Arbitrage, and Precision Agriculture",
+     "measurement_metric": "Sim-to-real transfer gap (%), round-trip energy efficiency (%), LCOE ($/MWh), and safety-constraint violation count"
+    }
+   },
+   {
+    "id": "bridge:bridge_control_theory_autotuning",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Closed-Loop Control Theory (PID / MPC) -> Self-Tuning Harnesses & Spider Fleets",
+    "kind": "bridge",
+    "summary": "Aerospace & Industrial Process Control Engineering -> Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning: Treating submission throughput, retrieval weights, and retry budgets as bounded state variables with anti-windup clamping (ParameterBounds) prevents oscillation and runaway amplification just like flight controllers and chemical plant regulators. Measurement: Settling time, overshoot percent, steady-state error, and stability margin under burst load.",
+    "source_url": "https://en.wikipedia.org/wiki/Model_predictive_control",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Aerospace & Industrial Process Control Engineering",
+     "to_domain": "Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning",
+     "measurement_metric": "Settling time, overshoot percent, steady-state error, and stability margin under burst load"
+    }
+   },
+   {
+    "id": "bridge:bridge_double_entry_determinism",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Double-Entry Accounting & Conservation Laws -> Deterministic Verification Receipts",
+    "kind": "bridge",
+    "summary": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics -> Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers: Every state transition must conserve an invariant (debits equal credits; total Hamiltonian energy drift bounded; input SHA-256 matches output artifact SHA-256) so silent corruption becomes mathematically detectable. Measurement: Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual.",
+    "source_url": "https://en.wikipedia.org/wiki/Symplectic_integrator",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics",
+     "to_domain": "Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers",
+     "measurement_metric": "Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w2101493843",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Universal Intelligence: A Definition of Machine Intelligence (2007, 1567 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2007), cited 1567 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1007/s11023-007-9079-x",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w3005742798",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence (2020, 1047 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2020), cited 1047 times. Primary venue/type: preprint.",
+    "source_url": "https://doi.org/10.48550/arxiv.2002.06177",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4210818687",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Magnetic Soft Materials and Robots (2022, 1023 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2022), cited 1023 times. Primary venue/type: review.",
+    "source_url": "https://doi.org/10.1021/acs.chemrev.1c00481",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_real_time_sim_vs_closed_form_analytical",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Fine-Grained Time-Stepped Numerical Simulation (FEA / CFD / Particle Solvers) vs. Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models",
+    "kind": "inversion",
+    "summary": "Opposite: Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models. Why: Running dense numerical solvers without analytical sanity bounds hides discretization instabilities and wastes orders of magnitude of compute; closed-form approximations give instant bounds and unit-check references. Wins when: Early parameter sweeps, real-time interactive previews, safety-margin sanity checks, and embedded edge hardware. Compare via: Relative error against exact analytical benchmark, compute FLOPs per sweep, and CFL numerical stability margin.",
+    "source_url": "https://en.wikipedia.org/wiki/Dimensional_analysis",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Fine-Grained Time-Stepped Numerical Simulation (FEA / CFD / Particle Solvers)",
+     "opposite_paradigm": "Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models",
+     "when_opposite_wins": "Early parameter sweeps, real-time interactive previews, safety-margin sanity checks, and embedded edge hardware.",
+     "measurement_comparison": "Relative error against exact analytical benchmark, compute FLOPs per sweep, and CFL numerical stability margin"
+    }
+   },
+   {
+    "id": "inversion:inv_client_webgl_vs_pixel_streaming",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Client-Side Real-Time WebGL/WebGPU Rasterization vs. Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+    "kind": "inversion",
+    "summary": "Opposite: Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection). Why: Client-side WebGL scales cheaply per viewer and works offline, whereas server-side path tracing wins photorealism on weak GPUs and pure 2D SVG/Canvas wins clarity, accessibility, and battery life when 3D depth adds no information. Wins when: Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison. Compare via: First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer.",
+    "source_url": "https://en.wikipedia.org/wiki/Path_tracing",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 70,
+    "extra": {
+     "dominant_paradigm": "Client-Side Real-Time WebGL/WebGPU Rasterization",
+     "opposite_paradigm": "Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+     "when_opposite_wins": "Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison.",
+     "measurement_comparison": "First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w2116056265",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Constructing Regional Advantage: Platform Policies Based on Related Variety and Differentiated Knowledge Bases (2011, 1449 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2011), cited 1449 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1080/00343404.2010.543126",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w3128170268",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Toward an Entrepreneurial Ecosystem Research Program (2021, 1225 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2021), cited 1225 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1177/1042258721998948",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w2805150611",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Research On Degrowth (2018, 1080 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2018), cited 1080 times. Primary venue/type: review.",
+    "source_url": "https://doi.org/10.1146/annurev-environ-102017-025941",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "complementary": []
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-secguard__go__brutalist_technical__audit_and_hardening",
+ "profile_id": "profile_security_guard",
+ "alias": "open-secguard",
+ "language": "go",
+ "style": "brutalist_technical",
+ "prompt_pack": "audit_and_hardening",
+ "build_command": "go build ./...",
+ "test_command": "go test -race ./...",
+ "verifiers": [
+  "policy_and_code_probe",
+  "numeric_kernel_probe"
+ ],
+ "starter_file": "starter.go"
+}

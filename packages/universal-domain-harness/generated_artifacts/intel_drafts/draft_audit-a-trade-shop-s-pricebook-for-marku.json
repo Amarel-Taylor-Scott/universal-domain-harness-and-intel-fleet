@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "todo-bc-audit-markup-vs-margin-and-28hr-labor-floor-0db6c0c35e",
+ "priority_score": 1.0,
+ "title": "Audit a trade shop's pricebook for markup-vs-margin leaks and 28 billable-hour labor recovery",
+ "short": "Primary-source verification brief for Audit a trade shop's pricebook for markup-vs-margin leaks and 28",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "audit-a-trade-shop-s-pricebook",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

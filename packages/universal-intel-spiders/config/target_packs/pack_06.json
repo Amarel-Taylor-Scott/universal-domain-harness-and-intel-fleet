@@ -1,0 +1,23 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_06",
+ "pack_label": "Accounting, Bookkeeping, Payroll, and Legal",
+ "domains": [
+  "accounting",
+  "finance",
+  "legal"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://www.waveapps.com/pricing",
+  "https://www.xero.com/us/pricing-plans/",
+  "https://gusto.com/product/pricing",
+  "https://stripe.com/pricing",
+  "https://www.bench.co/pricing"
+ ],
+ "investigation_queries": [
+  "small business payroll software pricing",
+  "accounting software monthly plan",
+  "IRS SBA small business filing rule",
+  "payment processing ACH fee"
+ ]
+}

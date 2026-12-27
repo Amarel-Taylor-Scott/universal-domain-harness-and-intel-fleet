@@ -1,0 +1,26 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_01",
+ "pack_label": "Field, Home, and Route Services",
+ "domains": [
+  "trades",
+  "business"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://urable.com/pricing/",
+  "https://gorilladesk.com/pricing/",
+  "https://www.zenmaid.com/pricing/",
+  "https://www.getjobber.com/pricing/",
+  "https://www.housecallpro.com/pricing/",
+  "https://www.servicem8.com/pricing",
+  "https://www.workiz.com/pricing/",
+  "https://www.tradifyhq.com/pricing",
+  "https://www.insureon.com/small-business-insurance/general-liability/cost"
+ ],
+ "investigation_queries": [
+  "field service CRM pricing",
+  "HVAC contractor license requirements",
+  "small business general liability cost",
+  "route scheduling software"
+ ]
+}

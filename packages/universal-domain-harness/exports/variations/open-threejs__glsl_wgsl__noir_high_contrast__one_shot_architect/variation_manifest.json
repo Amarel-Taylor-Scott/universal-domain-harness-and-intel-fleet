@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-threejs__glsl_wgsl__noir_high_contrast__one_shot_architect",
+ "profile_id": "profile_realtime_webgl",
+ "alias": "open-threejs",
+ "language": "glsl_wgsl",
+ "style": "noir_high_contrast",
+ "prompt_pack": "one_shot_architect",
+ "build_command": "glslangValidator src/shader.frag",
+ "test_command": "headless Chromium shader compile check (0 console errors)",
+ "verifiers": [
+  "web_visual_probe",
+  "policy_and_code_probe"
+ ],
+ "starter_file": "starter.glsl"
+}

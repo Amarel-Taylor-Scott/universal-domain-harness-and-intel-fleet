@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "bash": {
+      "*": "allow",
+      "rm -rf *": "deny",
+      "git reset --hard*": "deny"
+    },
+    "edit": {
+      "*": "allow"
+    }
+  },
+  "mcp": {
+    "universal-domain-harness": {
+      "type": "local",
+      "command": [
+        "python3",
+        "/home/username/packages/universal-domain-harness/src/mcp_server.py"
+      ],
+      "enabled": true,
+      "environment": {
+        "UNIVERSAL_HARNESS_DEFAULT_PROFILE": "open-gamedesign"
+      }
+    }
+  }
+}

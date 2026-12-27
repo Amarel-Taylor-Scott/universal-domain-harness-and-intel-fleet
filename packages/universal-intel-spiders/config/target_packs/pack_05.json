@@ -1,0 +1,21 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_05",
+ "pack_label": "Property, Real Estate, and Built Environment",
+ "domains": [
+  "property",
+  "construction",
+  "compliance"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://www.buildium.com/pricing/",
+  "https://www.turbotenant.com/pricing/",
+  "https://www.avail.co/pricing"
+ ],
+ "investigation_queries": [
+  "property management software pricing",
+  "energy efficiency building code rebate",
+  "landlord notice period housing data",
+  "real estate 3D tour tools"
+ ]
+}

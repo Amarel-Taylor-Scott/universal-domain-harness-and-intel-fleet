@@ -1,0 +1,16 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_17",
+  "pack_label": "Custom Agent Harnesses, Active Repository Forks, MCP Toolkits, and Eval Arenas",
+  "domains": ["software", "ai", "tools", "testing"],
+  "browser_and_sitemap_urls": [
+    "https://modelcontextprotocol.io/",
+    "https://opencode.ai/"
+  ],
+  "investigation_queries": [
+    "open source coding agent harness MCP",
+    "SWE-agent evaluation benchmark harness",
+    "agent skills framework open source fork",
+    "Model Context Protocol TypeScript Python Rust SDK"
+  ]
+}

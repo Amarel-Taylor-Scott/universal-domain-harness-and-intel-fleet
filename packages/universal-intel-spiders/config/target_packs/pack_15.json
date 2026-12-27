@@ -1,0 +1,16 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_15",
+  "pack_label": "Labor Compliance, Migrant Worker Protections, and Workplace Safety Disclosures",
+  "domains": ["trades", "compliance", "construction", "clinics"],
+  "browser_and_sitemap_urls": [
+    "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+    "https://www.osha.gov/data"
+  ],
+  "investigation_queries": [
+    "DOL H-2A H-2B foreign labor disclosure",
+    "OSHA workplace safety inspection rule",
+    "DOL Wage and Hour compliance enforcement",
+    "UFLPA CBP forced labor supply chain"
+  ]
+}

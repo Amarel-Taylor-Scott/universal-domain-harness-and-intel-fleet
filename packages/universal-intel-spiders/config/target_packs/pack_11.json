@@ -1,0 +1,24 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_11",
+ "pack_label": "Developer Packages, Data Engines, and MCP Tooling",
+ "domains": [
+  "software",
+  "packages",
+  "tools",
+  "data"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://pola.rs/",
+  "https://duckdb.org/",
+  "https://playwright.dev/",
+  "https://docs.astral.sh/uv/",
+  "https://modelcontextprotocol.io/"
+ ],
+ "investigation_queries": [
+  "Model Context Protocol MCP server",
+  "Polars DuckDB dataframe engine",
+  "Playwright headless browser automation",
+  "Rust Python fast package manager"
+ ]
+}

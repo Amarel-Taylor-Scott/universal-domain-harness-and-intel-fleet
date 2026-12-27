@@ -1,0 +1,20 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_28",
+  "pack_label": "Benchmark Creation, Evaluation Science, Anti-Contamination Splits, Benign Twins & Multimodal Verifier Suites",
+  "domains": ["benchmarks", "evals", "measurement", "testing", "verification", "ai"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/EleutherAI/lm-evaluation-harness",
+    "https://github.com/SWE-bench/SWE-bench",
+    "https://github.com/xlang-ai/OSWorld",
+    "https://github.com/UKGovernmentBEIS/inspect_ai",
+    "https://github.com/Amarel-Taylor-Scott/piu-bench-openinvestigator",
+    "https://github.com/Amarel-Taylor-Scott/lobby-bench"
+  ],
+  "investigation_queries": [
+    "benchmark contamination detection SHA-256 heldout split methodology",
+    "Inspect AI lm-eval-harness SWE-bench OSWorld deterministic grading",
+    "benign twin negative control adversarial benchmark false positive rate",
+    "3D game rendering physics simulation automated benchmark metrics"
+  ]
+}

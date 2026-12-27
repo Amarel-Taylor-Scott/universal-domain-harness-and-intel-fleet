@@ -1,0 +1,386 @@
+{
+  "schema_id": "universal.relation_lenses_grid.v1",
+  "generation": 1,
+  "created_at": "2026-12-26",
+  "description": "Declarative 8-lens relational exploration grid governing similar, systems, ideas, measurements, adjacent, tangential, opposite, and complementary discovery plus cross-domain bridges and architectural inversions.",
+  "lenses": [
+    {
+      "lens_id": "similar",
+      "label": "Similar & Homologs",
+      "edge_kind": "similar_to",
+      "description": "Direct equivalents, competing implementations, peer libraries, forks, and drop-in alternatives solving the same core problem.",
+      "query_suffixes": ["alternative", "equivalent", "comparison", "fork"],
+      "source_channels": ["local_rag", "local_inventory", "live_intel", "github_repos"],
+      "target_node_kinds": ["system", "tool", "repository", "fork", "harness", "code", "fact"]
+    },
+    {
+      "lens_id": "systems",
+      "label": "Concrete Systems & Runtimes",
+      "edge_kind": "implemented_by",
+      "description": "Runnable software systems, engines, protocols, harnesses, APIs, CLI tools, and production open-source codebases.",
+      "query_suffixes": ["engine", "framework", "runtime", "open source tool"],
+      "source_channels": ["local_rag", "local_inventory", "live_intel", "github_repos"],
+      "target_node_kinds": ["system", "tool", "repository", "harness", "engine", "spider"]
+    },
+    {
+      "lens_id": "ideas",
+      "label": "Ideas, Principles & Papers",
+      "edge_kind": "conceptualizes",
+      "description": "Underlying algorithms, mental models, architectural principles, RFCs, design theories, and peer-reviewed research papers.",
+      "query_suffixes": ["architecture", "algorithm", "design pattern", "theory"],
+      "source_channels": ["local_inventory", "local_rag", "live_intel", "openalex_papers", "wikipedia_concepts"],
+      "target_node_kinds": ["idea", "paper", "guide", "rule", "pattern", "bridge"]
+    },
+    {
+      "lens_id": "measurements",
+      "label": "Measurements, Benchmarks & Rubrics",
+      "edge_kind": "measured_by",
+      "description": "Quantitative metrics, evaluation harnesses, public datasets, SLAs, physical invariants, verification probes, and scoring rubrics.",
+      "query_suffixes": ["benchmark", "metrics", "evaluation", "measurement"],
+      "source_channels": ["local_rag", "local_inventory", "live_intel", "openalex_papers", "github_repos"],
+      "target_node_kinds": ["measurement", "verifier", "benchmark", "dataset", "metric"]
+    },
+    {
+      "lens_id": "adjacent",
+      "label": "Adjacent Workflows & Neighbors",
+      "edge_kind": "adjacent_to",
+      "description": "Immediate upstream inputs, downstream consumers, sibling subsystems, and integration surfaces one hop away.",
+      "query_suffixes": ["pipeline", "workflow", "integration", "exporter"],
+      "source_channels": ["local_inventory", "local_rag", "live_intel", "wikipedia_concepts"],
+      "target_node_kinds": ["engine", "pack", "spider", "system", "tool", "workflow", "asset"]
+    },
+    {
+      "lens_id": "tangential",
+      "label": "Tangential & Cross-Domain Bridges",
+      "edge_kind": "tangential_to",
+      "description": "Structurally isomorphic mechanisms from unrelated industries and sciences that solve an analogous mathematical or operational problem.",
+      "query_suffixes": ["analogy", "control theory", "systems biology", "operations research"],
+      "source_channels": ["cross_domain_bridges", "local_rag", "openalex_papers", "wikipedia_concepts"],
+      "target_node_kinds": ["bridge", "idea", "paper", "system"]
+    },
+    {
+      "lens_id": "opposite",
+      "label": "Opposites, Inversions & Contrarians",
+      "edge_kind": "opposite_of",
+      "description": "Direct architectural inversions, competing philosophies, trade-off opposites, counter-patterns, and adversarial stress tests.",
+      "query_suffixes": ["critique", "limitations", "alternative paradigm", "tradeoffs"],
+      "source_channels": ["inversion_pairs", "local_rag", "openalex_papers", "wikipedia_concepts"],
+      "target_node_kinds": ["inversion", "idea", "system", "critique"]
+    },
+    {
+      "lens_id": "complementary",
+      "label": "Complementary Force Multipliers",
+      "edge_kind": "complements",
+      "description": "Pairings, verification layers, monitoring substrates, and lineage upgrades that multiply reliability or output quality.",
+      "query_suffixes": ["verification", "monitoring", "plugin", "extension"],
+      "source_channels": ["local_rag", "local_inventory", "live_intel", "github_repos"],
+      "target_node_kinds": ["verifier", "tool", "system", "engine", "pack"]
+    }
+  ],
+  "cross_domain_bridges": [
+    {
+      "id": "bridge_spatial_indexing",
+      "trigger_terms": ["three", "3d", "webgl", "webgpu", "game", "scene", "mesh", "physics", "collision", "render", "shader"],
+      "title": "Spatial Hashing & BVH Isomorphism (Graphics <-> Robotics <-> Logistics <-> Vector Search)",
+      "from_domain": "Real-time 3D Graphics & Game Physics",
+      "to_domain": "Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases",
+      "mechanism": "Bounding Volume Hierarchies (BVH), octrees, and spatial hash grids accelerate ray-triangle intersection using the exact same space-partitioning principle used by autonomous robot obstacle avoidance, city-scale delivery dispatch, and approximate nearest-neighbor retrieval.",
+      "measurement_metric": "Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations",
+      "reference_url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy"
+    },
+    {
+      "id": "bridge_stage_lighting_pbr",
+      "trigger_terms": ["three", "3d", "webgl", "webgpu", "render", "lighting", "shader", "gltf", "cinema", "video", "visual"],
+      "title": "Theatrical & Architectural Photometry -> Real-Time PBR Lighting",
+      "from_domain": "Stage Cinematography & Building Photometry (IES Profiles)",
+      "to_domain": "WebGL/WebGPU PBR Scene Composition and Automated Visual QA",
+      "mechanism": "Three-point key/fill/rim lighting ratios, physical IES luminaire falloff curves, and Ansel Adams Zone System histogram spreads map directly to verifiable Shannon entropy, dynamic range, and ACES filmic tone-mapping gates.",
+      "measurement_metric": "Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS",
+      "reference_url": "https://en.wikipedia.org/wiki/Physically_based_rendering"
+    },
+    {
+      "id": "bridge_control_theory_autotuning",
+      "trigger_terms": ["agent", "harness", "spider", "queue", "grid", "auton", "rag", "benchmark", "eval", "simulation", "pacer"],
+      "title": "Closed-Loop Control Theory (PID / MPC) -> Self-Tuning Harnesses & Spider Fleets",
+      "from_domain": "Aerospace & Industrial Process Control Engineering",
+      "to_domain": "Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning",
+      "mechanism": "Treating submission throughput, retrieval weights, and retry budgets as bounded state variables with anti-windup clamping (ParameterBounds) prevents oscillation and runaway amplification just like flight controllers and chemical plant regulators.",
+      "measurement_metric": "Settling time, overshoot percent, steady-state error, and stability margin under burst load",
+      "reference_url": "https://en.wikipedia.org/wiki/Model_predictive_control"
+    },
+    {
+      "id": "bridge_immune_anomaly_screening",
+      "trigger_terms": ["audit", "anomaly", "foia", "benford", "fraud", "investigat", "duecare", "security", "injection", "ledger", "stock", "public"],
+      "title": "Adaptive Immune Negative Selection -> Statistical Anomaly & Integrity Auditing",
+      "from_domain": "Immunology & Signal Detection Theory (Neyman-Pearson)",
+      "to_domain": "Public Procurement Screening, Prompt-Injection Guards, and Financial Forensics",
+      "mechanism": "Distinguishing baseline self-distributions (Benford first-digit curves, normal vendor cadence) from non-self anomalies separates investigative triage signals from legal proof using explicit false-positive / false-negative ROC tradeoffs.",
+      "measurement_metric": "Benford MAD, Precision-Recall AUC, false-discovery rate, and citation coverage ratio",
+      "reference_url": "https://en.wikipedia.org/wiki/Receiver_operating_characteristic"
+    },
+    {
+      "id": "bridge_double_entry_determinism",
+      "trigger_terms": ["simulation", "physics", "ledger", "receipt", "deterministic", "benchmark", "eval", "ple", "audit", "verification"],
+      "title": "Double-Entry Accounting & Conservation Laws -> Deterministic Verification Receipts",
+      "from_domain": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics",
+      "to_domain": "Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers",
+      "mechanism": "Every state transition must conserve an invariant (debits equal credits; total Hamiltonian energy drift bounded; input SHA-256 matches output artifact SHA-256) so silent corruption becomes mathematically detectable.",
+      "measurement_metric": "Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual",
+      "reference_url": "https://en.wikipedia.org/wiki/Symplectic_integrator"
+    },
+    {
+      "id": "bridge_broadcast_newsroom_media",
+      "trigger_terms": ["video", "youtube", "clip", "faceless", "social", "audio", "motion", "caption", "media", "creator", "remotion"],
+      "title": "Broadcast Engineering (EBU R128 / SMPTE Safe Zones) -> Automated Short-Form Video Pipelines",
+      "from_domain": "Television Broadcast Engineering & Acoustic Mastering",
+      "to_domain": "Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing",
+      "mechanism": "Decades-old broadcast loudness standards (-14 LUFS integrated, -1 dBTP true peak) and television title-safe action zones directly prevent silent audio clipping and platform-UI caption overlap on vertical mobile feeds.",
+      "measurement_metric": "Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin",
+      "reference_url": "https://en.wikipedia.org/wiki/EBU_R_128"
+    },
+    {
+      "id": "bridge_library_science_rag",
+      "trigger_terms": ["rag", "graph", "search", "directory", "catalog", "knowledge", "intel", "memory", "wiki", "osint", "index"],
+      "title": "Faceted Library Classification (Ranganathan Colon Classification) -> Multi-Lens Knowledge Graphs",
+      "from_domain": "Library & Information Science (1933 Faceted Classification)",
+      "to_domain": "Hybrid FTS5 + Vector + Typed Graph Retrieval and Multi-Perspective Directories",
+      "mechanism": "Instead of forcing every artifact into one rigid folder hierarchy, faceted classification indexes each item along orthogonal relations (entity, mechanism, metric, context, contrast) so novel cross-cuts emerge dynamically.",
+      "measurement_metric": "Recall@K, Mean Reciprocal Rank (MRR), conflict surfacing rate, and stale-node supersession latency",
+      "reference_url": "https://en.wikipedia.org/wiki/Faceted_classification"
+    },
+    {
+      "id": "bridge_ecological_foraging_spiders",
+      "trigger_terms": ["spider", "crawl", "scrape", "directory", "osint", "fork", "scout", "search", "monitor"],
+      "title": "Optimal Foraging Theory (Information Foraging) -> Adaptive Multi-Stream Web Spiders",
+      "from_domain": "Behavioral Ecology & HCI Information Foraging Theory",
+      "to_domain": "Polite Multi-Stream Crawlers and Autonomous Demand-Driven Discovery Fleets",
+      "mechanism": "Just as organisms switch patches when marginal energy intake drops below travel cost, an autotuned spider fleet reallocates crawl budget toward high-acceptance sources and retires noisy patches based on marginal yield.",
+      "measurement_metric": "Checker acceptance rate (%), novel bits per 100 fetches, duplicate skip ratio, and bytes per verified fact",
+      "reference_url": "https://en.wikipedia.org/wiki/Information_foraging"
+    },
+    {
+      "id": "bridge_compiler_cad_game_ecs",
+      "trigger_terms": ["claude", "cad", "blender", "build123d", "openscad", "game", "bevy", "godot", "jolt", "bim", "ifc"],
+      "title": "Compiler AST & Constraint Solvers -> Code-First 3D CAD, OpenBIM & Data-Oriented Game ECS",
+      "from_domain": "Programming Language Compilers & SAT/SMT Constraint Solvers",
+      "to_domain": "LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds",
+      "mechanism": "Representing 3D geometry and game state as typed declarative graphs (instead of opaque mouse clicks or unstructured triangle soup) lets LLMs diff, parameterize, unit-test, and mathematically prove manifold geometry and collision reachability.",
+      "measurement_metric": "Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match",
+      "reference_url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry"
+    },
+    {
+      "id": "bridge_thermodynamics_grid_robotics",
+      "trigger_terms": ["energy", "battery", "solar", "nrel", "robotics", "genesis", "mujoco", "lerobot", "biotech", "clinical", "farm"],
+      "title": "Process Control & Digital Twins -> Physical AI Sim-to-Real, Battery Dispatch & Precision Ag",
+      "from_domain": "Chemical Process Control & Power Systems Engineering",
+      "to_domain": "Multi-Physics Robotics Training (Genesis/MuJoCo), Utility LFP Storage Arbitrage, and Precision Agriculture",
+      "mechanism": "Coupling high-speed physics/energy state-space simulators with empirical sensor feedback loops lets controllers test extreme failure regimes in milliseconds before actuating physical robots, inverters, or irrigation valves.",
+      "measurement_metric": "Sim-to-real transfer gap (%), round-trip energy efficiency (%), LCOE ($/MWh), and safety-constraint violation count",
+      "reference_url": "https://en.wikipedia.org/wiki/Digital_twin"
+    },
+    {
+      "id": "bridge_wavelet_compression_neural_shaders",
+      "trigger_terms": ["neural", "shader", "weight", "lora", "texture", "ntc", "slang", "adaptive", "world", "ttt", "game"],
+      "title": "Implicit Neural Fields & Fast-Weight Synaptic Plasticity -> Neural Shaders & Continuously Adaptive Engines",
+      "from_domain": "Signal Compression Theory & Synaptic Fast-Weight Neuroscience",
+      "to_domain": "NVIDIA NTC Texture Decoders, Weight-Space LoRA Material Sliders, and TTT Adaptive Game Directors",
+      "mechanism": "Storing high-frequency surface fields in tiny per-material MLP weights (instead of 4K pixel grids) mirrors biological fast-weight memory: tiny low-rank deltas (LoRA / TTT updates) continuously edit appearance, lighting, or enemy behavior in milliseconds without retraining or shipping gigabytes.",
+      "measurement_metric": "VRAM compression ratio vs BC7/ASTC, MLP eval time (ms/frame), PSNR/SSIM fidelity, and long-horizon drift error",
+      "reference_url": "https://en.wikipedia.org/wiki/Implicit_neural_representation"
+    },
+    {
+      "id": "bridge_print_poster_hierarchy_reels",
+      "trigger_terms": ["reel", "youtube", "thumbnail", "vs", "comparison", "video", "api", "rapidapi", "endpoint", "format"],
+      "title": "Swiss Editorial Grid & Airport Wayfinding -> 9:16 Reels Safe Zones & OpenAPI Endpoint Contracts",
+      "from_domain": "Typography Hierarchy, Signage Wayfinding, and Electrical Interface Standards",
+      "to_domain": "Mute-Readable 9:16 Split-Screen VS Reels, High-CTR Thumbnails, and Self-Describing OpenAPI / RapidAPI Catalogs",
+      "mechanism": "Both high-retention mobile video frames and machine-readable API catalogs win by eliminating ambiguity in under 300 milliseconds: strict spatial safe zones keep focal text off OS chrome, while OpenAPI schemas turn heterogeneous services into plug-and-play typed connectors.",
+      "measurement_metric": "3-second hold rate (%), safe-zone collision count (must be 0), thumbnail contrast ratio, and OpenAPI schema validity (%)",
+      "reference_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification"
+    }
+  ],
+  "inversion_pairs": [
+    {
+      "id": "inv_client_webgl_vs_pixel_streaming",
+      "trigger_terms": ["three", "webgl", "webgpu", "3d", "browser", "scene", "render", "shader"],
+      "dominant_paradigm": "Client-Side Real-Time WebGL/WebGPU Rasterization",
+      "opposite_paradigm": "Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+      "why_it_matters": "Client-side WebGL scales cheaply per viewer and works offline, whereas server-side path tracing wins photorealism on weak GPUs and pure 2D SVG/Canvas wins clarity, accessibility, and battery life when 3D depth adds no information.",
+      "when_opposite_wins": "Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison.",
+      "measurement_comparison": "First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer",
+      "reference_url": "https://en.wikipedia.org/wiki/Path_tracing"
+    },
+    {
+      "id": "inv_dense_neural_rag_vs_symbolic_graph",
+      "trigger_terms": ["rag", "vector", "embedding", "graph", "memory", "search", "llm", "knowledge", "intel"],
+      "dominant_paradigm": "Dense Neural Embedding RAG (Black-Box Cosine Similarity)",
+      "opposite_paradigm": "Deterministic Symbolic SQL + Exact Lexical Index + Explicit Conflict/Supersession Graph (Zero-LLM Retrieval)",
+      "why_it_matters": "Pure dense embeddings smoothly blur dates, numbers, negations, and contradictory facts; deterministic symbolic indexes plus explicit newer_than and disagrees_with edges preserve exact figures, auditability, and $0 inference cost.",
+      "when_opposite_wins": "Pricing tables, legal deadlines, statutory citations, code symbols, and compliance records where one wrong digit invalidates the answer.",
+      "measurement_comparison": "Exact numeric fidelity (%), contradiction detection rate, query latency (ms), and per-query compute cost ($)",
+      "reference_url": "https://en.wikipedia.org/wiki/Neuro-symbolic_AI"
+    },
+    {
+      "id": "inv_autonomy_vs_maker_checker_gates",
+      "trigger_terms": ["agent", "harness", "autonomous", "coding", "workflow", "ple", "fork", "mcp"],
+      "dominant_paradigm": "Unconstrained Free-Form Agent Autonomy (Single-Pass Prompting)",
+      "opposite_paradigm": "Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification",
+      "why_it_matters": "Open-ended single-pass agents drift, hallucinate completion, and break edge cases; rigid deterministic verification gates sacrifice speed on trivial drafts in exchange for verifiable, repeatable correctness.",
+      "when_opposite_wins": "Production deploys, financial/public-integrity audits, reproducible benchmarks, and multi-hour autonomous runs without human supervision.",
+      "measurement_comparison": "First-pass defect escape rate, headless probe pass rate (%), rollback frequency, and end-to-end wall-clock time",
+      "reference_url": "https://en.wikipedia.org/wiki/Design_by_contract"
+    },
+    {
+      "id": "inv_high_volume_clipping_vs_high_trust_craft",
+      "trigger_terms": ["youtube", "faceless", "clip", "social", "video", "creator", "media", "channel"],
+      "dominant_paradigm": "High-Volume Automated Clipping & Faceless Programmatic Output",
+      "opposite_paradigm": "Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+      "why_it_matters": "Automated high-cadence pipelines maximize distribution testing and topic discovery speed, while platform monetization policies increasingly penalize repetitive synthetic content in favor of original human editorial voice.",
+      "when_opposite_wins": "Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks.",
+      "measurement_comparison": "Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate",
+      "reference_url": "https://en.wikipedia.org/wiki/Attention_economy"
+    },
+    {
+      "id": "inv_real_time_sim_vs_closed_form_analytical",
+      "trigger_terms": ["simulation", "physics", "numeric", "solver", "fluid", "seismic", "gear", "mechanics"],
+      "dominant_paradigm": "Fine-Grained Time-Stepped Numerical Simulation (FEA / CFD / Particle Solvers)",
+      "opposite_paradigm": "Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models",
+      "why_it_matters": "Running dense numerical solvers without analytical sanity bounds hides discretization instabilities and wastes orders of magnitude of compute; closed-form approximations give instant bounds and unit-check references.",
+      "when_opposite_wins": "Early parameter sweeps, real-time interactive previews, safety-margin sanity checks, and embedded edge hardware.",
+      "measurement_comparison": "Relative error against exact analytical benchmark, compute FLOPs per sweep, and CFL numerical stability margin",
+      "reference_url": "https://en.wikipedia.org/wiki/Dimensional_analysis"
+    },
+    {
+      "id": "inv_continuous_scraping_vs_push_webhooks_and_feeds",
+      "trigger_terms": ["spider", "scrape", "crawl", "osint", "directory", "monitor", "search", "catalog", "public"],
+      "dominant_paradigm": "Active Pull-Based HTML Web Scraping & Browser Crawling",
+      "opposite_paradigm": "Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks",
+      "why_it_matters": "HTML scraping is brittle against markup churn and triggers rate limits; structured official bulk exports and syndicated feeds deliver higher completeness, cleaner licensing, and near-zero bandwidth waste.",
+      "when_opposite_wins": "Government registries (SEC EDGAR, USAspending, Federal Register, FOIA logs), GitHub releases, and scientific indexes (OpenAlex, Crossref).",
+      "measurement_comparison": "Schema breakage rate per quarter, bytes fetched per verified record, HTTP 429/403 refusal ratio, and data freshness lag",
+      "reference_url": "https://en.wikipedia.org/wiki/Open_data"
+    },
+    {
+      "id": "inv_blackbox_risk_score_vs_transparent_audit_trail",
+      "trigger_terms": ["audit", "anomaly", "foia", "public", "duecare", "stock", "investigat", "compliance", "records"],
+      "dominant_paradigm": "Proprietary Black-Box Risk Scoring & Opaque ML Classifiers",
+      "opposite_paradigm": "Transparent Rule-Based Public Audit Trails with Raw Source Citations and Explicit Lead Disclaimers",
+      "why_it_matters": "Opaque risk scores cannot withstand legal, journalistic, or regulatory scrutiny and invite false-accusation liability; transparent statistical screens tied to primary public records can be independently reproduced by anyone.",
+      "when_opposite_wins": "Public-interest journalism, FOIA litigation, compliance audits, and human-in-the-loop investigative triage.",
+      "measurement_comparison": "Independent reproducibility rate (%), primary-source citation coverage (%), and explainability audit score",
+      "reference_url": "https://en.wikipedia.org/wiki/Reproducibility"
+    },
+    {
+      "id": "inv_cloud_saas_vs_local_first_sqlite",
+      "trigger_terms": ["directory", "atlas", "vault", "local", "cloud", "database", "org", "brain", "sqlite"],
+      "dominant_paradigm": "Multi-Tenant Cloud SaaS Database with Always-Online API Dependency",
+      "opposite_paradigm": "Local-First Single-File SQLite WAL + Static HTML Export with Optional Sync",
+      "why_it_matters": "Cloud SaaS simplifies live multi-user collaboration, while local-first SQLite and static HTML directories guarantee zero recurring hosting cost, millisecond local reads, full privacy, and permanent archival durability.",
+      "when_opposite_wins": "Private research workspaces, blind benchmark firewalls (PLE), air-gapped audits, and zero-cost portable agent memory.",
+      "measurement_comparison": "P99 read latency (ms), monthly infrastructure burn ($), offline availability (%), and export portability",
+      "reference_url": "https://en.wikipedia.org/wiki/Local-first_software"
+    },
+    {
+      "id": "inv_neural_mesh_gen_vs_parametric_code_cad",
+      "trigger_terms": ["claude", "3d", "blender", "cad", "build123d", "openscad", "mesh", "bim", "splat", "game"],
+      "dominant_paradigm": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation",
+      "opposite_paradigm": "Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+      "why_it_matters": "Neural 3D generators produce organic silhouettes rapidly but suffer from non-manifold topology, melted dimensions, and uneditable meshes; parametric Code-CAD produces exact millimeter tolerances, clean git diffs, and instant mechanical iteration.",
+      "when_opposite_wins": "3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits.",
+      "measurement_comparison": "Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time",
+      "reference_url": "https://en.wikipedia.org/wiki/Parametric_design"
+    },
+    {
+      "id": "inv_monolithic_game_engine_vs_decoupled_ecs_middleware",
+      "trigger_terms": ["game", "godot", "bevy", "jolt", "rapier", "ink", "ldtk", "ecs", "physics", "engine"],
+      "dominant_paradigm": "Monolithic Batteries-Included GUI Game Engine (Tightly Coupled Editor & Runtime)",
+      "opposite_paradigm": "Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON)",
+      "why_it_matters": "Visual scene-tree editors maximize solo-artist prototyping velocity, whereas decoupled code-first ECS stacks with JSON-backed level and narrative formats maximize simulation throughput, deterministic testing, and LLM code-generation reliability.",
+      "when_opposite_wins": "Dense simulation games (100k+ entities), deterministic multiplayer/replay verification, and AI-assisted code-driven studio pipelines.",
+      "measurement_comparison": "Entity update throughput (entities/ms), Wasm payload size (MB), cold build time (s), and automated test coverage (%)",
+      "reference_url": "https://en.wikipedia.org/wiki/Entity_component_system"
+    },
+    {
+      "id": "inv_static_bitmap_textures_vs_weight_space_neural_shaders",
+      "trigger_terms": ["neural", "shader", "weight", "lora", "texture", "ntc", "slang", "adaptive", "world", "ttt"],
+      "dominant_paradigm": "Static Baked 4K/8K BC7 Bitmap Texture Atlases & Frozen Game Logic",
+      "opposite_paradigm": "Neural Shaders (NTC / SIREN MLPs), LoRA Weight-Space Texture Editing & Continuously Adaptive TTT Game Engines",
+      "why_it_matters": "Static bitmaps eat 50-70% of VRAM and cannot morph physically without shipping new assets, whereas neural decoders cut VRAM 80-90% and tiny LoRA/TTT weight deltas adapt materials and world dynamics continuously at runtime.",
+      "when_opposite_wins": "Memory-constrained 4K PBR scenes, dynamic weathering/aging materials, compact UGC mods, and player-adaptive procedural worlds.",
+      "measurement_comparison": "VRAM footprint (MB), shader eval latency (ms), PSNR/SSIM vs uncompressed ground truth, and adaptation stability over 10k frames",
+      "reference_url": "https://en.wikipedia.org/wiki/Neural_radiance_field"
+    },
+    {
+      "id": "inv_ad_hoc_scrapers_vs_standardized_openapi_hubs",
+      "trigger_terms": ["api", "rapidapi", "openapi", "endpoint", "reel", "youtube", "thumbnail", "format", "video"],
+      "dominant_paradigm": "Brittle Per-Site Scraping & Ad-Hoc Hand-Timed Video Edits",
+      "opposite_paradigm": "Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints",
+      "why_it_matters": "Ad-hoc integrations and unmeasured video layouts silently break on UI or schema changes; machine-readable OpenAPI catalogs and declarative beat/safe-zone grids make both data acquisition and video assembly deterministic and testable.",
+      "when_opposite_wins": "Multi-channel creator factories, automated comparison reels, and agents calling dozens of external gaming/media/finance endpoints.",
+      "measurement_comparison": "Endpoint schema drift rate, API cost per 1k calls, safe-zone collision count, and 3-second viewer hold rate",
+      "reference_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification"
+    }
+  ],
+  "default_atlas_seeds": [
+    {
+      "slug": "threejs_webgpu_3d_rendering",
+      "topic": "Three.js WebGPU 3D rendering and PBR pipelines",
+      "category": "Graphics & 3D"
+    },
+    {
+      "slug": "claude_3d_building_mcp_cad",
+      "topic": "Claude 3D building Blender MCP build123d CadQuery OpenSCAD and Gaussian Splatting",
+      "category": "AI 3D Building"
+    },
+    {
+      "slug": "video_game_design_open_engines",
+      "topic": "Video game design Godot Jolt Physics Bevy ECS Rapier Ink narrative and LDtk",
+      "category": "Video Game Design"
+    },
+    {
+      "slug": "neural_shaders_weight_space_adaptive_engines",
+      "topic": "Neural shaders NVIDIA NTC Slang weight space LoRA textures and continuously adaptive TTT AI game engines",
+      "category": "Neural Shaders & Adaptive AI Games"
+    },
+    {
+      "slug": "physical_ai_robotics_simulation",
+      "topic": "Physical AI robotics simulation Genesis MuJoCo Menagerie LeRobot and PyLabRobot",
+      "category": "Robotics & Physical AI"
+    },
+    {
+      "slug": "energy_biotech_bim_agtech_initiatives",
+      "topic": "NREL ATB energy storage ClinicalTrials v2 Bonsai IfcOpenShell OpenBIM and farmOS",
+      "category": "Frontier Industries"
+    },
+    {
+      "slug": "public_api_hubs_rapidapi_openapi",
+      "topic": "APIs.guru OpenAPI directory RapidAPI hub gaming media and AI REST endpoints",
+      "category": "APIs & Endpoints"
+    },
+    {
+      "slug": "reels_youtube_vs_comparison_video_formats",
+      "topic": "9:16 Reels VS split screen comparison cards YouTube thumbnails safe zones and Remotion FFmpeg video formats",
+      "category": "Video Formats & Creator Systems"
+    },
+    {
+      "slug": "autonomous_agent_harnesses",
+      "topic": "Autonomous coding agent harnesses MCP and verification loops",
+      "category": "Agent Systems"
+    },
+    {
+      "slug": "hybrid_rag_typed_knowledge_graphs",
+      "topic": "Hybrid FTS5 vector search and typed knowledge graphs",
+      "category": "Search & Memory"
+    },
+    {
+      "slug": "deterministic_simulation_and_benchmarks",
+      "topic": "Deterministic physics simulation and reproducible evaluation benchmarks",
+      "category": "Simulation & Measurement"
+    },
+    {
+      "slug": "public_records_and_statistical_auditing",
+      "topic": "Public records FOIA transparency and statistical anomaly auditing",
+      "category": "Public Integrity & Audits"
+    }
+  ]
+}

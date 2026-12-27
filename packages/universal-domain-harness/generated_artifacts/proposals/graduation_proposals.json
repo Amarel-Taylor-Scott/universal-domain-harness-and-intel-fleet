@@ -1,0 +1,116 @@
+{
+ "schema_id": "universal.queue_graduation_proposals.v1",
+ "generated_at": "2026-12-27T04:51:50Z",
+ "provenance_tag": "recorded",
+ "proposals_count": 12,
+ "proposals": [
+  {
+   "job_id": 21,
+   "job_kind": "integrate_local_project",
+   "label": "canvas2d-loop-kit",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 22,
+   "job_kind": "integrate_local_project",
+   "label": "caption-geometry-engine",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 23,
+   "job_kind": "integrate_local_project",
+   "label": "case-binder-engine",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 24,
+   "job_kind": "integrate_local_project",
+   "label": "claim-consistency-auditor",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 25,
+   "job_kind": "integrate_local_project",
+   "label": "cloud-ask",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 26,
+   "job_kind": "integrate_local_project",
+   "label": "cloud-drive-atlas",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 27,
+   "job_kind": "integrate_local_project",
+   "label": "colab-24d-massive-arena",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 28,
+   "job_kind": "integrate_local_project",
+   "label": "colab-nano-ensemble-arena",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 29,
+   "job_kind": "integrate_local_project",
+   "label": "colab-whitebox-scaling",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 30,
+   "job_kind": "integrate_local_project",
+   "label": "content-remix-studio",
+   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
+   "priority": 1.0,
+   "url": "",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 35,
+   "job_kind": "integrate_directory_entry",
+   "label": "Context Loss & Preloading",
+   "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
+   "priority": 1.0,
+   "url": "https://medium.com/@mattdesl/non-intrusive-webgl-cebd176c281d#.gyc6h9mr5",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 36,
+   "job_kind": "integrate_directory_entry",
+   "label": "WebGL Off the Main Thread",
+   "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
+   "priority": 1.0,
+   "url": "https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/",
+   "provenance_tag": "recorded"
+  }
+ ]
+}

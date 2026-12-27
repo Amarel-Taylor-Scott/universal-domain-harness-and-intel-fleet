@@ -1,0 +1,19 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_31",
+  "pack_label": "Formal Verification, Theorem Provers, SMT Solvers & Proof-Carrying Code Execution",
+  "domains": ["formal-verification", "proofs", "smt", "rust", "compilers", "ai"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/leanprover/lean4",
+    "https://github.com/verus-lang/verus",
+    "https://github.com/model-checking/kani",
+    "https://github.com/Z3Prover/z3",
+    "https://github.com/tlaplus/tlaplus",
+    "https://github.com/moonbitlang/moonbit-docs"
+  ],
+  "investigation_queries": [
+    "Lean 4 Verus Rust formal verification theorem prover AI synthesis",
+    "Kani model checker Z3 SMT constraint solver software invariants",
+    "proof carrying code automated mathematical proof benchmark"
+  ]
+}

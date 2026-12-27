@@ -1,0 +1,22 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_03",
+ "pack_label": "Restaurants, Hospitality, and Local Retail",
+ "domains": [
+  "restaurants",
+  "retail",
+  "hospitality"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://pos.toasttab.com/pricing",
+  "https://squareup.com/us/en/point-of-sale/restaurants/pricing",
+  "https://www.shopify.com/pricing",
+  "https://www.clover.com/pricing"
+ ],
+ "investigation_queries": [
+  "restaurant POS pricing fees",
+  "FDA food safety recall",
+  "tip credit minimum wage rule",
+  "CPSC consumer product recall"
+ ]
+}

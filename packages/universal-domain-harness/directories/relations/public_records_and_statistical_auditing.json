@@ -1,0 +1,370 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:08:39Z",
+ "seed_topic": "Public records FOIA transparency and statistical anomaly auditing",
+ "slug": "public_records_and_statistical_auditing",
+ "category": "Public Integrity & Audits",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 26,
+ "nodes_persisted": 26,
+ "edges_persisted": 26,
+ "graph_stats": {
+  "nodes": 368,
+  "edges": 621,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-foia",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenFOIA Public Records Harness",
+    "kind": "harness",
+    "summary": "Dedicated public-records and government transparency harness for drafting narrowly scoped federal FOIA (5 U.S.C. 552) and state open-records requests, fee waivers, and statutory deadline tracking.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-foia/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-anomaly-audit",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenAnomalyAudit Harness",
+    "kind": "harness",
+    "summary": "Deterministic statistical and accounting anomaly screening harness over public contracts, grants, checkbooks, and ledgers using Benford's Law, split-threshold clustering, and duplicate detection.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-anomaly-audit/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:teleion-harness",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "TeleionLabs Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/teleion-harness/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-investigator",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenInvestigator Harness",
+    "kind": "harness",
+    "summary": "Multi-record evidence synthesis, temporal supersession, claim consistency, and calibrated OPSEC non-over-halt investigation harness.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-investigator/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-duecare",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenDueCare Harness",
+    "kind": "harness",
+    "summary": "DueCare adapter, evidence-review, and harm-flag audit harness compatible with duecare-eval-public (jev-typed, chat-messages, jsonl-batch).",
+    "source_url": "file://packages/universal-domain-harness/exports/open-duecare/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-migrant-labor",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMigrantLabor Harness",
+    "kind": "harness",
+    "summary": "Public-record migrant work, recruitment fee, and labor-compliance investigation harness cross-linking DOL OFLC, WHD, OSHA, and CBP public disclosures.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-migrant-labor/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "harness:open-osint-harvester",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "OpenOSINTHarvester Harness",
+    "kind": "harness",
+    "summary": "Compliant, transparent multi-engine OSINT research and scraping harness combining 133 public search engines, /llms.txt, sitemap.xml, JSON-LD, and local hybrid RAG+graph indexing.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-osint-harvester/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:open_meteo_weather_and_climate_api",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Open-Meteo Weather and Climate API",
+    "kind": "engine",
+    "summary": "Public geophysical data index (catalog_only, json) covering simulation, trades, agriculture, construction.",
+    "source_url": "https://api.open-meteo.com/v1/forecast",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:zenodo_records_search",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Zenodo records search",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering datasets, papers, doi.",
+    "source_url": "https://zenodo.org/api/records",
+    "channel": "local_rag",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   }
+  ],
+  "ideas": [],
+  "measurements": [
+   {
+    "id": "probe:public_records_request_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Public Records Request Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'public_records_request_probe' for automated benchmark evaluation (Dedicated public-records and government transparency harness for drafting narrowly scoped federal FOIA (5 U.S.C. 552) and state open-records requests, fee waivers, and statutory deadline tracking.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:statistical_anomaly_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Statistical Anomaly Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'statistical_anomaly_probe' for automated benchmark evaluation (Deterministic statistical and accounting anomaly screening harness over public contracts, grants, checkbooks, and ledgers using Benford's Law, split-threshold clustering, and duplicate detection.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:evidence_integrity_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Evidence Integrity Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'evidence_integrity_probe' for automated benchmark evaluation (DueCare adapter, evidence-review, and harm-flag audit harness compatible with duecare-eval-public (jev-typed, chat-messages, jsonl-batch).).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "metric_axis:min_foia_word_count",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: min_foia_word_count",
+    "kind": "metric",
+    "summary": "Bounded integer_range evaluation metric and measurement threshold: low=25, active=45, high=300.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "spider:stream_11_ecosystem_integrator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 11 Ecosystem Integrator",
+    "kind": "spider",
+    "summary": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:github_issue_and_pull_request_search",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "GitHub issue and pull request search",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering github, code, rest, search.",
+    "source_url": "https://api.github.com/search/issues",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:wikidata_search_and_query_service",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Wikidata search and query service",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering knowledge graph, sparql, facts.",
+    "source_url": "https://query.wikidata.org/sparql",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:three_js_official_website_and_showcase",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Three.js Official Website and Showcase",
+    "kind": "engine",
+    "summary": "Public 3d website index (catalog_only, html) covering 3d, webgl, webgpu, rendering.",
+    "source_url": "https://threejs.org/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_immune_anomaly_screening",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Adaptive Immune Negative Selection -> Statistical Anomaly & Integrity Auditing",
+    "kind": "bridge",
+    "summary": "Immunology & Signal Detection Theory (Neyman-Pearson) -> Public Procurement Screening, Prompt-Injection Guards, and Financial Forensics: Distinguishing baseline self-distributions (Benford first-digit curves, normal vendor cadence) from non-self anomalies separates investigative triage signals from legal proof using explicit false-positive / false-negative ROC tradeoffs. Measurement: Benford MAD, Precision-Recall AUC, false-discovery rate, and citation coverage ratio.",
+    "source_url": "https://en.wikipedia.org/wiki/Receiver_operating_characteristic",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Immunology & Signal Detection Theory (Neyman-Pearson)",
+     "to_domain": "Public Procurement Screening, Prompt-Injection Guards, and Financial Forensics",
+     "measurement_metric": "Benford MAD, Precision-Recall AUC, false-discovery rate, and citation coverage ratio"
+    }
+   },
+   {
+    "id": "bridge:bridge_double_entry_determinism",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Double-Entry Accounting & Conservation Laws -> Deterministic Verification Receipts",
+    "kind": "bridge",
+    "summary": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics -> Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers: Every state transition must conserve an invariant (debits equal credits; total Hamiltonian energy drift bounded; input SHA-256 matches output artifact SHA-256) so silent corruption becomes mathematically detectable. Measurement: Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual.",
+    "source_url": "https://en.wikipedia.org/wiki/Symplectic_integrator",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics",
+     "to_domain": "Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers",
+     "measurement_metric": "Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual"
+    }
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_blackbox_risk_score_vs_transparent_audit_trail",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Proprietary Black-Box Risk Scoring & Opaque ML Classifiers vs. Transparent Rule-Based Public Audit Trails with Raw Source Citations and Explicit Lead Disclaimers",
+    "kind": "inversion",
+    "summary": "Opposite: Transparent Rule-Based Public Audit Trails with Raw Source Citations and Explicit Lead Disclaimers. Why: Opaque risk scores cannot withstand legal, journalistic, or regulatory scrutiny and invite false-accusation liability; transparent statistical screens tied to primary public records can be independently reproduced by anyone. Wins when: Public-interest journalism, FOIA litigation, compliance audits, and human-in-the-loop investigative triage. Compare via: Independent reproducibility rate (%), primary-source citation coverage (%), and explainability audit score.",
+    "source_url": "https://en.wikipedia.org/wiki/Reproducibility",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Proprietary Black-Box Risk Scoring & Opaque ML Classifiers",
+     "opposite_paradigm": "Transparent Rule-Based Public Audit Trails with Raw Source Citations and Explicit Lead Disclaimers",
+     "when_opposite_wins": "Public-interest journalism, FOIA litigation, compliance audits, and human-in-the-loop investigative triage.",
+     "measurement_comparison": "Independent reproducibility rate (%), primary-source citation coverage (%), and explainability audit score"
+    }
+   },
+   {
+    "id": "inversion:inv_continuous_scraping_vs_push_webhooks_and_feeds",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Active Pull-Based HTML Web Scraping & Browser Crawling vs. Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks",
+    "kind": "inversion",
+    "summary": "Opposite: Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks. Why: HTML scraping is brittle against markup churn and triggers rate limits; structured official bulk exports and syndicated feeds deliver higher completeness, cleaner licensing, and near-zero bandwidth waste. Wins when: Government registries (SEC EDGAR, USAspending, Federal Register, FOIA logs), GitHub releases, and scientific indexes (OpenAlex, Crossref). Compare via: Schema breakage rate per quarter, bytes fetched per verified record, HTTP 429/403 refusal ratio, and data freshness lag.",
+    "source_url": "https://en.wikipedia.org/wiki/Open_data",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Active Pull-Based HTML Web Scraping & Browser Crawling",
+     "opposite_paradigm": "Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks",
+     "when_opposite_wins": "Government registries (SEC EDGAR, USAspending, Federal Register, FOIA logs), GitHub releases, and scientific indexes (OpenAlex, Crossref).",
+     "measurement_comparison": "Schema breakage rate per quarter, bytes fetched per verified record, HTTP 429/403 refusal ratio, and data freshness lag"
+    }
+   }
+  ],
+  "complementary": [
+   {
+    "id": "engine:gitlab_public_projects_search_api",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "GitLab Public Projects Search API",
+    "kind": "engine",
+    "summary": "",
+    "source_url": "",
+    "channel": "local_rag",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "repo:palaseus/public-notices",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "palaseus/public-notices (1 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "A public archive of administrative records, legal filings, correspondence, and notices, with SHA-256 document hashes and OpenTimestamps proofs for record preservation and integrity verification. Language: HTML. License: NOASSERTION.",
+    "source_url": "https://github.com/palaseus/public-notices",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ]
+ }
+}

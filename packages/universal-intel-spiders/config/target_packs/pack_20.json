@@ -1,0 +1,20 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_20",
+  "pack_label": "Video Game Design, Open Engines (Godot, Bevy, Defold), Physics (Jolt, Rapier), Narrative (Ink) & Level Design (LDtk, Recast)",
+  "domains": ["games", "ecs", "physics", "narrative", "level-design", "3d", "2d"],
+  "browser_and_sitemap_urls": [
+    "https://godotengine.org/",
+    "https://bevyengine.org/",
+    "https://rapier.rs/",
+    "https://ldtk.io/",
+    "https://www.inklestudios.com/ink/",
+    "https://defold.com/"
+  ],
+  "investigation_queries": [
+    "Godot 4 Jolt Physics 3D default backend GDExtension",
+    "Bevy Rust ECS Solari path tracer Feathers UI",
+    "Rapier deterministic physics WebAssembly SIMD",
+    "Inkle Ink branching narrative JSON LDtk level editor Recast navmesh"
+  ]
+}

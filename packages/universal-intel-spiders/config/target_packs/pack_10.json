@@ -1,0 +1,22 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_10",
+ "pack_label": "Simulations, Digital Twins, and Scientific Data",
+ "domains": [
+  "simulation",
+  "science",
+  "data"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://mujoco.org/",
+  "https://docs.taichi-lang.org/",
+  "https://mesa.readthedocs.io/",
+  "https://openmm.org/"
+ ],
+ "investigation_queries": [
+  "physics engine rigid body simulation",
+  "agent based modeling Python Mesa",
+  "fluid simulation WebGL2 shader",
+  "USGS seismic geophysical dataset"
+ ]
+}

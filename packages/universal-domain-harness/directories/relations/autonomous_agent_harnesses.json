@@ -1,0 +1,418 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:08:17Z",
+ "seed_topic": "Autonomous coding agent harnesses MCP and verification loops",
+ "slug": "autonomous_agent_harnesses",
+ "category": "Agent Systems",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 30,
+ "nodes_persisted": 30,
+ "edges_persisted": 30,
+ "graph_stats": {
+  "nodes": 365,
+  "edges": 614,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-harness-fork-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenHarnessForkScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-claude-3d-builder",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenClaude3DBuilder Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first AI 3D construction harness spanning Blender MCP, parametric Code-CAD (build123d, CadQuery, OpenSCAD), OpenBIM (IfcOpenShell/Bonsai), Gaussian Splatting (SuperSplat), and interactive Three.js/WebGPU browser viewers with headless mesh + visual verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-claude-3d-builder/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:teleion-harness",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "TeleionLabs Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/teleion-harness/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-procforge",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenProceduralForge Harness",
+    "kind": "harness",
+    "summary": "Grid-governed procedural 2D/3D sandbox, surface/PBR generator, and 2-bone IK animation harness with headless deterministic kernels and visual verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-procforge/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-benchmark-arena",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenBenchmarkArena Harness",
+    "kind": "harness",
+    "summary": "Head-to-head A/B/N shootout harness comparing custom harnesses, forks, models, and NodeGrid generations with exact input hashes, latency/cost receipts, and zero contamination.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-benchmark-arena/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-robotics-physical-ai",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenRoboticsPhysicalAI Harness",
+    "kind": "harness",
+    "summary": "Physical AI, multi-physics robotics simulation, and wet-lab automation harness (Genesis, MuJoCo MJX/Menagerie, HuggingFace LeRobot, ROS 2, PyLabRobot) enforcing empirical actuator/mass bounds, conservation invariants, and deterministic sim-to-real verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-robotics-physical-ai/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "spider:stream_12_harness_fork_scout",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Stream 12 Harness Fork Scout",
+    "kind": "spider",
+    "summary": "Scans open-source agent harnesses, coding CLIs, MCP toolkits, and their active diverged SPDX forks, submits verified fork intelligence with built_on edges, and enqueues discoveries into the durable queue.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-energy-climate-sim",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "OpenEnergyClimateSim Harness",
+    "kind": "harness",
+    "summary": "Empirical energy grid, solar/LFP battery storage, microgrid, and climate modeling harness backed by NREL ATB, EIA Open Data, OpenEMS, and Open-Meteo irradiance feeds with conservation and sensitivity verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-energy-climate-sim/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:epicsagas/epic-harness",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "epicsagas/epic-harness (23 stars, Apache-2.0)",
+    "kind": "repository",
+    "summary": "Multi-tool AI agent harness , 22 skills, self-evolving engine, unified memory, autonomous spec-to-PR pipeline. Works with Claude Code, Codex, Cursor, OpenCode, and Cline. Language: Rust. License: Apache-2.0.",
+    "source_url": "https://github.com/epicsagas/epic-harness",
+    "channel": "local_rag",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "repo:tr4m0ryp/shor",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "tr4m0ryp/shor (16 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "Autonomous web-app pentest engine , a multi-agent pipeline wielding 30+ offensive-security tools as skills, PoC-validated findings. Built on Anthropic's defending-code harness + Building Effective Agents. Language: TypeScript. License: NOASSERTION.",
+    "source_url": "https://github.com/tr4m0ryp/shor",
+    "channel": "local_rag",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "repo:plevantem/ui-reverse-engineer",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "PlevanTem/ui-reverse-engineer (3 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "From URL to Code, Through Verifiable Self-Iteration. An environment-driven agent harness that reconstructs complex interactive websites through autonomous generation, multimodal evaluation, and iterative refinement. Traceable, measurable, and reproducible. Language: JavaScript. License: NOASSERTION.",
+    "source_url": "https://github.com/PlevanTem/ui-reverse-engineer",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [],
+  "measurements": [
+   {
+    "id": "probe:harness_fork_audit_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Harness Fork Audit Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'harness_fork_audit_probe' for automated benchmark evaluation (Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:state_graph_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "State Graph Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:mesh_asset_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Mesh Asset Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'mesh_asset_probe' for automated benchmark evaluation (3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "spider:stream_11_ecosystem_integrator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 11 Ecosystem Integrator",
+    "kind": "spider",
+    "summary": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_10_grid_autotuner",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 10 Grid Autotuner",
+    "kind": "spider",
+    "summary": "Closed-loop autonomous governor that analyzes /mine.json live acceptance rates, refusal feedback, host cooldowns, and demand seeds to tune spider_fleet_grid.json safely within ParameterBounds.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_13_directory_and_catalog_spider",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 13 Directory And Catalog Spider",
+    "kind": "spider",
+    "summary": "Indexes official Three.js examples/files.json, Khronos glTF-Sample-Assets model-index.json, Three.js/Babylon/Godot Discourse JSON forums, Sketchfab CC0 3D models, and curated Awesome WebGL/Creative-Coding/Godot/MagicTools directories.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:open_meteo_weather_and_climate_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Open-Meteo Weather and Climate API",
+    "kind": "engine",
+    "summary": "Public geophysical data index (catalog_only, json) covering simulation, trades, agriculture, construction.",
+    "source_url": "https://api.open-meteo.com/v1/forecast",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:github_issue_and_pull_request_search",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "GitHub issue and pull request search",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering github, code, rest, search.",
+    "source_url": "https://api.github.com/search/issues",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_control_theory_autotuning",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Closed-Loop Control Theory (PID / MPC) -> Self-Tuning Harnesses & Spider Fleets",
+    "kind": "bridge",
+    "summary": "Aerospace & Industrial Process Control Engineering -> Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning: Treating submission throughput, retrieval weights, and retry budgets as bounded state variables with anti-windup clamping (ParameterBounds) prevents oscillation and runaway amplification just like flight controllers and chemical plant regulators. Measurement: Settling time, overshoot percent, steady-state error, and stability margin under burst load.",
+    "source_url": "https://en.wikipedia.org/wiki/Model_predictive_control",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Aerospace & Industrial Process Control Engineering",
+     "to_domain": "Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning",
+     "measurement_metric": "Settling time, overshoot percent, steady-state error, and stability margin under burst load"
+    }
+   },
+   {
+    "id": "bridge:bridge_double_entry_determinism",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Double-Entry Accounting & Conservation Laws -> Deterministic Verification Receipts",
+    "kind": "bridge",
+    "summary": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics -> Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers: Every state transition must conserve an invariant (debits equal credits; total Hamiltonian energy drift bounded; input SHA-256 matches output artifact SHA-256) so silent corruption becomes mathematically detectable. Measurement: Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual.",
+    "source_url": "https://en.wikipedia.org/wiki/Symplectic_integrator",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics",
+     "to_domain": "Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers",
+     "measurement_metric": "Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual"
+    }
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_autonomy_vs_maker_checker_gates",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Unconstrained Free-Form Agent Autonomy (Single-Pass Prompting) vs. Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification",
+    "kind": "inversion",
+    "summary": "Opposite: Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification. Why: Open-ended single-pass agents drift, hallucinate completion, and break edge cases; rigid deterministic verification gates sacrifice speed on trivial drafts in exchange for verifiable, repeatable correctness. Wins when: Production deploys, financial/public-integrity audits, reproducible benchmarks, and multi-hour autonomous runs without human supervision. Compare via: First-pass defect escape rate, headless probe pass rate (%), rollback frequency, and end-to-end wall-clock time.",
+    "source_url": "https://en.wikipedia.org/wiki/Design_by_contract",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Unconstrained Free-Form Agent Autonomy (Single-Pass Prompting)",
+     "opposite_paradigm": "Strict Deterministic Contract-First State Machine with Independent Headless Maker != Checker Verification",
+     "when_opposite_wins": "Production deploys, financial/public-integrity audits, reproducible benchmarks, and multi-hour autonomous runs without human supervision.",
+     "measurement_comparison": "First-pass defect escape rate, headless probe pass rate (%), rollback frequency, and end-to-end wall-clock time"
+    }
+   },
+   {
+    "id": "inversion:inv_client_webgl_vs_pixel_streaming",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Client-Side Real-Time WebGL/WebGPU Rasterization vs. Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+    "kind": "inversion",
+    "summary": "Opposite: Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection). Why: Client-side WebGL scales cheaply per viewer and works offline, whereas server-side path tracing wins photorealism on weak GPUs and pure 2D SVG/Canvas wins clarity, accessibility, and battery life when 3D depth adds no information. Wins when: Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison. Compare via: First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer.",
+    "source_url": "https://en.wikipedia.org/wiki/Path_tracing",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 70,
+    "extra": {
+     "dominant_paradigm": "Client-Side Real-Time WebGL/WebGPU Rasterization",
+     "opposite_paradigm": "Server-Side Offline Path Tracing / Cloud Pixel Streaming (or 2D Vector/SVG Projection)",
+     "when_opposite_wins": "Photorealistic CAD visualization on thin mobile clients, or data-dense dashboards where 3D perspective distorts value comparison.",
+     "measurement_comparison": "First-frame latency (ms), GPU wattage, polygon budget vs WebRTC bitrate (Mbps) and server cost per concurrent viewer"
+    }
+   }
+  ],
+  "complementary": [
+   {
+    "id": "repo:inclusionai/ling-harness",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "inclusionAI/Ling-Harness (81 stars, MIT)",
+    "kind": "repository",
+    "summary": "Long-horizon terminal coding agent harness built on pi: deterministic output guards, compaction fidelity, and verification loops for hours-long autonomous coding tasks. Language: TypeScript. License: MIT.",
+    "source_url": "https://github.com/inclusionAI/Ling-Harness",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:sruja-ai/sruja-agent",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "sruja-ai/sruja-agent (25 stars, Apache-2.0)",
+    "kind": "repository",
+    "summary": "A CLI-first autonomous coding agent where the actor never grades itself. Every edit is grounded in your repo's real topology and verified by an independent deterministic grader (drift, lint, verify-task, intent) before it ships. Closed-loop: comprehend \u2192 plan \u2192 execute \u2192 critique \u2192 replan. Also a passive MCP harness. Language: Rust. License: Apache-2.0.",
+    "source_url": "https://github.com/sruja-ai/sruja-agent",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:konstantinegorenko/localexecute",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "KonstantinEgorenko/LocalExecute (4 stars, Apache-2.0)",
+    "kind": "repository",
+    "summary": "Experimental local-first autonomous agent harness for coding tasks, deterministic verification, and durable execution. Language: Python. License: Apache-2.0.",
+    "source_url": "https://github.com/KonstantinEgorenko/LocalExecute",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ]
+ }
+}

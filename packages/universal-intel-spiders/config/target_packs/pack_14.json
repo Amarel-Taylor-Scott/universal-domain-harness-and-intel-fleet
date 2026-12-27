@@ -1,0 +1,16 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_14",
+  "pack_label": "Federal FOIA, State Open Records, and Government Reading Rooms",
+  "domains": ["procurement", "compliance", "legal", "grants"],
+  "browser_and_sitemap_urls": [
+    "https://www.foia.gov/",
+    "https://api.usaspending.gov/"
+  ],
+  "investigation_queries": [
+    "FOIA 5 U.S.C. 552 statutory response deadline",
+    "Federal Register agency FOIA regulation",
+    "USAspending federal procurement contract data",
+    "Data.gov public records open dataset"
+  ]
+}

@@ -1,0 +1,382 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:08:24Z",
+ "seed_topic": "Hybrid FTS5 vector search and typed knowledge graphs",
+ "slug": "hybrid_rag_typed_knowledge_graphs",
+ "category": "Search & Memory",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 27,
+ "nodes_persisted": 27,
+ "edges_persisted": 27,
+ "graph_stats": {
+  "nodes": 368,
+  "edges": 617,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-osint-harvester",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenOSINTHarvester Harness",
+    "kind": "harness",
+    "summary": "Compliant, transparent multi-engine OSINT research and scraping harness combining 133 public search engines, /llms.txt, sitemap.xml, JSON-LD, and local hybrid RAG+graph indexing.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-osint-harvester/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-harness-fork-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenHarnessForkScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-duecare",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenDueCare Harness",
+    "kind": "harness",
+    "summary": "DueCare adapter, evidence-review, and harm-flag audit harness compatible with duecare-eval-public (jev-typed, chat-messages, jsonl-batch).",
+    "source_url": "file://packages/universal-domain-harness/exports/open-duecare/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-relation-atlas",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenRelationAtlas Directory & Lateral Explorer Harness",
+    "kind": "harness",
+    "summary": "Multi-perspective directory builder and lateral discovery harness that maps any topic across 8 explicit relational lenses (similar, systems, ideas, measurements, adjacent, tangential, opposite, complementary), persists typed graph edges, and generates browsable Markdown, JSON, and HTML directories.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-relation-atlas/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "bit:b_b02121289a90cd192d3c",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "Cloudflare Vectorize vector database pricing and dimensions",
+    "kind": "fact",
+    "summary": "Verified fleet submission (shown, score 92) via stream_01_static_pricing_diff.",
+    "source_url": "https://developers.cloudflare.com/vectorize/platform/pricing/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 92
+   },
+   {
+    "id": "bit:b_46259b85d07a1c57a109",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+    "kind": "fact",
+    "summary": "Verified fleet submission (shown, score 75) via stream_09_federated_search_investigator.",
+    "source_url": "https://www.federalregister.gov/api/v1/documents/2026-25225.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 75
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:wikidata_search_and_query_service",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Wikidata search and query service",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering knowledge graph, sparql, facts.",
+    "source_url": "https://query.wikidata.org/sparql",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:hacker_news_algolia_search",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Hacker News Algolia Search",
+    "kind": "engine",
+    "summary": "",
+    "source_url": "",
+    "channel": "local_rag",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "engine:npm_registry_search_api",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "npm Registry Search API",
+    "kind": "engine",
+    "summary": "",
+    "source_url": "",
+    "channel": "local_rag",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "repo:williamliu-ai/fidx",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "williamliu-ai/fidx (6 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "Local AI search engine for your files and agents , hybrid BM25 + vector semantic search (RAG) in one SQLite file. Millisecond queries, CPU-only, offline, no LLM in the query path. Language: Python. License: NOASSERTION.",
+    "source_url": "https://github.com/williamliu-ai/fidx",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:key/the-space-memory",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "key/the-space-memory (2 stars, MIT)",
+    "kind": "repository",
+    "summary": "A cross-workspace knowledge search engine built in Rust. Indexes Markdown documents across multiple workspaces and provides hybrid search combining FTS5 full-text search with vector semantic search (ruri-v3-30m, 256-dim). Language: Rust. License: MIT.",
+    "source_url": "https://github.com/key/the-space-memory",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [],
+  "measurements": [
+   {
+    "id": "probe:evidence_integrity_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Evidence Integrity Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'evidence_integrity_probe' for automated benchmark evaluation (DueCare adapter, evidence-review, and harm-flag audit harness compatible with duecare-eval-public (jev-typed, chat-messages, jsonl-batch).).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:harness_fork_audit_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Harness Fork Audit Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'harness_fork_audit_probe' for automated benchmark evaluation (Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:relation_directory_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Relation Directory Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'relation_directory_probe' for automated benchmark evaluation (Multi-perspective directory builder and lateral discovery harness that maps any topic across 8 explicit relational lenses (similar, systems, ideas, measurements, adjacent, tangential, opposite, complementary), persists typed graph edges, and generates browsable Markdown, JSON, and HTML directories.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "metric_axis:rag_vector_hash_dims",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: rag_vector_hash_dims",
+    "kind": "metric",
+    "summary": "Bounded integer_range evaluation metric and measurement threshold: low=64, active=192, high=512.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "metric_axis:rag_vector_weight",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: rag_vector_weight",
+    "kind": "metric",
+    "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.1, active=0.35, high=0.85.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "engine:github_issue_and_pull_request_search",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "GitHub issue and pull request search",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering github, code, rest, search.",
+    "source_url": "https://api.github.com/search/issues",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_09_federated_search_investigator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 09 Federated Search Investigator",
+    "kind": "spider",
+    "summary": "Runs multi-hop federated search across 133 cataloged public search engines (38 live keyless JSON/XML adapters) driven by /wanted.json, /todo.json, and all 12 target packs.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_11_ecosystem_integrator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 11 Ecosystem Integrator",
+    "kind": "spider",
+    "summary": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_library_science_rag",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Faceted Library Classification (Ranganathan Colon Classification) -> Multi-Lens Knowledge Graphs",
+    "kind": "bridge",
+    "summary": "Library & Information Science (1933 Faceted Classification) -> Hybrid FTS5 + Vector + Typed Graph Retrieval and Multi-Perspective Directories: Instead of forcing every artifact into one rigid folder hierarchy, faceted classification indexes each item along orthogonal relations (entity, mechanism, metric, context, contrast) so novel cross-cuts emerge dynamically. Measurement: Recall@K, Mean Reciprocal Rank (MRR), conflict surfacing rate, and stale-node supersession latency.",
+    "source_url": "https://en.wikipedia.org/wiki/Faceted_classification",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Library & Information Science (1933 Faceted Classification)",
+     "to_domain": "Hybrid FTS5 + Vector + Typed Graph Retrieval and Multi-Perspective Directories",
+     "measurement_metric": "Recall@K, Mean Reciprocal Rank (MRR), conflict surfacing rate, and stale-node supersession latency"
+    }
+   },
+   {
+    "id": "bridge:bridge_ecological_foraging_spiders",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Optimal Foraging Theory (Information Foraging) -> Adaptive Multi-Stream Web Spiders",
+    "kind": "bridge",
+    "summary": "Behavioral Ecology & HCI Information Foraging Theory -> Polite Multi-Stream Crawlers and Autonomous Demand-Driven Discovery Fleets: Just as organisms switch patches when marginal energy intake drops below travel cost, an autotuned spider fleet reallocates crawl budget toward high-acceptance sources and retires noisy patches based on marginal yield. Measurement: Checker acceptance rate (%), novel bits per 100 fetches, duplicate skip ratio, and bytes per verified fact.",
+    "source_url": "https://en.wikipedia.org/wiki/Information_foraging",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Behavioral Ecology & HCI Information Foraging Theory",
+     "to_domain": "Polite Multi-Stream Crawlers and Autonomous Demand-Driven Discovery Fleets",
+     "measurement_metric": "Checker acceptance rate (%), novel bits per 100 fetches, duplicate skip ratio, and bytes per verified fact"
+    }
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_dense_neural_rag_vs_symbolic_graph",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Dense Neural Embedding RAG (Black-Box Cosine Similarity) vs. Deterministic Symbolic SQL + Exact Lexical Index + Explicit Conflict/Supersession Graph (Zero-LLM Retrieval)",
+    "kind": "inversion",
+    "summary": "Opposite: Deterministic Symbolic SQL + Exact Lexical Index + Explicit Conflict/Supersession Graph (Zero-LLM Retrieval). Why: Pure dense embeddings smoothly blur dates, numbers, negations, and contradictory facts; deterministic symbolic indexes plus explicit newer_than and disagrees_with edges preserve exact figures, auditability, and $0 inference cost. Wins when: Pricing tables, legal deadlines, statutory citations, code symbols, and compliance records where one wrong digit invalidates the answer. Compare via: Exact numeric fidelity (%), contradiction detection rate, query latency (ms), and per-query compute cost ($).",
+    "source_url": "https://en.wikipedia.org/wiki/Neuro-symbolic_AI",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Dense Neural Embedding RAG (Black-Box Cosine Similarity)",
+     "opposite_paradigm": "Deterministic Symbolic SQL + Exact Lexical Index + Explicit Conflict/Supersession Graph (Zero-LLM Retrieval)",
+     "when_opposite_wins": "Pricing tables, legal deadlines, statutory citations, code symbols, and compliance records where one wrong digit invalidates the answer.",
+     "measurement_comparison": "Exact numeric fidelity (%), contradiction detection rate, query latency (ms), and per-query compute cost ($)"
+    }
+   },
+   {
+    "id": "inversion:inv_continuous_scraping_vs_push_webhooks_and_feeds",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Active Pull-Based HTML Web Scraping & Browser Crawling vs. Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks",
+    "kind": "inversion",
+    "summary": "Opposite: Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks. Why: HTML scraping is brittle against markup churn and triggers rate limits; structured official bulk exports and syndicated feeds deliver higher completeness, cleaner licensing, and near-zero bandwidth waste. Wins when: Government registries (SEC EDGAR, USAspending, Federal Register, FOIA logs), GitHub releases, and scientific indexes (OpenAlex, Crossref). Compare via: Schema breakage rate per quarter, bytes fetched per verified record, HTTP 429/403 refusal ratio, and data freshness lag.",
+    "source_url": "https://en.wikipedia.org/wiki/Open_data",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Active Pull-Based HTML Web Scraping & Browser Crawling",
+     "opposite_paradigm": "Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks",
+     "when_opposite_wins": "Government registries (SEC EDGAR, USAspending, Federal Register, FOIA logs), GitHub releases, and scientific indexes (OpenAlex, Crossref).",
+     "measurement_comparison": "Schema breakage rate per quarter, bytes fetched per verified record, HTTP 429/403 refusal ratio, and data freshness lag"
+    }
+   }
+  ],
+  "complementary": [
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:sherwinvishesh/vectorized-markdown",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "sherwinvishesh/Vectorized-Markdown (0 stars, Apache-2.0)",
+    "kind": "repository",
+    "summary": "Verified retrieval and drift-proof editing for Markdown knowledge bases via hybrid search, content anchors, and MCP. Language: Rust. License: Apache-2.0.",
+    "source_url": "https://github.com/sherwinvishesh/Vectorized-Markdown",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ]
+ }
+}

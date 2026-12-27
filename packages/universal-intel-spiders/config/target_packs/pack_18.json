@@ -1,0 +1,22 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_18",
+  "pack_label": "Three.js, WebGL/WebGPU, Khronos glTF, Shader & 3D Asset Websites, Databases and Directories",
+  "domains": ["3d", "webgl", "webgpu", "rendering", "shaders", "assets", "games"],
+  "browser_and_sitemap_urls": [
+    "https://threejs.org/",
+    "https://discoverthreejs.com/",
+    "https://r3f.docs.pmnd.rs/",
+    "https://www.babylonjs.com/",
+    "https://kenney.nl/assets",
+    "https://quaternius.com/packs.html",
+    "https://polyhaven.com/hdris",
+    "https://ambientcg.com/"
+  ],
+  "investigation_queries": [
+    "Three.js WebGPU WebGL postprocessing shader examples",
+    "Khronos glTF 2.0 KHR_materials_transmission iridescence PBR",
+    "Sketchfab Poly Haven ambientCG CC0 3D assets",
+    "awesome-webgl creative-coding Three.js libraries"
+  ]
+}

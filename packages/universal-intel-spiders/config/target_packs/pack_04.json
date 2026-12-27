@@ -1,0 +1,21 @@
+{
+ "schema_id": "universal.spider_target_pack.v1",
+ "pack_id": "pack_04",
+ "pack_label": "Fleet, Logistics, Trucking, and Construction",
+ "domains": [
+  "fleet",
+  "logistics",
+  "construction"
+ ],
+ "browser_and_sitemap_urls": [
+  "https://www.uhaul.com/Truck-Rentals/Cargo-Van/",
+  "https://www.pensketruckrental.com/commercial-truck-rental/",
+  "https://www.insureon.com/small-business-insurance/commercial-auto/cost"
+ ],
+ "investigation_queries": [
+  "FMCSA DOT commercial motor carrier rule",
+  "OSHA construction safety standard",
+  "cargo van commercial rental rate",
+  "commercial auto insurance benchmark"
+ ]
+}

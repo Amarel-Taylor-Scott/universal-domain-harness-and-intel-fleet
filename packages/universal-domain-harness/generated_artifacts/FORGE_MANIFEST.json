@@ -1,0 +1,96 @@
+{
+ "schema_id": "universal.meta_learning_report.v1",
+ "report_kind": "intel_and_text_forge_manifest",
+ "generated_at": "2026-12-27T04:51:50Z",
+ "provenance_tag": "recorded",
+ "source_ledger_sha256": "bea277afe56a826795c1d0cf07a90ea8bcdf998194e9fc254e10e9e1ceefab29",
+ "field_guides": [
+  {
+   "slug": "grounded-meta-learning-and-skill-evolution",
+   "title": "Grounded Agent Meta-Learning and Incremental Skill Evolution",
+   "path": "packages/universal-domain-harness/generated_artifacts/field_guides/grounded-meta-learning-and-skill-evolution.md",
+   "word_count": 533,
+   "sha256": "9d36a25c086a32599c9078e459dbe651010da3d0b3d07e11c5ea73b767dbf6c6"
+  },
+  {
+   "slug": "bi-temporal-graph-rag-and-hybrid-memory",
+   "title": "Bi-Temporal GraphRAG and Multi-Database Agent Memory",
+   "path": "packages/universal-domain-harness/generated_artifacts/field_guides/bi-temporal-graph-rag-and-hybrid-memory.md",
+   "word_count": 536,
+   "sha256": "bd7164399e76cde9ac7ff1714e7d45a87f0e1c7fdd30629d6b1c2950a9662a00"
+  },
+  {
+   "slug": "verified-intelligence-harvesting-playbook",
+   "title": "Primary-Source Intelligence Harvesting and Refusal Prevention",
+   "path": "packages/universal-domain-harness/generated_artifacts/field_guides/verified-intelligence-harvesting-playbook.md",
+   "word_count": 528,
+   "sha256": "9c7a950952a6473c5ef0be591fccc10c14c515bb1fdab0e4da6035db4d09d7d8"
+  },
+  {
+   "slug": "monotonic-iterative-improvement-playbook",
+   "title": "Monotonic Continuous Improvement with Headless Probes and Git Rollback",
+   "path": "packages/universal-domain-harness/generated_artifacts/field_guides/monotonic-iterative-improvement-playbook.md",
+   "word_count": 533,
+   "sha256": "62fa5d564f01897a7d1a3e7d0c1f8f5287c9bc172e1a4eafd5d3029b33fbd823"
+  }
+ ],
+ "intel_drafts": [
+  {
+   "slug": "payroll-software-pricing-per-employee-fo",
+   "path": "packages/universal-domain-harness/generated_artifacts/intel_drafts/draft_payroll-software-pricing-per-employee-fo.json",
+   "title": "payroll software pricing per employee for small businesses compared",
+   "priority_score": 2.0
+  },
+  {
+   "slug": "rechecks-of-small-business-software-pric",
+   "path": "packages/universal-domain-harness/generated_artifacts/intel_drafts/draft_rechecks-of-small-business-software-pric.json",
+   "title": "rechecks of small business software prices older than 30 days with cost traps",
+   "priority_score": 2.0
+  },
+  {
+   "slug": "vector-database-pricing-and-free-tiers-f",
+   "path": "packages/universal-domain-harness/generated_artifacts/intel_drafts/draft_vector-database-pricing-and-free-tiers-f.json",
+   "title": "vector database pricing and free tiers for agent semantic search",
+   "priority_score": 2.0
+  },
+  {
+   "slug": "audit-a-trade-shop-s-pricebook-for-marku",
+   "path": "packages/universal-domain-harness/generated_artifacts/intel_drafts/draft_audit-a-trade-shop-s-pricebook-for-marku.json",
+   "title": "Audit a trade shop's pricebook for markup-vs-margin leaks and 28 billable-hour labor recovery",
+   "priority_score": 1.0
+  },
+  {
+   "slug": "build-a-25-prospect-local-commercial-mai",
+   "path": "packages/universal-domain-harness/generated_artifacts/intel_drafts/draft_build-a-25-prospect-local-commercial-mai.json",
+   "title": "Build a 25-prospect local commercial maintenance list and 1-page PM pitches using Grok Bot Template #4",
+   "priority_score": 1.0
+  },
+  {
+   "slug": "build-a-good-better-best-flat-rate-repai",
+   "path": "packages/universal-domain-harness/generated_artifacts/intel_drafts/draft_build-a-good-better-best-flat-rate-repai.json",
+   "title": "Build a Good/Better/Best flat-rate repair menu for top 15 trade jobs using Grok Bot Template #9",
+   "priority_score": 1.0
+  },
+  {
+   "slug": "turn-3-minute-owner-voice-memos-into-4-l",
+   "path": "packages/universal-domain-harness/generated_artifacts/intel_drafts/draft_turn-3-minute-owner-voice-memos-into-4-l.json",
+   "title": "Turn 3-minute owner voice memos into 4 laminated English/Spanish truck-door SOP checklists",
+   "priority_score": 1.0
+  },
+  {
+   "slug": "test-grok-bot-template-14-on-5-real-whil",
+   "path": "packages/universal-domain-harness/generated_artifacts/intel_drafts/draft_test-grok-bot-template-14-on-5-real-whil.json",
+   "title": "Test Grok Bot Template #14 on 5 real 'while you are here' job add-ons to stop scope-creep leaks",
+   "priority_score": 1.0
+  }
+ ],
+ "proposals_path": "packages/universal-domain-harness/generated_artifacts/proposals/graduation_proposals.json",
+ "metrics": {
+  "field_guides_written": 4,
+  "intel_drafts_written": 8,
+  "graduation_proposals": 12,
+  "min_field_guide_words": 528
+ },
+ "passed": true,
+ "sha256": "a7c4eaea6ea41072ad02fae9fb3c88b7aab5a074f229abf323b0bbdb6c0f1f6c"
+}

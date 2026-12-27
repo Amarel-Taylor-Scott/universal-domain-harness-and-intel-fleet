@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "todo-bc-build-flat-rate-menu-book-template-09-e5e8eb7520",
+ "priority_score": 1.0,
+ "title": "Build a Good/Better/Best flat-rate repair menu for top 15 trade jobs using Grok Bot Template #9",
+ "short": "Primary-source verification brief for Build a Good/Better/Best flat-rate repair menu for top 15 trade",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "build-a-good-better-best-flat-",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "todo-bc-deploy-change-order-shield-template-14-b767bf41ad",
+ "priority_score": 1.0,
+ "title": "Test Grok Bot Template #14 on 5 real 'while you are here' job add-ons to stop scope-creep leaks",
+ "short": "Primary-source verification brief for Test Grok Bot Template #14 on 5 real 'while you are here' job",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "test-grok-bot-template-14-on-5",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

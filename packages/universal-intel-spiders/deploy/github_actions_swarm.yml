@@ -1,0 +1,55 @@
+name: Universal Intel Spider Swarm
+
+on:
+  schedule:
+    - cron: "15 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      lane:
+        description: "Specific lane or all"
+        default: "all"
+
+permissions:
+  contents: read
+
+jobs:
+  run-swarm:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        lane:
+          - stream_01_static_pricing_diff
+          - stream_02_public_regulatory_api
+          - stream_03_release_and_breaking_changes
+          - stream_04_iterated_exemplar_miner
+          - stream_05_cc0_assets_and_sim_reference
+          - stream_06_live_bit_enricher
+          - stream_07_demand_and_freshness_auditor
+          - stream_08_browser_and_sitemap_investigator
+          - stream_09_federated_search_investigator
+          - stream_10_grid_autotuner
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright Chromium for browser stream
+        if: matrix.lane == 'stream_08_browser_and_sitemap_investigator'
+        run: |
+          pip install playwright
+          playwright install chromium
+      - name: Configure sender key from secret
+        env:
+          INTEL_SENDER_JSON: ${{ secrets.INTEL_SENDER_JSON }}
+        run: |
+          mkdir -p ~/.config/teleion
+          if [ -n "$INTEL_SENDER_JSON" ]; then
+            printf '%s\n' "$INTEL_SENDER_JSON" > ~/.config/teleion/intel_sender_spider_fleet_live.json
+            chmod 600 ~/.config/teleion/intel_sender_spider_fleet_live.json
+          fi
+      - name: Run conformance gate and spider lane
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 src/spider_runner.py --lane "${{ matrix.lane }}"

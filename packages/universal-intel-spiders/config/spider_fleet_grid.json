@@ -1,0 +1,532 @@
+{
+ "schema_id": "universal.spider_fleet_grid.v1",
+ "generation": 1,
+ "created_at": "2026-12-26",
+ "description": "Universal Configuration Settings Grid governing persistent multi-stream web and API spider execution, polite pacing, dual-stage verification, backpressure, freshness TTLs, and dynamic boundary auto-expansion.",
+ "parameters": {
+  "http_timeout_seconds": {
+   "type": "integer_range",
+   "low": 5,
+   "active": 20,
+   "high": 60
+  },
+  "min_host_spacing_ms": {
+   "type": "integer_range",
+   "low": 500,
+   "active": 1600,
+   "high": 10000
+  },
+  "intel_api_spacing_ms": {
+   "type": "integer_range",
+   "low": 400,
+   "active": 750,
+   "high": 5000
+  },
+  "max_response_bytes": {
+   "type": "integer_range",
+   "low": 65536,
+   "active": 1800000,
+   "high": 2000000
+  },
+  "max_redirects": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 3,
+   "high": 6
+  },
+  "max_retries_transient": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 2,
+   "high": 5
+  },
+  "retry_backoff_base_seconds": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 4,
+   "high": 30
+  },
+  "host_cooldown_minutes_on_429": {
+   "type": "integer_range",
+   "low": 15,
+   "active": 90,
+   "high": 720
+  },
+  "host_cooldown_minutes_on_403": {
+   "type": "integer_range",
+   "low": 60,
+   "active": 720,
+   "high": 2880
+  },
+  "robots_cache_ttl_hours": {
+   "type": "integer_range",
+   "low": 6,
+   "active": 48,
+   "high": 168
+  },
+  "sqlite_busy_timeout_ms": {
+   "type": "integer_range",
+   "low": 5000,
+   "active": 30000,
+   "high": 120000
+  },
+  "max_submissions_per_lane_run": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 16,
+   "high": 40
+  },
+  "max_enrichments_per_lane_run": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 12,
+   "high": 40
+  },
+  "max_submissions_per_host_per_run": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 5,
+   "high": 15
+  },
+  "min_queue_room_before_submit": {
+   "type": "integer_range",
+   "low": 20,
+   "active": 100,
+   "high": 1000
+  },
+  "max_waiting_own_before_pause": {
+   "type": "integer_range",
+   "low": 20,
+   "active": 120,
+   "high": 1500
+  },
+  "min_plain_page_words": {
+   "type": "integer_range",
+   "low": 20,
+   "active": 35,
+   "high": 200
+  },
+  "min_local_title_share": {
+   "type": "float_range",
+   "low": 0.45,
+   "active": 0.58,
+   "high": 0.95
+  },
+  "min_local_word_share": {
+   "type": "float_range",
+   "low": 0.55,
+   "active": 0.62,
+   "high": 0.95
+  },
+  "min_local_number_share": {
+   "type": "float_range",
+   "low": 0.75,
+   "active": 0.82,
+   "high": 1.0
+  },
+  "min_remote_check_score": {
+   "type": "integer_range",
+   "low": 60,
+   "active": 72,
+   "high": 95
+  },
+  "default_submission_level": {
+   "type": "integer_range",
+   "low": 65,
+   "active": 75,
+   "high": 95
+  },
+  "max_title_chars": {
+   "type": "integer_range",
+   "low": 40,
+   "active": 120,
+   "high": 140
+  },
+  "max_short_chars": {
+   "type": "integer_range",
+   "low": 60,
+   "active": 110,
+   "high": 120
+  },
+  "max_text_chars": {
+   "type": "integer_range",
+   "low": 160,
+   "active": 950,
+   "high": 1180
+  },
+  "min_text_chars": {
+   "type": "integer_range",
+   "low": 30,
+   "active": 85,
+   "high": 300
+  },
+  "max_labels_on_add": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 3,
+   "high": 4
+  },
+  "max_labels_on_submit": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 5,
+   "high": 8
+  },
+  "max_categories_per_bit": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 3,
+   "high": 5
+  },
+  "max_asked_as_per_bit": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 4,
+   "high": 6
+  },
+  "max_raw_file_bytes_inline": {
+   "type": "integer_range",
+   "low": 4096,
+   "active": 48000,
+   "high": 64000
+  },
+  "min_exemplar_lines": {
+   "type": "integer_range",
+   "low": 120,
+   "active": 350,
+   "high": 3000
+  },
+  "max_snippet_chars": {
+   "type": "integer_range",
+   "low": 180,
+   "active": 720,
+   "high": 1200
+  },
+  "max_extract_sentences": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 5,
+   "high": 10
+  },
+  "min_extract_sentence_chars": {
+   "type": "integer_range",
+   "low": 20,
+   "active": 32,
+   "high": 80
+  },
+  "max_extract_sentence_chars": {
+   "type": "integer_range",
+   "low": 120,
+   "active": 240,
+   "high": 400
+  },
+  "max_search_results_per_query": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 6,
+   "high": 20
+  },
+  "max_symbol_mentions": {
+   "type": "integer_range",
+   "low": 3,
+   "active": 8,
+   "high": 16
+  },
+  "max_demand_seeds_per_run": {
+   "type": "integer_range",
+   "low": 5,
+   "active": 40,
+   "high": 200
+  },
+  "min_enrich_asked_as_threshold": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 2,
+   "high": 5
+  },
+  "browser_nav_timeout_ms": {
+   "type": "integer_range",
+   "low": 5000,
+   "active": 22000,
+   "high": 60000
+  },
+  "browser_settle_ms": {
+   "type": "integer_range",
+   "low": 400,
+   "active": 1800,
+   "high": 10000
+  },
+  "browser_max_pages_per_run": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 8,
+   "high": 30
+  },
+  "browser_max_discovered_links_per_page": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 6,
+   "high": 20
+  },
+  "federated_max_engines_per_run": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 8,
+   "high": 30
+  },
+  "federated_hits_per_engine": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 4,
+   "high": 15
+  },
+  "packs_rotated_per_run": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 3,
+   "high": 12
+  },
+  "autotuner_min_checked_sample": {
+   "type": "integer_range",
+   "low": 3,
+   "active": 5,
+   "high": 50
+  },
+  "autotuner_expand_pass_rate": {
+   "type": "float_range",
+   "low": 0.75,
+   "active": 0.9,
+   "high": 0.99
+  },
+  "autotuner_tighten_pass_rate": {
+   "type": "float_range",
+   "low": 0.4,
+   "active": 0.7,
+   "high": 0.85
+  },
+  "autotuner_step_delta": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 2,
+   "high": 5
+  },
+  "autotuner_word_share_step": {
+   "type": "float_range",
+   "low": 0.01,
+   "active": 0.03,
+   "high": 0.1
+  },
+  "browser_evidence_max_chars": {
+   "type": "integer_range",
+   "low": 2000,
+   "active": 16000,
+   "high": 64000
+  },
+  "freshness_ttl_days_fast": {
+   "type": "integer_range",
+   "low": 3,
+   "active": 7,
+   "high": 30
+  },
+  "freshness_ttl_days_standard": {
+   "type": "integer_range",
+   "low": 14,
+   "active": 30,
+   "high": 90
+  },
+  "freshness_ttl_days_slow": {
+   "type": "integer_range",
+   "low": 45,
+   "active": 90,
+   "high": 365
+  },
+  "freshness_audit_batch_size": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 12,
+   "high": 40
+  },
+  "hash_prefix_chars": {
+   "type": "integer_range",
+   "low": 8,
+   "active": 16,
+   "high": 32
+  },
+  "boundary_expansion_factor": {
+   "type": "float_range",
+   "low": 1.25,
+   "active": 1.5,
+   "high": 2.0
+  },
+  "allowed_spdx_licences": {
+   "type": "choice",
+   "values": [
+    [
+     "MIT",
+     "CC0-1.0",
+     "Apache-2.0",
+     "BSD-2-Clause",
+     "BSD-3-Clause",
+     "ISC",
+     "Unlicense",
+     "Zlib",
+     "MPL-2.0"
+    ]
+   ],
+   "active": [
+    "MIT",
+    "CC0-1.0",
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Unlicense",
+    "Zlib",
+    "MPL-2.0"
+   ]
+  },
+  "http_status_codes": {
+   "type": "choice",
+   "values": [
+    {
+     "ok": 200,
+     "created": 201,
+     "accepted": 202,
+     "not_modified": 304,
+     "unauthorized": 401,
+     "forbidden": 403,
+     "not_found": 404,
+     "too_many_requests": 429,
+     "server_error_min": 500,
+     "service_unavailable": 503
+    }
+   ],
+   "active": {
+    "ok": 200,
+    "created": 201,
+    "accepted": 202,
+    "not_modified": 304,
+    "unauthorized": 401,
+    "forbidden": 403,
+    "not_found": 404,
+    "too_many_requests": 429,
+    "server_error_min": 500,
+    "service_unavailable": 503
+   }
+  },
+  "time_unit_seconds": {
+   "type": "choice",
+   "values": [
+    {
+     "minute": 60,
+     "hour": 3600,
+     "day": 86400,
+     "ms_per_second": 1000
+    }
+   ],
+   "active": {
+    "minute": 60,
+    "hour": 3600,
+    "day": 86400,
+    "ms_per_second": 1000
+   }
+  },
+  "intel_base_url": {
+   "type": "choice",
+   "values": [
+    "https://intel.teleionlabs.com"
+   ],
+   "active": "https://intel.teleionlabs.com"
+  },
+  "user_agent": {
+   "type": "choice",
+   "values": [
+    "TeleionUniversalSpider/1.0 (+https://intel.teleionlabs.com/work)"
+   ],
+   "active": "TeleionUniversalSpider/1.0 (+https://intel.teleionlabs.com/work)"
+  },
+  "preferred_sender_handle": {
+   "type": "choice",
+   "values": [
+    "spider-fleet-scout-26"
+   ],
+   "active": "spider-fleet-scout-26"
+  },
+  "sender_key_file": {
+   "type": "choice",
+   "values": [
+    "~/.config/teleion/intel_sender_spider_fleet_live.json"
+   ],
+   "active": "~/.config/teleion/intel_sender_spider_fleet_live.json"
+  },
+  "fallback_sender_key_file": {
+   "type": "choice",
+   "values": [
+    "~/.intel_sender.json"
+   ],
+   "active": "~/.intel_sender.json"
+  },
+  "intel_tools_dir": {
+   "type": "choice",
+   "values": [
+    "~/agent-coordination/teleion_labs_direction/tools/intel"
+   ],
+   "active": "~/agent-coordination/teleion_labs_direction/tools/intel"
+  },
+  "enable_remote_submissions": {
+   "type": "boolean",
+   "active": true
+  },
+  "enable_inline_file_attachments": {
+   "type": "boolean",
+   "active": true
+  },
+  "strict_local_measure_gate": {
+   "type": "boolean",
+   "active": true
+  },
+  "queue_lease_seconds": {
+   "type": "integer_range",
+   "low": 30,
+   "active": 300,
+   "high": 3600
+  },
+  "queue_max_attempts": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 3,
+   "high": 10
+  },
+  "queue_retry_backoff_seconds": {
+   "type": "integer_range",
+   "low": 15,
+   "active": 120,
+   "high": 3600
+  },
+  "queue_claim_batch_size": {
+   "type": "integer_range",
+   "low": 1,
+   "active": 12,
+   "high": 50
+  },
+  "integrator_max_proposals_per_run": {
+   "type": "integer_range",
+   "low": 2,
+   "active": 15,
+   "high": 60
+  },
+  "integrator_lookback_days": {
+   "type": "integer_range",
+   "low": 7,
+   "active": 30,
+   "high": 180
+  }
+ },
+ "constraints": [
+  "min_text_chars < max_text_chars",
+  "min_local_word_share >= 0.55",
+  "min_local_number_share >= 0.75",
+  "max_labels_on_add <= 4",
+  "max_submissions_per_host_per_run <= max_submissions_per_lane_run"
+ ]
+}

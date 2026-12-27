@@ -1,0 +1,441 @@
+{
+  "schema_id": "universal.spider_targets_grid.v1",
+  "version": "1.0.0",
+  "updated_at": "2026-12-26",
+  "description": "Declarative data profiles for all 7 persistent universal spider streams. Domain-specific endpoints, topics, queries, and metadata live strictly here as data, never hardcoded inside operational code.",
+  "lanes": {
+    "stream_01_static_pricing_diff": {
+      "handler": "static_page_diff_stream",
+      "cadence_calendar": "00/6:05:00",
+      "randomized_delay_sec": 300,
+      "ttl_tier": "standard",
+      "description": "Monitors official static public pricing, fee, and quota pages across business software, cloud infrastructure, APIs, and commercial services.",
+      "targets": [
+        {"slug": "urable-pricing", "url": "https://urable.com/pricing/", "title_prefix": "Urable auto detailing and shop CRM pricing", "kind": "market", "topic": "field-service-software", "categories": ["business", "tools", "scheduling"], "labels": ["pricing", "crm", "field-service", "smb"], "asked_as": ["how much does Urable cost per month", "Urable CRM plan tiers and user limits", "auto detailing shop management software pricing"]},
+        {"slug": "gorilladesk-pricing", "url": "https://gorilladesk.com/pricing/", "title_prefix": "GorillaDesk pest, pool, and lawn route software pricing", "kind": "market", "topic": "field-service-software", "categories": ["business", "tools", "scheduling"], "labels": ["pricing", "routing", "field-service", "smb"], "asked_as": ["how much does GorillaDesk cost per route", "GorillaDesk Basic vs Pro plan pricing", "pest control and lawn care scheduling software prices"]},
+        {"slug": "zenmaid-pricing", "url": "https://www.zenmaid.com/pricing/", "title_prefix": "ZenMaid maid service scheduling software pricing", "kind": "market", "topic": "field-service-software", "categories": ["business", "tools", "scheduling"], "labels": ["pricing", "cleaning", "scheduling", "smb"], "asked_as": ["how much does ZenMaid cost per month", "cleaning business scheduling software pricing", "ZenMaid cleaner seat pricing tiers"]},
+        {"slug": "jobber-pricing", "url": "https://www.getjobber.com/pricing/", "title_prefix": "Jobber field service CRM and dispatch pricing", "kind": "market", "topic": "field-service-software", "categories": ["business", "tools", "scheduling"], "labels": ["pricing", "field-service", "crm", "smb"], "asked_as": ["how much does Jobber cost per month", "Jobber Core Connect Grow plan pricing", "home service CRM pricing comparison"]},
+        {"slug": "housecallpro-pricing", "url": "https://www.housecallpro.com/pricing/", "title_prefix": "Housecall Pro home service dispatch and invoicing pricing", "kind": "market", "topic": "field-service-software", "categories": ["business", "tools", "scheduling"], "labels": ["pricing", "field-service", "invoicing", "smb"], "asked_as": ["how much does Housecall Pro cost per month", "Housecall Pro Basic Essentials Max pricing", "HVAC and plumbing dispatch software pricing"]},
+        {"slug": "servicem8-pricing", "url": "https://www.servicem8.com/pricing", "title_prefix": "ServiceM8 job management software per-job pricing", "kind": "market", "topic": "field-service-software", "categories": ["business", "tools", "scheduling"], "labels": ["pricing", "field-service", "jobs", "smb"], "asked_as": ["how much does ServiceM8 cost per month", "ServiceM8 free plan job limit and paid tiers", "trades job management software pricing"]},
+        {"slug": "workiz-pricing", "url": "https://www.workiz.com/pricing/", "title_prefix": "Workiz field service management software pricing", "kind": "market", "topic": "field-service-software", "categories": ["business", "tools", "scheduling"], "labels": ["pricing", "field-service", "dispatch", "smb"], "asked_as": ["how much does Workiz cost per month", "Workiz Lite Standard Ultimate plan pricing", "locksmith junk removal appliance repair CRM pricing"]},
+        {"slug": "wave-pricing", "url": "https://www.waveapps.com/pricing", "title_prefix": "Wave small business accounting and invoicing pricing", "kind": "market", "topic": "small-business-accounting", "categories": ["business", "finance", "tools"], "labels": ["pricing", "accounting", "invoicing", "smb"], "asked_as": ["how much does Wave accounting cost", "Wave Starter vs Pro plan and card fees", "free small business bookkeeping software fees"]},
+        {"slug": "xero-pricing", "url": "https://www.xero.com/us/pricing-plans/", "title_prefix": "Xero small business accounting plan pricing", "kind": "market", "topic": "small-business-accounting", "categories": ["business", "finance", "tools"], "labels": ["pricing", "accounting", "bookkeeping", "smb"], "asked_as": ["how much does Xero cost per month in the US", "Xero Early Growing Established plan prices", "small business accounting software pricing"]},
+        {"slug": "gusto-pricing", "url": "https://gusto.com/product/pricing", "title_prefix": "Gusto small business payroll and HR pricing", "kind": "market", "topic": "small-business-payroll", "categories": ["business", "finance", "operations"], "labels": ["pricing", "payroll", "hr", "smb"], "asked_as": ["how much does Gusto payroll cost per employee", "Gusto Simple Plus Premium monthly base fee", "small business payroll service pricing"]},
+        {"slug": "stripe-pricing", "url": "https://stripe.com/pricing", "title_prefix": "Stripe payment processing card and ACH fee schedule", "kind": "market", "topic": "payment-processing", "categories": ["business", "finance", "tools"], "labels": ["pricing", "payments", "fees", "commerce"], "asked_as": ["what are Stripe credit card processing fees", "Stripe online card ACH and terminal transaction rates", "payment processor fee schedule"]},
+        {"slug": "shopify-pricing", "url": "https://www.shopify.com/pricing", "title_prefix": "Shopify ecommerce store plan and transaction pricing", "kind": "market", "topic": "ecommerce-platforms", "categories": ["business", "commerce", "tools"], "labels": ["pricing", "ecommerce", "pos", "smb"], "asked_as": ["how much does Shopify cost per month", "Shopify Basic Grow Advanced plan pricing and card rates", "online store platform monthly fees"]},
+        {"slug": "square-appointments-pricing", "url": "https://squareup.com/us/en/appointments/pricing", "title_prefix": "Square Appointments booking software pricing and card fees", "kind": "market", "topic": "appointment-booking", "categories": ["business", "scheduling", "tools"], "labels": ["pricing", "booking", "salons", "clinics"], "asked_as": ["how much does Square Appointments cost", "Square Appointments Free Plus Premium pricing", "salon barbershop clinic booking software fees"]},
+        {"slug": "acuity-pricing", "url": "https://www.acuityscheduling.com/pricing", "title_prefix": "Acuity Scheduling appointment booking plan pricing", "kind": "market", "topic": "appointment-booking", "categories": ["business", "scheduling", "tools"], "labels": ["pricing", "booking", "calendar", "smb"], "asked_as": ["how much does Acuity Scheduling cost per month", "Acuity Emerging Growing Powerhouse plan tiers", "client appointment booking software pricing"]},
+        {"slug": "cloudflare-workers-pricing", "url": "https://developers.cloudflare.com/workers/platform/pricing/", "title_prefix": "Cloudflare Workers compute pricing and included quotas", "kind": "market", "topic": "cloud-pricing", "categories": ["development", "cloud", "business"], "labels": ["pricing", "cloudflare", "workers", "quotas"], "asked_as": ["how much do Cloudflare Workers cost per million requests", "Cloudflare Workers free vs paid CPU limits and quotas", "serverless edge compute pricing"]},
+        {"slug": "cloudflare-d1-pricing", "url": "https://developers.cloudflare.com/d1/platform/pricing/", "title_prefix": "Cloudflare D1 SQLite database pricing and row read billing", "kind": "market", "topic": "cloud-pricing", "categories": ["development", "cloud", "database"], "labels": ["pricing", "cloudflare", "d1", "sqlite"], "asked_as": ["how much does Cloudflare D1 cost for rows read and written", "Cloudflare D1 free tier storage and row limits", "serverless SQLite edge database pricing"]},
+        {"slug": "cloudflare-r2-pricing", "url": "https://developers.cloudflare.com/r2/pricing/", "title_prefix": "Cloudflare R2 object storage pricing and zero egress terms", "kind": "market", "topic": "cloud-pricing", "categories": ["development", "cloud", "storage"], "labels": ["pricing", "cloudflare", "r2", "storage"], "asked_as": ["how much does Cloudflare R2 storage cost per GB", "Cloudflare R2 Class A and Class B operation pricing", "zero egress S3 compatible object storage pricing"]},
+        {"slug": "cloudflare-queues-pricing", "url": "https://developers.cloudflare.com/queues/platform/pricing/", "title_prefix": "Cloudflare Queues message operations pricing and billing", "kind": "market", "topic": "cloud-pricing", "categories": ["development", "cloud", "infrastructure"], "labels": ["pricing", "cloudflare", "queues", "messaging"], "asked_as": ["how much does Cloudflare Queues cost per million operations", "Cloudflare Queues write read delete billing math", "durable message queue cloud pricing"]},
+        {"slug": "cloudflare-vectorize-pricing", "url": "https://developers.cloudflare.com/vectorize/platform/pricing/", "title_prefix": "Cloudflare Vectorize vector database pricing and dimensions", "kind": "market", "topic": "cloud-pricing", "categories": ["development", "cloud", "database"], "labels": ["pricing", "cloudflare", "vectorize", "vectors"], "asked_as": ["how much does Cloudflare Vectorize cost per queried vector dimension", "Cloudflare Vectorize stored vector dimensions pricing", "managed vector database pricing"]},
+        {"slug": "fly-io-pricing", "url": "https://fly.io/docs/about/pricing/", "title_prefix": "Fly.io container machine, volume, and egress pricing", "kind": "market", "topic": "cloud-pricing", "categories": ["development", "cloud", "infrastructure"], "labels": ["pricing", "containers", "volumes", "hosting"], "asked_as": ["how much do Fly.io machines and persistent volumes cost", "Fly.io CPU RAM and bandwidth pricing", "container hosting cloud pricing"]},
+        {"slug": "neon-postgres-pricing", "url": "https://neon.com/pricing", "title_prefix": "Neon serverless Postgres compute and storage pricing", "kind": "market", "topic": "cloud-pricing", "categories": ["development", "cloud", "database"], "labels": ["pricing", "postgres", "serverless", "database"], "asked_as": ["how much does Neon serverless Postgres cost", "Neon free tier CU hours and storage pricing", "managed Postgres database pricing"]},
+        {"slug": "supabase-pricing", "url": "https://supabase.com/pricing", "title_prefix": "Supabase Postgres backend and auth plan pricing", "kind": "market", "topic": "cloud-pricing", "categories": ["development", "cloud", "database"], "labels": ["pricing", "postgres", "backend", "database"], "asked_as": ["how much does Supabase cost per month", "Supabase Free Pro Team plan limits and overages", "open source Postgres backend pricing"]},
+        {"slug": "resend-pricing", "url": "https://resend.com/pricing", "title_prefix": "Resend transactional email API pricing and monthly limits", "kind": "market", "topic": "developer-apis", "categories": ["development", "tools", "business"], "labels": ["pricing", "email", "api", "transactional"], "asked_as": ["how much does Resend email API cost per month", "Resend free tier daily and monthly email limits", "transactional email API pricing"]},
+        {"slug": "deepgram-pricing", "url": "https://deepgram.com/pricing", "title_prefix": "Deepgram speech-to-text and text-to-speech API pricing", "kind": "market", "topic": "ai-api-pricing", "categories": ["development", "audio", "business"], "labels": ["pricing", "speech", "tts", "api"], "asked_as": ["how much does Deepgram cost per minute for transcription and TTS", "Deepgram Nova and Aura API pricing rates", "voice AI speech API pricing"]},
+        {"slug": "uhaul-cargo-van", "url": "https://www.uhaul.com/Truck-Rentals/Cargo-Van/", "title_prefix": "U-Haul cargo van rental base rate and payload capacity", "kind": "market", "topic": "commercial-fleet", "categories": ["business", "logistics", "operations"], "labels": ["pricing", "fleet", "rental", "vans"], "asked_as": ["how much does it cost to rent a U-Haul cargo van", "U-Haul cargo van base price payload and dimensions", "short term commercial van rental rates"]},
+        {"slug": "insureon-general-liability", "url": "https://www.insureon.com/small-business-insurance/general-liability/cost", "title_prefix": "Small business general liability insurance median cost benchmark", "kind": "measurement", "topic": "business-insurance", "categories": ["business", "finance", "compliance"], "labels": ["insurance", "liability", "benchmark", "smb"], "asked_as": ["how much does general liability insurance cost for a small business", "average monthly small business liability insurance rate", "contractor general liability insurance benchmark"]}
+      ]
+    },
+    "stream_02_public_regulatory_api": {
+      "handler": "public_api_feed_stream",
+      "cadence_calendar": "00/6:20:00",
+      "randomized_delay_sec": 300,
+      "ttl_tier": "fast",
+      "description": "Polls official primary government and security JSON APIs for active exploited vulnerabilities, federal rules affecting businesses, and safety/enforcement recalls.",
+      "feeds": [
+        {
+          "feed_id": "cisa-kev",
+          "adapter": "cisa_kev_json",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+          "detail_base": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "topic": "security-advisories",
+          "kind": "rule",
+          "categories": ["security", "compliance", "operations"],
+          "labels": ["cisa", "kev", "vulnerability", "security"],
+          "max_items_per_scan": 12
+        },
+        {
+          "feed_id": "federal-register-rules",
+          "adapter": "federal_register_json",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=15&order=newest&conditions[type][]=RULE&conditions[agencies][]=occupational-safety-and-health-administration&conditions[agencies][]=small-business-administration&conditions[agencies][]=federal-trade-commission&conditions[agencies][]=environmental-protection-agency&conditions[agencies][]=food-and-drug-administration&conditions[agencies][]=transportation-department",
+          "topic": "federal-business-rules",
+          "kind": "rule",
+          "categories": ["compliance", "business", "regulations"],
+          "labels": ["federal-rule", "compliance", "regulation", "smb"],
+          "max_items_per_scan": 10
+        },
+        {
+          "feed_id": "cpsc-recalls",
+          "adapter": "cpsc_recalls_json",
+          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=2026-01-01",
+          "topic": "product-safety-recalls",
+          "kind": "rule",
+          "categories": ["compliance", "safety", "retail"],
+          "labels": ["recall", "cpsc", "safety", "compliance"],
+          "max_items_per_scan": 10
+        },
+        {
+          "feed_id": "openfda-food-enforcement",
+          "adapter": "openfda_enforcement_json",
+          "url": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=10",
+          "topic": "food-safety-recalls",
+          "kind": "rule",
+          "categories": ["compliance", "safety", "hospitality"],
+          "labels": ["recall", "fda", "food-safety", "restaurants"],
+          "max_items_per_scan": 8
+        }
+      ]
+    },
+    "stream_03_release_and_breaking_changes": {
+      "handler": "ecosystem_release_stream",
+      "cadence_calendar": "00/4:10:00",
+      "randomized_delay_sec": 240,
+      "ttl_tier": "fast",
+      "description": "Monitors official GitHub Releases, PyPI, and npm registries across 3D engines, simulation kernels, databases, web runtimes, and AI tools.",
+      "repositories": [
+        {"repo": "mrdoob/three.js", "ecosystem": "3d-graphics", "topic": "threejs-releases", "categories": ["development", "graphics", "tools"]},
+        {"repo": "BabylonJS/Babylon.js", "ecosystem": "3d-graphics", "topic": "babylonjs-releases", "categories": ["development", "graphics", "tools"]},
+        {"repo": "pixijs/pixijs", "ecosystem": "2d-graphics", "topic": "pixijs-releases", "categories": ["development", "graphics", "tools"]},
+        {"repo": "playcanvas/engine", "ecosystem": "3d-graphics", "topic": "playcanvas-releases", "categories": ["development", "graphics", "tools"]},
+        {"repo": "godotengine/godot", "ecosystem": "game-engines", "topic": "godot-releases", "categories": ["development", "games", "tools"]},
+        {"repo": "bevyengine/bevy", "ecosystem": "game-engines", "topic": "bevy-releases", "categories": ["development", "games", "tools"]},
+        {"repo": "phaserjs/phaser", "ecosystem": "2d-games", "topic": "phaser-releases", "categories": ["development", "games", "tools"]},
+        {"repo": "raysan5/raylib", "ecosystem": "game-engines", "topic": "raylib-releases", "categories": ["development", "games", "tools"]},
+        {"repo": "dimforge/rapier", "ecosystem": "physics-simulation", "topic": "physics-engines", "categories": ["development", "simulation", "graphics"]},
+        {"repo": "gkjohnson/three-gpu-pathtracer", "ecosystem": "3d-rendering", "topic": "threejs-rendering", "categories": ["development", "graphics", "rendering"]},
+        {"repo": "google-deepmind/mujoco", "ecosystem": "physics-simulation", "topic": "physics-simulation", "categories": ["development", "simulation", "science"]},
+        {"repo": "taichi-dev/taichi", "ecosystem": "physics-simulation", "topic": "gpu-simulation", "categories": ["development", "simulation", "science"]},
+        {"repo": "projectmesa/mesa", "ecosystem": "agent-simulation", "topic": "agent-simulation", "categories": ["development", "simulation", "science"]},
+        {"repo": "openmm/openmm", "ecosystem": "molecular-simulation", "topic": "scientific-simulation", "categories": ["development", "simulation", "science"]},
+        {"repo": "cloudflare/workers-sdk", "ecosystem": "cloud-runtime", "topic": "cloudflare-wrangler", "categories": ["development", "cloud", "tools"]},
+        {"repo": "pola-rs/polars", "ecosystem": "data-processing", "topic": "data-engines", "categories": ["development", "data", "tools"]},
+        {"repo": "duckdb/duckdb", "ecosystem": "data-processing", "topic": "data-engines", "categories": ["development", "data", "database"]},
+        {"repo": "microsoft/playwright", "ecosystem": "browser-automation", "topic": "testing-tools", "categories": ["development", "testing", "tools"]},
+        {"repo": "vitejs/vite", "ecosystem": "web-build", "topic": "web-build-tools", "categories": ["development", "web", "tools"]},
+        {"repo": "fastapi/fastapi", "ecosystem": "web-backend", "topic": "python-web", "categories": ["development", "web", "tools"]},
+        {"repo": "pydantic/pydantic", "ecosystem": "data-validation", "topic": "python-validation", "categories": ["development", "data", "tools"]},
+        {"repo": "astral-sh/uv", "ecosystem": "python-packaging", "topic": "python-tools", "categories": ["development", "tools", "packaging"]},
+        {"repo": "astral-sh/ruff", "ecosystem": "python-linting", "topic": "python-tools", "categories": ["development", "tools", "quality"]},
+        {"repo": "remotion-dev/remotion", "ecosystem": "video-engineering", "topic": "programmatic-video", "categories": ["development", "media", "tools"]}
+      ],
+      "pypi_packages": [
+        {"name": "polars", "topic": "data-engines"},
+        {"name": "duckdb", "topic": "data-engines"},
+        {"name": "pydantic", "topic": "python-validation"},
+        {"name": "httpx", "topic": "python-http"},
+        {"name": "fastapi", "topic": "python-web"},
+        {"name": "mujoco", "topic": "physics-simulation"},
+        {"name": "mesa", "topic": "agent-simulation"},
+        {"name": "scipy", "topic": "scientific-simulation"}
+      ]
+    },
+    "stream_04_iterated_exemplar_miner": {
+      "handler": "spdx_exemplar_miner_stream",
+      "cadence_calendar": "00/6:35:00",
+      "randomized_delay_sec": 300,
+      "ttl_tier": "slow",
+      "min_remote_check_score_override": 60,
+      "description": "Discovers large, already-iterated open-source exemplar files under permissive SPDX licenses, extracts verified API symbols, line counts, byte sizes, and technique checklists, and links raw GitHub blob URLs.",
+      "search_queries": [
+        {"query_id": "threejs-single-html", "github_q": "three.js WebGLRenderer EffectComposer filename:index.html size:>15000", "topic": "single-html-3d-exemplars", "categories": ["development", "graphics", "examples"], "labels": ["threejs", "webgl", "exemplar", "single-html"]},
+        {"query_id": "babylon-pbr-scene", "github_q": "BABYLON PBRMaterial ShadowGenerator extension:html size:>12000", "topic": "babylonjs-exemplars", "categories": ["development", "graphics", "examples"], "labels": ["babylonjs", "pbr", "exemplar", "3d"]},
+        {"query_id": "webgl2-fluid-sim", "github_q": "webgl2 gl_FragColor navier stokes OR fluid simulation extension:js size:>12000", "topic": "simulation-exemplars", "categories": ["development", "simulation", "graphics"], "labels": ["webgl2", "fluid", "simulation", "shaders"]},
+        {"query_id": "pixijs-game-loop", "github_q": "PIXI Application Container ticker extension:js size:>12000", "topic": "2d-game-exemplars", "categories": ["development", "games", "examples"], "labels": ["pixijs", "game-loop", "exemplar", "2d"]},
+        {"query_id": "godot-character-controller", "github_q": "extends CharacterBody3D move_and_slide extension:gd size:>6000", "topic": "godot-exemplars", "categories": ["development", "games", "examples"], "labels": ["godot", "gdscript", "3d", "exemplar"]},
+        {"query_id": "webaudio-procedural-synth", "github_q": "AudioContext createOscillator createBiquadFilter extension:js size:>12000", "topic": "procedural-audio-exemplars", "categories": ["development", "audio", "examples"], "labels": ["webaudio", "synth", "procedural", "exemplar"]},
+        {"query_id": "canvas2d-physics-sim", "github_q": "requestAnimationFrame getContext 2d rigid body OR verlet OR boids extension:html size:>14000", "topic": "simulation-exemplars", "categories": ["development", "simulation", "examples"], "labels": ["canvas2d", "physics", "simulation", "exemplar"]},
+        {"query_id": "parametric-cad-generator", "github_q": "THREE BufferGeometry ExtrudeGeometry OR LatheGeometry extension:js size:>12000", "topic": "procedural-geometry-exemplars", "categories": ["development", "graphics", "examples"], "labels": ["threejs", "geometry", "procedural", "exemplar"]}
+      ],
+      "curated_known_repositories": [
+        {"repo": "mrdoob/three.js", "path": "examples/webgl_postprocessing_unreal_bloom.html", "branch": "dev", "topic": "threejs-exemplars"},
+        {"repo": "mrdoob/three.js", "path": "examples/webgl_materials_physical_transmission.html", "branch": "dev", "topic": "threejs-exemplars"},
+        {"repo": "mrdoob/three.js", "path": "examples/webgl_shaders_ocean.html", "branch": "dev", "topic": "threejs-exemplars"},
+        {"repo": "mrdoob/three.js", "path": "examples/webgl_lights_rectarealight.html", "branch": "dev", "topic": "threejs-exemplars"},
+        {"repo": "mrdoob/three.js", "path": "examples/webgl_mirror.html", "branch": "dev", "topic": "threejs-exemplars"},
+        {"repo": "mrdoob/three.js", "path": "examples/webgl_shadowmap_csm.html", "branch": "dev", "topic": "threejs-exemplars"},
+        {"repo": "mrdoob/three.js", "path": "examples/jsm/environments/RoomEnvironment.js", "branch": "dev", "topic": "threejs-api-reference"},
+        {"repo": "mrdoob/three.js", "path": "examples/jsm/loaders/HDRLoader.js", "branch": "dev", "topic": "threejs-api-reference"},
+        {"repo": "mrdoob/three.js", "path": "examples/jsm/objects/Reflector.js", "branch": "dev", "topic": "threejs-api-reference"},
+        {"repo": "mrdoob/three.js", "path": "examples/jsm/objects/Water.js", "branch": "dev", "topic": "threejs-api-reference"},
+        {"repo": "mrdoob/three.js", "path": "examples/jsm/postprocessing/UnrealBloomPass.js", "branch": "dev", "topic": "threejs-api-reference"},
+        {"repo": "mrdoob/three.js", "path": "examples/jsm/postprocessing/SSAARenderPass.js", "branch": "dev", "topic": "threejs-api-reference"}
+      ],
+      "tracked_symbols": [
+        "WebGLRenderer", "WebGPURenderer", "HDRLoader", "RGBELoader", "PMREMGenerator",
+        "RoomEnvironment", "ACESFilmicToneMapping", "PCFShadowMap", "EffectComposer",
+        "UnrealBloomPass", "SSAARenderPass", "OutputPass", "RectAreaLight", "Reflector",
+        "InstancedMesh", "MeshPhysicalMaterial", "ShaderMaterial", "BufferGeometry",
+        "PBRMaterial", "HDRCubeTexture", "ShadowGenerator", "MirrorTexture",
+        "DefaultRenderingPipeline", "CharacterBody3D", "AudioContext", "createBiquadFilter",
+        "requestAnimationFrame", "WebGL2RenderingContext", "gl_FragColor"
+      ]
+    },
+    "stream_05_cc0_assets_and_sim_reference": {
+      "handler": "open_catalog_and_reference_stream",
+      "cadence_calendar": "00/12:15:00",
+      "randomized_delay_sec": 360,
+      "ttl_tier": "slow",
+      "description": "Indexes verified CC0 3D/PBR/HDRI asset catalogs and empirical public geophysical/scientific reference APIs for realistic rendering and simulations.",
+      "sources": [
+        {
+          "source_id": "polyhaven-hdris",
+          "adapter": "polyhaven_api",
+          "asset_type": "hdris",
+          "list_url": "https://api.polyhaven.com/assets?t=hdris",
+          "info_url_template": "https://api.polyhaven.com/info/{slug}",
+          "topic": "cc0-hdri-environments",
+          "kind": "asset",
+          "categories": ["graphics", "assets", "rendering"],
+          "labels": ["cc0", "hdri", "ibl", "polyhaven"],
+          "max_items_per_scan": 8
+        },
+        {
+          "source_id": "polyhaven-textures",
+          "adapter": "polyhaven_api",
+          "asset_type": "textures",
+          "list_url": "https://api.polyhaven.com/assets?t=textures",
+          "info_url_template": "https://api.polyhaven.com/info/{slug}",
+          "topic": "cc0-pbr-textures",
+          "kind": "texture",
+          "categories": ["graphics", "assets", "materials"],
+          "labels": ["cc0", "pbr", "texture", "polyhaven"],
+          "max_items_per_scan": 8
+        },
+        {
+          "source_id": "polyhaven-models",
+          "adapter": "polyhaven_api",
+          "asset_type": "models",
+          "list_url": "https://api.polyhaven.com/assets?t=models",
+          "info_url_template": "https://api.polyhaven.com/info/{slug}",
+          "topic": "cc0-3d-models",
+          "kind": "asset",
+          "categories": ["graphics", "assets", "3d"],
+          "labels": ["cc0", "gltf", "3d-model", "polyhaven"],
+          "max_items_per_scan": 8
+        },
+        {
+          "source_id": "usgs-earthquake-summary",
+          "adapter": "usgs_earthquake_geojson",
+          "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson",
+          "topic": "geophysical-simulation-data",
+          "kind": "measurement",
+          "categories": ["science", "simulation", "data"],
+          "labels": ["usgs", "seismic", "geojson", "simulation"],
+          "max_items_per_scan": 5
+        }
+      ]
+    },
+    "stream_06_live_bit_enricher": {
+      "handler": "existing_bit_enrichment_stream",
+      "cadence_calendar": "00/2:25:00",
+      "randomized_delay_sec": 180,
+      "ttl_tier": "standard",
+      "description": "Scans existing live intel.teleionlabs.com bits missing everyday asked_as questions, synonyms, or structured exemplar attributes and enriches them cleanly via POST /bits/add.",
+      "query_seeds": [
+        "single HTML visual",
+        "Three.js",
+        "Babylon",
+        "Godot",
+        "PixiJS",
+        "PlayCanvas",
+        "WebGL shader",
+        "field service pricing",
+        "small business insurance",
+        "accounting software",
+        "physics engine",
+        "CC0 texture",
+        "HDRI environment",
+        "Cloudflare pricing",
+        "CISA vulnerability",
+        "Federal Register rule"
+      ]
+    },
+    "stream_07_demand_and_freshness_auditor": {
+      "handler": "demand_and_freshness_stream",
+      "cadence_calendar": "00/4:45:00",
+      "randomized_delay_sec": 240,
+      "ttl_tier": "fast",
+      "description": "Harvests live /wanted.json topics and /todo.json gaps into prioritized SQLite seeds, syncs /mine.json acceptance/refusal feedback for closed-loop quality calibration, and audits freshness TTLs.",
+      "endpoints": {
+        "wanted": "/wanted.json",
+        "todo": "/todo.json",
+        "mine": "/mine.json"
+      }
+    },
+    "stream_08_browser_and_sitemap_investigator": {
+      "handler": "browser_and_sitemap_stream",
+      "cadence_calendar": "00/6:50:00",
+      "randomized_delay_sec": 300,
+      "ttl_tier": "standard",
+      "description": "Renders modern public JS pages in headless Chromium respecting robots.txt (never bypassing walls/CAPTCHAs), extracts JSON-LD Offer/Software metadata, probes /llms.txt and sitemap.xml, and submits verified static/primary hits across all 12 target packs.",
+      "target_packs_dir": "config/target_packs"
+    },
+    "stream_09_federated_search_investigator": {
+      "handler": "federated_search_stream",
+      "cadence_calendar": "00/4:30:00",
+      "randomized_delay_sec": 240,
+      "ttl_tier": "standard",
+      "min_remote_check_score_override": 64,
+      "description": "Runs multi-hop federated search across 133 cataloged public search engines (38 live keyless JSON/XML adapters) driven by /wanted.json, /todo.json, and all 12 target packs.",
+      "catalog_file": "config/search_engine_catalog_grid.json",
+      "target_packs_dir": "config/target_packs"
+    },
+    "stream_10_grid_autotuner": {
+      "handler": "grid_autotuner_stream",
+      "cadence_calendar": "00/6:55:00",
+      "randomized_delay_sec": 180,
+      "ttl_tier": "fast",
+      "description": "Closed-loop autonomous governor that analyzes /mine.json live acceptance rates, refusal feedback, host cooldowns, and demand seeds to tune spider_fleet_grid.json safely within ParameterBounds."
+    },
+    "stream_11_ecosystem_integrator": {
+      "handler": "ecosystem_integrator_stream",
+      "cadence_calendar": "00/6:15:00",
+      "randomized_delay_sec": 240,
+      "ttl_tier": "standard",
+      "description": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+      "discovery_queries": [
+        "topic:mcp-server stars:>30",
+        "topic:threejs stars:>50",
+        "topic:simulation stars:>50",
+        "topic:osint stars:>50",
+        "topic:r-package stars:>30"
+      ],
+      "local_watch_dirs": [
+        "~/packages",
+        "~/agent-coordination/teleion_labs_direction/ideas"
+      ]
+    },
+    "stream_12_harness_fork_scout": {
+      "handler": "repository_fork_scout_stream",
+      "cadence_calendar": "00/8:40:00",
+      "randomized_delay_sec": 300,
+      "ttl_tier": "slow",
+      "min_remote_check_score_override": 60,
+      "description": "Scans open-source agent harnesses, coding CLIs, MCP toolkits, and their active diverged SPDX forks, submits verified fork intelligence with built_on edges, and enqueues discoveries into the durable queue.",
+      "fork_queries": [
+        "opencode OR aider OR cline OR goose agent harness stars:>100",
+        "topic:mcp-server OR topic:coding-agent stars:>100",
+        "evaluation harness benchmark LLM stars:>100",
+        "threejs OR babylonjs OR godot agent skills stars:>50"
+      ]
+    },
+    "stream_13_directory_and_catalog_spider": {
+      "handler": "directory_and_catalog_stream",
+      "cadence_calendar": "00/6:42:00",
+      "randomized_delay_sec": 240,
+      "ttl_tier": "slow",
+      "min_remote_check_score_override": 60,
+      "description": "Indexes official Three.js examples/files.json, Khronos glTF-Sample-Assets model-index.json, Three.js/Babylon/Godot Discourse JSON forums, Sketchfab CC0 3D models, and curated Awesome WebGL/Creative-Coding/Godot/MagicTools directories.",
+      "catalog_sources": [
+        {
+          "source_id": "threejs-official-examples",
+          "adapter": "example_index_json",
+          "index_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/files.json",
+          "blob_url_template": "https://github.com/mrdoob/three.js/blob/dev/examples/{slug}.html",
+          "repository": "mrdoob/three.js",
+          "licence": "MIT",
+          "priority_sections": ["webgpu", "webgl / postprocessing", "webgl / materials", "webgl / shaders", "webgl / lighting", "webgl / water"],
+          "topic": "threejs-official-examples",
+          "categories": ["development", "graphics", "examples"],
+          "labels": ["threejs", "webgl", "webgpu", "official-example"]
+        },
+        {
+          "source_id": "khronos-gltf-sample-assets",
+          "adapter": "asset_model_index_json",
+          "index_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/model-index.json",
+          "readme_blob_template": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/{name}/README.md",
+          "topic": "gltf-reference-assets",
+          "categories": ["graphics", "assets", "3d"],
+          "labels": ["gltf", "pbr", "khronos", "3d-model"]
+        },
+        {
+          "source_id": "discourse-threejs-top",
+          "adapter": "discourse_forum_json",
+          "community_name": "Three.js Forum",
+          "origin": "https://discourse.threejs.org",
+          "top_url": "https://discourse.threejs.org/top.json?period=monthly",
+          "exclude_title_terms": ["happy holidays", "merry christmas", "happy new year", "stop the slop", "off-topic", "hiring", "for hire", "forum rules", "introductions"],
+          "require_any_content_terms": ["shader", "webgl", "webgpu", "gltf", "glb", "mesh", "camera", "shadow", "pbr", "material", "physics", "animation", "render", "postprocessing", "texture", "instanced", "geometry", "github", "codepen", "three.", "tsl", "reflection", "lod"],
+          "topic": "threejs-community-solutions",
+          "categories": ["development", "graphics", "community"],
+          "labels": ["threejs", "discourse", "solutions", "webgl"]
+        },
+        {
+          "source_id": "discourse-babylon-top",
+          "adapter": "discourse_forum_json",
+          "community_name": "Babylon.js Forum",
+          "origin": "https://forum.babylonjs.com",
+          "top_url": "https://forum.babylonjs.com/top.json?period=monthly",
+          "exclude_title_terms": ["happy holidays", "merry christmas", "happy new year", "stop the slop", "off-topic", "hiring", "for hire", "forum rules", "introductions"],
+          "require_any_content_terms": ["shader", "webgl", "webgpu", "gltf", "glb", "mesh", "camera", "shadow", "pbr", "material", "physics", "havok", "animation", "render", "postprocessing", "texture", "instanced", "geometry", "github", "playground", "controller", "reflection", "lod"],
+          "topic": "babylonjs-community-solutions",
+          "categories": ["development", "graphics", "community"],
+          "labels": ["babylonjs", "discourse", "solutions", "3d"]
+        },
+        {
+          "source_id": "sketchfab-cc0-models",
+          "adapter": "cc0_model_search_api",
+          "search_url": "https://api.sketchfab.com/v3/search?type=models&downloadable=true&licenses=cc0&sort_by=-likeCount&count=12",
+          "topic": "cc0-3d-models",
+          "categories": ["graphics", "assets", "3d"],
+          "labels": ["cc0", "3d-model", "sketchfab", "free"]
+        },
+        {
+          "source_id": "awesome-webgl-directory",
+          "adapter": "curated_markdown_directory",
+          "raw_url": "https://raw.githubusercontent.com/sjfricke/awesome-webgl/master/README.md",
+          "topic": "webgl-and-threejs-directories",
+          "categories": ["development", "graphics", "tools"],
+          "labels": ["webgl", "threejs", "shaders", "directory"]
+        },
+        {
+          "source_id": "awesome-creative-coding-directory",
+          "adapter": "curated_markdown_directory",
+          "raw_url": "https://raw.githubusercontent.com/terkelg/awesome-creative-coding/master/README.md",
+          "topic": "creative-coding-directories",
+          "categories": ["development", "graphics", "tools"],
+          "labels": ["creative-coding", "webgl", "shaders", "directory"]
+        }
+      ]
+    },
+    "stream_14_lateral_relation_explorer": {
+      "handler": "lateral_relation_explorer_stream",
+      "cadence_calendar": "00/6:54:00",
+      "randomized_delay_sec": 240,
+      "ttl_tier": "slow",
+      "min_remote_check_score_override": 60,
+      "description": "Explores similar alternatives, concrete systems, scholarly ideas, quantitative measurements/benchmarks, adjacent workflows, tangential cross-domain bridges, and opposite architectural approaches across public GitHub and OpenAlex APIs.",
+      "relation_angles": [
+        {"lens_id": "similar", "channel": "repository_search", "query_suffix": "alternative"},
+        {"lens_id": "measurements", "channel": "repository_search", "query_suffix": "benchmark"},
+        {"lens_id": "ideas", "channel": "scholarly_search", "query_suffix": "architecture"},
+        {"lens_id": "opposite", "channel": "scholarly_search", "query_suffix": "limitations tradeoffs"}
+      ],
+      "relation_seeds": [
+        {"slug": "webgpu-3d-rendering", "topic": "WebGPU 3D rendering", "intel_topic": "3d-graphics-relations"},
+        {"slug": "agent-evaluation-harness", "topic": "agent evaluation harness", "intel_topic": "agent-harness-benchmarks"},
+        {"slug": "hybrid-graph-rag", "topic": "hybrid graph vector retrieval", "intel_topic": "retrieval-and-graph-relations"},
+        {"slug": "deterministic-physics-sim", "topic": "symplectic physics simulation", "intel_topic": "simulation-and-measurement"},
+        {"slug": "public-audit-benford", "topic": "public procurement anomaly Benford", "intel_topic": "public-integrity-measurements"},
+        {"slug": "short-form-video-pipeline", "topic": "FFmpeg automated video editing", "intel_topic": "media-pipeline-relations"}
+      ]
+    },
+    "stream_15_meta_governance_auditor": {
+      "handler": "meta_governance_auditor_stream",
+      "cadence_calendar": "00/6:58:00",
+      "randomized_delay_sec": 120,
+      "ttl_tier": "slow",
+      "description": "Continuously audits SQLite WAL RAG+Graph integrity, durable queue health, multi-tier hierarchy DAG validity, and AST/naming/PII/em-dash rule enforcement across all governed packages."
+    },
+    "stream_16_meta_learning_and_skill_factory": {
+      "handler": "meta_learning_factory_stream",
+      "cadence_calendar": "00/6:32:00",
+      "randomized_delay_sec": 120,
+      "ttl_tier": "slow",
+      "description": "Periodically mines live spider fleet telemetry, refusal feedback, durable job queues, Hybrid RAG + Graph, and continuous improver rollback ledgers to distill meta-learnings, incrementally evolve verified SKILL.md packages, and forge primary-source field guides and Intel drafts."
+    }
+  }
+}

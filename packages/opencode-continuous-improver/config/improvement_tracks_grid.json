@@ -1,0 +1,272 @@
+{
+  "schema_id": "universal.improvement_tracks_grid.v1",
+  "generation": 1,
+  "created_at": "2026-12-26",
+  "description": "Declarative persistent improvement and investigation tracks executed by forked OpenCode harness loops.",
+  "profiles": {
+    "surface_and_geometry_polisher": {
+      "display_name": "OpenCode Continuous Surface, Polygon, Texture & Game Polisher",
+      "opencode_agent": "surface-polisher",
+      "harness_profile": "open-gamedesign",
+      "verifier_probe": "web_visual_probe",
+      "summary": "Persistently takes any low-poly 3D game, interactive scene, or shader and iteratively upgrades geometry silhouettes, PBR/neural surface textures, lighting/atmosphere, motion feel/audio, and novel gameplay ideas with git checkpointing and automatic rollback.",
+      "tracks": [
+        {
+          "track_id": "pass_silhouette_and_polygons",
+          "label": "Polygon Geometry & Articulated Silhouettes",
+          "focus": "Replace flat primitives with multi-part sculpted/beveled hero silhouettes, contoured terrain meshes, architectural ruins, layered foliage canopies, and articulated limb/tail sub-hierarchies."
+        },
+        {
+          "track_id": "pass_surface_pbr_and_textures",
+          "label": "Surface PBR Materials & Procedural/Neural Textures",
+          "focus": "Upgrade untextured materials to high-detail procedural Canvas2D/WGSL/neural PBR albedo, roughness, normal/bump, bark, moss-stone, fur grain, water clearcoat, and masonry variation."
+        },
+        {
+          "track_id": "pass_lighting_shadows_and_atmosphere",
+          "label": "Lighting, Soft Shadows, Tone Mapping & Atmosphere",
+          "focus": "Add ACESFilmicToneMapping, PMREMGenerator IBL, directional golden-hour key light with PCF soft shadows, warm practical accent lights, atmospheric horizon sky dome, fog depth, and ambient particles."
+        },
+        {
+          "track_id": "pass_motion_feel_and_audio",
+          "label": "Motion, Game Feel, Particles & Synthesized Audio",
+          "focus": "Add fixed-timestep character kinematics, articulated gait animation, smooth spring follow camera, dash/jump burst particles, hitstop/screen-shake, and procedural Web Audio SFX and ambience."
+        },
+        {
+          "track_id": "pass_gameplay_ideas_and_storytelling",
+          "label": "Gameplay Ideas, Loops, HUD & Environmental Storytelling",
+          "focus": "Query Intel and the 8-lens relation atlas (similar, tangential, opposite) to add collectible mechanics, risk-reward objectives, compass/minimap telemetry HUD, and environmental landmarks."
+        },
+        {
+          "track_id": "pass_neural_shader_and_perf_polish",
+          "label": "Custom Shaders, Instancing & Micro-Detail Polish",
+          "focus": "Introduce custom GLSL/WGSL wind sway, water ripples, neural/procedural material detail, instanced foliage/rocks for 60 FPS, and zero console/runtime errors."
+        }
+      ]
+    },
+    "continuous_investigator": {
+      "display_name": "OpenCode Continuous Multi-Hop Investigator",
+      "opencode_agent": "continuous-investigator",
+      "harness_profile": "open-case-investigation",
+      "verifier_probe": "evidence_integrity_probe",
+      "summary": "Persistent multi-hop investigator that refuses premature closure, triangulates primary sources, hunts contradictions and opposite hypotheses, and records 0-100 analog confidence receipts.",
+      "tracks": [
+        {
+          "track_id": "inv_surface_inventory",
+          "label": "Primary Source & Artifact Discovery",
+          "focus": "Enumerate all local files, APIs, logs, and public Intel references; record exact file hashes and URLs."
+        },
+        {
+          "track_id": "inv_triangulation",
+          "label": "Cross-Source Triangulation",
+          "focus": "Verify every quantitative claim across at least two independent primary records and tag recorded vs modeled."
+        },
+        {
+          "track_id": "inv_contradiction_hunt",
+          "label": "Disconfirming Evidence & Contradiction Hunt",
+          "focus": "Actively search for counter-examples, newer superseding documents, and disagreements; log disagrees_with edges."
+        },
+        {
+          "track_id": "inv_receipt_hardening",
+          "label": "Citation Coverage & Zero-PII Receipt Audit",
+          "focus": "Verify 100% claim-to-source linkage, non-accusatory framing, zero PII leaks, and clean reproducible JSON dossiers."
+        }
+      ]
+    },
+    "continuous_code_architect": {
+      "display_name": "OpenCode Continuous Codebase & Invariant Improver",
+      "opencode_agent": "continuous-improver",
+      "harness_profile": "teleion-harness",
+      "verifier_probe": "policy_and_code_probe",
+      "summary": "Iteratively refactors modules, replaces hardcoded magic values with NodeGrids, adds regression tests, and enforces domain-agnostic naming with automatic rollback on test failure.",
+      "tracks": [
+        {
+          "track_id": "arch_ast_magic_cleanup",
+          "label": "Zero Hardcoded Values & Grid Extraction",
+          "focus": "Move behavioral magic numbers into declarative NodeGrid JSON schemas with explicit bounds."
+        },
+        {
+          "track_id": "arch_edge_cases_and_tests",
+          "label": "Edge-Case Hardening & Automated Tests",
+          "focus": "Identify untested error paths, concurrency edges, and serialization bugs; add failing-first tests and fix them."
+        },
+        {
+          "track_id": "arch_performance_and_clarity",
+          "label": "Performance Profiling & Structural Simplification",
+          "focus": "Reduce algorithmic bottlenecks, remove dead branches, and verify all tests remain green."
+        }
+      ]
+    },
+    "continuous_lateral_ideator": {
+      "display_name": "OpenCode Continuous 8-Lens Lateral Ideator",
+      "opencode_agent": "lateral-ideator",
+      "harness_profile": "open-relation-atlas",
+      "verifier_probe": "relation_directory_probe",
+      "summary": "Continuously explores similar, systems, ideas, measurements, adjacent, tangential, and opposite dimensions via MCP and benchmarks novel variants in isolated git worktrees.",
+      "tracks": [
+        {
+          "track_id": "idea_8lens_sweep",
+          "label": "8-Lens Multi-Perspective Discovery",
+          "focus": "Invoke harness_explore_relations to collect systems, measurements, cross-domain analogies, and architectural opposites."
+        },
+        {
+          "track_id": "idea_worktree_prototype",
+          "label": "Isolated Worktree Mutation & Benchmark",
+          "focus": "Prototype a promising tangential or opposite mechanism in an isolated git branch and measure it against baseline."
+        },
+        {
+          "track_id": "idea_atlas_writeback",
+          "label": "Directory Atlas & Hybrid RAG Persistence",
+          "focus": "Record verified findings as typed graph edges and rebuild the browsable directory atlas."
+        }
+      ]
+    },
+    "continuous_benchmark_creator": {
+      "display_name": "OpenCode Continuous Benchmark Creation & Hardening Harness",
+      "opencode_agent": "benchmark-architect",
+      "harness_profile": "open-benchmark-creator",
+      "verifier_probe": "benchmark_suite_audit_probe",
+      "summary": "Persistently constructs, expands, de-contaminates, and stress-tests deterministic benchmark suites with public_dev/sealed_heldout split isolation, benign twins, objective oracles, and automatic git rollback on leakage.",
+      "tracks": [
+        {
+          "track_id": "bench_taxonomy_and_oracles",
+          "label": "Task Taxonomy & Deterministic Oracle Design",
+          "focus": "Author concrete benchmark tasks with unambiguous schemas, primary-source provenance tags, and objective headless verifier oracles."
+        },
+        {
+          "track_id": "bench_benign_twins_and_traps",
+          "label": "Matched Benign Twins & Anti-Gaming Controls",
+          "focus": "Add negative-control benign twins and shortcut traps so constant-refusal or constant-flag heuristics score near chance."
+        },
+        {
+          "track_id": "bench_split_seal_and_audit",
+          "label": "Pre-Split Collision Audit & Answer-Leak Sealing",
+          "focus": "Verify zero SHA-256 collisions between public_dev and sealed_heldout splits, zero answer leaks in visible prompts, and raw denominator scoring."
+        }
+      ]
+    },
+    "continuous_peer_reviewer": {
+      "display_name": "OpenCode Continuous Independent Peer Reviewer",
+      "opencode_agent": "peer-reviewer",
+      "harness_profile": "open-peer-reviewer",
+      "verifier_probe": "database_and_governance_probe",
+      "summary": "Runs independent Maker != Checker adversarial reviews across diffs, AST invariants, security hygiene, benchmarks, and visual captures.",
+      "tracks": [
+        {
+          "track_id": "rev_rule_and_ast_gate",
+          "label": "Mechanical Rule & AST Invariant Audit",
+          "focus": "Run harness_enforce_rules and flag every magic literal, naming violation, secret leak, or invalid grid."
+        },
+        {
+          "track_id": "rev_regression_and_evidence",
+          "label": "Regression, Edge-Case & Provenance Verification",
+          "focus": "Verify every metric claim against recorded outside-world or headless probe artifacts and reject unverified self-approvals."
+        }
+      ]
+    },
+    "continuous_db_rag_optimizer": {
+      "display_name": "OpenCode Continuous RAG, Graph & Multi-DB Architect",
+      "opencode_agent": "db-rag-architect",
+      "harness_profile": "open-rag-graph-db-architect",
+      "verifier_probe": "database_and_governance_probe",
+      "summary": "Continuously provisions, benchmarks, and tunes SQLite WAL (FTS5 + Vector + Typed Graph), DuckDB + Parquet, and Postgres/pgvector RLS stacks.",
+      "tracks": [
+        {
+          "track_id": "db_provision_and_integrity",
+          "label": "Multi-DB Provisioning & WAL Integrity Check",
+          "focus": "Provision SQLite WAL, Governance DB, DuckDB/Parquet, and Postgres/pgvector RLS DDL and verify integrity_check=ok."
+        },
+        {
+          "track_id": "db_isolation_and_retrieval_tuning",
+          "label": "Tenant Isolation, Supersession & Latency Tuning",
+          "focus": "Prove zero cross-scope leakage, active newer_than supersession, disagrees_with conflict surfacing, and P95 latency below budget."
+        }
+      ]
+    },
+    "continuous_rule_and_hierarchy_enforcer": {
+      "display_name": "OpenCode Continuous Rule & Hierarchy Governance Enforcer",
+      "opencode_agent": "rule-hierarchy-enforcer",
+      "harness_profile": "open-hierarchy-orchestrator",
+      "verifier_probe": "database_and_governance_probe",
+      "summary": "Continuously verifies organizational/agent hierarchy DAGs, permission ceilings, escalation paths, Maker != Checker separation, and constitutional rules.",
+      "tracks": [
+        {
+          "track_id": "gov_hierarchy_dag_audit",
+          "label": "Hierarchy Acyclicity & Permission Ceiling Verification",
+          "focus": "Call harness_validate_hierarchy to verify acyclic DAG authority, tier monotonicity, and Maker != Checker separation."
+        },
+        {
+          "track_id": "gov_constitutional_receipt",
+          "label": "Constitutional Rule Enforcement Receipt",
+          "focus": "Call harness_enforce_rules across all active workspaces and persist SHA-256 signed compliance receipts."
+        }
+      ]
+    },
+    "continuous_meta_skill_factory": {
+      "display_name": "OpenCode Continuous Meta-Learning, Skill Synthesis & Intelligence Factory",
+      "opencode_agent": "meta-skill-synthesizer",
+      "harness_profile": "open-meta-learner",
+      "verifier_probe": "meta_artifact_and_skill_probe",
+      "summary": "Persistently mines local SQLite telemetry, refusal feedback, and rollback ledgers to distill grounded meta-learnings, incrementally evolve verified SKILL.md packages, and forge primary-source field guides and Intel bit drafts.",
+      "tracks": [
+        {
+          "track_id": "meta_extract_and_graph_lineage",
+          "label": "Telemetry Mining & Bi-Temporal Meta-Learning Lineage",
+          "focus": "Call harness_extract_meta_learnings to mine fleet, queue, RAG, and improver SQLite stores and record derived_from + newer_than edges."
+        },
+        {
+          "track_id": "meta_synthesize_incremental_skills",
+          "label": "Incremental Verified SKILL.md Evolution",
+          "focus": "Call harness_synthesize_skills to distill empirical failure anti-patterns into lint-checked SKILL.md packages preserving append-only evolution logs."
+        },
+        {
+          "track_id": "meta_forge_grounded_guides_and_drafts",
+          "label": "Primary-Source Field Guides, Intel Drafts & Queue Graduations",
+          "focus": "Call harness_forge_intel_and_text to emit grounded field guides, ready-to-check Intel bit drafts, and durable-queue graduation proposals."
+        }
+      ]
+    },
+    "continuous_jagged_frontier_pusher": {
+      "display_name": "OpenCode Continuous Jagged-Frontier Rubric & Benchmark Pusher",
+      "opencode_agent": "jagged-frontier-pusher",
+      "harness_profile": "open-jagged-frontier-pusher",
+      "verifier_probe": "meta_artifact_and_skill_probe",
+      "summary": "Pulls live Intel routines, 7-dimension rubrics, and zero-bit /wanted.json gaps to score the 8-axis Jagged Frontier, close frontier valleys, and verify new benchmarks and playbooks.",
+      "tracks": [
+        {
+          "track_id": "jf_pull_live_intel_and_score",
+          "label": "Live Intel Routine & Rubric Pull + 8-Axis Frontier Scoreboard",
+          "focus": "Call harness_push_jagged_frontier to ingest live Intel bits, /wanted.json gaps, and /todo.json routines into jagged_frontier_memory."
+        },
+        {
+          "track_id": "jf_audit_generated_benchmark_v2",
+          "label": "Audit Synthesized Jagged-Frontier Benchmark Suite v2",
+          "focus": "Verify zero SHA-256 dev/heldout contamination, matched benign twins, and deterministic verifier oracles with benchmark_suite_audit_probe."
+        }
+      ]
+    },
+    "continuous_media_to_3d_reconstructor": {
+      "display_name": "OpenCode Continuous Stream-Clipping, Video-to-3D & Video-to-Three.js Reconstructor",
+      "opencode_agent": "media-to-3d-reconstructor",
+      "harness_profile": "open-video-to-threejs",
+      "verifier_probe": "media_to_spatial_probe",
+      "summary": "Iteratively reconstructs source videos into verified glTF 2.0 meshes, interactive Three.js/WebGL2 scenes, Gaussian Splatting pipelines, and vertical 9:16 stream highlight clips with headless Chromium and mesh verification.",
+      "tracks": [
+        {
+          "track_id": "m3d_keyframe_depth_and_gltf",
+          "label": "Keyframe Extraction, Depth Relief & Valid glTF 2.0 Export",
+          "focus": "Extract keyframes, palette, lighting direction, camera drift, and watertight glTF 2.0 surface geometry verified by mesh_asset_probe."
+        },
+        {
+          "track_id": "m3d_interactive_threejs_polish",
+          "label": "Interactive WebGL2 / Three.js Shader, Camera & Visual Fidelity Polish",
+          "focus": "Refine PBR materials, tone mapping, silhouette relief, and animated camera trajectory against source keyframes under headless Chromium web_visual_probe."
+        },
+        {
+          "track_id": "m3d_stream_highlight_vertical_cut",
+          "label": "Stream Highlight Peak Scoring & Rights-Gated 9:16 Clipping",
+          "focus": "Score stream motion/edge/contrast peaks, cut loudnorm 9:16 vertical clips, and verify draft-only rights and safe margins."
+        }
+      ]
+    }
+  }
+}

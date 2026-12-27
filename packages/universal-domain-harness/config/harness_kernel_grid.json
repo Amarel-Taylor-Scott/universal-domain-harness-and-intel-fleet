@@ -1,0 +1,757 @@
+{
+  "schema_id": "universal.domain_harness_kernel_grid.v1",
+  "generation": 1,
+  "created_at": "2026-12-26",
+  "description": "Universal Configuration Settings Grid governing retrieval-first preflight, headless multi-modal verification gates, analog confidence calibration, and writeback for all specialized harnesses.",
+  "parameters": {
+    "http_timeout_seconds": {
+      "type": "integer_range",
+      "low": 5,
+      "active": 20,
+      "high": 60
+    },
+    "intel_api_spacing_ms": {
+      "type": "integer_range",
+      "low": 350,
+      "active": 650,
+      "high": 4000
+    },
+    "max_items_per_preflight_query": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 6,
+      "high": 20
+    },
+    "max_preflight_queries_per_run": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 5,
+      "high": 12
+    },
+    "usable_confidence_floor": {
+      "type": "integer_range",
+      "low": 50,
+      "active": 70,
+      "high": 95
+    },
+    "high_value_confidence_floor": {
+      "type": "integer_range",
+      "low": 75,
+      "active": 85,
+      "high": 98
+    },
+    "analog_scale_max": {
+      "type": "integer_range",
+      "low": 100,
+      "active": 100,
+      "high": 100
+    },
+    "viewport_width": {
+      "type": "integer_range",
+      "low": 640,
+      "active": 1280,
+      "high": 3840
+    },
+    "viewport_height": {
+      "type": "integer_range",
+      "low": 360,
+      "active": 720,
+      "high": 2160
+    },
+    "browser_settle_ms": {
+      "type": "integer_range",
+      "low": 400,
+      "active": 2200,
+      "high": 15000
+    },
+    "browser_nav_timeout_ms": {
+      "type": "integer_range",
+      "low": 5000,
+      "active": 25000,
+      "high": 60000
+    },
+    "min_visual_entropy_bits": {
+      "type": "float_range",
+      "low": 1.5,
+      "active": 5.8,
+      "high": 7.8
+    },
+    "min_visual_edge_density": {
+      "type": "float_range",
+      "low": 0.01,
+      "active": 0.06,
+      "high": 0.45
+    },
+    "min_visual_dynamic_range": {
+      "type": "integer_range",
+      "low": 30,
+      "active": 95,
+      "high": 240
+    },
+    "max_highlight_clip_ratio": {
+      "type": "float_range",
+      "low": 0.02,
+      "active": 0.22,
+      "high": 0.65
+    },
+    "min_mean_luminance": {
+      "type": "float_range",
+      "low": 10.0,
+      "active": 22.0,
+      "high": 120.0
+    },
+    "max_mean_luminance": {
+      "type": "float_range",
+      "low": 150.0,
+      "active": 235.0,
+      "high": 252.0
+    },
+    "highlight_pixel_threshold": {
+      "type": "integer_range",
+      "low": 230,
+      "active": 248,
+      "high": 255
+    },
+    "edge_gradient_threshold": {
+      "type": "integer_range",
+      "low": 8,
+      "active": 18,
+      "high": 64
+    },
+    "pixel_percentile_low": {
+      "type": "float_range",
+      "low": 0.01,
+      "active": 0.05,
+      "high": 0.15
+    },
+    "pixel_percentile_high": {
+      "type": "float_range",
+      "low": 0.85,
+      "active": 0.95,
+      "high": 0.99
+    },
+    "contact_sheet_thumb_width": {
+      "type": "integer_range",
+      "low": 320,
+      "active": 640,
+      "high": 1280
+    },
+    "contact_sheet_thumb_height": {
+      "type": "integer_range",
+      "low": 180,
+      "active": 360,
+      "high": 720
+    },
+    "contact_sheet_columns": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 2,
+      "high": 4
+    },
+    "max_mesh_triangles_hero": {
+      "type": "integer_range",
+      "low": 5000,
+      "active": 250000,
+      "high": 2000000
+    },
+    "min_mesh_dimension_meters": {
+      "type": "float_range",
+      "low": 0.001,
+      "active": 0.01,
+      "high": 1.0
+    },
+    "max_mesh_dimension_meters": {
+      "type": "float_range",
+      "low": 10.0,
+      "active": 500.0,
+      "high": 5000.0
+    },
+    "min_media_duration_seconds": {
+      "type": "float_range",
+      "low": 0.5,
+      "active": 1.0,
+      "high": 30.0
+    },
+    "min_media_fps": {
+      "type": "float_range",
+      "low": 12.0,
+      "active": 24.0,
+      "high": 60.0
+    },
+    "media_sample_frames": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 6,
+      "high": 16
+    },
+    "min_frame_motion_delta": {
+      "type": "float_range",
+      "low": 0.2,
+      "active": 1.2,
+      "high": 25.0
+    },
+    "max_audio_peak_dbfs": {
+      "type": "float_range",
+      "low": -6.0,
+      "active": -0.3,
+      "high": 0.0
+    },
+    "min_state_reachability_ratio": {
+      "type": "float_range",
+      "low": 0.5,
+      "active": 1.0,
+      "high": 1.0
+    },
+    "max_numeric_drift_tolerance": {
+      "type": "float_range",
+      "low": 0.000001,
+      "active": 0.01,
+      "high": 0.25
+    },
+    "subprocess_timeout_seconds": {
+      "type": "integer_range",
+      "low": 10,
+      "active": 45,
+      "high": 180
+    },
+    "max_repair_iterations": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 3,
+      "high": 8
+    },
+    "boundary_expansion_factor": {
+      "type": "float_range",
+      "low": 1.25,
+      "active": 1.5,
+      "high": 2.0
+    },
+    "ms_per_second": {
+      "type": "integer_range",
+      "low": 1000,
+      "active": 1000,
+      "high": 1000
+    },
+    "glb_header_bytes": {
+      "type": "integer_range",
+      "low": 12,
+      "active": 12,
+      "high": 12
+    },
+    "glb_chunk_header_bytes": {
+      "type": "integer_range",
+      "low": 8,
+      "active": 8,
+      "high": 8
+    },
+    "triangle_vertex_divisor": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 3,
+      "high": 3
+    },
+    "grayscale_max_value": {
+      "type": "integer_range",
+      "low": 255,
+      "active": 255,
+      "high": 255
+    },
+    "histogram_bins": {
+      "type": "integer_range",
+      "low": 256,
+      "active": 256,
+      "high": 256
+    },
+    "max_sample_files_code_probe": {
+      "type": "integer_range",
+      "low": 10,
+      "active": 80,
+      "high": 500
+    },
+    "preflight_weight_percent": {
+      "type": "integer_range",
+      "low": 10,
+      "active": 25,
+      "high": 50
+    },
+    "verification_weight_percent": {
+      "type": "integer_range",
+      "low": 50,
+      "active": 75,
+      "high": 90
+    },
+    "rag_vector_hash_dims": {
+      "type": "integer_range",
+      "low": 64,
+      "active": 192,
+      "high": 512
+    },
+    "rag_ngram_size": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 3,
+      "high": 5
+    },
+    "rag_bm25_weight": {
+      "type": "float_range",
+      "low": 0.1,
+      "active": 0.45,
+      "high": 0.85
+    },
+    "rag_vector_weight": {
+      "type": "float_range",
+      "low": 0.1,
+      "active": 0.35,
+      "high": 0.85
+    },
+    "rag_graph_weight": {
+      "type": "float_range",
+      "low": 0.05,
+      "active": 0.2,
+      "high": 0.5
+    },
+    "rag_default_top_k": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 8,
+      "high": 30
+    },
+    "rag_graph_max_hops": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 2,
+      "high": 3
+    },
+    "rag_weight_adjust_step": {
+      "type": "float_range",
+      "low": 0.01,
+      "active": 0.04,
+      "high": 0.15
+    },
+    "rag_sqlite_busy_timeout_ms": {
+      "type": "integer_range",
+      "low": 5000,
+      "active": 20000,
+      "high": 90000
+    },
+    "min_citation_coverage_ratio": {
+      "type": "float_range",
+      "low": 0.5,
+      "active": 1.0,
+      "high": 1.0
+    },
+    "benford_base_ten": {
+      "type": "integer_range",
+      "low": 10,
+      "active": 10,
+      "high": 10
+    },
+    "benford_min_sample_rows": {
+      "type": "integer_range",
+      "low": 10,
+      "active": 20,
+      "high": 500
+    },
+    "benford_mad_lead_threshold": {
+      "type": "float_range",
+      "low": 0.006,
+      "active": 0.015,
+      "high": 0.08
+    },
+    "split_threshold_ceiling_usd": {
+      "type": "float_range",
+      "low": 1000.0,
+      "active": 50000.0,
+      "high": 1000000.0
+    },
+    "split_threshold_band_low_ratio": {
+      "type": "float_range",
+      "low": 0.7,
+      "active": 0.9,
+      "high": 0.99
+    },
+    "min_foia_word_count": {
+      "type": "integer_range",
+      "low": 25,
+      "active": 45,
+      "high": 300
+    },
+    "fork_scout_max_repos": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 8,
+      "high": 30
+    },
+    "fork_scout_max_forks_per_repo": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 6,
+      "high": 25
+    },
+    "fork_scout_min_stars": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 5,
+      "high": 500
+    },
+    "relation_hits_per_lens": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 6,
+      "high": 20
+    },
+    "relation_web_results_per_lens": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 4,
+      "high": 12
+    },
+    "relation_min_lenses_covered": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 6,
+      "high": 8
+    },
+    "relation_edge_strength": {
+      "type": "integer_range",
+      "low": 50,
+      "active": 80,
+      "high": 98
+    },
+    "relation_min_match_tokens": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 1,
+      "high": 4
+    },
+    "directory_max_items_per_section": {
+      "type": "integer_range",
+      "low": 10,
+      "active": 200,
+      "high": 1000
+    },
+    "directory_max_summary_chars": {
+      "type": "integer_range",
+      "low": 120,
+      "active": 360,
+      "high": 800
+    },
+    "creator_max_title_chars": {
+      "type": "integer_range",
+      "low": 40,
+      "active": 100,
+      "high": 150
+    },
+    "creator_min_safe_margin_px": {
+      "type": "integer_range",
+      "low": 40,
+      "active": 120,
+      "high": 320
+    },
+    "creator_allowed_publish_states": {
+      "type": "choice",
+      "values": [["draft", "staged_for_owner_review"]],
+      "active": ["draft", "staged_for_owner_review"]
+    },
+    "benchmark_min_tasks": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 8,
+      "high": 1000
+    },
+    "benchmark_min_benign_twin_ratio": {
+      "type": "float_range",
+      "low": 0.1,
+      "active": 0.25,
+      "high": 0.6
+    },
+    "benchmark_min_answer_leak_chars": {
+      "type": "integer_range",
+      "low": 6,
+      "active": 12,
+      "high": 64
+    },
+    "benchmark_allowed_provenance_tags": {
+      "type": "choice",
+      "values": [["recorded", "benchmark", "modeled", "synthetic_fixture"]],
+      "active": ["recorded", "benchmark", "modeled", "synthetic_fixture"]
+    },
+    "governance_min_hierarchy_tiers": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 4,
+      "high": 12
+    },
+    "db_benchmark_query_trials": {
+      "type": "integer_range",
+      "low": 5,
+      "active": 12,
+      "high": 100
+    },
+    "db_p95_latency_budget_ms": {
+      "type": "integer_range",
+      "low": 25,
+      "active": 250,
+      "high": 2000
+    },
+    "meta_min_learnings_count": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 4,
+      "high": 100
+    },
+    "meta_max_skills_per_run": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 6,
+      "high": 24
+    },
+    "meta_min_skill_words": {
+      "type": "integer_range",
+      "low": 60,
+      "active": 120,
+      "high": 400
+    },
+    "meta_max_skill_words": {
+      "type": "integer_range",
+      "low": 400,
+      "active": 1800,
+      "high": 6000
+    },
+    "meta_max_field_guides_per_run": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 4,
+      "high": 20
+    },
+    "meta_min_field_guide_words": {
+      "type": "integer_range",
+      "low": 80,
+      "active": 180,
+      "high": 800
+    },
+    "meta_max_intel_drafts_per_run": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 8,
+      "high": 40
+    },
+    "meta_max_queue_graduations": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 12,
+      "high": 60
+    },
+    "meta_max_short_chars": {
+      "type": "integer_range",
+      "low": 40,
+      "active": 105,
+      "high": 110
+    },
+    "meta_top_sample_limit": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 12,
+      "high": 50
+    },
+    "meta_min_evidence_refs": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 2,
+      "high": 20
+    },
+    "jf_min_axes_covered": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 8,
+      "high": 16
+    },
+    "jf_substance_cap_delta": {
+      "type": "integer_range",
+      "low": 5,
+      "active": 15,
+      "high": 25
+    },
+    "jf_min_rubric_score": {
+      "type": "integer_range",
+      "low": 50,
+      "active": 65,
+      "high": 95
+    },
+    "jf_max_queries_per_sweep": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 8,
+      "high": 20
+    },
+    "jf_min_generated_bench_tasks": {
+      "type": "integer_range",
+      "low": 6,
+      "active": 12,
+      "high": 64
+    },
+    "clip_sample_fps": {
+      "type": "float_range",
+      "low": 0.25,
+      "active": 1.0,
+      "high": 4.0
+    },
+    "clip_window_seconds": {
+      "type": "float_range",
+      "low": 3.0,
+      "active": 6.0,
+      "high": 60.0
+    },
+    "clip_max_highlights": {
+      "type": "integer_range",
+      "low": 1,
+      "active": 4,
+      "high": 20
+    },
+    "clip_vertical_width": {
+      "type": "integer_range",
+      "low": 360,
+      "active": 720,
+      "high": 1080
+    },
+    "clip_vertical_height": {
+      "type": "integer_range",
+      "low": 640,
+      "active": 1280,
+      "high": 1920
+    },
+    "clip_min_motion_energy": {
+      "type": "float_range",
+      "low": 0.005,
+      "active": 0.015,
+      "high": 0.5
+    },
+    "spatial_keyframes_count": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 6,
+      "high": 24
+    },
+    "spatial_grid_cols": {
+      "type": "integer_range",
+      "low": 12,
+      "active": 48,
+      "high": 96
+    },
+    "spatial_grid_rows": {
+      "type": "integer_range",
+      "low": 12,
+      "active": 36,
+      "high": 96
+    },
+    "spatial_mesh_width_meters": {
+      "type": "float_range",
+      "low": 1.0,
+      "active": 6.0,
+      "high": 20.0
+    },
+    "spatial_mesh_depth_meters": {
+      "type": "float_range",
+      "low": 1.0,
+      "active": 4.0,
+      "high": 20.0
+    },
+    "spatial_relief_height_meters": {
+      "type": "float_range",
+      "low": 0.2,
+      "active": 1.4,
+      "high": 6.0
+    },
+    "spatial_palette_clusters": {
+      "type": "integer_range",
+      "low": 3,
+      "active": 5,
+      "high": 12
+    },
+    "spatial_thumb_size": {
+      "type": "integer_range",
+      "low": 64,
+      "active": 160,
+      "high": 512
+    },
+    "spatial_min_triangles": {
+      "type": "integer_range",
+      "low": 64,
+      "active": 256,
+      "high": 100000
+    },
+    "spatial_float32_bytes": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 4,
+      "high": 4
+    },
+    "spatial_gltf_float_component_type": {
+      "type": "integer_range",
+      "low": 5126,
+      "active": 5126,
+      "high": 5126
+    },
+    "spatial_gltf_uint32_component_type": {
+      "type": "integer_range",
+      "low": 5125,
+      "active": 5125,
+      "high": 5125
+    },
+    "spatial_uv_components": {
+      "type": "integer_range",
+      "low": 2,
+      "active": 2,
+      "high": 2
+    },
+    "spatial_rgba_components": {
+      "type": "integer_range",
+      "low": 4,
+      "active": 4,
+      "high": 4
+    },
+    "allowed_spdx_licences": {
+      "type": "choice",
+      "values": [
+        ["MIT", "CC0-1.0", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Unlicense", "Zlib", "MPL-2.0"]
+      ],
+      "active": ["MIT", "CC0-1.0", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Unlicense", "Zlib", "MPL-2.0"]
+    },
+    "intel_base_url": {
+      "type": "choice",
+      "values": ["https://intel.teleionlabs.com"],
+      "active": "https://intel.teleionlabs.com"
+    },
+    "user_agent": {
+      "type": "choice",
+      "values": ["TeleionUniversalHarness/1.0 (+https://intel.teleionlabs.com/work)"],
+      "active": "TeleionUniversalHarness/1.0 (+https://intel.teleionlabs.com/work)"
+    },
+    "sender_key_file": {
+      "type": "choice",
+      "values": ["~/.config/teleion/intel_sender_spider_fleet_live.json"],
+      "active": "~/.config/teleion/intel_sender_spider_fleet_live.json"
+    },
+    "fallback_sender_key_file": {
+      "type": "choice",
+      "values": ["~/.intel_sender.json"],
+      "active": "~/.intel_sender.json"
+    },
+    "intel_tools_dir": {
+      "type": "choice",
+      "values": ["~/agent-coordination/teleion_labs_direction/tools/intel"],
+      "active": "~/agent-coordination/teleion_labs_direction/tools/intel"
+    },
+    "provenance_tags": {
+      "type": "choice",
+      "values": [["recorded", "benchmark", "modeled"]],
+      "active": ["recorded", "benchmark", "modeled"]
+    }
+  },
+  "constraints": [
+    "preflight_weight_percent + verification_weight_percent == 100",
+    "usable_confidence_floor <= high_value_confidence_floor",
+    "min_mean_luminance < max_mean_luminance",
+    "pixel_percentile_low < pixel_percentile_high"
+  ]
+}

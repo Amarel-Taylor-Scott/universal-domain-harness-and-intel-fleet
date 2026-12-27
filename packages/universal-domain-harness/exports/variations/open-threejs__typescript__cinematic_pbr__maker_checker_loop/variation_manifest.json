@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-threejs__typescript__cinematic_pbr__maker_checker_loop",
+ "profile_id": "profile_realtime_webgl",
+ "alias": "open-threejs",
+ "language": "typescript",
+ "style": "cinematic_pbr",
+ "prompt_pack": "maker_checker_loop",
+ "build_command": "npx tsc --noEmit",
+ "test_command": "node --test",
+ "verifiers": [
+  "web_visual_probe",
+  "policy_and_code_probe"
+ ],
+ "starter_file": "starter.ts"
+}

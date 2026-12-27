@@ -1,0 +1,571 @@
+#!/usr/bin/env python3
+"""Universal Domain Harness JSON-RPC 2.0 stdio MCP server.
+
+Exposes retrieval-first preflight, brief building, headless domain verification,
+full 6-stage harness execution, and drop-in generation to any MCP-compatible host.
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+from pathlib import Path
+from typing import Any
+
+PKG_ROOT = Path(__file__).resolve().parent.parent
+if str(PKG_ROOT) not in sys.path:
+    sys.path.insert(0, str(PKG_ROOT))
+
+from src.dropin_generator import emit_profile_dropins
+from src.fork_scout import scout_harnesses_and_forks
+from src.governance_and_db_stack import (
+    provision_and_benchmark_db_stack,
+    run_rule_enforcement_audit,
+    validate_governance_hierarchy,
+)
+from src.grid_kernel import NodeGrid, ProfileRegistry
+from src.harness_engine import UniversalHarnessEngine
+from src.hybrid_rag_graph import HybridRagGraphStore
+from src.jagged_frontier_engine import push_jagged_frontier_cycle
+from src.media_to_spatial_engine import (
+    analyze_stream_and_plan_clips,
+    reconstruct_video_to_mesh_and_scene,
+)
+from src.meta_learning_factory import (
+    extract_meta_learnings,
+    forge_intel_and_text_artifacts,
+    synthesize_validated_skills,
+)
+from src.relation_atlas import RelationLensRegistry, build_directory_atlas, explore_topic_relations
+from src.variation_compiler import VariationAxisRegistry, compile_variation
+
+
+TOOLS_MANIFEST: list[dict[str, Any]] = [
+    {
+        "name": "harness_list_profiles",
+        "description": "List all declarative specialized harness profiles, aliases, and verification probes.",
+        "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
+    },
+    {
+        "name": "harness_preflight",
+        "description": "Query intel.teleionlabs.com (and optional private Org Brain) for breaking changes, exemplars, and assets before building.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "profile": {"type": "string"},
+                "task": {"type": "string"},
+                "private_org_brain_url": {"type": "string"},
+                "private_org_brain_key": {"type": "string"},
+            },
+            "required": ["task"],
+        },
+    },
+    {
+        "name": "harness_build_brief",
+        "description": "Produce a structured synthesis brief combining Intel preflight hits with domain rules and verification gates.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "profile": {"type": "string"},
+                "task": {"type": "string"},
+            },
+            "required": ["task"],
+        },
+    },
+    {
+        "name": "harness_verify",
+        "description": "Run headless domain verification probes (web visual, state graph, 3D mesh, video/audio media, numeric sim, or code/policy) on a local target.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "profile": {"type": "string"},
+                "target_path": {"type": "string"},
+                "output_dir": {"type": "string"},
+            },
+            "required": ["target_path"],
+        },
+    },
+    {
+        "name": "harness_run_cycle",
+        "description": "Run the full 6-stage retrieval-first, headless-verified harness loop and emit a confidence-scored receipt.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "profile": {"type": "string"},
+                "task": {"type": "string"},
+                "target_path": {"type": "string"},
+                "output_dir": {"type": "string"},
+                "skip_preflight": {"type": "boolean"},
+            },
+            "required": ["task", "target_path"],
+        },
+    },
+    {
+        "name": "harness_emit_dropin",
+        "description": "Generate ready-to-use AGENTS.md, CLAUDE.md, cursor_rule.mdc, SKILL.md, and mcp_config.json bundles for all profiles.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {"exports_root": {"type": "string"}},
+        },
+    },
+    {
+        "name": "harness_list_axes",
+        "description": "List all declared language runtimes (Python, TypeScript, C++17, Rust, Rattle/R, GDScript, Go, GLSL/WGSL, Bash), visual/output styles, and prompt pack modes.",
+        "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
+    },
+    {
+        "name": "harness_compile_variation",
+        "description": "Compile a specific (profile, language, style, prompt_pack) variation into PROMPT_PACK.md, starter code, and JSON manifest.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "profile": {"type": "string"},
+                "language": {"type": "string"},
+                "style": {"type": "string"},
+                "prompt_pack": {"type": "string"},
+                "output_dir": {"type": "string"},
+            },
+            "required": ["profile", "language", "style", "prompt_pack"],
+        },
+    },
+    {
+        "name": "harness_rag_ingest",
+        "description": "Ingest scoped nodes and typed edges (newer_than, disagrees_with, belongs_to, related_to) into the local self-improving Hybrid RAG + Graph store.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "scope_id": {"type": "string"},
+                "nodes": {"type": "array"},
+                "edges": {"type": "array"},
+            },
+            "required": ["scope_id", "nodes"],
+        },
+    },
+    {
+        "name": "harness_rag_query",
+        "description": "Query the scoped local Hybrid RAG + Graph store (FTS5 + cosine vectors + multi-hop graph traversal + conflict/supersession awareness).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "scope_id": {"type": "string"},
+                "query": {"type": "string"},
+                "top_k": {"type": "integer"},
+            },
+            "required": ["scope_id", "query"],
+        },
+    },
+    {
+        "name": "harness_rag_hydrate",
+        "description": "Run live Intel preflight for a profile and task, ingest all retrieved hits and graph edges into the local Hybrid RAG + Graph store, and return top hybrid matches.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "profile": {"type": "string"},
+                "scope_id": {"type": "string"},
+                "task": {"type": "string"},
+            },
+            "required": ["scope_id", "task"],
+        },
+    },
+    {
+        "name": "harness_scout_forks",
+        "description": "Search open-source coding harnesses, agent frameworks, and active GitHub forks, indexing parent-to-fork built_on edges into the local Hybrid RAG + Graph store.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string"},
+                "scope_id": {"type": "string"},
+            },
+            "required": ["query"],
+        },
+    },
+    {
+        "name": "harness_explore_relations",
+        "description": "Explore any topic across 8 relational lenses (similar, systems, ideas, measurements, adjacent, tangential, opposite, complementary), persisting typed edges in SQLite and writing Markdown + JSON dossiers.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "topic": {"type": "string"},
+                "scope_id": {"type": "string"},
+                "category": {"type": "string"},
+                "live_web": {"type": "boolean"},
+                "live_intel": {"type": "boolean"},
+            },
+            "required": ["topic"],
+        },
+    },
+    {
+        "name": "harness_build_directories",
+        "description": "Rebuild the complete browsable Markdown, JSON, and interactive HTML Directory Atlas (systems, ideas, measurements, tangential, opposites, catalogs, and 8-lens dossiers).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "directories_root": {"type": "string"},
+                "explore_default_seeds": {"type": "boolean"},
+                "live_web": {"type": "boolean"},
+                "live_intel": {"type": "boolean"},
+            },
+        },
+    },
+    {
+        "name": "harness_setup_db_stack",
+        "description": "Provision and benchmark a 4-tier database stack (SQLite WAL RAG+Graph, Governance SQLite, DuckDB+Parquet warehouse, Postgres+pgvector RLS DDL) with isolation, supersession, and latency verification.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "stack_dir": {"type": "string"},
+                "scope_prefix": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "harness_validate_hierarchy",
+        "description": "Audit a multi-tier agent/organizational hierarchy DAG for acyclicity, strict tier ordering, permission ceilings, escalation paths, and Maker != Checker separation of duties.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "hierarchy_path": {"type": "string"},
+                "out_path": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "harness_enforce_rules",
+        "description": "Mechanically enforce AST zero-magic-literals, domain-agnostic naming, PII/secret scanning, em-dash bans, and declarative grid validity across target repositories, emitting a SHA-256 signed receipt.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_paths": {"type": "array"},
+                "out_path": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "harness_extract_meta_learnings",
+        "description": "Mine local spider fleet, durable queue, Hybrid RAG + Graph, and continuous improver SQLite ledgers to extract empirical recorded meta-learnings and persist bi-temporal lineage into meta_learning_memory.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "out_dir": {"type": "string"},
+                "persist_to_rag": {"type": "boolean"},
+            },
+        },
+    },
+    {
+        "name": "harness_synthesize_skills",
+        "description": "Distill mined meta-learnings and empirical failure anti-patterns into lint-verified SKILL.md packages with append-only evolution logs.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "out_dir": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "harness_forge_intel_and_text",
+        "description": "Synthesize primary-source-grounded field guides, ready-to-check Intel bit drafts from demand seeds, and durable-queue graduation proposals.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "out_dir": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "harness_push_jagged_frontier",
+        "description": "Pull live intel.teleionlabs.com routines, 7-dimension rubric rules, /wanted.json zero-bit gaps, and /todo.json items to score the 8-axis Jagged Frontier, persist typed graph connections, and synthesize a contamination-free benchmark suite and playbook.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "out_dir": {"type": "string"},
+                "live_intel": {"type": "boolean"},
+            },
+        },
+    },
+    {
+        "name": "harness_clip_stream_highlights",
+        "description": "Analyze a stream recording or long-form video with FFmpeg + NumPy to detect motion/edge/contrast highlight peaks, compile a draft-only rights preflight, and render 9:16 vertical highlight clips.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "video_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+                "render_sample_clip": {"type": "boolean"},
+            },
+            "required": ["video_path"],
+        },
+    },
+    {
+        "name": "harness_reconstruct_video_to_3d",
+        "description": "Extract keyframes, palette, lighting direction, camera drift, and multi-frame depth relief from a source video to compile a valid glTF 2.0 3D mesh, zero-CDN interactive WebGL2 recreation HTML, and drop-in Three.js ES module.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "video_path": {"type": "string"},
+                "out_dir": {"type": "string"},
+            },
+            "required": ["video_path"],
+        },
+    },
+]
+
+
+class HarnessMcpServer:
+    """Pure-stdlib newline-delimited JSON-RPC 2.0 stdio MCP server."""
+
+    def __init__(self) -> None:
+        self.grid = NodeGrid.from_file(PKG_ROOT / "config" / "harness_kernel_grid.json")
+        self.registry = ProfileRegistry.from_file(PKG_ROOT / "config" / "harness_profiles_grid.json")
+        self.axes = VariationAxisRegistry.from_file(PKG_ROOT / "config" / "variation_axes_grid.json")
+        self.lenses = RelationLensRegistry.from_file(PKG_ROOT / "config" / "relation_lenses_grid.json")
+        self.gov_cfg = json.loads((PKG_ROOT / "config" / "governance_hierarchy_grid.json").read_text(encoding="utf-8"))
+        self.meta_cfg = json.loads((PKG_ROOT / "config" / "meta_learning_grid.json").read_text(encoding="utf-8"))
+        self.rubric_cfg = json.loads((PKG_ROOT / "config" / "jagged_frontier_rubrics_grid.json").read_text(encoding="utf-8"))
+        self.spatial_cfg = json.loads((PKG_ROOT / "config" / "media_to_spatial_grid.json").read_text(encoding="utf-8"))
+        self.engine = UniversalHarnessEngine(self.grid, self.registry)
+        self.default_profile = os.environ.get("UNIVERSAL_HARNESS_DEFAULT_PROFILE", "teleion-harness")
+
+    def handle_message(self, msg: dict[str, Any]) -> dict[str, Any] | None:
+        method = str(msg.get("method") or "")
+        req_id = msg.get("id")
+        params = dict(msg.get("params") or {})
+
+        if method == "initialize":
+            return {
+                "jsonrpc": "2.0",
+                "id": req_id,
+                "result": {
+                    "protocolVersion": "2024-11-05",
+                    "capabilities": {"tools": {}},
+                    "serverInfo": {"name": "universal-domain-harness", "version": "1.0.0"},
+                },
+            }
+        if method.startswith("notifications/"):
+            return None
+        if method == "ping":
+            return {"jsonrpc": "2.0", "id": req_id, "result": {}}
+        if method == "tools/list":
+            return {"jsonrpc": "2.0", "id": req_id, "result": {"tools": TOOLS_MANIFEST}}
+        if method == "tools/call":
+            name = str(params.get("name") or "")
+            args = dict(params.get("arguments") or {})
+            try:
+                out = self._dispatch_tool(name, args)
+                return {
+                    "jsonrpc": "2.0",
+                    "id": req_id,
+                    "result": {
+                        "content": [{"type": "text", "text": json.dumps(out, indent=1)}],
+                        "isError": False,
+                    },
+                }
+            except Exception as exc:
+                return {
+                    "jsonrpc": "2.0",
+                    "id": req_id,
+                    "result": {
+                        "content": [{"type": "text", "text": json.dumps({"ok": False, "error": str(exc)})}],
+                        "isError": True,
+                    },
+                }
+        return {
+            "jsonrpc": "2.0",
+            "id": req_id,
+            "error": {"code": -1, "message": f"Unsupported method: {method}"},
+        }
+
+    def _dispatch_tool(self, name: str, args: dict[str, Any]) -> dict[str, Any]:
+        profile = str(args.get("profile") or self.default_profile)
+        if name == "harness_list_profiles":
+            return {"profiles": self.registry.list_summaries()}
+        if name == "harness_preflight":
+            return self.engine.run_preflight(
+                profile,
+                str(args.get("task") or ""),
+                private_org_brain_url=str(args.get("private_org_brain_url") or ""),
+                private_org_brain_key=str(args.get("private_org_brain_key") or ""),
+            )
+        if name == "harness_build_brief":
+            return self.engine.build_synthesis_brief(profile, str(args.get("task") or ""))
+        if name == "harness_verify":
+            out_dir = Path(str(args.get("output_dir") or (PKG_ROOT / "runs" / "mcp_verify")))
+            return self.engine.run_verification(profile, Path(str(args["target_path"])), out_dir)
+        if name == "harness_run_cycle":
+            out_dir = Path(str(args.get("output_dir") or (PKG_ROOT / "runs" / "mcp_cycle")))
+            return self.engine.run_full_cycle(
+                profile,
+                str(args.get("task") or ""),
+                Path(str(args["target_path"])),
+                out_dir,
+                skip_preflight=bool(args.get("skip_preflight", False)),
+            )
+        if name == "harness_emit_dropin":
+            root = Path(str(args.get("exports_root") or (PKG_ROOT / "exports")))
+            return emit_profile_dropins(PKG_ROOT, self.grid, self.registry, root)
+        if name == "harness_list_axes":
+            out = self.axes.list_axes()
+            out["total_profiles"] = len(self.registry.profiles)
+            out["total_combinations"] = self.axes.combination_count(len(self.registry.profiles))
+            return out
+        if name == "harness_compile_variation":
+            out_dir = Path(str(args["output_dir"])) if args.get("output_dir") else None
+            return compile_variation(
+                str(args["profile"]),
+                str(args["language"]),
+                str(args["style"]),
+                str(args["prompt_pack"]),
+                self.registry,
+                self.axes,
+                self.grid,
+                out_dir=out_dir,
+            )
+        if name == "harness_rag_ingest":
+            store = HybridRagGraphStore(PKG_ROOT / "state" / "hybrid_rag_graph.sqlite", self.grid)
+            try:
+                scope = str(args["scope_id"])
+                for n in list(args.get("nodes") or []):
+                    store.upsert_node(
+                        scope,
+                        str(n["node_id"]),
+                        str(n.get("node_kind", "fact")),
+                        str(n.get("title", "")),
+                        str(n.get("short_text", "")),
+                        str(n.get("body_text", "")),
+                        source_url=str(n.get("source_url", "")),
+                        confidence=n.get("confidence"),
+                        provenance_tag=str(n.get("provenance_tag", "recorded")),
+                        attributes=dict(n.get("attributes") or {}),
+                    )
+                for e in list(args.get("edges") or []):
+                    store.add_edge(
+                        scope,
+                        str(e["from_node"]),
+                        str(e["to_node"]),
+                        str(e.get("edge_kind", "related_to")),
+                        strength=e.get("strength"),
+                        why=str(e.get("why", "")),
+                    )
+                return {"ok": True, "stats": store.stats()}
+            finally:
+                store.close()
+        if name == "harness_rag_query":
+            store = HybridRagGraphStore(PKG_ROOT / "state" / "hybrid_rag_graph.sqlite", self.grid)
+            try:
+                return store.query_hybrid(
+                    str(args["scope_id"]),
+                    str(args["query"]),
+                    top_k=args.get("top_k"),
+                )
+            finally:
+                store.close()
+        if name == "harness_rag_hydrate":
+            pf = self.engine.run_preflight(profile, str(args["task"]))
+            store = HybridRagGraphStore(PKG_ROOT / "state" / "hybrid_rag_graph.sqlite", self.grid)
+            try:
+                hyd = store.hydrate_from_preflight(str(args["scope_id"]), pf["preflight"])
+                q_res = store.query_hybrid(str(args["scope_id"]), str(args["task"]))
+                return {"ok": True, "hydrated": hyd, "top_results": q_res["results"]}
+            finally:
+                store.close()
+        if name == "harness_scout_forks":
+            scope = str(args.get("scope_id") or "harness_forks")
+            return scout_harnesses_and_forks(
+                str(args["query"]),
+                self.grid,
+                out_path=PKG_ROOT / "runs" / "mcp_forks" / "fork_scout_report.json",
+                rag_db_path=PKG_ROOT / "state" / "hybrid_rag_graph.sqlite",
+                scope_id=scope,
+            )
+        if name == "harness_explore_relations":
+            return explore_topic_relations(
+                str(args["topic"]),
+                PKG_ROOT,
+                self.grid,
+                self.registry,
+                self.lenses,
+                PKG_ROOT / "state" / "hybrid_rag_graph.sqlite",
+                scope_id=str(args.get("scope_id") or "relation_atlas"),
+                live_web=bool(args.get("live_web", False)),
+                live_intel=bool(args.get("live_intel", False)),
+                out_dir=PKG_ROOT / "directories" / "relations",
+                category=str(args.get("category") or "General"),
+            )
+        if name == "harness_build_directories":
+            d_root = Path(str(args["directories_root"])) if args.get("directories_root") else (PKG_ROOT / "directories")
+            return build_directory_atlas(
+                PKG_ROOT,
+                self.grid,
+                self.registry,
+                self.lenses,
+                PKG_ROOT / "state" / "hybrid_rag_graph.sqlite",
+                directories_root=d_root,
+                explore_default_seeds=bool(args.get("explore_default_seeds", False)),
+                live_web=bool(args.get("live_web", False)),
+                live_intel=bool(args.get("live_intel", False)),
+            )
+        if name == "harness_setup_db_stack":
+            s_dir = Path(str(args.get("stack_dir") or (PKG_ROOT / "runs" / "mcp_db_stack")))
+            return provision_and_benchmark_db_stack(s_dir, self.gov_cfg, self.grid, scope_prefix=str(args.get("scope_prefix") or "mcp_tenant"))
+        if name == "harness_validate_hierarchy":
+            h_doc = json.loads(Path(str(args["hierarchy_path"])).read_text(encoding="utf-8")) if args.get("hierarchy_path") else dict(self.gov_cfg.get("default_hierarchy") or {})
+            out_p = Path(str(args["out_path"])) if args.get("out_path") else (PKG_ROOT / "runs" / "mcp_governance" / "hierarchy_audit.json")
+            return validate_governance_hierarchy(h_doc, self.grid, out_path=out_p)
+        if name == "harness_enforce_rules":
+            t_paths = [Path(str(x)) for x in list(args.get("target_paths") or [str(PKG_ROOT)])]
+            out_p = Path(str(args["out_path"])) if args.get("out_path") else (PKG_ROOT / "runs" / "mcp_governance" / "rule_enforcement_receipt.json")
+            return run_rule_enforcement_audit(t_paths, self.gov_cfg, self.grid, out_path=out_p)
+        if name == "harness_extract_meta_learnings":
+            o_dir = Path(str(args["out_dir"])) if args.get("out_dir") else None
+            return extract_meta_learnings(
+                PKG_ROOT,
+                self.grid,
+                self.meta_cfg,
+                out_dir=o_dir,
+                persist_to_rag=bool(args.get("persist_to_rag", True)),
+            )
+        if name == "harness_synthesize_skills":
+            o_dir = Path(str(args["out_dir"])) if args.get("out_dir") else None
+            return synthesize_validated_skills(PKG_ROOT, self.grid, self.meta_cfg, out_dir=o_dir)
+        if name == "harness_forge_intel_and_text":
+            o_dir = Path(str(args["out_dir"])) if args.get("out_dir") else None
+            return forge_intel_and_text_artifacts(PKG_ROOT, self.grid, self.meta_cfg, out_dir=o_dir)
+        if name == "harness_push_jagged_frontier":
+            o_dir = Path(str(args["out_dir"])) if args.get("out_dir") else None
+            return push_jagged_frontier_cycle(PKG_ROOT, self.grid, self.rubric_cfg, out_dir=o_dir, live_intel=bool(args.get("live_intel", True)))
+        if name == "harness_clip_stream_highlights":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_stream_clips")))
+            return analyze_stream_and_plan_clips(
+                Path(str(args["video_path"])),
+                self.grid,
+                self.spatial_cfg,
+                o_dir,
+                render_sample_clip=bool(args.get("render_sample_clip", True)),
+            )
+        if name == "harness_reconstruct_video_to_3d":
+            o_dir = Path(str(args.get("out_dir") or (PKG_ROOT / "runs" / "mcp_video_to_3d")))
+            return reconstruct_video_to_mesh_and_scene(
+                Path(str(args["video_path"])),
+                self.grid,
+                self.spatial_cfg,
+                o_dir,
+            )
+        raise KeyError(f"Unknown tool: {name}")
+
+    def serve_stdio(self) -> int:
+        for line in sys.stdin:
+            text = line.strip()
+            if not text:
+                continue
+            try:
+                msg = json.loads(text)
+            except Exception:
+                continue
+            reply = self.handle_message(msg)
+            if reply is not None:
+                sys.stdout.write(json.dumps(reply) + "\n")
+                sys.stdout.flush()
+        return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(HarnessMcpServer().serve_stdio())

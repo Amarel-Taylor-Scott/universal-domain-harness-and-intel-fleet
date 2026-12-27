@@ -1,0 +1,20 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_19",
+  "pack_label": "Claude 3D Building, Blender/Godot/Unity/OpenSCAD MCP, Code-CAD (build123d, CadQuery) & Gaussian Splatting",
+  "domains": ["3d", "cad", "mcp", "blender", "webgl", "webgpu", "gaussian-splatting"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/ahujasid/blender-mcp",
+    "https://build123d.readthedocs.io/en/latest/",
+    "https://cadquery.readthedocs.io/en/latest/",
+    "https://openscad.org/",
+    "https://superspl.at/",
+    "https://extensions.blender.org/"
+  ],
+  "investigation_queries": [
+    "blender-mcp Claude 3D building Python script scene",
+    "build123d CadQuery parametric CAD STEP STL Python",
+    "openscad-mcp visual feedback 3D printing mechanical parts",
+    "playcanvas supersplat 3D Gaussian Splatting WebGPU editor"
+  ]
+}

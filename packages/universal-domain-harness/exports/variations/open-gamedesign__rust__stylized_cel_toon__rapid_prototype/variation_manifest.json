@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-gamedesign__rust__stylized_cel_toon__rapid_prototype",
+ "profile_id": "profile_interactive_games",
+ "alias": "open-gamedesign",
+ "language": "rust",
+ "style": "stylized_cel_toon",
+ "prompt_pack": "rapid_prototype",
+ "build_command": "cargo build --release",
+ "test_command": "cargo test",
+ "verifiers": [
+  "state_graph_probe",
+  "web_visual_probe"
+ ],
+ "starter_file": "starter.rs"
+}

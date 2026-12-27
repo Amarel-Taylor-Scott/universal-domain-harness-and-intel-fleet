@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-ecosystem-integrator__zig__brutalist_technical__new_system_adapter",
+ "profile_id": "profile_ecosystem_integrator",
+ "alias": "open-ecosystem-integrator",
+ "language": "zig",
+ "style": "brutalist_technical",
+ "prompt_pack": "new_system_adapter",
+ "build_command": "zig build -Doptimize=ReleaseFast",
+ "test_command": "zig build test",
+ "verifiers": [
+  "policy_and_code_probe",
+  "numeric_kernel_probe"
+ ],
+ "starter_file": "starter.zig"
+}

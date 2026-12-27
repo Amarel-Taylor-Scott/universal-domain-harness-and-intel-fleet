@@ -1,0 +1,540 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:07:31Z",
+ "seed_topic": "Video game design Godot Jolt Physics Bevy ECS Rapier Ink narrative and LDtk",
+ "slug": "video_game_design_open_engines",
+ "category": "Video Game Design",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 37,
+ "nodes_persisted": 37,
+ "edges_persisted": 37,
+ "graph_stats": {
+  "nodes": 290,
+  "edges": 453,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-sim",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenSimulation Harness",
+    "kind": "harness",
+    "summary": "Physics, digital-twin, and scientific simulation harness (MuJoCo, Rapier, Taichi, Mesa, WebGL2 CFD/FEA) enforcing empirical parameter sourcing, conservation invariants, finite stability, and deterministic replay.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-sim/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-neural-gamedev-engine",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenNeuralGameDev & Weight-Space Shader Harness",
+    "kind": "harness",
+    "summary": "Specialized harness for neural shaders (NVIDIA NTC, Slang cooperative vectors, SIREN/MLP pixel shaders), weight-space LoRA physical texture editing, small specialist game models (MicroShaderNet, WeightEditTextureNet, AdaptiveDirectorNet), and continuously adaptive AI game engines (deterministic ECS + fast-weight TTT/PACER adaptation).",
+    "source_url": "file://packages/universal-domain-harness/exports/open-neural-gamedev-engine/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-motion",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMotionAnimation Harness",
+    "kind": "harness",
+    "summary": "Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-motion/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-media-remix",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMediaRemix Harness",
+    "kind": "harness",
+    "summary": "Rights-gated, deterministic local FFmpeg media remix harness covering beat syncing, reframing, cutaway splicing, caption safe-zones, and loudness QC.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-media-remix/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-harness-fork-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenHarnessForkScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:bevy_assets_directory",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Bevy Rust Engine Assets Directory",
+    "kind": "engine",
+    "summary": "Public game directory index (catalog_only, html) covering games, ecs, rust, physics, 3d.",
+    "source_url": "https://bevyengine.org/assets/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:godot_asset_library_api",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Godot Asset Library Public JSON API",
+    "kind": "engine",
+    "summary": "Public game directory index (godot_asset_lib, json) covering games, 3d, 2d, physics, shaders.",
+    "source_url": "https://godotengine.org/asset-library/api/asset",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:godot_engine_official_forum_search_api",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Godot Engine Official Forum Search API",
+    "kind": "engine",
+    "summary": "Public game community index (discourse_search, json) covering games, 3d, 2d, gdscript.",
+    "source_url": "https://forum.godotengine.org/search.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:qapples/sovietrunner",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Qapples/SovietRunner (1 stars, NOASSERTION)",
+    "kind": "repository",
+    "summary": "Riverside Video Game Design club game using the godot engine. Language: multi. License: NOASSERTION.",
+    "source_url": "https://github.com/Qapples/SovietRunner",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:gatewey/godot-tetris-remake",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "gatewey/godot-tetris-remake (1 stars, MIT)",
+    "kind": "repository",
+    "summary": "A project to introduce myself to video game design and the Godot engine Language: GDScript. License: MIT.",
+    "source_url": "https://github.com/gatewey/godot-tetris-remake",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "repo:acpdk/forjia",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "acpdk/forjia (1 stars, Apache-2.0)",
+    "kind": "repository",
+    "summary": "Forge your own video game with the AI agent you already use. It guides you from start to finish, from the idea to the store: skills and tools to design, build, test and publish it in three.js, Godot, Unity or Unreal Engine. Language: Python. License: Apache-2.0.",
+    "source_url": "https://github.com/acpdk/forjia",
+    "channel": "github_repos",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [
+   {
+    "id": "paper:https_openalex_org_w4386075660",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Objaverse: A Universe of Annotated 3D Objects (2023, 2372 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2023), cited 2372 times. Primary venue/type: conference-paper.",
+    "source_url": "https://doi.org/10.1109/cvpr52729.2023.01263",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w2899457298",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Studying human behavior with virtual reality: The Unity Experiment Framework (2019, 398 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2019), cited 398 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.3758/s13428-019-01242-0",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w3177890597",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Characteristics and Challenges of Low-Code Development: The Practitioners' Perspective (2021, 247 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2021), cited 247 times. Primary venue/type: conference-paper.",
+    "source_url": "https://doi.org/10.1145/3475716.3475782",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w2105510425",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Transmedia storytelling : business, aesthetics and production at the Jim Henson Company (2007, 239 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2007), cited 239 times. Primary venue/type: dissertation.",
+    "source_url": "https://openalex.org/W2105510425",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "measurements": [
+   {
+    "id": "probe:state_graph_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "State Graph Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:numeric_kernel_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Numeric Kernel Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'numeric_kernel_probe' for automated benchmark evaluation (Physics, digital-twin, and scientific simulation harness (MuJoCo, Rapier, Taichi, Mesa, WebGL2 CFD/FEA) enforcing empirical parameter sourcing, conservation invariants, finite stability, and deterministic replay.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:creator_publish_preflight_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Creator Publish Preflight Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'creator_publish_preflight_probe' for automated benchmark evaluation (Rights-gated faceless YouTube, automated video clipping, and multi-platform social staging harness enforcing explicit media licensing, synthetic/altered content disclosure, caption safe-zones, EBU R128 loudness, and strictly draft-only human-approval staging.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "engine:awesome_godot_curated_directory",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Awesome Godot Curated Directory",
+    "kind": "engine",
+    "summary": "Public game directory index (markdown_directory, markdown) covering games, 3d, gdscript.",
+    "source_url": "https://raw.githubusercontent.com/godotengine/awesome-godot/master/README.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:rawg_video_games_database_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "RAWG Video Games Metadata API",
+    "kind": "engine",
+    "summary": "Public game api index (catalog_only, json) covering games, api, metadata, reviews.",
+    "source_url": "https://api.rawg.io/api/games",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:igdb_twitch_games_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "IGDB Open Video Game Database API",
+    "kind": "engine",
+    "summary": "Public game api index (catalog_only, json) covering games, api, metadata, esports.",
+    "source_url": "https://api.igdb.com/v4/games",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_compiler_cad_game_ecs",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Compiler AST & Constraint Solvers -> Code-First 3D CAD, OpenBIM & Data-Oriented Game ECS",
+    "kind": "bridge",
+    "summary": "Programming Language Compilers & SAT/SMT Constraint Solvers -> LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds: Representing 3D geometry and game state as typed declarative graphs (instead of opaque mouse clicks or unstructured triangle soup) lets LLMs diff, parameterize, unit-test, and mathematically prove manifold geometry and collision reachability. Measurement: Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match.",
+    "source_url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Programming Language Compilers & SAT/SMT Constraint Solvers",
+     "to_domain": "LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds",
+     "measurement_metric": "Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match"
+    }
+   },
+   {
+    "id": "bridge:bridge_spatial_indexing",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Spatial Hashing & BVH Isomorphism (Graphics <-> Robotics <-> Logistics <-> Vector Search)",
+    "kind": "bridge",
+    "summary": "Real-time 3D Graphics & Game Physics -> Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases: Bounding Volume Hierarchies (BVH), octrees, and spatial hash grids accelerate ray-triangle intersection using the exact same space-partitioning principle used by autonomous robot obstacle avoidance, city-scale delivery dispatch, and approximate nearest-neighbor retrieval. Measurement: Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations.",
+    "source_url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Real-time 3D Graphics & Game Physics",
+     "to_domain": "Robotics Motion Planning, Geospatial Fleet Routing, and HNSW Vector Databases",
+     "measurement_metric": "Query time O(log N) vs O(N), cache miss rate, and rebuild latency under dynamic mutations"
+    }
+   },
+   {
+    "id": "bridge:bridge_print_poster_hierarchy_reels",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Swiss Editorial Grid & Airport Wayfinding -> 9:16 Reels Safe Zones & OpenAPI Endpoint Contracts",
+    "kind": "bridge",
+    "summary": "Typography Hierarchy, Signage Wayfinding, and Electrical Interface Standards -> Mute-Readable 9:16 Split-Screen VS Reels, High-CTR Thumbnails, and Self-Describing OpenAPI / RapidAPI Catalogs: Both high-retention mobile video frames and machine-readable API catalogs win by eliminating ambiguity in under 300 milliseconds: strict spatial safe zones keep focal text off OS chrome, while OpenAPI schemas turn heterogeneous services into plug-and-play typed connectors. Measurement: 3-second hold rate (%), safe-zone collision count (must be 0), thumbnail contrast ratio, and OpenAPI schema validity (%).",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Typography Hierarchy, Signage Wayfinding, and Electrical Interface Standards",
+     "to_domain": "Mute-Readable 9:16 Split-Screen VS Reels, High-CTR Thumbnails, and Self-Describing OpenAPI / RapidAPI Catalogs",
+     "measurement_metric": "3-second hold rate (%), safe-zone collision count (must be 0), thumbnail contrast ratio, and OpenAPI schema validity (%)"
+    }
+   },
+   {
+    "id": "bridge:bridge_stage_lighting_pbr",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Theatrical & Architectural Photometry -> Real-Time PBR Lighting",
+    "kind": "bridge",
+    "summary": "Stage Cinematography & Building Photometry (IES Profiles) -> WebGL/WebGPU PBR Scene Composition and Automated Visual QA: Three-point key/fill/rim lighting ratios, physical IES luminaire falloff curves, and Ansel Adams Zone System histogram spreads map directly to verifiable Shannon entropy, dynamic range, and ACES filmic tone-mapping gates. Measurement: Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS.",
+    "source_url": "https://en.wikipedia.org/wiki/Physically_based_rendering",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Stage Cinematography & Building Photometry (IES Profiles)",
+     "to_domain": "WebGL/WebGPU PBR Scene Composition and Automated Visual QA",
+     "measurement_metric": "Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS"
+    }
+   },
+   {
+    "id": "bridge:bridge_double_entry_determinism",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Double-Entry Accounting & Conservation Laws -> Deterministic Verification Receipts",
+    "kind": "bridge",
+    "summary": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics -> Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers: Every state transition must conserve an invariant (debits equal credits; total Hamiltonian energy drift bounded; input SHA-256 matches output artifact SHA-256) so silent corruption becomes mathematically detectable. Measurement: Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual.",
+    "source_url": "https://en.wikipedia.org/wiki/Symplectic_integrator",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Renaissance Double-Entry Bookkeeping & Hamiltonian Mechanics",
+     "to_domain": "Reproducible Software Benchmarks, Symplectic Solvers, and Content Provenance Ledgers",
+     "measurement_metric": "Max invariant drift, SHA-256 replay determinism rate (%), and ledger balance residual"
+    }
+   },
+   {
+    "id": "bridge:bridge_broadcast_newsroom_media",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Broadcast Engineering (EBU R128 / SMPTE Safe Zones) -> Automated Short-Form Video Pipelines",
+    "kind": "bridge",
+    "summary": "Television Broadcast Engineering & Acoustic Mastering -> Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing: Decades-old broadcast loudness standards (-14 LUFS integrated, -1 dBTP true peak) and television title-safe action zones directly prevent silent audio clipping and platform-UI caption overlap on vertical mobile feeds. Measurement: Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin.",
+    "source_url": "https://en.wikipedia.org/wiki/EBU_R_128",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Television Broadcast Engineering & Acoustic Mastering",
+     "to_domain": "Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing",
+     "measurement_metric": "Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin"
+    }
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_monolithic_game_engine_vs_decoupled_ecs_middleware",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Monolithic Batteries-Included GUI Game Engine (Tightly Coupled Editor & Runtime) vs. Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON)",
+    "kind": "inversion",
+    "summary": "Opposite: Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON). Why: Visual scene-tree editors maximize solo-artist prototyping velocity, whereas decoupled code-first ECS stacks with JSON-backed level and narrative formats maximize simulation throughput, deterministic testing, and LLM code-generation reliability. Wins when: Dense simulation games (100k+ entities), deterministic multiplayer/replay verification, and AI-assisted code-driven studio pipelines. Compare via: Entity update throughput (entities/ms), Wasm payload size (MB), cold build time (s), and automated test coverage (%).",
+    "source_url": "https://en.wikipedia.org/wiki/Entity_component_system",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Monolithic Batteries-Included GUI Game Engine (Tightly Coupled Editor & Runtime)",
+     "opposite_paradigm": "Decoupled Data-Oriented ECS & Composable Open Middleware (Bevy + Rapier/Jolt + Ink + LDtk JSON)",
+     "when_opposite_wins": "Dense simulation games (100k+ entities), deterministic multiplayer/replay verification, and AI-assisted code-driven studio pipelines.",
+     "measurement_comparison": "Entity update throughput (entities/ms), Wasm payload size (MB), cold build time (s), and automated test coverage (%)"
+    }
+   },
+   {
+    "id": "inversion:inv_ad_hoc_scrapers_vs_standardized_openapi_hubs",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Brittle Per-Site Scraping & Ad-Hoc Hand-Timed Video Edits vs. Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints",
+    "kind": "inversion",
+    "summary": "Opposite: Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints. Why: Ad-hoc integrations and unmeasured video layouts silently break on UI or schema changes; machine-readable OpenAPI catalogs and declarative beat/safe-zone grids make both data acquisition and video assembly deterministic and testable. Wins when: Multi-channel creator factories, automated comparison reels, and agents calling dozens of external gaming/media/finance endpoints. Compare via: Endpoint schema drift rate, API cost per 1k calls, safe-zone collision count, and 3-second viewer hold rate.",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Brittle Per-Site Scraping & Ad-Hoc Hand-Timed Video Edits",
+     "opposite_paradigm": "Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints",
+     "when_opposite_wins": "Multi-channel creator factories, automated comparison reels, and agents calling dozens of external gaming/media/finance endpoints.",
+     "measurement_comparison": "Endpoint schema drift rate, API cost per 1k calls, safe-zone collision count, and 3-second viewer hold rate"
+    }
+   },
+   {
+    "id": "inversion:inv_high_volume_clipping_vs_high_trust_craft",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "High-Volume Automated Clipping & Faceless Programmatic Output vs. Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+    "kind": "inversion",
+    "summary": "Opposite: Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft. Why: Automated high-cadence pipelines maximize distribution testing and topic discovery speed, while platform monetization policies increasingly penalize repetitive synthetic content in favor of original human editorial voice. Wins when: Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks. Compare via: Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate.",
+    "source_url": "https://en.wikipedia.org/wiki/Attention_economy",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "High-Volume Automated Clipping & Faceless Programmatic Output",
+     "opposite_paradigm": "Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+     "when_opposite_wins": "Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks.",
+     "measurement_comparison": "Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate"
+    }
+   },
+   {
+    "id": "inversion:inv_real_time_sim_vs_closed_form_analytical",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Fine-Grained Time-Stepped Numerical Simulation (FEA / CFD / Particle Solvers) vs. Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models",
+    "kind": "inversion",
+    "summary": "Opposite: Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models. Why: Running dense numerical solvers without analytical sanity bounds hides discretization instabilities and wastes orders of magnitude of compute; closed-form approximations give instant bounds and unit-check references. Wins when: Early parameter sweeps, real-time interactive previews, safety-margin sanity checks, and embedded edge hardware. Compare via: Relative error against exact analytical benchmark, compute FLOPs per sweep, and CFL numerical stability margin.",
+    "source_url": "https://en.wikipedia.org/wiki/Dimensional_analysis",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Fine-Grained Time-Stepped Numerical Simulation (FEA / CFD / Particle Solvers)",
+     "opposite_paradigm": "Closed-Form Analytical Bounds, Dimensional Analysis, and Reduced-Order Surrogate Models",
+     "when_opposite_wins": "Early parameter sweeps, real-time interactive previews, safety-margin sanity checks, and embedded edge hardware.",
+     "measurement_comparison": "Relative error against exact analytical benchmark, compute FLOPs per sweep, and CFL numerical stability margin"
+    }
+   },
+   {
+    "id": "inversion:inv_neural_mesh_gen_vs_parametric_code_cad",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation vs. Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+    "kind": "inversion",
+    "summary": "Opposite: Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP. Why: Neural 3D generators produce organic silhouettes rapidly but suffer from non-manifold topology, melted dimensions, and uneditable meshes; parametric Code-CAD produces exact millimeter tolerances, clean git diffs, and instant mechanical iteration. Wins when: 3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits. Compare via: Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time.",
+    "source_url": "https://en.wikipedia.org/wiki/Parametric_design",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation",
+     "opposite_paradigm": "Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+     "when_opposite_wins": "3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits.",
+     "measurement_comparison": "Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w4253963181",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Farm Fresh Broadband: The Politics of Rural Connectivity (2021, 118 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2021), cited 118 times. Primary venue/type: book.",
+    "source_url": "https://doi.org/10.7551/mitpress/12822.001.0001",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "complementary": []
+ }
+}

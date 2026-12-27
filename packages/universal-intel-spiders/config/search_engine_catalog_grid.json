@@ -1,0 +1,3338 @@
+{
+ "schema_id": "universal.search_engine_catalog_grid.v1",
+ "version": "1.0.0",
+ "updated_at": "2026-12-27",
+ "total_engines": 210,
+ "live_executable_adapters": 48,
+ "investigation_strategies": [
+  {
+   "strategy_id": "strategy_federated_fanout",
+   "description": "Fans out unmet demand topics and target-pack queries across matching keyless public JSON/XML search APIs.",
+   "active": true
+  },
+  {
+   "strategy_id": "strategy_sitemap_and_llms_discovery",
+   "description": "Probes /llms.txt, /llms-full.txt, /robots.txt Sitemap directives, and /sitemap.xml to uncover official pricing, changelog, and API docs.",
+   "active": true
+  },
+  {
+   "strategy_id": "strategy_browser_dom_and_jsonld_probe",
+   "description": "Renders modern JS pages in headless Chromium respecting robots.txt, extracting JSON-LD Offer/SoftwareApplication metadata, DOM pricing tables, and static/API backing links without bypassing walls.",
+   "active": true
+  },
+  {
+   "strategy_id": "strategy_cross_source_triangulation",
+   "description": "Matches discovered entities across multiple independent public registries and emits related_to / alternative_to graph edges.",
+   "active": true
+  },
+  {
+   "strategy_id": "strategy_citation_and_dependency_walk",
+   "description": "Follows primary repository, documentation, license, and changelog links discovered from registry hits.",
+   "active": true
+  },
+  {
+   "strategy_id": "strategy_temporal_diff_and_supersession",
+   "description": "Hashes extracted facts over TTL windows and emits newer_than updates whenever prices, versions, or rules change.",
+   "active": true
+  }
+ ],
+ "engines": [
+  {
+   "name": "Hacker News Algolia Search",
+   "category": "tech_community",
+   "endpoint": "https://hn.algolia.com/api/v1/search",
+   "query_template": "https://hn.algolia.com/api/v1/search?query={q}&tags=story&hitsPerPage={limit}",
+   "adapter": "hn_algolia",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "cloud",
+    "ai",
+    "startups",
+    "tools",
+    "pricing"
+   ],
+   "engine_id": "hacker_news_algolia_search"
+  },
+  {
+   "name": "npm Registry Search API",
+   "category": "package_registry",
+   "endpoint": "https://registry.npmjs.org/-/v1/search",
+   "query_template": "https://registry.npmjs.org/-/v1/search?text={q}&size={limit}",
+   "adapter": "npm_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "3d",
+    "webgl",
+    "games",
+    "web",
+    "motion",
+    "tools"
+   ],
+   "engine_id": "npm_registry_search_api"
+  },
+  {
+   "name": "crates.io Rust Registry Search",
+   "category": "package_registry",
+   "endpoint": "https://crates.io/api/v1/crates",
+   "query_template": "https://crates.io/api/v1/crates?q={q}&per_page={limit}",
+   "adapter": "crates_io",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "games",
+    "simulation",
+    "graphics",
+    "systems"
+   ],
+   "engine_id": "crates_io_rust_registry_search"
+  },
+  {
+   "name": "RubyGems Search API",
+   "category": "package_registry",
+   "endpoint": "https://rubygems.org/api/v1/search.json",
+   "query_template": "https://rubygems.org/api/v1/search.json?query={q}",
+   "adapter": "rubygems",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "web",
+    "commerce",
+    "business"
+   ],
+   "engine_id": "rubygems_search_api"
+  },
+  {
+   "name": "Packagist PHP Registry Search",
+   "category": "package_registry",
+   "endpoint": "https://packagist.org/search.json",
+   "query_template": "https://packagist.org/search.json?q={q}&per_page={limit}",
+   "adapter": "packagist",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "commerce",
+    "web",
+    "business"
+   ],
+   "engine_id": "packagist_php_registry_search"
+  },
+  {
+   "name": "NuGet Package Search API",
+   "category": "package_registry",
+   "endpoint": "https://azuresearch-usnc.nuget.org/query",
+   "query_template": "https://azuresearch-usnc.nuget.org/query?q={q}&take={limit}",
+   "adapter": "nuget",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "games",
+    "enterprise",
+    "cad"
+   ],
+   "engine_id": "nuget_package_search_api"
+  },
+  {
+   "name": "Maven Central Search API",
+   "category": "package_registry",
+   "endpoint": "https://search.maven.org/solrsearch/select",
+   "query_template": "https://search.maven.org/solrsearch/select?q={q}&rows={limit}&wt=json",
+   "adapter": "maven_central",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "enterprise",
+    "data"
+   ],
+   "engine_id": "maven_central_search_api"
+  },
+  {
+   "name": "OpenAlex Scholarly Works API",
+   "category": "academic_science",
+   "endpoint": "https://api.openalex.org/works",
+   "query_template": "https://api.openalex.org/works?search={q}&per-page={limit}&sort=cited_by_count:desc",
+   "adapter": "openalex",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "simulation",
+    "science",
+    "medical",
+    "engineering",
+    "ai",
+    "economics"
+   ],
+   "engine_id": "openalex_scholarly_works_api"
+  },
+  {
+   "name": "Crossref Works Search API",
+   "category": "academic_science",
+   "endpoint": "https://api.crossref.org/works",
+   "query_template": "https://api.crossref.org/works?query={q}&rows={limit}",
+   "adapter": "crossref",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "simulation",
+    "science",
+    "medical",
+    "engineering",
+    "construction"
+   ],
+   "engine_id": "crossref_works_search_api"
+  },
+  {
+   "name": "arXiv Query API",
+   "category": "academic_science",
+   "endpoint": "https://export.arxiv.org/api/query",
+   "query_template": "https://export.arxiv.org/api/query?search_query=all:{q}&max_results={limit}",
+   "adapter": "arxiv_atom",
+   "needs_key": false,
+   "response_type": "xml",
+   "domains": [
+    "simulation",
+    "graphics",
+    "ai",
+    "science"
+   ],
+   "engine_id": "arxiv_query_api"
+  },
+  {
+   "name": "Europe PMC Search API",
+   "category": "medical_science",
+   "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "query_template": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query={q}&format=json&pageSize={limit}",
+   "adapter": "europe_pmc",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "clinics",
+    "medical",
+    "science"
+   ],
+   "engine_id": "europe_pmc_search_api"
+  },
+  {
+   "name": "ClinicalTrials.gov v2 API",
+   "category": "medical_science",
+   "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+   "query_template": "https://clinicaltrials.gov/api/v2/studies?query.term={q}&pageSize={limit}",
+   "adapter": "clinicaltrials",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "clinics",
+    "medical"
+   ],
+   "engine_id": "clinicaltrials_gov_v2_api"
+  },
+  {
+   "name": "Federal Register Public Search API",
+   "category": "government_regulatory",
+   "endpoint": "https://www.federalregister.gov/api/v1/documents.json",
+   "query_template": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]={q}&per_page={limit}&order=newest",
+   "adapter": "federal_register_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "trades",
+    "clinics",
+    "restaurants",
+    "fleet",
+    "construction",
+    "property",
+    "accounting",
+    "commerce",
+    "grants",
+    "compliance"
+   ],
+   "engine_id": "federal_register_public_search_api"
+  },
+  {
+   "name": "Data.gov CKAN Open Data Search",
+   "category": "government_data",
+   "endpoint": "https://catalog.data.gov/api/3/action/package_search",
+   "query_template": "https://catalog.data.gov/api/3/action/package_search?q={q}&rows={limit}",
+   "adapter": "ckan_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "trades",
+    "property",
+    "fleet",
+    "construction",
+    "clinics",
+    "restaurants",
+    "grants",
+    "simulation"
+   ],
+   "engine_id": "data_gov_ckan_open_data_search"
+  },
+  {
+   "name": "openFDA Food Enforcement Search",
+   "category": "government_regulatory",
+   "endpoint": "https://api.fda.gov/food/enforcement.json",
+   "query_template": "https://api.fda.gov/food/enforcement.json?search={q}&limit={limit}",
+   "adapter": "openfda_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "restaurants",
+    "retail",
+    "commerce",
+    "compliance"
+   ],
+   "engine_id": "openfda_food_enforcement_search"
+  },
+  {
+   "name": "openFDA Drug Enforcement Search",
+   "category": "government_regulatory",
+   "endpoint": "https://api.fda.gov/drug/enforcement.json",
+   "query_template": "https://api.fda.gov/drug/enforcement.json?search={q}&limit={limit}",
+   "adapter": "openfda_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "clinics",
+    "medical",
+    "compliance"
+   ],
+   "engine_id": "openfda_drug_enforcement_search"
+  },
+  {
+   "name": "openFDA Device Enforcement Search",
+   "category": "government_regulatory",
+   "endpoint": "https://api.fda.gov/device/enforcement.json",
+   "query_template": "https://api.fda.gov/device/enforcement.json?search={q}&limit={limit}",
+   "adapter": "openfda_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "clinics",
+    "medical",
+    "manufacturing",
+    "compliance"
+   ],
+   "engine_id": "openfda_device_enforcement_search"
+  },
+  {
+   "name": "CPSC Recalls Search API",
+   "category": "government_regulatory",
+   "endpoint": "https://www.saferproducts.gov/RestWebServices/Recall",
+   "query_template": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&Title={q}",
+   "adapter": "cpsc_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "trades",
+    "retail",
+    "commerce",
+    "construction",
+    "manufacturing"
+   ],
+   "engine_id": "cpsc_recalls_search_api"
+  },
+  {
+   "name": "NHTSA Vehicle Recalls API",
+   "category": "government_regulatory",
+   "endpoint": "https://api.nhtsa.gov/recalls/recallsByVehicle",
+   "query_template": "https://api.nhtsa.gov/products/vehicle/makes?modelYear=2025&issueType=r",
+   "adapter": "nhtsa_recalls",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "fleet",
+    "logistics",
+    "trades"
+   ],
+   "engine_id": "nhtsa_vehicle_recalls_api"
+  },
+  {
+   "name": "NVD CVE 2.0 Vulnerability Search",
+   "category": "security",
+   "endpoint": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+   "query_template": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch={q}&resultsPerPage={limit}",
+   "adapter": "nvd_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "cloud",
+    "security",
+    "compliance"
+   ],
+   "engine_id": "nvd_cve_2_0_vulnerability_search"
+  },
+  {
+   "name": "OSV.dev Open Source Vulnerability API",
+   "category": "security",
+   "endpoint": "https://api.osv.dev/v1/query",
+   "query_template": "https://api.osv.dev/v1/query",
+   "adapter": "osv_catalog",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "security",
+    "packages"
+   ],
+   "engine_id": "osv_dev_open_source_vulnerability_api"
+  },
+  {
+   "name": "GitHub Repositories Search API",
+   "category": "code_search",
+   "endpoint": "https://api.github.com/search/repositories",
+   "query_template": "https://api.github.com/search/repositories?q={q}&sort=stars&order=desc&per_page={limit}",
+   "adapter": "github_repos",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "3d",
+    "games",
+    "motion",
+    "simulation",
+    "tools",
+    "ai"
+   ],
+   "engine_id": "github_repositories_search_api"
+  },
+  {
+   "name": "GitLab Public Projects Search API",
+   "category": "code_search",
+   "endpoint": "https://gitlab.com/api/v4/projects",
+   "query_template": "https://gitlab.com/api/v4/projects?search={q}&order_by=star_count&per_page={limit}",
+   "adapter": "gitlab_projects",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "3d",
+    "games",
+    "simulation",
+    "tools"
+   ],
+   "engine_id": "gitlab_public_projects_search_api"
+  },
+  {
+   "name": "Hugging Face Models Search API",
+   "category": "ai_hub",
+   "endpoint": "https://huggingface.co/api/models",
+   "query_template": "https://huggingface.co/api/models?search={q}&sort=downloads&direction=-1&limit={limit}",
+   "adapter": "hf_models",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "ai",
+    "3d",
+    "motion",
+    "audio",
+    "simulation"
+   ],
+   "engine_id": "hugging_face_models_search_api"
+  },
+  {
+   "name": "Hugging Face Datasets Search API",
+   "category": "ai_hub",
+   "endpoint": "https://huggingface.co/api/datasets",
+   "query_template": "https://huggingface.co/api/datasets?search={q}&sort=downloads&direction=-1&limit={limit}",
+   "adapter": "hf_datasets",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "ai",
+    "simulation",
+    "data",
+    "commerce",
+    "science"
+   ],
+   "engine_id": "hugging_face_datasets_search_api"
+  },
+  {
+   "name": "Wikipedia Action Search API",
+   "category": "reference",
+   "endpoint": "https://en.wikipedia.org/w/api.php",
+   "query_template": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch={q}&srlimit={limit}&format=json",
+   "adapter": "wikipedia_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "science",
+    "simulation",
+    "reference"
+   ],
+   "engine_id": "wikipedia_action_search_api"
+  },
+  {
+   "name": "Wikidata Entity Search API",
+   "category": "reference",
+   "endpoint": "https://www.wikidata.org/w/api.php",
+   "query_template": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search={q}&language=en&limit={limit}&format=json",
+   "adapter": "wikidata_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "reference",
+    "science",
+    "commerce"
+   ],
+   "engine_id": "wikidata_entity_search_api"
+  },
+  {
+   "name": "Dev.to Articles Search API",
+   "category": "developer_media",
+   "endpoint": "https://dev.to/api/articles",
+   "query_template": "https://dev.to/api/articles?tag={q_slug}&per_page={limit}",
+   "adapter": "devto_articles",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "cloud",
+    "3d",
+    "games",
+    "web"
+   ],
+   "engine_id": "dev_to_articles_search_api"
+  },
+  {
+   "name": "Archive.org Advanced Search API",
+   "category": "digital_archive",
+   "endpoint": "https://archive.org/advancedsearch.php",
+   "query_template": "https://archive.org/advancedsearch.php?q={q}&rows={limit}&output=json",
+   "adapter": "archive_org",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "media",
+    "datasets",
+    "reference",
+    "audio",
+    "books"
+   ],
+   "engine_id": "archive_org_advanced_search_api"
+  },
+  {
+   "name": "OpenLibrary Search API",
+   "category": "reference",
+   "endpoint": "https://openlibrary.org/search.json",
+   "query_template": "https://openlibrary.org/search.json?q={q}&limit={limit}",
+   "adapter": "openlibrary",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "reference",
+    "education",
+    "engineering"
+   ],
+   "engine_id": "openlibrary_search_api"
+  },
+  {
+   "name": "World Bank Indicators API",
+   "category": "economic_data",
+   "endpoint": "https://api.worldbank.org/v2/indicator",
+   "query_template": "https://api.worldbank.org/v2/indicator?format=json&per_page={limit}",
+   "adapter": "worldbank",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "economics",
+    "commerce",
+    "simulation",
+    "property",
+    "finance"
+   ],
+   "engine_id": "world_bank_indicators_api"
+  },
+  {
+   "name": "Poly Haven CC0 Asset API",
+   "category": "cc0_assets",
+   "endpoint": "https://api.polyhaven.com/assets",
+   "query_template": "https://api.polyhaven.com/assets?t=all",
+   "adapter": "polyhaven_catalog",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "games",
+    "rendering",
+    "motion"
+   ],
+   "engine_id": "poly_haven_cc0_asset_api"
+  },
+  {
+   "name": "ambientCG CC0 PBR API",
+   "category": "cc0_assets",
+   "endpoint": "https://ambientcg.com/api/v2/full_json",
+   "query_template": "https://ambientcg.com/api/v2/full_json?q={q}&limit={limit}",
+   "adapter": "ambientcg_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "games",
+    "rendering"
+   ],
+   "engine_id": "ambientcg_cc0_pbr_api"
+  },
+  {
+   "name": "Docker Hub Public Search API",
+   "category": "containers",
+   "endpoint": "https://hub.docker.com/v2/search/repositories/",
+   "query_template": "https://hub.docker.com/v2/search/repositories/?query={q}&page_size={limit}",
+   "adapter": "dockerhub",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "cloud",
+    "infrastructure",
+    "simulation"
+   ],
+   "engine_id": "docker_hub_public_search_api"
+  },
+  {
+   "name": "Homebrew Formulae Public JSON",
+   "category": "package_registry",
+   "endpoint": "https://formulae.brew.sh/api/formula.json",
+   "query_template": "https://formulae.brew.sh/api/formula.json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "tools",
+    "media"
+   ],
+   "engine_id": "homebrew_formulae_public_json"
+  },
+  {
+   "name": "JSR JavaScript Registry Search",
+   "category": "package_registry",
+   "endpoint": "https://api.jsr.io/packages",
+   "query_template": "https://api.jsr.io/packages?query={q}&limit={limit}",
+   "adapter": "jsr_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "software",
+    "web",
+    "3d",
+    "games"
+   ],
+   "engine_id": "jsr_javascript_registry_search"
+  },
+  {
+   "name": "USGS Water Services API",
+   "category": "geophysical_data",
+   "endpoint": "https://waterservices.usgs.gov/nwis/iv/",
+   "query_template": "https://waterservices.usgs.gov/nwis/iv/?format=json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "simulation",
+    "construction",
+    "agriculture"
+   ],
+   "engine_id": "usgs_water_services_api"
+  },
+  {
+   "name": "NOAA National Weather Service API",
+   "category": "geophysical_data",
+   "endpoint": "https://api.weather.gov/alerts/active",
+   "query_template": "https://api.weather.gov/alerts/active?limit={limit}",
+   "adapter": "noaa_alerts",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "fleet",
+    "trades",
+    "construction",
+    "simulation",
+    "hospitality"
+   ],
+   "engine_id": "noaa_national_weather_service_api"
+  },
+  {
+   "name": "Open-Meteo Weather and Climate API",
+   "category": "geophysical_data",
+   "endpoint": "https://api.open-meteo.com/v1/forecast",
+   "query_template": "https://api.open-meteo.com/v1/forecast",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "simulation",
+    "trades",
+    "agriculture",
+    "construction"
+   ],
+   "engine_id": "open_meteo_weather_and_climate_api"
+  },
+  {
+   "name": "SEC EDGAR Full-Text Search API",
+   "category": "financial_regulatory",
+   "endpoint": "https://efts.sec.gov/LATEST/search-index",
+   "query_template": "https://efts.sec.gov/LATEST/search-index?q={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "finance",
+    "accounting",
+    "commerce",
+    "legal"
+   ],
+   "engine_id": "sec_edgar_full_text_search_api"
+  },
+  {
+   "name": "CourtListener Legal Search API",
+   "category": "legal_regulatory",
+   "endpoint": "https://www.courtlistener.com/api/rest/v3/search/",
+   "query_template": "https://www.courtlistener.com/api/rest/v3/search/?q={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "legal",
+    "compliance",
+    "property"
+   ],
+   "engine_id": "courtlistener_legal_search_api"
+  },
+  {
+   "name": "USAspending Federal Contracts API",
+   "category": "government_procurement",
+   "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+   "query_template": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "grants",
+    "construction",
+    "fleet",
+    "trades",
+    "procurement"
+   ],
+   "engine_id": "usaspending_federal_contracts_api"
+  },
+  {
+   "name": "Census Bureau Data API",
+   "category": "economic_data",
+   "endpoint": "https://api.census.gov/data.json",
+   "query_template": "https://api.census.gov/data.json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "trades",
+    "property",
+    "retail",
+    "restaurants",
+    "economics"
+   ],
+   "engine_id": "census_bureau_data_api"
+  },
+  {
+   "name": "BLS Public Data API v1",
+   "category": "economic_data",
+   "endpoint": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+   "query_template": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "trades",
+    "construction",
+    "clinics",
+    "restaurants",
+    "fleet"
+   ],
+   "engine_id": "bls_public_data_api_v1"
+  },
+  {
+   "name": "FRED Economic Data API",
+   "category": "economic_data",
+   "endpoint": "https://api.stlouisfed.org/fred/series/search",
+   "query_template": "https://api.stlouisfed.org/fred/series/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "finance",
+    "property",
+    "commerce",
+    "simulation"
+   ],
+   "engine_id": "fred_economic_data_api"
+  },
+  {
+   "name": "OpenStreetMap Nominatim Search",
+   "category": "geospatial",
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "query_template": "https://nominatim.openstreetmap.org/search?q={q}&format=json&limit={limit}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "property",
+    "fleet",
+    "trades",
+    "simulation"
+   ],
+   "engine_id": "openstreetmap_nominatim_search"
+  },
+  {
+   "name": "Overpass OpenStreetMap Query API",
+   "category": "geospatial",
+   "endpoint": "https://overpass-api.de/api/interpreter",
+   "query_template": "https://overpass-api.de/api/interpreter",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "property",
+    "fleet",
+    "simulation",
+    "3d"
+   ],
+   "engine_id": "overpass_openstreetmap_query_api"
+  },
+  {
+   "name": "OpenCorporates Public Registry API",
+   "category": "business_registry",
+   "endpoint": "https://api.opencorporates.com/v0.4/companies/search",
+   "query_template": "https://api.opencorporates.com/v0.4/companies/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "business",
+    "compliance",
+    "legal",
+    "finance"
+   ],
+   "engine_id": "opencorporates_public_registry_api"
+  },
+  {
+   "name": "SBA Open Data Portal",
+   "category": "government_data",
+   "endpoint": "https://data.sba.gov/api/3/action/package_search",
+   "query_template": "https://data.sba.gov/api/3/action/package_search?q={q}&rows={limit}",
+   "adapter": "ckan_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "grants",
+    "trades",
+    "business",
+    "finance"
+   ],
+   "engine_id": "sba_open_data_portal"
+  },
+  {
+   "name": "HUD Open Data Portal",
+   "category": "government_data",
+   "endpoint": "https://hudgis-hud.opendata.arcgis.com/api/v3/datasets",
+   "query_template": "https://hudgis-hud.opendata.arcgis.com/api/v3/datasets",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "property",
+    "construction"
+   ],
+   "engine_id": "hud_open_data_portal"
+  },
+  {
+   "name": "USDA FoodData Central API",
+   "category": "food_science",
+   "endpoint": "https://api.nal.usda.gov/fdc/v1/foods/search",
+   "query_template": "https://api.nal.usda.gov/fdc/v1/foods/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "restaurants",
+    "hospitality",
+    "clinics"
+   ],
+   "engine_id": "usda_fooddata_central_api"
+  },
+  {
+   "name": "EPA Envirofacts Data Service",
+   "category": "environmental_regulatory",
+   "endpoint": "https://data.epa.gov/efservice/",
+   "query_template": "https://data.epa.gov/efservice/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "construction",
+    "manufacturing",
+    "trades",
+    "simulation"
+   ],
+   "engine_id": "epa_envirofacts_data_service"
+  },
+  {
+   "name": "NASA Open Data Portal",
+   "category": "science_data",
+   "endpoint": "https://data.nasa.gov/api/3/action/package_search",
+   "query_template": "https://data.nasa.gov/api/3/action/package_search?q={q}&rows={limit}",
+   "adapter": "ckan_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "simulation",
+    "3d",
+    "science"
+   ],
+   "engine_id": "nasa_open_data_portal"
+  },
+  {
+   "name": "MusicBrainz Open Music Search",
+   "category": "media_catalog",
+   "endpoint": "https://musicbrainz.org/ws/2/recording/",
+   "query_template": "https://musicbrainz.org/ws/2/recording/?query={q}&fmt=json&limit={limit}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "audio",
+    "media",
+    "motion"
+   ],
+   "engine_id": "musicbrainz_open_music_search"
+  },
+  {
+   "name": "Freesound CC Audio API",
+   "category": "cc0_assets",
+   "endpoint": "https://freesound.org/apiv2/search/text/",
+   "query_template": "https://freesound.org/apiv2/search/text/",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "games",
+    "audio",
+    "motion"
+   ],
+   "engine_id": "freesound_cc_audio_api"
+  },
+  {
+   "name": "OpenGameArt CC Asset Directory",
+   "category": "cc0_assets",
+   "endpoint": "https://opengameart.org/art-search-advanced",
+   "query_template": "https://opengameart.org/art-search-advanced",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "games",
+    "3d",
+    "2d",
+    "audio"
+   ],
+   "engine_id": "opengameart_cc_asset_directory"
+  },
+  {
+   "name": "GitHub code search",
+   "category": "where to search",
+   "endpoint": "https://api.github.com/search/code",
+   "docs_url": "https://docs.github.com/en/rest/search/search",
+   "query_template": "https://api.github.com/search/code",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "github",
+    "code",
+    "rest",
+    "search"
+   ],
+   "engine_id": "github_code_search"
+  },
+  {
+   "name": "GitHub repository search",
+   "category": "where to search",
+   "endpoint": "https://api.github.com/search/repositories",
+   "docs_url": "https://docs.github.com/en/rest/search/search",
+   "query_template": "https://api.github.com/search/repositories",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "github",
+    "code",
+    "rest",
+    "search"
+   ],
+   "engine_id": "github_repository_search"
+  },
+  {
+   "name": "GitHub issue and pull request search",
+   "category": "where to search",
+   "endpoint": "https://api.github.com/search/issues",
+   "docs_url": "https://docs.github.com/en/rest/search/search",
+   "query_template": "https://api.github.com/search/issues",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "github",
+    "code",
+    "rest",
+    "search"
+   ],
+   "engine_id": "github_issue_and_pull_request_search"
+  },
+  {
+   "name": "GitHub commit search",
+   "category": "where to search",
+   "endpoint": "https://api.github.com/search/commits",
+   "docs_url": "https://docs.github.com/en/rest/search/search",
+   "query_template": "https://api.github.com/search/commits",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "github",
+    "code",
+    "rest",
+    "search"
+   ],
+   "engine_id": "github_commit_search"
+  },
+  {
+   "name": "Sourcegraph stream search",
+   "category": "where to search",
+   "endpoint": "https://sourcegraph.com/.api/search/stream",
+   "docs_url": "https://sourcegraph.com/docs/api/stream-api",
+   "query_template": "https://sourcegraph.com/.api/search/stream",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "text/event-stream",
+   "domains": [
+    "code",
+    "regex",
+    "stream"
+   ],
+   "engine_id": "sourcegraph_stream_search"
+  },
+  {
+   "name": "grep.app (Grep MCP)",
+   "category": "where to search",
+   "endpoint": "https://mcp.grep.app",
+   "docs_url": "https://vercel.com/blog/grep-a-million-github-repositories-via-mcp",
+   "query_template": "https://mcp.grep.app",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "code",
+    "mcp",
+    "grep"
+   ],
+   "engine_id": "grep_app_grep_mcp"
+  },
+  {
+   "name": "GitLab search API",
+   "category": "where to search",
+   "endpoint": "/api/v4/search",
+   "docs_url": "https://docs.gitlab.com/api/search/",
+   "query_template": "/api/v4/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "gitlab",
+    "code",
+    "issues"
+   ],
+   "engine_id": "gitlab_search_api"
+  },
+  {
+   "name": "arXiv API",
+   "category": "where to search",
+   "endpoint": "http://export.arxiv.org/api/query",
+   "docs_url": "https://info.arxiv.org/help/api/user-manual.html",
+   "query_template": "http://export.arxiv.org/api/query",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "xml",
+   "domains": [
+    "papers",
+    "preprints",
+    "atom"
+   ],
+   "engine_id": "arxiv_api"
+  },
+  {
+   "name": "Semantic Scholar API",
+   "category": "where to search",
+   "endpoint": "https://api.semanticscholar.org/graph/v1",
+   "docs_url": "https://www.semanticscholar.org/product/api",
+   "query_template": "https://api.semanticscholar.org/graph/v1",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "papers",
+    "citations",
+    "graph"
+   ],
+   "engine_id": "semantic_scholar_api"
+  },
+  {
+   "name": "OpenAlex API",
+   "category": "where to search",
+   "endpoint": "https://api.openalex.org/works",
+   "docs_url": "https://help.openalex.org/api/authentication/",
+   "query_template": "https://api.openalex.org/works",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "papers",
+    "citations",
+    "open data"
+   ],
+   "engine_id": "openalex_api"
+  },
+  {
+   "name": "Crossref REST API",
+   "category": "where to search",
+   "endpoint": "https://api.crossref.org/v1/works",
+   "docs_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication/",
+   "query_template": "https://api.crossref.org/v1/works",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "papers",
+    "doi",
+    "metadata"
+   ],
+   "engine_id": "crossref_rest_api"
+  },
+  {
+   "name": "NCBI E-utilities (PubMed)",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://eutilities.github.io/site/API_Key/usageandkey/",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "not stated",
+   "domains": [
+    "papers",
+    "medicine",
+    "biology"
+   ],
+   "engine_id": "ncbi_e_utilities_pubmed"
+  },
+  {
+   "name": "DOAJ API",
+   "category": "where to search",
+   "endpoint": "https://doaj.org/api/search",
+   "docs_url": "https://doaj.org/api/v4/docs",
+   "query_template": "https://doaj.org/api/search",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "papers",
+    "journals",
+    "open access"
+   ],
+   "engine_id": "doaj_api"
+  },
+  {
+   "name": "Zenodo records search",
+   "category": "where to search",
+   "endpoint": "https://zenodo.org/api/records",
+   "docs_url": "https://developers.zenodo.org/",
+   "query_template": "https://zenodo.org/api/records",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "datasets",
+    "papers",
+    "doi"
+   ],
+   "engine_id": "zenodo_records_search"
+  },
+  {
+   "name": "DataCite REST API",
+   "category": "where to search",
+   "endpoint": "https://api.datacite.org/dois",
+   "docs_url": "https://support.datacite.org/docs/api-queries",
+   "query_template": "https://api.datacite.org/dois",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "datasets",
+    "doi",
+    "metadata"
+   ],
+   "engine_id": "datacite_rest_api"
+  },
+  {
+   "name": "Figshare API v2",
+   "category": "where to search",
+   "endpoint": "https://api.figshare.com/v2/articles/search",
+   "docs_url": "https://docs.figshare.com/v2/",
+   "query_template": "https://api.figshare.com/v2/articles/search",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "datasets",
+    "figures",
+    "research"
+   ],
+   "engine_id": "figshare_api_v2"
+  },
+  {
+   "name": "npm registry search",
+   "category": "where to search",
+   "endpoint": "https://registry.npmjs.org/-/v1/search",
+   "docs_url": "https://raw.githubusercontent.com/npm/registry/main/docs/REGISTRY-API.md",
+   "query_template": "https://registry.npmjs.org/-/v1/search",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "npm",
+    "javascript",
+    "packages"
+   ],
+   "engine_id": "npm_registry_search"
+  },
+  {
+   "name": "Homebrew Formulae JSON API",
+   "category": "where to search",
+   "endpoint": "https://formulae.brew.sh/api/formula.json",
+   "docs_url": "https://formulae.brew.sh/docs/api/",
+   "query_template": "https://formulae.brew.sh/api/formula.json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "homebrew",
+    "macos",
+    "packages"
+   ],
+   "engine_id": "homebrew_formulae_json_api"
+  },
+  {
+   "name": "NuGet search service",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "dotnet",
+    "nuget",
+    "packages"
+   ],
+   "engine_id": "nuget_search_service"
+  },
+  {
+   "name": "RubyGems.org search API",
+   "category": "where to search",
+   "endpoint": "https://rubygems.org/api/v1/search.json",
+   "docs_url": "https://guides.rubygems.org/rubygems-org-api/",
+   "query_template": "https://rubygems.org/api/v1/search.json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "ruby",
+    "gems",
+    "packages"
+   ],
+   "engine_id": "rubygems_org_search_api"
+  },
+  {
+   "name": "Packagist search",
+   "category": "where to search",
+   "endpoint": "https://packagist.org/search.json",
+   "docs_url": "https://packagist.org/apidoc",
+   "query_template": "https://packagist.org/search.json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "php",
+    "composer",
+    "packages"
+   ],
+   "engine_id": "packagist_search"
+  },
+  {
+   "name": "crates.io data access",
+   "category": "where to search",
+   "endpoint": "https://crates.io/api/",
+   "docs_url": "https://raw.githubusercontent.com/rust-lang/crates.io/main/svelte/src/routes/data-access/+page.svelte",
+   "query_template": "https://crates.io/api/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "rust",
+    "crates",
+    "packages"
+   ],
+   "engine_id": "crates_io_data_access"
+  },
+  {
+   "name": "Ecosyste.ms Packages API",
+   "category": "where to search",
+   "endpoint": "https://packages.ecosyste.ms/api/v1",
+   "docs_url": "https://packages.ecosyste.ms/docs/api/v1/openapi.yaml",
+   "query_template": "https://packages.ecosyste.ms/api/v1",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "packages",
+    "purl",
+    "registries"
+   ],
+   "engine_id": "ecosyste_ms_packages_api"
+  },
+  {
+   "name": "OSV vulnerability query API",
+   "category": "where to search",
+   "endpoint": "https://api.osv.dev/v1/query",
+   "docs_url": "https://google.github.io/osv.dev/post-v1-query/",
+   "query_template": "https://api.osv.dev/v1/query",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "security",
+    "advisories",
+    "packages"
+   ],
+   "engine_id": "osv_vulnerability_query_api"
+  },
+  {
+   "name": "Hugging Face Hub API",
+   "category": "where to search",
+   "endpoint": "https://huggingface.co/api/models",
+   "docs_url": "https://huggingface.co/.well-known/openapi.md",
+   "query_template": "https://huggingface.co/api/models",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "models",
+    "datasets",
+    "hub"
+   ],
+   "engine_id": "hugging_face_hub_api"
+  },
+  {
+   "name": "Hugging Face paper search",
+   "category": "where to search",
+   "endpoint": "https://huggingface.co/api/papers/search",
+   "docs_url": "https://huggingface.co/.well-known/openapi.md",
+   "query_template": "https://huggingface.co/api/papers/search",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "papers",
+    "machine learning"
+   ],
+   "engine_id": "hugging_face_paper_search"
+  },
+  {
+   "name": "Hugging Face dataset viewer search",
+   "category": "where to search",
+   "endpoint": "https://datasets-server.huggingface.co/search",
+   "docs_url": "https://huggingface.co/docs/dataset-viewer/search",
+   "query_template": "https://datasets-server.huggingface.co/search",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "datasets",
+    "rows",
+    "full text"
+   ],
+   "engine_id": "hugging_face_dataset_viewer_search"
+  },
+  {
+   "name": "Kaggle datasets list (command line)",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://raw.githubusercontent.com/Kaggle/kaggle-cli/main/docs/datasets.md",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "not stated",
+   "domains": [
+    "datasets",
+    "kaggle",
+    "cli"
+   ],
+   "engine_id": "kaggle_datasets_list_command_line"
+  },
+  {
+   "name": "Civitai public API",
+   "category": "where to search",
+   "endpoint": "https://civitai.com/api/v1",
+   "docs_url": "https://developer.civitai.com/site/reference/",
+   "query_template": "https://civitai.com/api/v1",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "models",
+    "images",
+    "lora"
+   ],
+   "engine_id": "civitai_public_api"
+  },
+  {
+   "name": "Brave Search API",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://api-dashboard.search.brave.com/documentation/pricing",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "not stated",
+   "domains": [
+    "web",
+    "search",
+    "api"
+   ],
+   "engine_id": "brave_search_api"
+  },
+  {
+   "name": "Tavily Search",
+   "category": "where to search",
+   "endpoint": "https://api.tavily.com/search",
+   "docs_url": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+   "query_template": "https://api.tavily.com/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "agents",
+    "search"
+   ],
+   "engine_id": "tavily_search"
+  },
+  {
+   "name": "Exa Search",
+   "category": "where to search",
+   "endpoint": "https://api.exa.ai/search",
+   "docs_url": "https://exa.ai/docs/reference/search",
+   "query_template": "https://api.exa.ai/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "semantic",
+    "agents"
+   ],
+   "engine_id": "exa_search"
+  },
+  {
+   "name": "SerpApi",
+   "category": "where to search",
+   "endpoint": "https://serpapi.com/search",
+   "docs_url": "https://serpapi.com/search-api",
+   "query_template": "https://serpapi.com/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "serp",
+    "google",
+    "search"
+   ],
+   "engine_id": "serpapi"
+  },
+  {
+   "name": "Serper",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://serper.dev/",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "serp",
+    "google",
+    "search"
+   ],
+   "engine_id": "serper"
+  },
+  {
+   "name": "Kagi Search API",
+   "category": "where to search",
+   "endpoint": "https://kagi.com/api/v1/search",
+   "docs_url": "https://help.kagi.com/kagi/api/search.html",
+   "query_template": "https://kagi.com/api/v1/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "search",
+    "api"
+   ],
+   "engine_id": "kagi_search_api"
+  },
+  {
+   "name": "Mojeek Search API",
+   "category": "where to search",
+   "endpoint": "https://api.mojeek.com/search",
+   "docs_url": "https://docs.mojeek.com/request-parameters",
+   "query_template": "https://api.mojeek.com/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "independent",
+    "search"
+   ],
+   "engine_id": "mojeek_search_api"
+  },
+  {
+   "name": "Marginalia Search API",
+   "category": "where to search",
+   "endpoint": "https://api2.marginalia-search.com/search",
+   "docs_url": "https://about.marginalia-search.com/article/api/",
+   "query_template": "https://api2.marginalia-search.com/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "indie",
+    "search"
+   ],
+   "engine_id": "marginalia_search_api"
+  },
+  {
+   "name": "SearXNG (self hosted)",
+   "category": "where to search",
+   "endpoint": "/search on your own instance",
+   "docs_url": "https://docs.searxng.org/dev/search_api.html",
+   "query_template": "/search on your own instance",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "metasearch",
+    "self hosted"
+   ],
+   "engine_id": "searxng_self_hosted"
+  },
+  {
+   "name": "Perplexity Search API",
+   "category": "where to search",
+   "endpoint": "https://api.perplexity.ai/search",
+   "docs_url": "https://docs.perplexity.ai/docs/search/quickstart",
+   "query_template": "https://api.perplexity.ai/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "search",
+    "agents"
+   ],
+   "engine_id": "perplexity_search_api"
+  },
+  {
+   "name": "You.com Search API",
+   "category": "where to search",
+   "endpoint": "https://ydc-index.io/v1/search",
+   "docs_url": "https://you.com/docs/api-reference/search/v1-search",
+   "query_template": "https://ydc-index.io/v1/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "search",
+    "rag"
+   ],
+   "engine_id": "you_com_search_api"
+  },
+  {
+   "name": "Linkup search",
+   "category": "where to search",
+   "endpoint": "https://api.linkup.so/v1/search",
+   "docs_url": "https://docs.linkup.so/pages/documentation/endpoints/search/reference",
+   "query_template": "https://api.linkup.so/v1/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "agents",
+    "answers"
+   ],
+   "engine_id": "linkup_search"
+  },
+  {
+   "name": "Jina search (s.jina.ai)",
+   "category": "where to search",
+   "endpoint": "https://s.jina.ai/",
+   "docs_url": "https://jina.ai/reader/",
+   "query_template": "https://s.jina.ai/",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "text",
+   "domains": [
+    "web",
+    "reader",
+    "markdown"
+   ],
+   "engine_id": "jina_search_s_jina_ai"
+  },
+  {
+   "name": "Firecrawl search",
+   "category": "where to search",
+   "endpoint": "https://api.firecrawl.dev/v2/search",
+   "docs_url": "https://docs.firecrawl.dev/api-reference/endpoint/search",
+   "query_template": "https://api.firecrawl.dev/v2/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "web",
+    "scraping",
+    "search"
+   ],
+   "engine_id": "firecrawl_search"
+  },
+  {
+   "name": "Google Custom Search JSON API",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://developers.google.com/custom-search/v1/overview",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "google",
+    "custom",
+    "search"
+   ],
+   "engine_id": "google_custom_search_json_api"
+  },
+  {
+   "name": "Common Crawl CDXJ index",
+   "category": "where to search",
+   "endpoint": "https://index.commoncrawl.org",
+   "docs_url": "https://commoncrawl.org/cdxj-index",
+   "query_template": "https://index.commoncrawl.org",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "crawl",
+    "archive",
+    "warc"
+   ],
+   "engine_id": "common_crawl_cdxj_index"
+  },
+  {
+   "name": "Wayback Machine availability API",
+   "category": "where to search",
+   "endpoint": "http://archive.org/wayback/available",
+   "docs_url": "https://archive.org/help/wayback_api.php",
+   "query_template": "http://archive.org/wayback/available",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "archive",
+    "wayback",
+    "url"
+   ],
+   "engine_id": "wayback_machine_availability_api"
+  },
+  {
+   "name": "Internet Archive advanced search",
+   "category": "where to search",
+   "endpoint": "https://archive.org/advancedsearch.php",
+   "docs_url": "https://archive.org/advancedsearch.php",
+   "query_template": "https://archive.org/advancedsearch.php",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "archive",
+    "media",
+    "books"
+   ],
+   "engine_id": "internet_archive_advanced_search"
+  },
+  {
+   "name": "MediaWiki search (Wikipedia)",
+   "category": "where to search",
+   "endpoint": "https://en.wikipedia.org/w/api.php",
+   "docs_url": "https://www.mediawiki.org/wiki/API:Search",
+   "query_template": "https://en.wikipedia.org/w/api.php",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "wikipedia",
+    "encyclopedia",
+    "reference"
+   ],
+   "engine_id": "mediawiki_search_wikipedia"
+  },
+  {
+   "name": "Wikidata search and query service",
+   "category": "where to search",
+   "endpoint": "https://query.wikidata.org/sparql",
+   "docs_url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+   "query_template": "https://query.wikidata.org/sparql",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "knowledge graph",
+    "sparql",
+    "facts"
+   ],
+   "engine_id": "wikidata_search_and_query_service"
+  },
+  {
+   "name": "Overpass API",
+   "category": "where to search",
+   "endpoint": "https://overpass-api.de/api/interpreter",
+   "docs_url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+   "query_template": "https://overpass-api.de/api/interpreter",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "maps",
+    "osm",
+    "query"
+   ],
+   "engine_id": "overpass_api"
+  },
+  {
+   "name": "Open Library Search API",
+   "category": "where to search",
+   "endpoint": "https://openlibrary.org/search.json",
+   "docs_url": "https://openlibrary.org/dev/docs/api/search",
+   "query_template": "https://openlibrary.org/search.json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "books",
+    "authors",
+    "library"
+   ],
+   "engine_id": "open_library_search_api"
+  },
+  {
+   "name": "loc.gov JSON API",
+   "category": "where to search",
+   "endpoint": "https://www.loc.gov/{endpoint}/?fo=json",
+   "docs_url": "https://www.loc.gov/apis/json-and-yaml/requests/",
+   "query_template": "https://www.loc.gov/{endpoint}/?fo=json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "library",
+    "history",
+    "photos"
+   ],
+   "engine_id": "loc_gov_json_api"
+  },
+  {
+   "name": "Europeana Search API",
+   "category": "where to search",
+   "endpoint": "https://api.europeana.eu/record/v2/search.json",
+   "docs_url": "https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search+API+Documentation",
+   "query_template": "https://api.europeana.eu/record/v2/search.json",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "museums",
+    "heritage",
+    "images"
+   ],
+   "engine_id": "europeana_search_api"
+  },
+  {
+   "name": "The Met Collection API",
+   "category": "where to search",
+   "endpoint": "https://collectionapi.metmuseum.org/public/collection/v1.1/search",
+   "docs_url": "https://metmuseum.github.io/",
+   "query_template": "https://collectionapi.metmuseum.org/public/collection/v1.1/search",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "museum",
+    "art",
+    "open access"
+   ],
+   "engine_id": "the_met_collection_api"
+  },
+  {
+   "name": "MusicBrainz search API",
+   "category": "where to search",
+   "endpoint": "https://musicbrainz.org/ws/2/",
+   "docs_url": "https://musicbrainz.org/doc/MusicBrainz_API/Search",
+   "query_template": "https://musicbrainz.org/ws/2/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "xml",
+   "domains": [
+    "music",
+    "metadata",
+    "artists"
+   ],
+   "engine_id": "musicbrainz_search_api"
+  },
+  {
+   "name": "iTunes Search API",
+   "category": "where to search",
+   "endpoint": "https://itunes.apple.com/search",
+   "docs_url": "https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html",
+   "query_template": "https://itunes.apple.com/search",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "apple",
+    "podcasts",
+    "apps"
+   ],
+   "engine_id": "itunes_search_api"
+  },
+  {
+   "name": "GBIF API",
+   "category": "where to search",
+   "endpoint": "https://api.gbif.org/v1/",
+   "docs_url": "https://techdocs.gbif.org/en/openapi/",
+   "query_template": "https://api.gbif.org/v1/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "biology",
+    "species",
+    "data"
+   ],
+   "engine_id": "gbif_api"
+  },
+  {
+   "name": "RCSB PDB Search API",
+   "category": "where to search",
+   "endpoint": "https://search.rcsb.org/rcsbsearch/v2/query",
+   "docs_url": "https://search.rcsb.org/",
+   "query_template": "https://search.rcsb.org/rcsbsearch/v2/query",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "biology",
+    "proteins",
+    "structures"
+   ],
+   "engine_id": "rcsb_pdb_search_api"
+  },
+  {
+   "name": "Stack Exchange advanced search",
+   "category": "where to search",
+   "endpoint": "/search/advanced",
+   "docs_url": "https://api.stackexchange.com/docs/throttle",
+   "query_template": "/search/advanced",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "questions",
+    "programming",
+    "answers"
+   ],
+   "engine_id": "stack_exchange_advanced_search"
+  },
+  {
+   "name": "Openverse API",
+   "category": "where to search",
+   "endpoint": "https://api.openverse.org/v1/",
+   "docs_url": "https://docs.openverse.org/api/reference/authentication_and_throttling.html",
+   "query_template": "https://api.openverse.org/v1/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "images",
+    "audio",
+    "open license"
+   ],
+   "engine_id": "openverse_api"
+  },
+  {
+   "name": "Freesound APIv2",
+   "category": "where to search",
+   "endpoint": "https://freesound.org/apiv2/search/",
+   "docs_url": "https://freesound.org/docs/api/overview.html",
+   "query_template": "https://freesound.org/apiv2/search/",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "audio",
+    "sound effects"
+   ],
+   "engine_id": "freesound_apiv2"
+  },
+  {
+   "name": "YouTube Data API search.list",
+   "category": "where to search",
+   "endpoint": "https://youtube.googleapis.com/youtube/v3/search",
+   "docs_url": "https://developers.google.com/youtube/v3/determine_quota_cost",
+   "query_template": "https://youtube.googleapis.com/youtube/v3/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "video",
+    "youtube",
+    "search"
+   ],
+   "engine_id": "youtube_data_api_search_list"
+  },
+  {
+   "name": "Pixabay API",
+   "category": "where to search",
+   "endpoint": "https://pixabay.com/api/",
+   "docs_url": "https://pixabay.com/api/docs/",
+   "query_template": "https://pixabay.com/api/",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "images",
+    "video",
+    "stock"
+   ],
+   "engine_id": "pixabay_api"
+  },
+  {
+   "name": "Flickr photo search",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://www.flickr.com/services/api/flickr.photos.search.html",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "not stated",
+   "domains": [
+    "photos",
+    "flickr"
+   ],
+   "engine_id": "flickr_photo_search"
+  },
+  {
+   "name": "Poly Haven API",
+   "category": "where to search",
+   "endpoint": "https://api.polyhaven.com",
+   "docs_url": "https://raw.githubusercontent.com/Poly-Haven/Public-API/master/ToS.md",
+   "query_template": "https://api.polyhaven.com",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "textures",
+    "cc0"
+   ],
+   "engine_id": "poly_haven_api"
+  },
+  {
+   "name": "ambientCG API v2",
+   "category": "where to search",
+   "endpoint": "https://ambientCG.com/api/v2/full_json",
+   "docs_url": "https://docs.ambientcg.com/api/v2/full_json/",
+   "query_template": "https://ambientCG.com/api/v2/full_json",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "materials",
+    "textures",
+    "3d"
+   ],
+   "engine_id": "ambientcg_api_v2"
+  },
+  {
+   "name": "Official MCP Registry API",
+   "category": "where to search",
+   "endpoint": "https://registry.modelcontextprotocol.io/v0.1/servers",
+   "docs_url": "https://raw.githubusercontent.com/modelcontextprotocol/registry/main/docs/reference/api/official-registry-api.md",
+   "query_template": "https://registry.modelcontextprotocol.io/v0.1/servers",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "mcp",
+    "agents",
+    "registry"
+   ],
+   "engine_id": "official_mcp_registry_api"
+  },
+  {
+   "name": "Glama MCP Directory API",
+   "category": "where to search",
+   "endpoint": "https://glama.ai/api/mcp",
+   "docs_url": "https://glama.ai/mcp/reference",
+   "query_template": "https://glama.ai/api/mcp",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "mcp",
+    "directory",
+    "agents"
+   ],
+   "engine_id": "glama_mcp_directory_api"
+  },
+  {
+   "name": "EPO Open Patent Services",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://www.epo.org/en/searching-for-patents/data/web-services/ops",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "not stated",
+   "domains": [
+    "patents",
+    "europe"
+   ],
+   "engine_id": "epo_open_patent_services"
+  },
+  {
+   "name": "IETF Datatracker API",
+   "category": "where to search",
+   "endpoint": "https://datatracker.ietf.org/api/v1",
+   "docs_url": "https://datatracker.ietf.org/api/",
+   "query_template": "https://datatracker.ietf.org/api/v1",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "standards",
+    "ietf",
+    "rfc"
+   ],
+   "engine_id": "ietf_datatracker_api"
+  },
+  {
+   "name": "ClinicalTrials.gov API v2",
+   "category": "where to search",
+   "endpoint": "https://clinicaltrials.gov/api/v2",
+   "docs_url": "https://clinicaltrials.gov/api/oas/v2",
+   "query_template": "https://clinicaltrials.gov/api/v2",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "health",
+    "trials",
+    "government"
+   ],
+   "engine_id": "clinicaltrials_gov_api_v2"
+  },
+  {
+   "name": "openFDA API",
+   "category": "where to search",
+   "endpoint": "https://api.fda.gov",
+   "docs_url": "https://open.fda.gov/apis/authentication/",
+   "query_template": "https://api.fda.gov",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "health",
+    "drugs",
+    "government"
+   ],
+   "engine_id": "openfda_api"
+  },
+  {
+   "name": "Data.gov Catalog API",
+   "category": "where to search",
+   "endpoint": "https://api.gsa.gov/technology/datagov/v4/search",
+   "docs_url": "https://resources.data.gov/catalog-api/",
+   "query_template": "https://api.gsa.gov/technology/datagov/v4/search",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "government",
+    "datasets",
+    "us"
+   ],
+   "engine_id": "data_gov_catalog_api"
+  },
+  {
+   "name": "CKAN package search",
+   "category": "where to search",
+   "endpoint": "/api/3/action/package_search",
+   "docs_url": "https://docs.ckan.org/en/latest/api/index.html",
+   "query_template": "/api/3/action/package_search",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "government",
+    "open data",
+    "ckan"
+   ],
+   "engine_id": "ckan_package_search"
+  },
+  {
+   "name": "GDELT DOC 2.0 API",
+   "category": "where to search",
+   "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+   "docs_url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
+   "query_template": "https://api.gdeltproject.org/api/v2/doc/doc",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "news",
+    "media",
+    "global"
+   ],
+   "engine_id": "gdelt_doc_2_0_api"
+  },
+  {
+   "name": "Companies House API",
+   "category": "where to search",
+   "endpoint": "not stated",
+   "docs_url": "https://developer-specs.company-information.service.gov.uk/guides/rateLimiting",
+   "query_template": "not stated",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "not stated",
+   "domains": [
+    "companies",
+    "uk",
+    "government"
+   ],
+   "engine_id": "companies_house_api"
+  },
+  {
+   "name": "ROR API",
+   "category": "where to search",
+   "endpoint": "https://api.ror.org/v2/organizations",
+   "docs_url": "https://ror.readme.io/docs/rest-api",
+   "query_template": "https://api.ror.org/v2/organizations",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "organizations",
+    "research",
+    "identifiers"
+   ],
+   "engine_id": "ror_api"
+  },
+  {
+   "name": "Three.js Official Examples Database (files.json)",
+   "category": "3d_directory",
+   "endpoint": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/files.json",
+   "query_template": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/files.json",
+   "adapter": "threejs_examples_index",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "webgl",
+    "webgpu",
+    "graphics",
+    "rendering",
+    "shaders"
+   ],
+   "engine_id": "three_js_official_examples_database_files_json"
+  },
+  {
+   "name": "Khronos glTF 2.0 Sample Assets Database",
+   "category": "3d_directory",
+   "endpoint": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/model-index.json",
+   "query_template": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/model-index.json",
+   "adapter": "gltf_sample_index",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "rendering",
+    "pbr",
+    "gltf",
+    "assets"
+   ],
+   "engine_id": "khronos_gltf_2_0_sample_assets_database"
+  },
+  {
+   "name": "Three.js Discourse Official Forum Search API",
+   "category": "3d_community",
+   "endpoint": "https://discourse.threejs.org/search.json",
+   "query_template": "https://discourse.threejs.org/search.json?q={q}",
+   "adapter": "discourse_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "webgl",
+    "webgpu",
+    "rendering",
+    "shaders",
+    "games"
+   ],
+   "engine_id": "three_js_discourse_official_forum_search_api"
+  },
+  {
+   "name": "Babylon.js Official Forum Search API",
+   "category": "3d_community",
+   "endpoint": "https://forum.babylonjs.com/search.json",
+   "query_template": "https://forum.babylonjs.com/search.json?q={q}",
+   "adapter": "discourse_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "webgl",
+    "games",
+    "rendering"
+   ],
+   "engine_id": "babylon_js_official_forum_search_api"
+  },
+  {
+   "name": "Godot Engine Official Forum Search API",
+   "category": "game_community",
+   "endpoint": "https://forum.godotengine.org/search.json",
+   "query_template": "https://forum.godotengine.org/search.json?q={q}",
+   "adapter": "discourse_search",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "games",
+    "3d",
+    "2d",
+    "gdscript"
+   ],
+   "engine_id": "godot_engine_official_forum_search_api"
+  },
+  {
+   "name": "Sketchfab Public CC0 3D Model Search API",
+   "category": "cc0_assets",
+   "endpoint": "https://api.sketchfab.com/v3/search",
+   "query_template": "https://api.sketchfab.com/v3/search?type=models&downloadable=true&licenses=cc0&q={q}",
+   "adapter": "sketchfab_cc0",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "assets",
+    "games",
+    "rendering"
+   ],
+   "engine_id": "sketchfab_public_cc0_3d_model_search_api"
+  },
+  {
+   "name": "Awesome WebGL Curated Directory",
+   "category": "3d_directory",
+   "endpoint": "https://raw.githubusercontent.com/sjfricke/awesome-webgl/master/README.md",
+   "query_template": "https://raw.githubusercontent.com/sjfricke/awesome-webgl/master/README.md",
+   "adapter": "markdown_directory",
+   "needs_key": false,
+   "response_type": "markdown",
+   "domains": [
+    "3d",
+    "webgl",
+    "shaders",
+    "graphics"
+   ],
+   "engine_id": "awesome_webgl_curated_directory"
+  },
+  {
+   "name": "Awesome Creative Coding Curated Directory",
+   "category": "3d_directory",
+   "endpoint": "https://raw.githubusercontent.com/terkelg/awesome-creative-coding/master/README.md",
+   "query_template": "https://raw.githubusercontent.com/terkelg/awesome-creative-coding/master/README.md",
+   "adapter": "markdown_directory",
+   "needs_key": false,
+   "response_type": "markdown",
+   "domains": [
+    "3d",
+    "graphics",
+    "motion",
+    "shaders",
+    "audio"
+   ],
+   "engine_id": "awesome_creative_coding_curated_directory"
+  },
+  {
+   "name": "Awesome Godot Curated Directory",
+   "category": "game_directory",
+   "endpoint": "https://raw.githubusercontent.com/godotengine/awesome-godot/master/README.md",
+   "query_template": "https://raw.githubusercontent.com/godotengine/awesome-godot/master/README.md",
+   "adapter": "markdown_directory",
+   "needs_key": false,
+   "response_type": "markdown",
+   "domains": [
+    "games",
+    "3d",
+    "gdscript"
+   ],
+   "engine_id": "awesome_godot_curated_directory"
+  },
+  {
+   "name": "MagicTools Game Dev Directory",
+   "category": "game_directory",
+   "endpoint": "https://raw.githubusercontent.com/ellisonleao/magictools/master/README.md",
+   "query_template": "https://raw.githubusercontent.com/ellisonleao/magictools/master/README.md",
+   "adapter": "markdown_directory",
+   "needs_key": false,
+   "response_type": "markdown",
+   "domains": [
+    "games",
+    "3d",
+    "2d",
+    "audio",
+    "assets"
+   ],
+   "engine_id": "magictools_game_dev_directory"
+  },
+  {
+   "name": "NASA 3D Public Domain Model Catalog",
+   "category": "cc0_assets",
+   "endpoint": "https://api.github.com/repos/nasa/NASA-3D-Resources/contents/3D%20Models",
+   "query_template": "https://api.github.com/repos/nasa/NASA-3D-Resources/contents/3D%20Models",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "3d",
+    "simulation",
+    "assets",
+    "science"
+   ],
+   "engine_id": "nasa_3d_public_domain_model_catalog"
+  },
+  {
+   "name": "Three.js Official Website and Showcase",
+   "category": "3d_website",
+   "endpoint": "https://threejs.org/",
+   "query_template": "https://threejs.org/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "3d",
+    "webgl",
+    "webgpu",
+    "rendering"
+   ],
+   "engine_id": "three_js_official_website_and_showcase"
+  },
+  {
+   "name": "Poimandres React Three Fiber and Drei Docs",
+   "category": "3d_website",
+   "endpoint": "https://r3f.docs.pmnd.rs/",
+   "query_template": "https://r3f.docs.pmnd.rs/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "3d",
+    "webgl",
+    "react",
+    "rendering"
+   ],
+   "engine_id": "poimandres_react_three_fiber_and_drei_docs"
+  },
+  {
+   "name": "Kenney CC0 Game Assets Directory",
+   "category": "cc0_assets",
+   "endpoint": "https://kenney.nl/assets",
+   "query_template": "https://kenney.nl/assets",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "games",
+    "3d",
+    "2d",
+    "assets",
+    "audio"
+   ],
+   "engine_id": "kenney_cc0_game_assets_directory"
+  },
+  {
+   "name": "Quaternius CC0 3D Model Packs",
+   "category": "cc0_assets",
+   "endpoint": "https://quaternius.com/packs.html",
+   "query_template": "https://quaternius.com/packs.html",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "games",
+    "3d",
+    "assets"
+   ],
+   "engine_id": "quaternius_cc0_3d_model_packs"
+  },
+  {
+   "engine_id": "blender_extensions_catalog",
+   "name": "Blender Extensions Official Catalog",
+   "category": "3d_directory",
+   "endpoint": "https://extensions.blender.org/",
+   "query_template": "https://extensions.blender.org/?q={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "3d",
+    "blender",
+    "cad",
+    "mcp",
+    "rendering"
+   ]
+  },
+  {
+   "engine_id": "godot_asset_library_api",
+   "name": "Godot Asset Library Public JSON API",
+   "category": "game_directory",
+   "endpoint": "https://godotengine.org/asset-library/api/asset",
+   "query_template": "https://godotengine.org/asset-library/api/asset?filter={q}&max_results={limit}",
+   "adapter": "godot_asset_lib",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "games",
+    "3d",
+    "2d",
+    "physics",
+    "shaders"
+   ]
+  },
+  {
+   "engine_id": "bevy_assets_directory",
+   "name": "Bevy Rust Engine Assets Directory",
+   "category": "game_directory",
+   "endpoint": "https://bevyengine.org/assets/",
+   "query_template": "https://bevyengine.org/assets/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "games",
+    "ecs",
+    "rust",
+    "physics",
+    "3d"
+   ]
+  },
+  {
+   "engine_id": "playcanvas_supersplat_portal",
+   "name": "PlayCanvas SuperSplat Gaussian Splatting Editor",
+   "category": "3d_directory",
+   "endpoint": "https://superspl.at/",
+   "query_template": "https://superspl.at/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "3d",
+    "gaussian-splatting",
+    "webgpu",
+    "rendering"
+   ]
+  },
+  {
+   "engine_id": "build123d_cad_docs",
+   "name": "build123d Parametric Python CAD Docs",
+   "category": "cad_directory",
+   "endpoint": "https://build123d.readthedocs.io/en/latest/",
+   "query_template": "https://build123d.readthedocs.io/en/latest/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "3d",
+    "cad",
+    "manufacturing",
+    "python"
+   ]
+  },
+  {
+   "engine_id": "cadquery_parametric_docs",
+   "name": "CadQuery OpenCASCADE Python CAD Docs",
+   "category": "cad_directory",
+   "endpoint": "https://cadquery.readthedocs.io/en/latest/",
+   "query_template": "https://cadquery.readthedocs.io/en/latest/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "3d",
+    "cad",
+    "manufacturing",
+    "python"
+   ]
+  },
+  {
+   "engine_id": "bonsai_ifcopenshell_bim",
+   "name": "Bonsai & IfcOpenShell OpenBIM Platform",
+   "category": "bim_architecture",
+   "endpoint": "https://bonsaibim.org/",
+   "query_template": "https://bonsaibim.org/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "bim",
+    "architecture",
+    "3d",
+    "construction",
+    "ifc"
+   ]
+  },
+  {
+   "engine_id": "genesis_embodied_ai_docs",
+   "name": "Genesis Multi-Physics Robotics Simulation Docs",
+   "category": "robotics_sim",
+   "endpoint": "https://genesis-world.readthedocs.io/en/latest/",
+   "query_template": "https://genesis-world.readthedocs.io/en/latest/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "robotics",
+    "physical-ai",
+    "physics",
+    "simulation"
+   ]
+  },
+  {
+   "engine_id": "mujoco_menagerie_models",
+   "name": "DeepMind MuJoCo Menagerie Robot Models",
+   "category": "robotics_sim",
+   "endpoint": "https://github.com/google-deepmind/mujoco_menagerie",
+   "query_template": "https://github.com/google-deepmind/mujoco_menagerie",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "robotics",
+    "physical-ai",
+    "simulation",
+    "xml"
+   ]
+  },
+  {
+   "engine_id": "huggingface_lerobot_hub",
+   "name": "HuggingFace LeRobot Open Robotics Hub",
+   "category": "robotics_sim",
+   "endpoint": "https://github.com/huggingface/lerobot",
+   "query_template": "https://github.com/huggingface/lerobot",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "robotics",
+    "physical-ai",
+    "datasets",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "pylabrobot_lab_automation",
+   "name": "PyLabRobot Open Wet-Lab Automation Docs",
+   "category": "biotech_lab",
+   "endpoint": "https://docs.pylabrobot.org/",
+   "query_template": "https://docs.pylabrobot.org/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "biotech",
+    "lab-automation",
+    "robotics",
+    "python"
+   ]
+  },
+  {
+   "engine_id": "opentargets_genetics_platform",
+   "name": "OpenTargets Platform Drug-Target API",
+   "category": "biotech_science",
+   "endpoint": "https://api.platform.opentargets.org/api/v4/graphql",
+   "query_template": "https://platform.opentargets.org/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "biotech",
+    "genomics",
+    "pharma",
+    "research"
+   ]
+  },
+  {
+   "engine_id": "nrel_atb_energy_baseline",
+   "name": "NREL Annual Technology Baseline (ATB)",
+   "category": "energy_climate",
+   "endpoint": "https://atb.nrel.gov/",
+   "query_template": "https://atb.nrel.gov/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "energy",
+    "solar",
+    "battery-storage",
+    "climate",
+    "economics"
+   ]
+  },
+  {
+   "engine_id": "eia_open_data_energy_api",
+   "name": "U.S. EIA Open Data Energy Portal",
+   "category": "energy_climate",
+   "endpoint": "https://www.eia.gov/opendata/",
+   "query_template": "https://www.eia.gov/opendata/",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "energy",
+    "electricity",
+    "oil-gas",
+    "solar",
+    "storage"
+   ]
+  },
+  {
+   "engine_id": "open_meteo_climate_ag_api",
+   "name": "Open-Meteo Weather, Solar & Agriculture API",
+   "category": "agriculture_climate",
+   "endpoint": "https://api.open-meteo.com/v1/forecast",
+   "query_template": "https://open-meteo.com/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "agriculture",
+    "energy",
+    "solar",
+    "climate",
+    "simulation"
+   ]
+  },
+  {
+   "engine_id": "farmos_precision_ag_platform",
+   "name": "farmOS Open-Source Precision Agriculture",
+   "category": "agriculture_climate",
+   "endpoint": "https://farmos.org/",
+   "query_template": "https://farmos.org/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "agriculture",
+    "iot",
+    "mapping",
+    "open-source"
+   ]
+  },
+  {
+   "engine_id": "opengameart_cc0_media_dir",
+   "name": "OpenGameArt CC0 Sprites, 3D & Audio Directory",
+   "category": "cc0_assets",
+   "endpoint": "https://opengameart.org/",
+   "query_template": "https://opengameart.org/art-search?keys={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "games",
+    "3d",
+    "2d",
+    "audio",
+    "creator",
+    "media"
+   ]
+  },
+  {
+   "engine_id": "apis_guru_openapi_list_json",
+   "name": "APIs.guru Machine-Readable OpenAPI Directory",
+   "category": "api_hub",
+   "endpoint": "https://api.apis.guru/v2/list.json",
+   "query_template": "https://api.apis.guru/v2/list.json",
+   "adapter": "apis_guru_list",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "api",
+    "openapi",
+    "endpoints",
+    "software",
+    "cloud"
+   ]
+  },
+  {
+   "engine_id": "rapidapi_public_hub",
+   "name": "RapidAPI Public API Marketplace Hub",
+   "category": "api_hub",
+   "endpoint": "https://rapidapi.com/hub",
+   "query_template": "https://rapidapi.com/search/{q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "api",
+    "rapidapi",
+    "endpoints",
+    "gaming",
+    "media",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "public_apis_dev_directory",
+   "name": "Public-APIs Free Keyless REST Directory",
+   "category": "api_hub",
+   "endpoint": "https://publicapis.dev/",
+   "query_template": "https://publicapis.dev/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "api",
+    "endpoints",
+    "free",
+    "open-data"
+   ]
+  },
+  {
+   "engine_id": "postman_public_api_network",
+   "name": "Postman Public API Network Directory",
+   "category": "api_hub",
+   "endpoint": "https://www.postman.com/explore",
+   "query_template": "https://www.postman.com/explore",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "api",
+    "endpoints",
+    "openapi",
+    "testing"
+   ]
+  },
+  {
+   "engine_id": "rawg_video_games_database_api",
+   "name": "RAWG Video Games Metadata API",
+   "category": "game_api",
+   "endpoint": "https://api.rawg.io/api/games",
+   "query_template": "https://rawg.io/apidocs",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "games",
+    "api",
+    "metadata",
+    "reviews"
+   ]
+  },
+  {
+   "engine_id": "igdb_twitch_games_api",
+   "name": "IGDB Open Video Game Database API",
+   "category": "game_api",
+   "endpoint": "https://api.igdb.com/v4/games",
+   "query_template": "https://api-docs.igdb.com/",
+   "adapter": "catalog_only",
+   "needs_key": true,
+   "response_type": "json",
+   "domains": [
+    "games",
+    "api",
+    "metadata",
+    "esports"
+   ]
+  },
+  {
+   "engine_id": "steam_web_api_storefront",
+   "name": "Steam Web API & Storefront JSON",
+   "category": "game_api",
+   "endpoint": "https://store.steampowered.com/api/appdetails",
+   "query_template": "https://store.steampowered.com/api/appdetails?appids={q}",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "games",
+    "api",
+    "pricing",
+    "benchmarks"
+   ]
+  },
+  {
+   "engine_id": "openrouter_models_pricing_api",
+   "name": "OpenRouter Live AI Models & Pricing API",
+   "category": "ai_api",
+   "endpoint": "https://openrouter.ai/api/v1/models",
+   "query_template": "https://openrouter.ai/api/v1/models",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "json",
+   "domains": [
+    "ai",
+    "api",
+    "pricing",
+    "models"
+   ]
+  },
+  {
+   "engine_id": "fal_ai_media_models_hub",
+   "name": "fal.ai Video, Image & Audio Model API Pricing",
+   "category": "ai_api",
+   "endpoint": "https://fal.ai/pricing",
+   "query_template": "https://fal.ai/models",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "ai",
+    "video",
+    "image",
+    "api",
+    "pricing"
+   ]
+  },
+  {
+   "engine_id": "replicate_model_catalog_api",
+   "name": "Replicate Open Model Deployment Catalog",
+   "category": "ai_api",
+   "endpoint": "https://replicate.com/explore",
+   "query_template": "https://replicate.com/pricing",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "ai",
+    "video",
+    "3d",
+    "api",
+    "pricing"
+   ]
+  },
+  {
+   "engine_id": "nvidia_rtxntc_neural_textures",
+   "name": "NVIDIA RTX Neural Texture Compression (RTXNTC)",
+   "category": "neural_graphics",
+   "endpoint": "https://github.com/NVIDIA-RTX/RTXNTC",
+   "query_template": "https://github.com/NVIDIA-RTX/RTXNTC",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "neural-shaders",
+    "textures",
+    "3d",
+    "games",
+    "gpu"
+   ]
+  },
+  {
+   "engine_id": "shader_slang_cooperative_vectors",
+   "name": "Slang Shading Language & Neural Cooperative Vectors",
+   "category": "neural_graphics",
+   "endpoint": "https://shader-slang.org/",
+   "query_template": "https://shader-slang.org/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "neural-shaders",
+    "shaders",
+    "vulkan",
+    "directx",
+    "games"
+   ]
+  },
+  {
+   "engine_id": "diamond_world_model_engine",
+   "name": "DIAMOND Diffusion World Model Game Engine",
+   "category": "adaptive_game_ai",
+   "endpoint": "https://github.com/eloialonso/diamond",
+   "query_template": "https://github.com/eloialonso/diamond",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "adaptive-game-engine",
+    "world-models",
+    "games",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "tiny_cuda_nn_neural_fields",
+   "name": "NVlabs tiny-cuda-nn High-Speed Micro-MLPs",
+   "category": "neural_graphics",
+   "endpoint": "https://github.com/NVlabs/tiny-cuda-nn",
+   "query_template": "https://github.com/NVlabs/tiny-cuda-nn",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "neural-shaders",
+    "tiny-mlp",
+    "cuda",
+    "3d"
+   ]
+  },
+  {
+   "engine_id": "opentimelineio_media_spec",
+   "name": "ASWF OpenTimelineIO Editorial Interchange Spec",
+   "category": "video_formats",
+   "endpoint": "https://opentimelineio.readthedocs.io/en/latest/",
+   "query_template": "https://opentimelineio.readthedocs.io/en/latest/",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "video",
+    "reels",
+    "editing",
+    "media",
+    "formats"
+   ]
+  },
+  {
+   "engine_id": "dspy_prompt_program_optimizer",
+   "name": "Stanford DSPy Declarative Prompt & Program Optimizer",
+   "category": "meta_learning",
+   "endpoint": "https://github.com/stanfordnlp/dspy",
+   "query_template": "https://github.com/stanfordnlp/dspy",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "meta-learning",
+    "prompt-optimization",
+    "agents",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "textgrad_textual_differentiation",
+   "name": "TextGrad Automatic Textual Differentiation Engine",
+   "category": "meta_learning",
+   "endpoint": "https://github.com/zou-group/textgrad",
+   "query_template": "https://github.com/zou-group/textgrad",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "meta-learning",
+    "self-improvement",
+    "agents",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "graphiti_bitemporal_knowledge_graph",
+   "name": "Zep Graphiti Bi-Temporal Agent Knowledge Graph",
+   "category": "graph_memory",
+   "endpoint": "https://github.com/getzep/graphiti",
+   "query_template": "https://github.com/getzep/graphiti",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "graphrag",
+    "memory",
+    "knowledge-graph",
+    "temporal",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "lightrag_dual_level_graph_retrieval",
+   "name": "HKUDS LightRAG Dual-Level Incremental Graph Retrieval",
+   "category": "graph_memory",
+   "endpoint": "https://github.com/HKUDS/LightRAG",
+   "query_template": "https://github.com/HKUDS/LightRAG",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "graphrag",
+    "retrieval",
+    "knowledge-graph",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "hipporag_associative_memory_index",
+   "name": "OSU HippoRAG Hippocampal Associative Memory Index",
+   "category": "graph_memory",
+   "endpoint": "https://github.com/OSU-NLP-Group/HippoRAG",
+   "query_template": "https://github.com/OSU-NLP-Group/HippoRAG",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "graphrag",
+    "memory",
+    "retrieval",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "letta_tiered_agent_memory",
+   "name": "Letta OS-Style Tiered Stateful Agent Memory",
+   "category": "graph_memory",
+   "endpoint": "https://github.com/letta-ai/letta",
+   "query_template": "https://github.com/letta-ai/letta",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "memory",
+    "agents",
+    "meta-learning",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "mem0_universal_memory_layer",
+   "name": "Mem0 Scalable Long-Term Agent Memory Layer",
+   "category": "graph_memory",
+   "endpoint": "https://github.com/mem0ai/mem0",
+   "query_template": "https://github.com/mem0ai/mem0",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "memory",
+    "agents",
+    "graphrag",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "cognee_semantic_graph_memory",
+   "name": "Cognee Semantic Memory & Knowledge Graph Pipeline",
+   "category": "graph_memory",
+   "endpoint": "https://github.com/topoteretes/cognee",
+   "query_template": "https://github.com/topoteretes/cognee",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "graphrag",
+    "memory",
+    "knowledge-graph",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "microsoft_graphrag_index",
+   "name": "Microsoft GraphRAG Modular Graph Indexing Framework",
+   "category": "graph_memory",
+   "endpoint": "https://github.com/microsoft/graphrag",
+   "query_template": "https://github.com/microsoft/graphrag",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "graphrag",
+    "retrieval",
+    "knowledge-graph",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "inspect_ai_eval_harness",
+   "name": "UK AISI Inspect AI Deterministic Evaluation Harness",
+   "category": "benchmarks",
+   "endpoint": "https://github.com/UKGovernmentBEIS/inspect_ai",
+   "query_template": "https://github.com/UKGovernmentBEIS/inspect_ai",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": [
+    "benchmarks",
+    "evals",
+    "meta-learning",
+    "agents",
+    "ai"
+   ]
+  },
+  {
+   "engine_id": "lean4_theorem_prover",
+   "name": "Lean 4 Interactive Theorem Prover & Proof Assistant",
+   "category": "formal_verification",
+   "endpoint": "https://github.com/leanprover/lean4",
+   "query_template": "https://github.com/leanprover/lean4",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["formal-verification", "proofs", "math", "compilers"]
+  },
+  {
+   "engine_id": "verus_rust_verifier",
+   "name": "Verus Formal Verification Tool for Rust Systems Code",
+   "category": "formal_verification",
+   "endpoint": "https://github.com/verus-lang/verus",
+   "query_template": "https://github.com/verus-lang/verus",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["formal-verification", "rust", "smt", "safety"]
+  },
+  {
+   "engine_id": "kani_rust_model_checker",
+   "name": "AWS Kani Bit-Precise Rust Model Checker",
+   "category": "formal_verification",
+   "endpoint": "https://github.com/model-checking/kani",
+   "query_template": "https://github.com/model-checking/kani",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["formal-verification", "rust", "model-checking"]
+  },
+  {
+   "engine_id": "z3_smt_theorem_prover",
+   "name": "Microsoft Z3 SMT Constraint Solver & Prover",
+   "category": "formal_verification",
+   "endpoint": "https://github.com/Z3Prover/z3",
+   "query_template": "https://github.com/Z3Prover/z3",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["formal-verification", "smt", "constraints"]
+  },
+  {
+   "engine_id": "tau_bench_agent_eval",
+   "name": "Sierra Tau-Bench Tool-Agent-User Policy Benchmark",
+   "category": "benchmarks",
+   "endpoint": "https://github.com/sierra-research/tau-bench",
+   "query_template": "https://github.com/sierra-research/tau-bench",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["benchmarks", "agents", "evals", "rubrics"]
+  },
+  {
+   "engine_id": "terminal_bench_agent_eval",
+   "name": "Terminal-Bench Real CLI & Shell Engineering Evaluation",
+   "category": "benchmarks",
+   "endpoint": "https://github.com/laude-institute/terminal-bench",
+   "query_template": "https://github.com/laude-institute/terminal-bench",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["benchmarks", "agents", "cli", "evals"]
+  },
+  {
+   "engine_id": "livecodebench_contamination_free",
+   "name": "LiveCodeBench Contamination-Free Coding Benchmark",
+   "category": "benchmarks",
+   "endpoint": "https://github.com/LiveCodeBench/LiveCodeBench",
+   "query_template": "https://github.com/LiveCodeBench/LiveCodeBench",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["benchmarks", "coding", "anti-contamination"]
+  },
+  {
+   "engine_id": "sglang_structured_inference",
+   "name": "SGLang RadixAttention High-Throughput LLM Runtime",
+   "category": "inference_engines",
+   "endpoint": "https://github.com/sgl-project/sglang",
+   "query_template": "https://github.com/sgl-project/sglang",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["ai", "inference", "serving", "gpu"]
+  },
+  {
+   "engine_id": "vllm_paged_attention_runtime",
+   "name": "vLLM PagedAttention High-Throughput Serving Engine",
+   "category": "inference_engines",
+   "endpoint": "https://github.com/vllm-project/vllm",
+   "query_template": "https://github.com/vllm-project/vllm",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["ai", "inference", "serving", "gpu"]
+  },
+  {
+   "engine_id": "unsloth_fast_finetuning",
+   "name": "Unsloth Fast Low-VRAM LoRA & RLVR Fine-Tuning",
+   "category": "meta_learning",
+   "endpoint": "https://github.com/unslothai/unsloth",
+   "query_template": "https://github.com/unslothai/unsloth",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["ai", "lora", "rlvr", "training"]
+  },
+  {
+   "engine_id": "vggt_visual_geometry_transformer",
+   "name": "Meta VGGT Visual Geometry Grounded 3D Transformer",
+   "category": "video_to_3d",
+   "endpoint": "https://github.com/facebookresearch/vggt",
+   "query_template": "https://github.com/facebookresearch/vggt",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["video-to-3d", "3d", "camera-pose", "depth"]
+  },
+  {
+   "engine_id": "dust3r_dense_3d_reconstruction",
+   "name": "Naver DUSt3R Dense Unconstrained Stereo 3D Reconstruction",
+   "category": "video_to_3d",
+   "endpoint": "https://github.com/naver/dust3r",
+   "query_template": "https://github.com/naver/dust3r",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["video-to-3d", "photogrammetry", "3d"]
+  },
+  {
+   "engine_id": "depth_anything_v2_monocular_depth",
+   "name": "Depth Anything V2 Metric & Relative Monocular Depth",
+   "category": "video_to_3d",
+   "endpoint": "https://github.com/DepthAnything/Depth-Anything-V2",
+   "query_template": "https://github.com/DepthAnything/Depth-Anything-V2",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["video-to-3d", "depth", "vision"]
+  },
+  {
+   "engine_id": "nerfstudio_splatfacto_3dgs",
+   "name": "Nerfstudio & Splatfacto Modular 3DGS Reconstruction",
+   "category": "gaussian_splatting",
+   "endpoint": "https://github.com/nerfstudio-project/nerfstudio",
+   "query_template": "https://github.com/nerfstudio-project/nerfstudio",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["gaussian-splatting", "video-to-3d", "3d"]
+  },
+  {
+   "engine_id": "microsoft_trellis_3d_generation",
+   "name": "Microsoft TRELLIS Structured Latent 3D Asset Generator",
+   "category": "video_to_3d",
+   "endpoint": "https://github.com/microsoft/TRELLIS",
+   "query_template": "https://github.com/microsoft/TRELLIS",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["video-to-3d", "gltf", "3d-assets"]
+  },
+  {
+   "engine_id": "playcanvas_supersplat_editor",
+   "name": "PlayCanvas SuperSplat Browser 3D Gaussian Splat Editor",
+   "category": "gaussian_splatting",
+   "endpoint": "https://github.com/playcanvas/supersplat",
+   "query_template": "https://github.com/playcanvas/supersplat",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["gaussian-splatting", "webgl", "3d"]
+  },
+  {
+   "engine_id": "gaussiansplats3d_threejs_viewer",
+   "name": "GaussianSplats3D Three.js Real-Time Splat Renderer",
+   "category": "gaussian_splatting",
+   "endpoint": "https://github.com/mkkellogg/GaussianSplats3D",
+   "query_template": "https://github.com/mkkellogg/GaussianSplats3D",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["gaussian-splatting", "threejs", "webgl"]
+  },
+  {
+   "engine_id": "pyscenedetect_shot_boundary",
+   "name": "PySceneDetect Video Shot & Cut Boundary Detector",
+   "category": "stream_clipping",
+   "endpoint": "https://github.com/Breakthrough/PySceneDetect",
+   "query_template": "https://github.com/Breakthrough/PySceneDetect",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["stream-clipping", "video", "ffmpeg"]
+  },
+  {
+   "engine_id": "faster_whisper_word_timestamps",
+   "name": "SYSTRAN faster-whisper CTranslate2 Speech & Word Timestamps",
+   "category": "stream_clipping",
+   "endpoint": "https://github.com/SYSTRAN/faster-whisper",
+   "query_template": "https://github.com/SYSTRAN/faster-whisper",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["stream-clipping", "captions", "audio"]
+  },
+  {
+   "engine_id": "silero_vad_speech_segments",
+   "name": "Silero VAD Real-Time Voice Activity & Silence Detector",
+   "category": "stream_clipping",
+   "endpoint": "https://github.com/snakers4/silero-vad",
+   "query_template": "https://github.com/snakers4/silero-vad",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["stream-clipping", "audio", "vad"]
+  }
+ ]
+}

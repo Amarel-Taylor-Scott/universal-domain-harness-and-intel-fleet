@@ -1,0 +1,19 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_32",
+  "pack_label": "Jagged Frontier Benchmarks, Rubric Graders, Agentic Eval Suites & High-Value SMB Pricing Traps",
+  "domains": ["benchmarks", "rubrics", "pricing", "payroll", "search-apis", "agents"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/sierra-research/tau-bench",
+    "https://github.com/LiveCodeBench/LiveCodeBench",
+    "https://github.com/laude-institute/terminal-bench",
+    "https://gusto.com/product/pricing",
+    "https://onpay.com/pricing",
+    "https://www.patriotsoftware.com/pricing/"
+  ],
+  "investigation_queries": [
+    "small business payroll software pricing per employee base fee compared 2026",
+    "search APIs and web data tools pricing for AI agents Tavily Exa Firecrawl Brave",
+    "Tau-Bench Terminal-Bench LiveCodeBench ARC-AGI jagged frontier evaluation"
+  ]
+}

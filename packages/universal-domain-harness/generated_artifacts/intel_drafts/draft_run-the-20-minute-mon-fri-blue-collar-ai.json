@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "todo-bc-run-20min-daily-ai-prospecting-week-05ae046f37",
+ "priority_score": 1.0,
+ "title": "Run the 20-minute Mon-Fri blue-collar AI prospecting routine for 1 full week ($0 ad spend)",
+ "short": "Primary-source verification brief for Run the 20-minute Mon-Fri blue-collar AI prospecting routine for 1",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "run-the-20-minute-mon-fri-blue",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

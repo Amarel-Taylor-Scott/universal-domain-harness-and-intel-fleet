@@ -1,0 +1,488 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:07:55Z",
+ "seed_topic": "NREL ATB energy storage ClinicalTrials v2 Bonsai IfcOpenShell OpenBIM and farmOS",
+ "slug": "energy_biotech_bim_agtech_initiatives",
+ "category": "Frontier Industries",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 35,
+ "nodes_persisted": 35,
+ "edges_persisted": 35,
+ "graph_stats": {
+  "nodes": 344,
+  "edges": 553,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-energy-climate-sim",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenEnergyClimateSim Harness",
+    "kind": "harness",
+    "summary": "Empirical energy grid, solar/LFP battery storage, microgrid, and climate modeling harness backed by NREL ATB, EIA Open Data, OpenEMS, and Open-Meteo irradiance feeds with conservation and sensitivity verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-energy-climate-sim/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-claude-3d-builder",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenClaude3DBuilder Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first AI 3D construction harness spanning Blender MCP, parametric Code-CAD (build123d, CadQuery, OpenSCAD), OpenBIM (IfcOpenShell/Bonsai), Gaussian Splatting (SuperSplat), and interactive Three.js/WebGPU browser viewers with headless mesh + visual verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-claude-3d-builder/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-vault",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenVaultAtlas Harness",
+    "kind": "harness",
+    "summary": "Pure-stdlib PII-firewalled archive indexing, SHA-256 deduplication, and triple-verified storage sync harness.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-vault/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-harness-fork-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenHarnessForkScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "bit:b_68f4f40456acfad8ea9a",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "Cloudflare R2 object storage pricing and zero egress terms",
+    "kind": "fact",
+    "summary": "Verified fleet submission (shown, score 94) via stream_01_static_pricing_diff.",
+    "source_url": "https://developers.cloudflare.com/r2/pricing/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 94
+   },
+   {
+    "id": "harness:teleion-harness",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "TeleionLabs Harness",
+    "kind": "harness",
+    "summary": "Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/teleion-harness/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:nrel_atb_energy_baseline",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "NREL Annual Technology Baseline (ATB)",
+    "kind": "engine",
+    "summary": "Public energy climate index (catalog_only, html) covering energy, solar, battery-storage, climate, economics.",
+    "source_url": "https://atb.nrel.gov/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:bonsai_ifcopenshell_bim",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Bonsai & IfcOpenShell OpenBIM Platform",
+    "kind": "engine",
+    "summary": "Public bim architecture index (catalog_only, html) covering bim, architecture, 3d, construction, ifc.",
+    "source_url": "https://bonsaibim.org/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:eia_open_data_energy_api",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "U.S. EIA Open Data Energy Portal",
+    "kind": "engine",
+    "summary": "Public energy climate index (catalog_only, json) covering energy, electricity, oil-gas, solar, storage.",
+    "source_url": "https://www.eia.gov/opendata/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [
+   {
+    "id": "paper:https_openalex_org_w3148996535",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "The design space for long-duration energy storage in decarbonized power systems (2021, 830 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2021), cited 830 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1038/s41560-021-00796-8",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w3047366598",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Role of Long-Duration Energy Storage in Variable Renewable Electricity Systems (2020, 737 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2020), cited 737 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1016/j.joule.2020.07.007",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4281759667",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Cost increase in the electricity supply to achieve carbon neutrality in China (2022, 549 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2022), cited 549 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1038/s41467-022-30747-0",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4416067151",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Environmental impact and net-zero pathways for sustainable artificial intelligence servers in the USA (2025, 310 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 310 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1038/s41893-025-01681-y",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "measurements": [
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:state_graph_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "State Graph Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'state_graph_probe' for automated benchmark evaluation (Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:mesh_asset_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Mesh Asset Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'mesh_asset_probe' for automated benchmark evaluation (3D modeling, PBR material, and engine-export harness (Blender, glTF/GLB, CAD) enforcing real-world scale, triangle budgets, normals, UVs, PBR textures, and collision proxy checks.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:numeric_kernel_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Numeric Kernel Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'numeric_kernel_probe' for automated benchmark evaluation (Physics, digital-twin, and scientific simulation harness (MuJoCo, Rapier, Taichi, Mesa, WebGL2 CFD/FEA) enforcing empirical parameter sourcing, conservation invariants, finite stability, and deterministic replay.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "engine:clinicaltrials_gov_v2_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "ClinicalTrials.gov v2 API",
+    "kind": "engine",
+    "summary": "Public medical science index (clinicaltrials, json) covering clinics, medical.",
+    "source_url": "https://clinicaltrials.gov/api/v2/studies",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:clinicaltrials_gov_api_v2",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "ClinicalTrials.gov API v2",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering health, trials, government.",
+    "source_url": "https://clinicaltrials.gov/api/v2",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_11_ecosystem_integrator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 11 Ecosystem Integrator",
+    "kind": "spider",
+    "summary": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_thermodynamics_grid_robotics",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Process Control & Digital Twins -> Physical AI Sim-to-Real, Battery Dispatch & Precision Ag",
+    "kind": "bridge",
+    "summary": "Chemical Process Control & Power Systems Engineering -> Multi-Physics Robotics Training (Genesis/MuJoCo), Utility LFP Storage Arbitrage, and Precision Agriculture: Coupling high-speed physics/energy state-space simulators with empirical sensor feedback loops lets controllers test extreme failure regimes in milliseconds before actuating physical robots, inverters, or irrigation valves. Measurement: Sim-to-real transfer gap (%), round-trip energy efficiency (%), LCOE ($/MWh), and safety-constraint violation count.",
+    "source_url": "https://en.wikipedia.org/wiki/Digital_twin",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Chemical Process Control & Power Systems Engineering",
+     "to_domain": "Multi-Physics Robotics Training (Genesis/MuJoCo), Utility LFP Storage Arbitrage, and Precision Agriculture",
+     "measurement_metric": "Sim-to-real transfer gap (%), round-trip energy efficiency (%), LCOE ($/MWh), and safety-constraint violation count"
+    }
+   },
+   {
+    "id": "bridge:bridge_compiler_cad_game_ecs",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Compiler AST & Constraint Solvers -> Code-First 3D CAD, OpenBIM & Data-Oriented Game ECS",
+    "kind": "bridge",
+    "summary": "Programming Language Compilers & SAT/SMT Constraint Solvers -> LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds: Representing 3D geometry and game state as typed declarative graphs (instead of opaque mouse clicks or unstructured triangle soup) lets LLMs diff, parameterize, unit-test, and mathematically prove manifold geometry and collision reachability. Measurement: Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match.",
+    "source_url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Programming Language Compilers & SAT/SMT Constraint Solvers",
+     "to_domain": "LLM Parametric 3D Building (build123d/OpenSCAD), IfcOpenShell BIM Audits, and Bevy ECS Game Worlds",
+     "measurement_metric": "Manifold watertightness (%), bounding-box tolerance (mm), frame budget (ms/frame at 60fps), and deterministic seed replay match"
+    }
+   },
+   {
+    "id": "bridge:bridge_control_theory_autotuning",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Closed-Loop Control Theory (PID / MPC) -> Self-Tuning Harnesses & Spider Fleets",
+    "kind": "bridge",
+    "summary": "Aerospace & Industrial Process Control Engineering -> Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning: Treating submission throughput, retrieval weights, and retry budgets as bounded state variables with anti-windup clamping (ParameterBounds) prevents oscillation and runaway amplification just like flight controllers and chemical plant regulators. Measurement: Settling time, overshoot percent, steady-state error, and stability margin under burst load.",
+    "source_url": "https://en.wikipedia.org/wiki/Model_predictive_control",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Aerospace & Industrial Process Control Engineering",
+     "to_domain": "Adaptive Agent Harnesses, Rate-Limited Crawlers, and Hybrid RAG Weight Tuning",
+     "measurement_metric": "Settling time, overshoot percent, steady-state error, and stability margin under burst load"
+    }
+   },
+   {
+    "id": "bridge:bridge_library_science_rag",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Faceted Library Classification (Ranganathan Colon Classification) -> Multi-Lens Knowledge Graphs",
+    "kind": "bridge",
+    "summary": "Library & Information Science (1933 Faceted Classification) -> Hybrid FTS5 + Vector + Typed Graph Retrieval and Multi-Perspective Directories: Instead of forcing every artifact into one rigid folder hierarchy, faceted classification indexes each item along orthogonal relations (entity, mechanism, metric, context, contrast) so novel cross-cuts emerge dynamically. Measurement: Recall@K, Mean Reciprocal Rank (MRR), conflict surfacing rate, and stale-node supersession latency.",
+    "source_url": "https://en.wikipedia.org/wiki/Faceted_classification",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Library & Information Science (1933 Faceted Classification)",
+     "to_domain": "Hybrid FTS5 + Vector + Typed Graph Retrieval and Multi-Perspective Directories",
+     "measurement_metric": "Recall@K, Mean Reciprocal Rank (MRR), conflict surfacing rate, and stale-node supersession latency"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w4414623431",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Understanding supply chain constraints for the US clean energy transition (2025, 26 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 26 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1038/s44406-025-00009-1",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4292184475",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "A Study on Integrating SMRs into Uganda\u2019s Future Energy System (2022, 8 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2022), cited 8 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.3390/su141610033",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_dense_neural_rag_vs_symbolic_graph",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Dense Neural Embedding RAG (Black-Box Cosine Similarity) vs. Deterministic Symbolic SQL + Exact Lexical Index + Explicit Conflict/Supersession Graph (Zero-LLM Retrieval)",
+    "kind": "inversion",
+    "summary": "Opposite: Deterministic Symbolic SQL + Exact Lexical Index + Explicit Conflict/Supersession Graph (Zero-LLM Retrieval). Why: Pure dense embeddings smoothly blur dates, numbers, negations, and contradictory facts; deterministic symbolic indexes plus explicit newer_than and disagrees_with edges preserve exact figures, auditability, and $0 inference cost. Wins when: Pricing tables, legal deadlines, statutory citations, code symbols, and compliance records where one wrong digit invalidates the answer. Compare via: Exact numeric fidelity (%), contradiction detection rate, query latency (ms), and per-query compute cost ($).",
+    "source_url": "https://en.wikipedia.org/wiki/Neuro-symbolic_AI",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Dense Neural Embedding RAG (Black-Box Cosine Similarity)",
+     "opposite_paradigm": "Deterministic Symbolic SQL + Exact Lexical Index + Explicit Conflict/Supersession Graph (Zero-LLM Retrieval)",
+     "when_opposite_wins": "Pricing tables, legal deadlines, statutory citations, code symbols, and compliance records where one wrong digit invalidates the answer.",
+     "measurement_comparison": "Exact numeric fidelity (%), contradiction detection rate, query latency (ms), and per-query compute cost ($)"
+    }
+   },
+   {
+    "id": "inversion:inv_neural_mesh_gen_vs_parametric_code_cad",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation vs. Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+    "kind": "inversion",
+    "summary": "Opposite: Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP. Why: Neural 3D generators produce organic silhouettes rapidly but suffer from non-manifold topology, melted dimensions, and uneditable meshes; parametric Code-CAD produces exact millimeter tolerances, clean git diffs, and instant mechanical iteration. Wins when: 3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits. Compare via: Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time.",
+    "source_url": "https://en.wikipedia.org/wiki/Parametric_design",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "End-to-End Neural Text-to-3D Diffusion / Unstructured Triangle Mesh Generation",
+     "opposite_paradigm": "Parametric Code-First CAD (build123d / CadQuery / OpenSCAD) & Procedural Scene Graphs via MCP",
+     "when_opposite_wins": "3D-printable enclosures, architectural BIM models, modular game kits, and interactive assemblies requiring exact fit and repeatable edits.",
+     "measurement_comparison": "Dimensional error (mm), watertight manifold pass rate (%), triangle count vs LOD target, and edit turnaround time"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w4409212113",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Integrated Energy Storage Systems for Enhanced Grid Efficiency: A Comprehensive Review of Technologies and Applications (2025, 94 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 94 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.3390/en18071848",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4229457071",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Forecasting distributed energy resources adoption for power systems (2022, 22 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2022), cited 22 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1016/j.isci.2022.104381",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4414573318",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Negative Electric Vehicle Emissions: Vehicle-to-Grid Can Incentivize Enough Wind and Solar Investment to Reverse EV Charging Emissions (2025, 21 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 21 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1021/acs.est.5c06944",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w4407567719",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Renewable export cost index as an indicator of global renewable energy trade potential (2025, 13 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 13 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1038/s43247-025-02094-7",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "complementary": []
+ }
+}

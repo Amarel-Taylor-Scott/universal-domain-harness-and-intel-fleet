@@ -1,0 +1,17 @@
+{
+ "schema_id": "universal.intel_bit_draft.v1",
+ "status": "draft_needs_primary_source_fetch",
+ "provenance_tag": "modeled",
+ "source_seed_key": "todo-bc-run-530pm-night-shift-office-replacer-53213072fd",
+ "priority_score": 1.0,
+ "title": "Run Grok Bot Template #8 at 5:30 PM for 5 workdays to cut nightly trade admin from 2 hours to 15 min",
+ "short": "Primary-source verification brief for Run Grok Bot Template #8 at 5:30 PM for 5 workdays to cut nightly",
+ "at": "2026-12-27",
+ "level": 70,
+ "topic": "run-grok-bot-template-8-at-5-3",
+ "required_before_submit": [
+  "Attach a public HTTPS primary-source URL readable by intel_checker.py.",
+  "Replace placeholder summary with literal sentences verified against the fetched page.",
+  "Run LocalBitEvaluator and POST /bits/check before POST /bits."
+ ]
+}

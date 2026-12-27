@@ -1,0 +1,476 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:08:02Z",
+ "seed_topic": "APIs.guru OpenAPI directory RapidAPI hub gaming media and AI REST endpoints",
+ "slug": "public_api_hubs_rapidapi_openapi",
+ "category": "APIs & Endpoints",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 33,
+ "nodes_persisted": 33,
+ "edges_persisted": 33,
+ "graph_stats": {
+  "nodes": 360,
+  "edges": 586,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-api-endpoint-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenAPIEndpointScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, audits, and catalogs REST/GraphQL/WebSocket endpoints across APIs.guru OpenAPI specs, RapidAPI hubs, Public-APIs, gaming/media/AI/cloud APIs, recording exact auth schemes, free-tier quotas, per-unit pricing, and live schema verification.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-api-endpoint-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "bit:b_617895e82edf526980c4",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "ai-media-api-cost-index: Live-verified 2026 AI image, video, and voice API unit-cost",
+    "kind": "fact",
+    "summary": "Verified fleet submission (waiting, score 92) via stream_14_lateral_relation_explorer.",
+    "source_url": "https://github.com/Amarel-Taylor-Scott/ai-media-api-cost-index/blob/main/README.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 92
+   },
+   {
+    "id": "bit:b_44e27ca231a36298ec56",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "Three.js Forum: Remote Freelance Experienced Three.js / WebGL & 3D media developer",
+    "kind": "fact",
+    "summary": "Verified fleet submission (shown, score 61) via stream_13_directory_and_catalog_spider.",
+    "source_url": "https://discourse.threejs.org/t/99406.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 61
+   },
+   {
+    "id": "harness:open-media-remix",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMediaRemix Harness",
+    "kind": "harness",
+    "summary": "Rights-gated, deterministic local FFmpeg media remix harness covering beat syncing, reframing, cutaway splicing, caption safe-zones, and loudness QC.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-media-remix/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-ecosystem-integrator",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenEcosystemIntegrator Harness",
+    "kind": "harness",
+    "summary": "Self-evolving new-system, new-project, and new-idea onboarding harness that discovers emerging tools/APIs, synthesizes grid-governed adapters, verifies conformance, and updates RAG+graph catalogs.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-ecosystem-integrator/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-harness-fork-scout",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenHarnessForkScout Harness",
+    "kind": "harness",
+    "summary": "Discovers, compares, and audits open-source agent harnesses, actively diverged GitHub forks, MCP server toolkits, and prompt-pack ecosystems, indexing parent-to-fork built_on and alternative_to edges into local Hybrid RAG + Graph.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-harness-fork-scout/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:apis_guru_openapi_list_json",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "APIs.guru Machine-Readable OpenAPI Directory",
+    "kind": "engine",
+    "summary": "Public api hub index (apis_guru_list, json) covering api, openapi, endpoints, software, cloud.",
+    "source_url": "https://api.apis.guru/v2/list.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:rapidapi_public_hub",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "RapidAPI Public API Marketplace Hub",
+    "kind": "engine",
+    "summary": "Public api hub index (catalog_only, html) covering api, rapidapi, endpoints, gaming, media, ai.",
+    "source_url": "https://rapidapi.com/hub",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:public_apis_dev_directory",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Public-APIs Free Keyless REST Directory",
+    "kind": "engine",
+    "summary": "Public api hub index (catalog_only, html) covering api, endpoints, free, open-data.",
+    "source_url": "https://publicapis.dev/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:postman_public_api_network",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "Postman Public API Network Directory",
+    "kind": "engine",
+    "summary": "Public api hub index (catalog_only, html) covering api, endpoints, openapi, testing.",
+    "source_url": "https://www.postman.com/explore",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:huggingface_lerobot_hub",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "HuggingFace LeRobot Open Robotics Hub",
+    "kind": "engine",
+    "summary": "Public robotics sim index (catalog_only, html) covering robotics, physical-ai, datasets, ai.",
+    "source_url": "https://github.com/huggingface/lerobot",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [
+   {
+    "id": "paper:https_openalex_org_w4224306538",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Automated test generation for REST APIs: no time to rest yet (2022, 172 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2022), cited 172 times. Primary venue/type: conference-paper.",
+    "source_url": "https://doi.org/10.1145/3533767.3534401",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w2804365050",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Generating GraphQL-Wrappers for REST(-like) APIs (2018, 48 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2018), cited 48 times. Primary venue/type: conference-paper.",
+    "source_url": "https://doi.org/10.1007/978-3-319-91662-0_5",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w3095397441",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "A First Look at the Deprecation of RESTful APIs: An Empirical Study (2020, 40 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2020), cited 40 times. Primary venue/type: conference-paper.",
+    "source_url": "https://doi.org/10.1109/icsme46990.2020.00024",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w2996653382",
+    "lens_id": "ideas",
+    "edge_kind": "conceptualizes",
+    "title": "Emerging Trends, Challenges, and Experiences in DevOps and Microservice APIs (2019, 39 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2019), cited 39 times. Primary venue/type: article.",
+    "source_url": "https://doi.org/10.1109/ms.2019.2947982",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "measurements": [
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:relation_directory_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Relation Directory Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'relation_directory_probe' for automated benchmark evaluation (Multi-perspective directory builder and lateral discovery harness that maps any topic across 8 explicit relational lenses (similar, systems, ideas, measurements, adjacent, tangential, opposite, complementary), persists typed graph edges, and generates browsable Markdown, JSON, and HTML directories.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:creator_publish_preflight_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Creator Publish Preflight Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'creator_publish_preflight_probe' for automated benchmark evaluation (Rights-gated faceless YouTube, automated video clipping, and multi-platform social staging harness enforcing explicit media licensing, synthetic/altered content disclosure, caption safe-zones, EBU R128 loudness, and strictly draft-only human-approval staging.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "metric_axis:min_media_duration_seconds",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: min_media_duration_seconds",
+    "kind": "metric",
+    "summary": "Bounded float_range evaluation metric and measurement threshold: low=0.5, active=1.0, high=30.0.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "metric_axis:min_media_fps",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: min_media_fps",
+    "kind": "metric",
+    "summary": "Bounded float_range evaluation metric and measurement threshold: low=12.0, active=24.0, high=60.0.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "engine:hugging_face_models_search_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Hugging Face Models Search API",
+    "kind": "engine",
+    "summary": "Public ai hub index (hf_models, json) covering ai, 3d, motion, audio, simulation.",
+    "source_url": "https://huggingface.co/api/models",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:hugging_face_datasets_search_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Hugging Face Datasets Search API",
+    "kind": "engine",
+    "summary": "Public ai hub index (hf_datasets, json) covering ai, simulation, data, commerce, science.",
+    "source_url": "https://huggingface.co/api/datasets",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_print_poster_hierarchy_reels",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Swiss Editorial Grid & Airport Wayfinding -> 9:16 Reels Safe Zones & OpenAPI Endpoint Contracts",
+    "kind": "bridge",
+    "summary": "Typography Hierarchy, Signage Wayfinding, and Electrical Interface Standards -> Mute-Readable 9:16 Split-Screen VS Reels, High-CTR Thumbnails, and Self-Describing OpenAPI / RapidAPI Catalogs: Both high-retention mobile video frames and machine-readable API catalogs win by eliminating ambiguity in under 300 milliseconds: strict spatial safe zones keep focal text off OS chrome, while OpenAPI schemas turn heterogeneous services into plug-and-play typed connectors. Measurement: 3-second hold rate (%), safe-zone collision count (must be 0), thumbnail contrast ratio, and OpenAPI schema validity (%).",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Typography Hierarchy, Signage Wayfinding, and Electrical Interface Standards",
+     "to_domain": "Mute-Readable 9:16 Split-Screen VS Reels, High-CTR Thumbnails, and Self-Describing OpenAPI / RapidAPI Catalogs",
+     "measurement_metric": "3-second hold rate (%), safe-zone collision count (must be 0), thumbnail contrast ratio, and OpenAPI schema validity (%)"
+    }
+   },
+   {
+    "id": "bridge:bridge_broadcast_newsroom_media",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Broadcast Engineering (EBU R128 / SMPTE Safe Zones) -> Automated Short-Form Video Pipelines",
+    "kind": "bridge",
+    "summary": "Television Broadcast Engineering & Acoustic Mastering -> Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing: Decades-old broadcast loudness standards (-14 LUFS integrated, -1 dBTP true peak) and television title-safe action zones directly prevent silent audio clipping and platform-UI caption overlap on vertical mobile feeds. Measurement: Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin.",
+    "source_url": "https://en.wikipedia.org/wiki/EBU_R_128",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Television Broadcast Engineering & Acoustic Mastering",
+     "to_domain": "Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing",
+     "measurement_metric": "Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin"
+    }
+   },
+   {
+    "id": "bridge:bridge_library_science_rag",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Faceted Library Classification (Ranganathan Colon Classification) -> Multi-Lens Knowledge Graphs",
+    "kind": "bridge",
+    "summary": "Library & Information Science (1933 Faceted Classification) -> Hybrid FTS5 + Vector + Typed Graph Retrieval and Multi-Perspective Directories: Instead of forcing every artifact into one rigid folder hierarchy, faceted classification indexes each item along orthogonal relations (entity, mechanism, metric, context, contrast) so novel cross-cuts emerge dynamically. Measurement: Recall@K, Mean Reciprocal Rank (MRR), conflict surfacing rate, and stale-node supersession latency.",
+    "source_url": "https://en.wikipedia.org/wiki/Faceted_classification",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Library & Information Science (1933 Faceted Classification)",
+     "to_domain": "Hybrid FTS5 + Vector + Typed Graph Retrieval and Multi-Perspective Directories",
+     "measurement_metric": "Recall@K, Mean Reciprocal Rank (MRR), conflict surfacing rate, and stale-node supersession latency"
+    }
+   },
+   {
+    "id": "bridge:bridge_ecological_foraging_spiders",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Optimal Foraging Theory (Information Foraging) -> Adaptive Multi-Stream Web Spiders",
+    "kind": "bridge",
+    "summary": "Behavioral Ecology & HCI Information Foraging Theory -> Polite Multi-Stream Crawlers and Autonomous Demand-Driven Discovery Fleets: Just as organisms switch patches when marginal energy intake drops below travel cost, an autotuned spider fleet reallocates crawl budget toward high-acceptance sources and retires noisy patches based on marginal yield. Measurement: Checker acceptance rate (%), novel bits per 100 fetches, duplicate skip ratio, and bytes per verified fact.",
+    "source_url": "https://en.wikipedia.org/wiki/Information_foraging",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Behavioral Ecology & HCI Information Foraging Theory",
+     "to_domain": "Polite Multi-Stream Crawlers and Autonomous Demand-Driven Discovery Fleets",
+     "measurement_metric": "Checker acceptance rate (%), novel bits per 100 fetches, duplicate skip ratio, and bytes per verified fact"
+    }
+   },
+   {
+    "id": "paper:https_openalex_org_w7214728886",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Build Your Cloud Career: A Professional's Guide to Cloud Engineering (2025, 0 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2025), cited 0 times. Primary venue/type: book.",
+    "source_url": "https://doi.org/10.5281/zenodo.23031567",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "paper:https_openalex_org_w7215590795",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "API recommendation based on Word Embeddings (2023, 0 citations)",
+    "kind": "paper",
+    "summary": "Scholarly work indexed in OpenAlex (2023), cited 0 times. Primary venue/type: article.",
+    "source_url": "https://openalex.org/W7215590795",
+    "channel": "openalex_papers",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_ad_hoc_scrapers_vs_standardized_openapi_hubs",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Brittle Per-Site Scraping & Ad-Hoc Hand-Timed Video Edits vs. Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints",
+    "kind": "inversion",
+    "summary": "Opposite: Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints. Why: Ad-hoc integrations and unmeasured video layouts silently break on UI or schema changes; machine-readable OpenAPI catalogs and declarative beat/safe-zone grids make both data acquisition and video assembly deterministic and testable. Wins when: Multi-channel creator factories, automated comparison reels, and agents calling dozens of external gaming/media/finance endpoints. Compare via: Endpoint schema drift rate, API cost per 1k calls, safe-zone collision count, and 3-second viewer hold rate.",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Brittle Per-Site Scraping & Ad-Hoc Hand-Timed Video Edits",
+     "opposite_paradigm": "Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints",
+     "when_opposite_wins": "Multi-channel creator factories, automated comparison reels, and agents calling dozens of external gaming/media/finance endpoints.",
+     "measurement_comparison": "Endpoint schema drift rate, API cost per 1k calls, safe-zone collision count, and 3-second viewer hold rate"
+    }
+   },
+   {
+    "id": "inversion:inv_high_volume_clipping_vs_high_trust_craft",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "High-Volume Automated Clipping & Faceless Programmatic Output vs. Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+    "kind": "inversion",
+    "summary": "Opposite: Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft. Why: Automated high-cadence pipelines maximize distribution testing and topic discovery speed, while platform monetization policies increasingly penalize repetitive synthetic content in favor of original human editorial voice. Wins when: Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks. Compare via: Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate.",
+    "source_url": "https://en.wikipedia.org/wiki/Attention_economy",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "High-Volume Automated Clipping & Faceless Programmatic Output",
+     "opposite_paradigm": "Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+     "when_opposite_wins": "Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks.",
+     "measurement_comparison": "Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate"
+    }
+   },
+   {
+    "id": "inversion:inv_continuous_scraping_vs_push_webhooks_and_feeds",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Active Pull-Based HTML Web Scraping & Browser Crawling vs. Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks",
+    "kind": "inversion",
+    "summary": "Opposite: Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks. Why: HTML scraping is brittle against markup churn and triggers rate limits; structured official bulk exports and syndicated feeds deliver higher completeness, cleaner licensing, and near-zero bandwidth waste. Wins when: Government registries (SEC EDGAR, USAspending, Federal Register, FOIA logs), GitHub releases, and scientific indexes (OpenAlex, Crossref). Compare via: Schema breakage rate per quarter, bytes fetched per verified record, HTTP 429/403 refusal ratio, and data freshness lag.",
+    "source_url": "https://en.wikipedia.org/wiki/Open_data",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Active Pull-Based HTML Web Scraping & Browser Crawling",
+     "opposite_paradigm": "Structured Bulk Data Dumps, Official Open APIs, RSS/Atom Feeds, and Event Webhooks",
+     "when_opposite_wins": "Government registries (SEC EDGAR, USAspending, Federal Register, FOIA logs), GitHub releases, and scientific indexes (OpenAlex, Crossref).",
+     "measurement_comparison": "Schema breakage rate per quarter, bytes fetched per verified record, HTTP 429/403 refusal ratio, and data freshness lag"
+    }
+   },
+   {
+    "id": "inversion:inv_cloud_saas_vs_local_first_sqlite",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Multi-Tenant Cloud SaaS Database with Always-Online API Dependency vs. Local-First Single-File SQLite WAL + Static HTML Export with Optional Sync",
+    "kind": "inversion",
+    "summary": "Opposite: Local-First Single-File SQLite WAL + Static HTML Export with Optional Sync. Why: Cloud SaaS simplifies live multi-user collaboration, while local-first SQLite and static HTML directories guarantee zero recurring hosting cost, millisecond local reads, full privacy, and permanent archival durability. Wins when: Private research workspaces, blind benchmark firewalls (PLE), air-gapped audits, and zero-cost portable agent memory. Compare via: P99 read latency (ms), monthly infrastructure burn ($), offline availability (%), and export portability.",
+    "source_url": "https://en.wikipedia.org/wiki/Local-first_software",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Multi-Tenant Cloud SaaS Database with Always-Online API Dependency",
+     "opposite_paradigm": "Local-First Single-File SQLite WAL + Static HTML Export with Optional Sync",
+     "when_opposite_wins": "Private research workspaces, blind benchmark firewalls (PLE), air-gapped audits, and zero-cost portable agent memory.",
+     "measurement_comparison": "P99 read latency (ms), monthly infrastructure burn ($), offline availability (%), and export portability"
+    }
+   }
+  ],
+  "complementary": []
+ }
+}

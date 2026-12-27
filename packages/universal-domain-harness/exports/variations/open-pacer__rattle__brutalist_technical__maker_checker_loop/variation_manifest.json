@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-pacer__rattle__brutalist_technical__maker_checker_loop",
+ "profile_id": "profile_adaptive_eval",
+ "alias": "open-pacer",
+ "language": "rattle",
+ "style": "brutalist_technical",
+ "prompt_pack": "maker_checker_loop",
+ "build_command": "Rscript -e \"parse('src/pipeline.R')\"",
+ "test_command": "Rscript src/pipeline.R",
+ "verifiers": [
+  "numeric_kernel_probe",
+  "policy_and_code_probe"
+ ],
+ "starter_file": "starter.R"
+}

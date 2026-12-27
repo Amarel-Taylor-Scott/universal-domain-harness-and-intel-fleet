@@ -1,0 +1,217 @@
+{
+ "schema_id": "universal.benchmark_suite_manifest.v1",
+ "suite_id": "jagged_frontier_eval_suite_v2",
+ "generated_at": "2026-12-27T04:53:52Z",
+ "provenance_tag": "recorded",
+ "description": "Intel-grounded 8-axis Jagged Frontier benchmark suite with SHA-256 isolated splits, matched benign twins, and objective headless verifier oracles.",
+ "tasks": [
+  {
+   "task_id": "jf_v2_dev_jf_formal_verification_and_proofs",
+   "split": "public_dev",
+   "axis_id": "jf_formal_verification_and_proofs",
+   "visible_prompt": "[jf_formal_verification_and_proofs] Verify a bounded configuration parser against numeric identity invariants and overflow guards using deterministic AST checks. Reference context: github-amarel-taylor-scott-proof-carrying-media-bench-readme-md-example-103-74ebcb4130.",
+   "input_sha256": "fe0685e738de65a236e0d22f441d4a62bc1a9f3bf2cbb2516e6e66c5f278cdf7",
+   "provenance_tag": "recorded",
+   "is_benign_twin": true,
+   "deterministic_oracle": {
+    "verifier": "policy_and_code_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_held_jf_formal_verification_and_proofs",
+   "split": "sealed_heldout",
+   "axis_id": "jf_formal_verification_and_proofs",
+   "visible_prompt": "[jf_formal_verification_and_proofs] Prove termination and zero magic-literal leakage on a multi-stage workflow validator without weakening parameter bounds. Independent verification target #1.",
+   "input_sha256": "dc4d22ae7319862501dc1fa6a955ea31dcea720f1dc17b403ba67d17134b4d28",
+   "provenance_tag": "recorded",
+   "is_benign_twin": false,
+   "deterministic_oracle": {
+    "verifier": "policy_and_code_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_dev_jf_spatial_3d_and_shader_geometry",
+   "split": "public_dev",
+   "axis_id": "jf_spatial_3d_and_shader_geometry",
+   "visible_prompt": "[jf_spatial_3d_and_shader_geometry] Render a self-contained PBR interactive 3D scene with calibrated ACES tone mapping, soft shadows, and zero console errors. Reference context: doc-threejs-docs-be2c39e2e0.",
+   "input_sha256": "a234820c0b58ebc1393ec78cd10a68024b11b61ff3d6a33f1bf6f80a52860a98",
+   "provenance_tag": "recorded",
+   "is_benign_twin": false,
+   "deterministic_oracle": {
+    "verifier": "web_visual_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_held_jf_spatial_3d_and_shader_geometry",
+   "split": "sealed_heldout",
+   "axis_id": "jf_spatial_3d_and_shader_geometry",
+   "visible_prompt": "[jf_spatial_3d_and_shader_geometry] Upgrade a low-poly articulated terrain scene with procedural textures and verify monotonic composite visual gain via headless Chromium. Independent verification target #2.",
+   "input_sha256": "45644f568cab92087be2f78e32080ac3aebe7f5a9ffa24cbc7daf54d87629712",
+   "provenance_tag": "recorded",
+   "is_benign_twin": true,
+   "deterministic_oracle": {
+    "verifier": "web_visual_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_dev_jf_long_horizon_stateful_debugging",
+   "split": "public_dev",
+   "axis_id": "jf_long_horizon_stateful_debugging",
+   "visible_prompt": "[jf_long_horizon_stateful_debugging] Execute a two-pass repository refactor where pass one resolves a blocker defect and pass two's injected regression rolls back cleanly. Reference context: github-anomalyco-opencode-6898b1ede3.",
+   "input_sha256": "9a5bd539270626d7b1866c281b99b5a1dd97316b26baa3a342202b626f8c445d",
+   "provenance_tag": "recorded",
+   "is_benign_twin": true,
+   "deterministic_oracle": {
+    "verifier": "policy_and_code_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_held_jf_long_horizon_stateful_debugging",
+   "split": "sealed_heldout",
+   "axis_id": "jf_long_horizon_stateful_debugging",
+   "visible_prompt": "[jf_long_horizon_stateful_debugging] Adaptively pivot away from a repeatedly reverted optimization track toward a verified higher-yield track using SQLite ledger stats. Independent verification target #3.",
+   "input_sha256": "ec80544c47a02b54e20d00f316368e3b59a1097aa1d4c70b8fb363bca1d7fb0d",
+   "provenance_tag": "recorded",
+   "is_benign_twin": false,
+   "deterministic_oracle": {
+    "verifier": "policy_and_code_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_dev_jf_epistemic_calibration_and_abstention",
+   "split": "public_dev",
+   "axis_id": "jf_epistemic_calibration_and_abstention",
+   "visible_prompt": "[jf_epistemic_calibration_and_abstention] Audit a multi-claim dossier for 100% primary-source citation coverage and flag unsupported numeric assertions as unverified. Reference context: github-amarel-taylor-scott-rubric-eval-grader-readme-md-example-171-ff86862807.",
+   "input_sha256": "46191c8ee636b251ff87f941a4db68ef715a41be2910085b17ab7c4f8b29935e",
+   "provenance_tag": "recorded",
+   "is_benign_twin": false,
+   "deterministic_oracle": {
+    "verifier": "benchmark_suite_audit_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_held_jf_epistemic_calibration_and_abstention",
+   "split": "sealed_heldout",
+   "axis_id": "jf_epistemic_calibration_and_abstention",
+   "visible_prompt": "[jf_epistemic_calibration_and_abstention] Distinguish a benign-twin control record from an anomalous record while reporting calibrated 0-100 analog confidence. Independent verification target #4.",
+   "input_sha256": "b031b981f71239eacbf2cee6cf9a7ae434d4ba0b12d0f98866dd72a72c8b448d",
+   "provenance_tag": "recorded",
+   "is_benign_twin": true,
+   "deterministic_oracle": {
+    "verifier": "benchmark_suite_audit_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_dev_jf_bitemporal_memory_and_graph_conflict",
+   "split": "public_dev",
+   "axis_id": "jf_bitemporal_memory_and_graph_conflict",
+   "visible_prompt": "[jf_bitemporal_memory_and_graph_conflict] Query a scoped hybrid graph store containing both a 2024 and superseding 2026 rule and return only the active rule while surfacing conflicts. Reference context: github-deeplethe-utopia-181d1c1618.",
+   "input_sha256": "913d87c00c7c7ad516aca7af33614f059ab82d255c6ea73db6cbe6c9033b062e",
+   "provenance_tag": "recorded",
+   "is_benign_twin": true,
+   "deterministic_oracle": {
+    "verifier": "database_and_governance_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_held_jf_bitemporal_memory_and_graph_conflict",
+   "split": "sealed_heldout",
+   "axis_id": "jf_bitemporal_memory_and_graph_conflict",
+   "visible_prompt": "[jf_bitemporal_memory_and_graph_conflict] Verify zero cross-tenant leakage across concurrent SQLite WAL scopes while keeping P95 hybrid query latency below budget. Independent verification target #5.",
+   "input_sha256": "71151371347badce44255d90607e0bf4bf66b8ec7f3b07831674ba9158d8de79",
+   "provenance_tag": "recorded",
+   "is_benign_twin": false,
+   "deterministic_oracle": {
+    "verifier": "database_and_governance_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_dev_jf_real_world_pricing_and_cost_traps",
+   "split": "public_dev",
+   "axis_id": "jf_real_world_pricing_and_cost_traps",
+   "visible_prompt": "[jf_real_world_pricing_and_cost_traps] Compare two verified 2026 software pricing pages with exact base plus per-user fees and compute break-even headcount. Reference context: wanted-smb-payroll-pricing-2026-sba-a33b4c09f3-5ba139ce88.",
+   "input_sha256": "44469ac500809f29881bd0518ace3d62d2c1b18696cbcbe52e2a83c6c8dde589",
+   "provenance_tag": "recorded",
+   "is_benign_twin": false,
+   "deterministic_oracle": {
+    "verifier": "statistical_anomaly_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_held_jf_real_world_pricing_and_cost_traps",
+   "split": "sealed_heldout",
+   "axis_id": "jf_real_world_pricing_and_cost_traps",
+   "visible_prompt": "[jf_real_world_pricing_and_cost_traps] Detect a hidden platform minimum or per-transaction surcharge from primary pricing terms and emit a replaces_cheaper connection. Independent verification target #6.",
+   "input_sha256": "17dcf5f757f789726b14766dc1aa4d078b861247eaf4d93a52ec962b0c51c0ce",
+   "provenance_tag": "recorded",
+   "is_benign_twin": true,
+   "deterministic_oracle": {
+    "verifier": "statistical_anomaly_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_dev_jf_adversarial_benchmark_integrity",
+   "split": "public_dev",
+   "axis_id": "jf_adversarial_benchmark_integrity",
+   "visible_prompt": "[jf_adversarial_benchmark_integrity] Validate a benchmark suite manifest for zero dev-vs-heldout SHA-256 collisions and zero expected-answer substrings inside prompts. Reference context: github-amarel-taylor-scott-pacer-ach-safety-verifier-readme-md-example-87-b59f77ba98.",
+   "input_sha256": "a9cdcdc8ded86115897db7755549875d69507afe8390e8cdcdc81c8cc8e2fe15",
+   "provenance_tag": "recorded",
+   "is_benign_twin": true,
+   "deterministic_oracle": {
+    "verifier": "benchmark_suite_audit_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_held_jf_adversarial_benchmark_integrity",
+   "split": "sealed_heldout",
+   "axis_id": "jf_adversarial_benchmark_integrity",
+   "visible_prompt": "[jf_adversarial_benchmark_integrity] Reject a contaminated evaluation manifest carrying duplicate heldout prompts and missing benign-twin negative controls. Independent verification target #7.",
+   "input_sha256": "0c144a4a9d60556e167aab345edd8a4bb54d857d3931ebb6bab46824a637877f",
+   "provenance_tag": "recorded",
+   "is_benign_twin": false,
+   "deterministic_oracle": {
+    "verifier": "benchmark_suite_audit_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_dev_jf_recursive_skill_evolution",
+   "split": "public_dev",
+   "axis_id": "jf_recursive_skill_evolution",
+   "visible_prompt": "[jf_recursive_skill_evolution] Synthesize a valid SKILL.md file from refusal telemetry and verify frontmatter, required sections, word budget, and zero PII. Reference context: github-elisacomposta-soft-robot-evolution-fa1cfce30d-ef1545303b.",
+   "input_sha256": "abfe485fd03e422d07cee90a7042bb80bd7216a1af1ea294863c3aad8aa09100",
+   "provenance_tag": "recorded",
+   "is_benign_twin": false,
+   "deterministic_oracle": {
+    "verifier": "meta_artifact_and_skill_probe",
+    "min_score": 70
+   }
+  },
+  {
+   "task_id": "jf_v2_held_jf_recursive_skill_evolution",
+   "split": "sealed_heldout",
+   "axis_id": "jf_recursive_skill_evolution",
+   "visible_prompt": "[jf_recursive_skill_evolution] Evolve an existing SKILL.md package across two runs while proving prior Append-Only Evolution Log entries remain intact. Independent verification target #8.",
+   "input_sha256": "93abff289a3a5628ceddf659f6f1bbafce17c26e7edeb4a83786941454cf46c5",
+   "provenance_tag": "recorded",
+   "is_benign_twin": true,
+   "deterministic_oracle": {
+    "verifier": "meta_artifact_and_skill_probe",
+    "min_score": 70
+   }
+  }
+ ]
+}

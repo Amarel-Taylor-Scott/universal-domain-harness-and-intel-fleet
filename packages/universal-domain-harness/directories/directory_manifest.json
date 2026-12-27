@@ -1,0 +1,170 @@
+{
+ "schema_id": "universal.relation_directory_manifest.v1",
+ "generated_at": "2026-12-27T04:51:53Z",
+ "directories_root": "packages/universal-domain-harness/directories",
+ "lenses_configured": [
+  "similar",
+  "systems",
+  "ideas",
+  "measurements",
+  "adjacent",
+  "tangential",
+  "opposite",
+  "complementary"
+ ],
+ "lens_card_counts": {
+  "similar": 229,
+  "systems": 99,
+  "ideas": 32,
+  "measurements": 132,
+  "adjacent": 217,
+  "tangential": 30,
+  "opposite": 28,
+  "complementary": 10
+ },
+ "counts": {
+  "total_cards": 777,
+  "dossiers": 13,
+  "harnesses": 53,
+  "search_engines": 210,
+  "measurements": 132,
+  "spider_lanes": 16,
+  "target_packs": 34,
+  "verified_bits": 200,
+  "tangential_bridges": 12,
+  "inversion_pairs": 12
+ },
+ "dossiers": [
+  {
+   "slug": "automated_video_clipping_and_media_ops",
+   "seed_topic": "Automated video clipping faceless YouTube and broadcast media pipelines",
+   "category": "Media & Creator Systems",
+   "lenses_populated": 7,
+   "total_items": 35,
+   "markdown": "packages/universal-domain-harness/directories/relations/automated_video_clipping_and_media_ops.md",
+   "json": "packages/universal-domain-harness/directories/relations/automated_video_clipping_and_media_ops.json"
+  },
+  {
+   "slug": "autonomous_agent_harnesses",
+   "seed_topic": "Autonomous coding agent harnesses MCP and verification loops",
+   "category": "Agent Systems",
+   "lenses_populated": 7,
+   "total_items": 30,
+   "markdown": "packages/universal-domain-harness/directories/relations/autonomous_agent_harnesses.md",
+   "json": "packages/universal-domain-harness/directories/relations/autonomous_agent_harnesses.json"
+  },
+  {
+   "slug": "claude_3d_building_mcp_cad",
+   "seed_topic": "Claude 3D building Blender MCP build123d CadQuery OpenSCAD and Gaussian Splatting",
+   "category": "AI 3D Building",
+   "lenses_populated": 7,
+   "total_items": 37,
+   "markdown": "packages/universal-domain-harness/directories/relations/claude_3d_building_mcp_cad.md",
+   "json": "packages/universal-domain-harness/directories/relations/claude_3d_building_mcp_cad.json"
+  },
+  {
+   "slug": "deterministic_simulation_and_benchmarks",
+   "seed_topic": "Deterministic physics simulation and reproducible evaluation benchmarks",
+   "category": "Simulation & Measurement",
+   "lenses_populated": 7,
+   "total_items": 28,
+   "markdown": "packages/universal-domain-harness/directories/relations/deterministic_simulation_and_benchmarks.md",
+   "json": "packages/universal-domain-harness/directories/relations/deterministic_simulation_and_benchmarks.json"
+  },
+  {
+   "slug": "energy_biotech_bim_agtech_initiatives",
+   "seed_topic": "NREL ATB energy storage ClinicalTrials v2 Bonsai IfcOpenShell OpenBIM and farmOS",
+   "category": "Frontier Industries",
+   "lenses_populated": 7,
+   "total_items": 35,
+   "markdown": "packages/universal-domain-harness/directories/relations/energy_biotech_bim_agtech_initiatives.md",
+   "json": "packages/universal-domain-harness/directories/relations/energy_biotech_bim_agtech_initiatives.json"
+  },
+  {
+   "slug": "hybrid_rag_typed_knowledge_graphs",
+   "seed_topic": "Hybrid FTS5 vector search and typed knowledge graphs",
+   "category": "Search & Memory",
+   "lenses_populated": 7,
+   "total_items": 27,
+   "markdown": "packages/universal-domain-harness/directories/relations/hybrid_rag_typed_knowledge_graphs.md",
+   "json": "packages/universal-domain-harness/directories/relations/hybrid_rag_typed_knowledge_graphs.json"
+  },
+  {
+   "slug": "neural_shaders_weight_space_adaptive_engines",
+   "seed_topic": "Neural shaders NVIDIA NTC Slang weight space LoRA textures and continuously adaptive TTT AI game engines",
+   "category": "Neural Shaders & Adaptive AI Games",
+   "lenses_populated": 7,
+   "total_items": 32,
+   "markdown": "packages/universal-domain-harness/directories/relations/neural_shaders_weight_space_adaptive_engines.md",
+   "json": "packages/universal-domain-harness/directories/relations/neural_shaders_weight_space_adaptive_engines.json"
+  },
+  {
+   "slug": "physical_ai_robotics_simulation",
+   "seed_topic": "Physical AI robotics simulation Genesis MuJoCo Menagerie LeRobot and PyLabRobot",
+   "category": "Robotics & Physical AI",
+   "lenses_populated": 7,
+   "total_items": 33,
+   "markdown": "packages/universal-domain-harness/directories/relations/physical_ai_robotics_simulation.md",
+   "json": "packages/universal-domain-harness/directories/relations/physical_ai_robotics_simulation.json"
+  },
+  {
+   "slug": "public_api_hubs_rapidapi_openapi",
+   "seed_topic": "APIs.guru OpenAPI directory RapidAPI hub gaming media and AI REST endpoints",
+   "category": "APIs & Endpoints",
+   "lenses_populated": 7,
+   "total_items": 33,
+   "markdown": "packages/universal-domain-harness/directories/relations/public_api_hubs_rapidapi_openapi.md",
+   "json": "packages/universal-domain-harness/directories/relations/public_api_hubs_rapidapi_openapi.json"
+  },
+  {
+   "slug": "public_records_and_statistical_auditing",
+   "seed_topic": "Public records FOIA transparency and statistical anomaly auditing",
+   "category": "Public Integrity & Audits",
+   "lenses_populated": 7,
+   "total_items": 26,
+   "markdown": "packages/universal-domain-harness/directories/relations/public_records_and_statistical_auditing.md",
+   "json": "packages/universal-domain-harness/directories/relations/public_records_and_statistical_auditing.json"
+  },
+  {
+   "slug": "reels_youtube_vs_comparison_video_formats",
+   "seed_topic": "9:16 Reels VS split screen comparison cards YouTube thumbnails safe zones and Remotion FFmpeg video formats",
+   "category": "Video Formats & Creator Systems",
+   "lenses_populated": 7,
+   "total_items": 25,
+   "markdown": "packages/universal-domain-harness/directories/relations/reels_youtube_vs_comparison_video_formats.md",
+   "json": "packages/universal-domain-harness/directories/relations/reels_youtube_vs_comparison_video_formats.json"
+  },
+  {
+   "slug": "threejs_webgpu_3d_rendering",
+   "seed_topic": "Three.js WebGPU 3D rendering and PBR pipelines",
+   "category": "Graphics & 3D",
+   "lenses_populated": 7,
+   "total_items": 34,
+   "markdown": "packages/universal-domain-harness/directories/relations/threejs_webgpu_3d_rendering.md",
+   "json": "packages/universal-domain-harness/directories/relations/threejs_webgpu_3d_rendering.json"
+  },
+  {
+   "slug": "video_game_design_open_engines",
+   "seed_topic": "Video game design Godot Jolt Physics Bevy ECS Rapier Ink narrative and LDtk",
+   "category": "Video Game Design",
+   "lenses_populated": 7,
+   "total_items": 37,
+   "markdown": "packages/universal-domain-harness/directories/relations/video_game_design_open_engines.md",
+   "json": "packages/universal-domain-harness/directories/relations/video_game_design_open_engines.json"
+  }
+ ],
+ "artifacts": {
+  "index_md": "packages/universal-domain-harness/directories/INDEX.md",
+  "index_html": "packages/universal-domain-harness/directories/index.html",
+  "manifest_json": "packages/universal-domain-harness/directories/directory_manifest.json",
+  "systems_md": "packages/universal-domain-harness/directories/systems/DIRECTORY.md",
+  "ideas_md": "packages/universal-domain-harness/directories/ideas/DIRECTORY.md",
+  "measurements_md": "packages/universal-domain-harness/directories/measurements/DIRECTORY.md",
+  "tangential_md": "packages/universal-domain-harness/directories/tangential/DIRECTORY.md",
+  "opposites_md": "packages/universal-domain-harness/directories/opposites/DIRECTORY.md",
+  "search_engines_md": "packages/universal-domain-harness/directories/catalogs/SEARCH_ENGINES_DIRECTORY.md",
+  "harnesses_md": "packages/universal-domain-harness/directories/catalogs/HARNESSES_DIRECTORY.md",
+  "spider_fleet_md": "packages/universal-domain-harness/directories/catalogs/SPIDER_FLEET_DIRECTORY.md",
+  "target_packs_md": "packages/universal-domain-harness/directories/catalogs/TARGET_PACKS_DIRECTORY.md"
+ }
+}

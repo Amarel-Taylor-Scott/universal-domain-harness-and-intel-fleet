@@ -1,0 +1,258 @@
+{
+  "schema_id": "universal.domain_harness_variation_axes.v1",
+  "version": "1.0.0",
+  "updated_at": "2026-12-26",
+  "description": "Declarative variation axes (languages/runtimes, output styles, and prompt pack modes) multiplying every specialized harness profile into reproducible multi-language and multi-style builds.",
+  "languages": {
+    "python": {
+      "display_name": "Python 3.12+ (Stdlib / Data / Automation)",
+      "file_extension": "py",
+      "build_command": "python3 -m py_compile src/*.py",
+      "test_command": "python3 -m unittest discover -s tests -v",
+      "intel_keywords": ["PyPI", "Python", "Polars", "DuckDB", "stdlib"],
+      "idiom_rules": [
+        "Prefer Python stdlib first; keep all thresholds and budgets in a declarative *_grid.json.",
+        "Enforce zero hardcoded numeric literals via AST tests and type annotations."
+      ],
+      "starter_template": "\"\"\"Grid-governed Python entry for {display_name} ({style_name}).\"\"\"\nimport json\nfrom pathlib import Path\n\ndef load_grid(path: Path) -> dict:\n    return json.loads(path.read_text(encoding='utf-8'))\n\nif __name__ == '__main__':\n    print(json.dumps({{'profile': '{alias}', 'lang': 'python', 'style': '{style_id}', 'provenance_tag': 'modeled'}}))\n"
+    },
+    "typescript": {
+      "display_name": "TypeScript / ESM (Node / WebGL / Remotion)",
+      "file_extension": "ts",
+      "build_command": "npx tsc --noEmit",
+      "test_command": "node --test",
+      "intel_keywords": ["npm", "TypeScript", "Three.js", "Babylon", "PixiJS", "Remotion"],
+      "idiom_rules": [
+        "Use strict ESM imports pinned to verified package versions from Intel preflight.",
+        "Load every visual, physics, and timing parameter from a declarative JSON settings grid."
+      ],
+      "starter_template": "// Grid-governed TypeScript entry for {display_name} ({style_name})\nexport interface HarnessReceipt {{ profile: string; lang: string; style: string; provenance_tag: string; }}\nexport function buildReceipt(): HarnessReceipt {{\n  return {{ profile: '{alias}', lang: 'typescript', style: '{style_id}', provenance_tag: 'modeled' }};\n}}\n"
+    },
+    "cpp17": {
+      "display_name": "C++17 (CMake / High-FPS 3D / Raymarch / Simulation)",
+      "file_extension": "cpp",
+      "build_command": "g++ -std=c++17 -O3 -Wall -Wextra -o build/app src/main.cpp",
+      "test_command": "./build/app --self-test",
+      "intel_keywords": ["C++", "CMake", "Raylib", "SDF", "raymarching", "MuJoCo"],
+      "idiom_rules": [
+        "Compile cleanly with -std=c++17 -O3 -Wall -Wextra and zero undefined behavior.",
+        "Load runtime render/simulation settings from JSON/CLI uniforms rather than hardcoded constants; emit clip-safe PCM and deterministic frames."
+      ],
+      "starter_template": "// Grid-governed C++17 entry for {display_name} ({style_name})\n#include <iostream>\nint main() {{\n    std::cout << \"{{\\\"profile\\\":\\\"{alias}\\\",\\\"lang\\\":\\\"cpp17\\\",\\\"style\\\":\\\"{style_id}\\\",\\\"provenance_tag\\\":\\\"modeled\\\"}}\" << std::endl;\n    return 0;\n}}\n"
+    },
+    "rust": {
+      "display_name": "Rust (Cargo / Bevy / Rapier / Polars / WASM)",
+      "file_extension": "rs",
+      "build_command": "cargo build --release",
+      "test_command": "cargo test",
+      "intel_keywords": ["Rust", "crates.io", "Bevy", "Rapier", "Polars", "WASM"],
+      "idiom_rules": [
+        "Use zero unsafe blocks unless strictly required and audited; enforce clippy clean builds.",
+        "Deserialize every tunable threshold and parameter bound from serde JSON grids with explicit clamping."
+      ],
+      "starter_template": "// Grid-governed Rust entry for {display_name} ({style_name})\nfn main() {{\n    println!(\"{{\\\"profile\\\":\\\"{alias}\\\",\\\"lang\\\":\\\"rust\\\",\\\"style\\\":\\\"{style_id}\\\",\\\"provenance_tag\\\":\\\"modeled\\\"}}\");\n}}\n"
+    },
+    "rattle": {
+      "display_name": "Rattle / R (Statistical Data Mining, Audits & Reproducible Analytics)",
+      "file_extension": "R",
+      "build_command": "Rscript -e \"parse('src/pipeline.R')\"",
+      "test_command": "Rscript src/pipeline.R",
+      "intel_keywords": ["Rattle", "CRAN", "R statistics", "data mining", "audit", "benchmark"],
+      "idiom_rules": [
+        "Export every Rattle GUI exploration step as a deterministic, seeded R script (`set.seed(...)`) with explicit parameter lists loaded from JSON.",
+        "Label every output table and confidence interval honestly (recorded, benchmark, or modeled) and emit reproducible CSV/JSON receipts."
+      ],
+      "starter_template": "# Grid-governed Rattle / R reproducible pipeline for {display_name} ({style_name})\n# Compatible with Rattle log export and headless Rscript execution.\nset.seed(42)\nreceipt <- sprintf('{{\"profile\":\"%s\",\"lang\":\"rattle\",\"style\":\"%s\",\"provenance_tag\":\"modeled\"}}', '{alias}', '{style_id}')\ncat(receipt, '\\n')\n"
+    },
+    "gdscript": {
+      "display_name": "Godot 4 GDScript (3D/2D Games & Procedural Levels)",
+      "file_extension": "gd",
+      "build_command": "godot --headless --check-only --script src/main.gd",
+      "test_command": "godot --headless --script tests/run_tests.gd",
+      "intel_keywords": ["Godot 4", "GDScript", "CharacterBody3D", "GLB", "GPUParticles3D"],
+      "idiom_rules": [
+        "Use Godot 4 typed GDScript with RandomNumberGenerator explicit seeds and BFS reachability checks.",
+        "Keep movement, camera trauma, hitstop, and lighting settings in a JSON resource grid."
+      ],
+      "starter_template": "# Grid-governed Godot 4 GDScript entry for {display_name} ({style_name})\nextends Node\n\nfunc _ready() -> void:\n\tvar rng := RandomNumberGenerator.new()\n\trng.seed = 42\n\tprint(JSON.stringify({{\"profile\": \"{alias}\", \"lang\": \"gdscript\", \"style\": \"{style_id}\", \"provenance_tag\": \"modeled\"}}))\n"
+    },
+    "go": {
+      "display_name": "Go 1.23+ (Concurrent Spiders, CLI, Static Services)",
+      "file_extension": "go",
+      "build_command": "go build ./...",
+      "test_command": "go test -race ./...",
+      "intel_keywords": ["Go", "concurrency", "CLI", "HTTP", "SQLite"],
+      "idiom_rules": [
+        "Use context.Context timeouts, per-host rate limiters, and race-tested concurrency (`go test -race`).",
+        "Load every retry, concurrency, and timeout setting from a declarative JSON grid."
+      ],
+      "starter_template": "// Grid-governed Go entry for {display_name} ({style_name})\npackage main\n\nimport \"fmt\"\n\nfunc main() {{\n\tfmt.Println(`{{\"profile\":\"{alias}\",\"lang\":\"go\",\"style\":\"{style_id}\",\"provenance_tag\":\"modeled\"}}`)\n}}\n"
+    },
+    "glsl_wgsl": {
+      "display_name": "GLSL WebGL2 / WGSL WebGPU Shaders",
+      "file_extension": "glsl",
+      "build_command": "glslangValidator src/shader.frag",
+      "test_command": "headless Chromium shader compile check (0 console errors)",
+      "intel_keywords": ["WebGL2", "WGSL", "WebGPU", "GLSL", "fragment shader", "compute shader"],
+      "idiom_rules": [
+        "Pass all time, exposure, roughness, palette, and frequency controls as uniforms driven by a declarative settings grid.",
+        "Verify zero shader compilation warnings/errors and check visual entropy and highlight clipping in headless Chromium."
+      ],
+      "starter_template": "// Grid-governed GLSL fragment starter for {display_name} ({style_name})\n#version 300 es\nprecision highp float;\nuniform vec2 u_resolution;\nuniform float u_time;\nout vec4 fragColor;\nvoid main() {{\n    vec2 uv = gl_FragCoord.xy / max(u_resolution, vec2(1.0));\n    vec3 col = mix(vec3(0.06, 0.11, 0.19), vec3(0.92, 0.54, 0.24), uv.y);\n    fragColor = vec4(col, 1.0);\n}}\n"
+    },
+    "bash_posix": {
+      "display_name": "POSIX Bash + systemd + FFmpeg Ops Pipelines",
+      "file_extension": "sh",
+      "build_command": "bash -n src/pipeline.sh",
+      "test_command": "bash tests/verify_pipeline.sh",
+      "intel_keywords": ["Bash", "systemd", "flock", "FFmpeg", "cron"],
+      "idiom_rules": [
+        "Always start with set -euo pipefail, flock single-instance guards, disk-headroom checks, and zero destructive deletes.",
+        "Read all paths, schedules, and limits from JSON config via python3 or jq."
+      ],
+      "starter_template": "#!/usr/bin/env bash\n# Grid-governed POSIX Bash ops entry for {display_name} ({style_name})\nset -euo pipefail\nprintf '{{\"profile\":\"%s\",\"lang\":\"bash_posix\",\"style\":\"%s\",\"provenance_tag\":\"modeled\"}}\\n' '{alias}' '{style_id}'\n"
+    },
+    "sql_duckdb": {
+      "display_name": "SQL / DuckDB / SQLite FTS5 Forensic Analytics",
+      "file_extension": "sql",
+      "build_command": "duckdb :memory: < src/audit.sql",
+      "test_command": "python3 tests/test_sql_invariants.py",
+      "intel_keywords": ["DuckDB", "SQLite", "FTS5", "Benford", "Parquet", "procurement"],
+      "idiom_rules": [
+        "Write deterministic, read-only analytical SQL queries over Parquet/CSV/SQLite tables with explicit date filters and denominator counts.",
+        "Never drop raw source tables; materialize versioned audit views with primary doc_id provenance."
+      ],
+      "starter_template": "-- Grid-governed DuckDB / SQLite analytical query for {display_name} ({style_name})\nSELECT '{alias}' AS profile, 'sql_duckdb' AS lang, '{style_id}' AS style, 'recorded' AS provenance_tag;\n"
+    },
+    "julia": {
+      "display_name": "Julia (High-Performance Scientific & Numerical Simulation)",
+      "file_extension": "jl",
+      "build_command": "julia --project=. -e 'using Pkg; Pkg.instantiate()'",
+      "test_command": "julia --project=. test/runtests.jl",
+      "intel_keywords": ["Julia", "DifferentialEquations", "simulation", "numerical", "physics"],
+      "idiom_rules": [
+        "Seed all RNG streams explicitly and enforce finite stability and conservation drift checks across runs.",
+        "Load solver tolerances, timesteps, and physical constants strictly from JSON settings grids."
+      ],
+      "starter_template": "# Grid-governed Julia simulation entry for {display_name} ({style_name})\nprintln(\"{{\\\"profile\\\":\\\"{alias}\\\",\\\"lang\\\":\\\"julia\\\",\\\"style\\\":\\\"{style_id}\\\",\\\"provenance_tag\\\":\\\"modeled\\\"}}\")\n"
+    },
+    "zig": {
+      "display_name": "Zig (Zero-Overhead Systems, Parsers & WASM Tooling)",
+      "file_extension": "zig",
+      "build_command": "zig build -Doptimize=ReleaseFast",
+      "test_command": "zig build test",
+      "intel_keywords": ["Zig", "WASM", "systems", "CLI", "parser"],
+      "idiom_rules": [
+        "Use explicit allocators, zero hidden allocations, and deterministic bounds checking on every input buffer.",
+        "Load runtime capacities and timeouts strictly from declarative JSON configuration grids."
+      ],
+      "starter_template": "// Grid-governed Zig entry for {display_name} ({style_name})\nconst std = @import(\"std\");\npub fn main() !void {{\n    const out = std.io.getStdOut().writer();\n    try out.print(\"{{\\\"profile\\\":\\\"{alias}\\\",\\\"lang\\\":\\\"zig\\\",\\\"style\\\":\\\"{style_id}\\\",\\\"provenance_tag\\\":\\\"modeled\\\"}}\\n\", .{{}});\n}}\n"
+    }
+  },
+  "styles": {
+    "editorial_minimal": {
+      "display_name": "Editorial Minimal",
+      "direction": "Warm parchment or clean monochrome canvas, generous negative space, crisp typographic hierarchy, flat structured grids, zero gimmicky gradients or clutter."
+    },
+    "brutalist_technical": {
+      "display_name": "Brutalist Technical",
+      "direction": "High-contrast stark structural framing, exposed telemetry tables, monospace precision callouts, sharp geometric divisions, instant data scanability."
+    },
+    "cinematic_pbr": {
+      "display_name": "Cinematic PBR",
+      "direction": "ACESFilmic tone mapping, physically calibrated HDRI IBL, layered roughness/normal/clearcoat PBR materials, soft directional key shadows, atmospheric depth, restrained bloom."
+    },
+    "stylized_cel_toon": {
+      "display_name": "Stylized Cel and Game Readable",
+      "direction": "Bold silhouettes, clean cel color breaks, high figure-ground separation, expressive squash-stretch motion, immediately readable gameplay or UI interactables."
+    },
+    "retro_lowpoly_crt": {
+      "display_name": "Retro Low-Poly and CRT",
+      "direction": "Deliberate texel/vertex discipline, constrained nostalgic color palette, subtle scanline/grain presentation, crisp geometric silhouettes."
+    },
+    "noir_high_contrast": {
+      "display_name": "Noir High Contrast",
+      "direction": "Dramatic key-to-fill lighting ratios, wet specular surface reflections, silhouette rim lighting, moody limited-color accents."
+    },
+    "blueprint_cad": {
+      "display_name": "Blueprint and CAD Schematic",
+      "direction": "Orthographic or calibrated perspective framing, real-world metric dimensions, clear structural callouts, grid lines, and engineering tolerances."
+    },
+    "plain_operator": {
+      "display_name": "Plain Operator (SMB Friendly)",
+      "direction": "Short plain sentences, large readable type, zero jargon, zero em dashes, immediate actionable numbers and one clear next step."
+    },
+    "forensic_dossier": {
+      "display_name": "Forensic Evidentiary Dossier",
+      "direction": "Numbered exhibits, primary-source citation offsets, 4-axis analog confidence breakdown (relevance, source, support, permission), explicit non-accusatory investigative-lead header, zero speculation."
+    },
+    "osint_graph_brief": {
+      "display_name": "OSINT Triangulation and Graph Brief",
+      "direction": "Entity-relationship tables, multi-source triangulation matrix, chronological supersession timeline (newer_than), conflict callouts (disagrees_with), and reproducible query provenance."
+    }
+  },
+  "prompt_packs": {
+    "system_bootstrap": {
+      "display_name": "Full System Bootstrap Pack",
+      "objective": "Establish complete repository rules, Intel preflight steps, declarative grid layout, headless verification loop, and writeback standards for an entire project."
+    },
+    "one_shot_architect": {
+      "display_name": "One-Shot Architect Kickoff",
+      "objective": "Start at iteration 10 in one turn by fusing Intel breaking changes, top iterated exemplars, style direction, language idioms, and automated pass/fail verification."
+    },
+    "maker_checker_loop": {
+      "display_name": "Adversarial Maker != Checker Loop",
+      "objective": "Split work cleanly into a Builder role (writes code/assets from exemplar + grid) and an independent Verifier role (runs headless probes and forces fixes until every check passes)."
+    },
+    "rapid_prototype": {
+      "display_name": "Rapid Verified Prototype",
+      "objective": "Deliver a runnable, visually or numerically verified working vertical slice fast, using CC0/verified assets and zero placeholder errors."
+    },
+    "audit_and_hardening": {
+      "display_name": "Audit, Hardening and Refactor Pack",
+      "objective": "Hunt hardcoded literals, PII/secret leaks, visual/audio defects, numerical drift, broken links, and unverified claims, fixing all defects with proof receipts."
+    },
+    "org_brain_connector": {
+      "display_name": "Hands-Off Org Brain Connector Pack",
+      "objective": "Equip a customer or operator bot (Grok Bot, Skydive, Claude, Codex) to query Intel and their private Org Brain first, gather/label/summarize operational truth automatically, and stay strictly within privacy bounds."
+    },
+    "osint_triangulation": {
+      "display_name": "Compliant OSINT Triangulation Pack",
+      "objective": "Investigate a topic across multiple independent official public APIs, /llms.txt, JSON-LD, and registries, index entities into local Hybrid RAG + Graph, surface conflicts, and enforce strict lead-not-accusation and zero-PII gates."
+    },
+    "new_system_adapter": {
+      "display_name": "New System and Project Onboarding Pack",
+      "objective": "Evaluate a newly released open-source tool, public API, dataset, or internal project, verify SPDX license and contracts, generate a declarative target pack and grid-governed adapter, and register it into the swarm and RAG graph."
+    }
+  },
+  "curated_showcase_matrix": [
+    {"profile": "teleion-harness", "language": "python", "style": "plain_operator", "prompt_pack": "org_brain_connector"},
+    {"profile": "open-threejs", "language": "typescript", "style": "cinematic_pbr", "prompt_pack": "maker_checker_loop"},
+    {"profile": "open-threejs", "language": "glsl_wgsl", "style": "noir_high_contrast", "prompt_pack": "one_shot_architect"},
+    {"profile": "open-gamedesign", "language": "rust", "style": "stylized_cel_toon", "prompt_pack": "rapid_prototype"},
+    {"profile": "open-gamedesign", "language": "gdscript", "style": "retro_lowpoly_crt", "prompt_pack": "system_bootstrap"},
+    {"profile": "open-cpp-cinema", "language": "cpp17", "style": "cinematic_pbr", "prompt_pack": "maker_checker_loop"},
+    {"profile": "open-3ddesign", "language": "python", "style": "blueprint_cad", "prompt_pack": "audit_and_hardening"},
+    {"profile": "open-motion", "language": "typescript", "style": "editorial_minimal", "prompt_pack": "one_shot_architect"},
+    {"profile": "open-sim", "language": "rust", "style": "brutalist_technical", "prompt_pack": "maker_checker_loop"},
+    {"profile": "open-investigator", "language": "rattle", "style": "editorial_minimal", "prompt_pack": "audit_and_hardening"},
+    {"profile": "open-pacer", "language": "rattle", "style": "brutalist_technical", "prompt_pack": "maker_checker_loop"},
+    {"profile": "open-secguard", "language": "go", "style": "brutalist_technical", "prompt_pack": "audit_and_hardening"},
+    {"profile": "open-media-remix", "language": "bash_posix", "style": "editorial_minimal", "prompt_pack": "system_bootstrap"},
+    {"profile": "open-vault", "language": "go", "style": "plain_operator", "prompt_pack": "audit_and_hardening"},
+    {"profile": "open-orgclone", "language": "python", "style": "plain_operator", "prompt_pack": "org_brain_connector"},
+    {"profile": "open-procforge", "language": "cpp17", "style": "stylized_cel_toon", "prompt_pack": "rapid_prototype"},
+    {"profile": "open-duecare", "language": "python", "style": "forensic_dossier", "prompt_pack": "audit_and_hardening"},
+    {"profile": "open-migrant-labor", "language": "rattle", "style": "forensic_dossier", "prompt_pack": "osint_triangulation"},
+    {"profile": "open-stock-forensics", "language": "sql_duckdb", "style": "forensic_dossier", "prompt_pack": "maker_checker_loop"},
+    {"profile": "open-case-investigation", "language": "python", "style": "forensic_dossier", "prompt_pack": "audit_and_hardening"},
+    {"profile": "open-foia", "language": "python", "style": "editorial_minimal", "prompt_pack": "system_bootstrap"},
+    {"profile": "open-anomaly-audit", "language": "rust", "style": "forensic_dossier", "prompt_pack": "osint_triangulation"},
+    {"profile": "open-supplychain-audit", "language": "go", "style": "osint_graph_brief", "prompt_pack": "osint_triangulation"},
+    {"profile": "open-osint-harvester", "language": "python", "style": "osint_graph_brief", "prompt_pack": "osint_triangulation"},
+    {"profile": "open-ecosystem-integrator", "language": "zig", "style": "brutalist_technical", "prompt_pack": "new_system_adapter"},
+    {"profile": "open-ple-workspace", "language": "python", "style": "brutalist_technical", "prompt_pack": "maker_checker_loop"},
+    {"profile": "open-harness-fork-scout", "language": "go", "style": "osint_graph_brief", "prompt_pack": "new_system_adapter"},
+    {"profile": "open-benchmark-arena", "language": "julia", "style": "brutalist_technical", "prompt_pack": "maker_checker_loop"}
+  ]
+}

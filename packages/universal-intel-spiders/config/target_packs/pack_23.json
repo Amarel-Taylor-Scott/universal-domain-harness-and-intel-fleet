@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_23",
+  "pack_label": "Biotech, Clinical Trials API v2, OpenTargets, ChEMBL & Open Structural Biology Initiatives",
+  "domains": ["biotech", "clinical-trials", "genomics", "pharma", "science"],
+  "browser_and_sitemap_urls": [
+    "https://clinicaltrials.gov/data-api/api",
+    "https://platform.opentargets.org/",
+    "https://www.ebi.ac.uk/chembl/",
+    "https://www.rcsb.org/"
+  ],
+  "investigation_queries": [
+    "ClinicalTrials.gov API v2 studies endpoint JSON pagination recruiting",
+    "OpenTargets genetics drug target association GraphQL API",
+    "RCSB PDB structural biology protein API open science",
+    "open source biomolecular folding Boltz Chai AlphaFold benchmark"
+  ]
+}

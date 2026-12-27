@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-media-remix__bash_posix__editorial_minimal__system_bootstrap",
+ "profile_id": "profile_media_remix",
+ "alias": "open-media-remix",
+ "language": "bash_posix",
+ "style": "editorial_minimal",
+ "prompt_pack": "system_bootstrap",
+ "build_command": "bash -n src/pipeline.sh",
+ "test_command": "bash tests/verify_pipeline.sh",
+ "verifiers": [
+  "media_stream_probe",
+  "policy_and_code_probe"
+ ],
+ "starter_file": "starter.sh"
+}

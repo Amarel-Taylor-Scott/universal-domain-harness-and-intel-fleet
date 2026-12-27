@@ -1,0 +1,18 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_22",
+  "pack_label": "Energy Grid, Utility & Residential Battery Storage (NREL ATB), EIA Open Data, Microgrids & Climate Initiatives",
+  "domains": ["energy", "climate", "solar", "battery-storage", "microgrid", "economics"],
+  "browser_and_sitemap_urls": [
+    "https://atb.nrel.gov/",
+    "https://www.eia.gov/opendata/",
+    "https://openems.github.io/openems.io/",
+    "https://open-meteo.com/"
+  ],
+  "investigation_queries": [
+    "NREL Annual Technology Baseline ATB LFP battery storage CAPEX LCOE",
+    "EIA Open Data API electricity generation solar storage capacity",
+    "OpenEMS open source energy management system microgrid",
+    "FERC generator interconnection queue solar storage timelines"
+  ]
+}

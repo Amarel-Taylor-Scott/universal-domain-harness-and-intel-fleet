@@ -1,0 +1,363 @@
+{
+ "schema_id": "universal.relation_dossier.v1",
+ "generated_at": "2026-12-27T03:08:09Z",
+ "seed_topic": "9:16 Reels VS split screen comparison cards YouTube thumbnails safe zones and Remotion FFmpeg video formats",
+ "slug": "reels_youtube_vs_comparison_video_formats",
+ "category": "Video Formats & Creator Systems",
+ "scope_id": "relation_atlas",
+ "lenses_populated": 7,
+ "total_lenses": 8,
+ "total_items": 25,
+ "nodes_persisted": 25,
+ "edges_persisted": 25,
+ "graph_stats": {
+  "nodes": 365,
+  "edges": 611,
+  "feedback_events": 0,
+  "weight_adaptations": 0
+ },
+ "lenses": {
+  "similar": [
+   {
+    "id": "harness:open-media-remix",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMediaRemix Harness",
+    "kind": "harness",
+    "summary": "Rights-gated, deterministic local FFmpeg media remix harness covering beat syncing, reframing, cutaway splicing, caption safe-zones, and loudness QC.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-media-remix/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-creator-clip-studio",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenCreatorClipStudio Harness",
+    "kind": "harness",
+    "summary": "Rights-gated faceless YouTube, automated video clipping, and multi-platform social staging harness enforcing explicit media licensing, synthetic/altered content disclosure, caption safe-zones, EBU R128 loudness, and strictly draft-only human-approval staging.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-creator-clip-studio/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-motion",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenMotionAnimation Harness",
+    "kind": "harness",
+    "summary": "Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-motion/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-cpp-cinema",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenCinemaC++ Harness",
+    "kind": "harness",
+    "summary": "Procedural C++17 3D cinema and SDF raymarching film harness generating HD multi-shot reels with Frame-0 hooks, crossfades, and clip-safe PCM audio.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-cpp-cinema/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "bit:b_d151d36ce6833a2d069a",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "unit-scale-shorts-maker: Procedural 9:16 vertical unit-comparison Shorts renderer with",
+    "kind": "fact",
+    "summary": "Verified fleet submission (waiting, score 78) via stream_14_lateral_relation_explorer.",
+    "source_url": "https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/README.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 78
+   },
+   {
+    "id": "harness:open-anomaly-audit",
+    "lens_id": "similar",
+    "edge_kind": "similar_to",
+    "title": "OpenAnomalyAudit Harness",
+    "kind": "harness",
+    "summary": "Deterministic statistical and accounting anomaly screening harness over public contracts, grants, checkbooks, and ledgers using Benford's Law, split-threshold clustering, and duplicate detection.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-anomaly-audit/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "systems": [
+   {
+    "id": "engine:opentimelineio_media_spec",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "ASWF OpenTimelineIO Editorial Interchange Spec",
+    "kind": "engine",
+    "summary": "Public video formats index (catalog_only, html) covering video, reels, editing, media, formats.",
+    "source_url": "https://opentimelineio.readthedocs.io/en/latest/",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "harness:open-gamedesign",
+    "lens_id": "systems",
+    "edge_kind": "implemented_by",
+    "title": "OpenGameDesign Harness",
+    "kind": "harness",
+    "summary": "Multi-engine game design and prototyping harness (Godot, Babylon.js, PixiJS, Phaser, Bevy, Three.js) enforcing deterministic seeded reachability, game-feel telemetry, Web Audio synthesis, and zero runtime errors.",
+    "source_url": "file://packages/universal-domain-harness/exports/open-gamedesign/AGENTS.md",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "ideas": [],
+  "measurements": [
+   {
+    "id": "probe:creator_publish_preflight_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Creator Publish Preflight Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'creator_publish_preflight_probe' for automated benchmark evaluation (Rights-gated faceless YouTube, automated video clipping, and multi-platform social staging harness enforcing explicit media licensing, synthetic/altered content disclosure, caption safe-zones, EBU R128 loudness, and strictly draft-only human-approval staging.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:media_stream_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Media Stream Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'media_stream_probe' for automated benchmark evaluation (Motion graphics, programmatic video, and animation harness (Remotion, FFmpeg, GSAP, Canvas2D, procedural shaders) verifying frame-0 hook, active motion delta, audio headroom, and stream integrity.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:statistical_anomaly_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Statistical Anomaly Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'statistical_anomaly_probe' for automated benchmark evaluation (Deterministic statistical and accounting anomaly screening harness over public contracts, grants, checkbooks, and ledgers using Benford's Law, split-threshold clustering, and duplicate detection.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "probe:web_visual_probe",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Web Visual Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'web_visual_probe' for automated benchmark evaluation (Retrieval-first Three.js and WebGL/WebGPU rendering harness pulling breaking changes, MIT iterated exemplars, and CC0 HDRI/PBR assets, verified via headless Chromium visual metrics.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "metric_axis:media_sample_frames",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: media_sample_frames",
+    "kind": "metric",
+    "summary": "Bounded integer_range evaluation metric and measurement threshold: low=3, active=6, high=16.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   },
+   {
+    "id": "metric_axis:split_threshold_ceiling_usd",
+    "lens_id": "measurements",
+    "edge_kind": "measured_by",
+    "title": "Grid Metric Axis: split_threshold_ceiling_usd",
+    "kind": "metric",
+    "summary": "Bounded float_range evaluation metric and measurement threshold: low=1000.0, active=50000.0, high=1000000.0.",
+    "source_url": "file://packages/universal-domain-harness/config/harness_kernel_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 70
+   }
+  ],
+  "adjacent": [
+   {
+    "id": "engine:youtube_data_api_search_list",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "YouTube Data API search.list",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering video, youtube, search.",
+    "source_url": "https://youtube.googleapis.com/youtube/v3/search",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "spider:stream_11_ecosystem_integrator",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Stream 11 Ecosystem Integrator",
+    "kind": "spider",
+    "summary": "Discovers newly emerging public tools, MCP servers, packages, and local workspace projects/ideas, enqueues them into the durable SQLite WAL queue, emits schema-valid integration proposals, and promotes verified public findings.",
+    "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:open_meteo_weather_and_climate_api",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Open-Meteo Weather and Climate API",
+    "kind": "engine",
+    "summary": "Public geophysical data index (catalog_only, json) covering simulation, trades, agriculture, construction.",
+    "source_url": "https://api.open-meteo.com/v1/forecast",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:github_issue_and_pull_request_search",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "GitHub issue and pull request search",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering github, code, rest, search.",
+    "source_url": "https://api.github.com/search/issues",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   },
+   {
+    "id": "engine:wikidata_search_and_query_service",
+    "lens_id": "adjacent",
+    "edge_kind": "adjacent_to",
+    "title": "Wikidata search and query service",
+    "kind": "engine",
+    "summary": "Public where to search index (catalog_only, json) covering knowledge graph, sparql, facts.",
+    "source_url": "https://query.wikidata.org/sparql",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ],
+  "tangential": [
+   {
+    "id": "bridge:bridge_print_poster_hierarchy_reels",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Swiss Editorial Grid & Airport Wayfinding -> 9:16 Reels Safe Zones & OpenAPI Endpoint Contracts",
+    "kind": "bridge",
+    "summary": "Typography Hierarchy, Signage Wayfinding, and Electrical Interface Standards -> Mute-Readable 9:16 Split-Screen VS Reels, High-CTR Thumbnails, and Self-Describing OpenAPI / RapidAPI Catalogs: Both high-retention mobile video frames and machine-readable API catalogs win by eliminating ambiguity in under 300 milliseconds: strict spatial safe zones keep focal text off OS chrome, while OpenAPI schemas turn heterogeneous services into plug-and-play typed connectors. Measurement: 3-second hold rate (%), safe-zone collision count (must be 0), thumbnail contrast ratio, and OpenAPI schema validity (%).",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Typography Hierarchy, Signage Wayfinding, and Electrical Interface Standards",
+     "to_domain": "Mute-Readable 9:16 Split-Screen VS Reels, High-CTR Thumbnails, and Self-Describing OpenAPI / RapidAPI Catalogs",
+     "measurement_metric": "3-second hold rate (%), safe-zone collision count (must be 0), thumbnail contrast ratio, and OpenAPI schema validity (%)"
+    }
+   },
+   {
+    "id": "bridge:bridge_broadcast_newsroom_media",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Broadcast Engineering (EBU R128 / SMPTE Safe Zones) -> Automated Short-Form Video Pipelines",
+    "kind": "bridge",
+    "summary": "Television Broadcast Engineering & Acoustic Mastering -> Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing: Decades-old broadcast loudness standards (-14 LUFS integrated, -1 dBTP true peak) and television title-safe action zones directly prevent silent audio clipping and platform-UI caption overlap on vertical mobile feeds. Measurement: Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin.",
+    "source_url": "https://en.wikipedia.org/wiki/EBU_R_128",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Television Broadcast Engineering & Acoustic Mastering",
+     "to_domain": "Automated Video Clipping, Faceless Channels, and Multi-Platform Social Publishing",
+     "measurement_metric": "Integrated LUFS, true peak dBFS, inter-frame optical motion delta, and safe-zone pixel margin"
+    }
+   },
+   {
+    "id": "bridge:bridge_stage_lighting_pbr",
+    "lens_id": "tangential",
+    "edge_kind": "tangential_to",
+    "title": "Theatrical & Architectural Photometry -> Real-Time PBR Lighting",
+    "kind": "bridge",
+    "summary": "Stage Cinematography & Building Photometry (IES Profiles) -> WebGL/WebGPU PBR Scene Composition and Automated Visual QA: Three-point key/fill/rim lighting ratios, physical IES luminaire falloff curves, and Ansel Adams Zone System histogram spreads map directly to verifiable Shannon entropy, dynamic range, and ACES filmic tone-mapping gates. Measurement: Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS.",
+    "source_url": "https://en.wikipedia.org/wiki/Physically_based_rendering",
+    "channel": "cross_domain_bridges",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "from_domain": "Stage Cinematography & Building Photometry (IES Profiles)",
+     "to_domain": "WebGL/WebGPU PBR Scene Composition and Automated Visual QA",
+     "measurement_metric": "Luminance histogram entropy (bits), highlight clip ratio, WCAG contrast ratio, and perceptual SSIM/LPIPS"
+    }
+   }
+  ],
+  "opposite": [
+   {
+    "id": "inversion:inv_ad_hoc_scrapers_vs_standardized_openapi_hubs",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "Brittle Per-Site Scraping & Ad-Hoc Hand-Timed Video Edits vs. Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints",
+    "kind": "inversion",
+    "summary": "Opposite: Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints. Why: Ad-hoc integrations and unmeasured video layouts silently break on UI or schema changes; machine-readable OpenAPI catalogs and declarative beat/safe-zone grids make both data acquisition and video assembly deterministic and testable. Wins when: Multi-channel creator factories, automated comparison reels, and agents calling dozens of external gaming/media/finance endpoints. Compare via: Endpoint schema drift rate, API cost per 1k calls, safe-zone collision count, and 3-second viewer hold rate.",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "Brittle Per-Site Scraping & Ad-Hoc Hand-Timed Video Edits",
+     "opposite_paradigm": "Typed OpenAPI / RapidAPI Endpoint Registries & Declarative Safe-Zone-Verified Video Format Blueprints",
+     "when_opposite_wins": "Multi-channel creator factories, automated comparison reels, and agents calling dozens of external gaming/media/finance endpoints.",
+     "measurement_comparison": "Endpoint schema drift rate, API cost per 1k calls, safe-zone collision count, and 3-second viewer hold rate"
+    }
+   },
+   {
+    "id": "inversion:inv_high_volume_clipping_vs_high_trust_craft",
+    "lens_id": "opposite",
+    "edge_kind": "opposite_of",
+    "title": "High-Volume Automated Clipping & Faceless Programmatic Output vs. Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+    "kind": "inversion",
+    "summary": "Opposite: Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft. Why: Automated high-cadence pipelines maximize distribution testing and topic discovery speed, while platform monetization policies increasingly penalize repetitive synthetic content in favor of original human editorial voice. Wins when: Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks. Compare via: Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate.",
+    "source_url": "https://en.wikipedia.org/wiki/Attention_economy",
+    "channel": "inversion_pairs",
+    "provenance_tag": "modeled",
+    "confidence": 85,
+    "extra": {
+     "dominant_paradigm": "High-Volume Automated Clipping & Faceless Programmatic Output",
+     "opposite_paradigm": "Low-Frequency High-Trust Human-Authored Documentary & Long-Form Craft",
+     "when_opposite_wins": "Defensible brand equity, flagship sponsor deals, investigative journalism, and audiences immune to templated short-form hooks.",
+     "measurement_comparison": "Average view duration (%), subscriber-to-view conversion, RPM ($/1000 views), and policy strike / demonetization rate"
+    }
+   }
+  ],
+  "complementary": [
+   {
+    "id": "probe:policy_and_code_probe",
+    "lens_id": "complementary",
+    "edge_kind": "complements",
+    "title": "Policy And Code Probe",
+    "kind": "verifier",
+    "summary": "Headless Maker != Checker verification measurement probe 'policy_and_code_probe' for automated benchmark evaluation (Retrieval-first business and engineering harness backed by public Intel and private Org Brains with zero-hardcoded AST, privacy, and plain-word verification.).",
+    "source_url": "file://packages/universal-domain-harness/src/verifiers.py",
+    "channel": "local_inventory",
+    "provenance_tag": "recorded",
+    "confidence": 85
+   }
+  ]
+ }
+}

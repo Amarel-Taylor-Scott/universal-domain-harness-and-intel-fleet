@@ -1,0 +1,23 @@
+{
+  "schema_id": "universal.cloud_schedule_template.v1",
+  "target_platform": "aws_eventbridge_ecs_fargate_spot",
+  "aws_profile_note": "Deploy with AWS_PROFILE=baltor-grant after pushing deploy/Dockerfile to ECR.",
+  "task_defaults": {
+    "launch_type": "FARGATE_SPOT",
+    "cpu": "512",
+    "memory": "1024",
+    "zero_paid_models": true
+  },
+  "schedules": [
+    {"rule_name": "spider-stream-01-pricing", "schedule_expression": "rate(6 hours)", "command": ["--lane", "stream_01_static_pricing_diff"]},
+    {"rule_name": "spider-stream-02-regulatory", "schedule_expression": "rate(6 hours)", "command": ["--lane", "stream_02_public_regulatory_api"]},
+    {"rule_name": "spider-stream-03-releases", "schedule_expression": "rate(4 hours)", "command": ["--lane", "stream_03_release_and_breaking_changes"]},
+    {"rule_name": "spider-stream-04-exemplars", "schedule_expression": "rate(6 hours)", "command": ["--lane", "stream_04_iterated_exemplar_miner"]},
+    {"rule_name": "spider-stream-05-assets-sim", "schedule_expression": "rate(12 hours)", "command": ["--lane", "stream_05_cc0_assets_and_sim_reference"]},
+    {"rule_name": "spider-stream-06-enricher", "schedule_expression": "rate(2 hours)", "command": ["--lane", "stream_06_live_bit_enricher"]},
+    {"rule_name": "spider-stream-07-demand", "schedule_expression": "rate(4 hours)", "command": ["--lane", "stream_07_demand_and_freshness_auditor"]},
+    {"rule_name": "spider-stream-08-browser", "schedule_expression": "rate(6 hours)", "command": ["--lane", "stream_08_browser_and_sitemap_investigator"]},
+    {"rule_name": "spider-stream-09-federated", "schedule_expression": "rate(4 hours)", "command": ["--lane", "stream_09_federated_search_investigator"]},
+    {"rule_name": "spider-stream-10-autotuner", "schedule_expression": "rate(6 hours)", "command": ["--lane", "stream_10_grid_autotuner"]}
+  ]
+}

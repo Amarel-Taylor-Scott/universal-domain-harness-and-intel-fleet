@@ -1,0 +1,16 @@
+{
+ "schema_id": "universal.domain_harness_variation_bundle.v1",
+ "variation_slug": "open-stock-forensics__sql_duckdb__forensic_dossier__maker_checker_loop",
+ "profile_id": "profile_equity_forensics",
+ "alias": "open-stock-forensics",
+ "language": "sql_duckdb",
+ "style": "forensic_dossier",
+ "prompt_pack": "maker_checker_loop",
+ "build_command": "duckdb :memory: < src/audit.sql",
+ "test_command": "python3 tests/test_sql_invariants.py",
+ "verifiers": [
+  "evidence_integrity_probe",
+  "numeric_kernel_probe"
+ ],
+ "starter_file": "starter.sql"
+}
