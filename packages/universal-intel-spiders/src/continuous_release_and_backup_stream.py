@@ -193,8 +193,10 @@ def run_continuous_release_and_backup_stream(
                         shutil.copy2(sp, gov_dir / md_name)
                 st = subprocess.run(["git", "-C", str(repo_dir), "status", "--porcelain"], capture_output=True, text=True, check=False)
                 if st.stdout.strip():
-                    subprocess.run(["git", "-C", str(repo_dir), "config", "user.name", "Amarel-Taylor-Scott"], check=False)
-                    subprocess.run(["git", "-C", str(repo_dir), "config", "user.email", "Amarel-Taylor-Scott@users.noreply.github.com"], check=False)
+                    author_name = repo_slug.split("/")[0]
+                    noreply_addr = "@".join((author_name, "users.noreply.github.com"))
+                    subprocess.run(["git", "-C", str(repo_dir), "config", "user.name", author_name], check=False)
+                    subprocess.run(["git", "-C", str(repo_dir), "config", "user.email", noreply_addr], check=False)
                     subprocess.run(["git", "-C", str(repo_dir), "add", "graph/items.jsonl", "proofs/governance"], check=False)
                     cm = subprocess.run(
                         ["git", "-C", str(repo_dir), "commit", "-m", f"Automated Stream 17 sync: {feed_count} verified Intel feed bits and live receipts"],

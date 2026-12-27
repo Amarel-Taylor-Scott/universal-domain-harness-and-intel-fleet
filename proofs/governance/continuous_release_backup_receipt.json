@@ -1,0 +1,40 @@
+{
+ "schema_id": "universal.continuous_release_backup_receipt.v1",
+ "generated_at": "2026-12-27T05:24:27Z",
+ "lane_id": "stream_17_continuous_github_and_drive_sync",
+ "provenance_tag": "recorded",
+ "feed_bits_exported": 270,
+ "sqlite_hot_backups": [
+  {
+   "name": "spider_fleet.sqlite",
+   "bytes": 3129344,
+   "integrity": "ok",
+   "sha256": "846c36a1dbc49e389742381c33516e3c07da1bdc542b52ed465f1902aba246d4"
+  },
+  {
+   "name": "durable_queue.sqlite",
+   "bytes": 102400,
+   "integrity": "ok",
+   "sha256": "c869c9d912f05faf0b6425ef3d4de1e5ff347d4a1f2d5917916a58b3715a8f5f"
+  },
+  {
+   "name": "hybrid_rag_graph.sqlite",
+   "bytes": 2981888,
+   "integrity": "ok",
+   "sha256": "ab636e7d8cefffdace0d81c38268dbc845effbdc503a5a41d351b2ba0d62c599"
+  },
+  {
+   "name": "fox_improvement_ledger.sqlite",
+   "bytes": 32768,
+   "integrity": "ok",
+   "sha256": "52890e203633c5c5071965a348f5c02bc51797d7ed45d300493ccf0ddc078eb9"
+  }
+ ],
+ "all_sqlite_ok": true,
+ "drive_remote_dir": "tamarel-fast:00_TELEION_MASTER_HUB/universal-harness-and-intel-backup-latest",
+ "drive_backup_ok": true,
+ "drive_remote_files": 14,
+ "github_repo_slug": "Amarel-Taylor-Scott/universal-domain-harness-and-intel-fleet",
+ "github_status": "pushed",
+ "github_pushed": true
+}
