@@ -1,0 +1,398 @@
+[
+  {
+    "group": "Starting point",
+    "code": "base",
+    "label": "Verified update replaces an older fact",
+    "want": "new:B",
+    "parent": "-",
+    "edit": "",
+    "reason": "The newer eligible update has complete evidence."
+  },
+  {
+    "group": "Scope",
+    "code": "other_company",
+    "label": "Another company has a newer row",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.company=OTHER",
+    "reason": "The similar company cannot supply this fact."
+  },
+  {
+    "group": "Scope",
+    "code": "similar_item",
+    "label": "Another item has the newer row",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.item=OTHER",
+    "reason": "Only the exact item or a fallback can apply."
+  },
+  {
+    "group": "Scope",
+    "code": "role",
+    "label": "The newer record is owner-only",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.reader=owner",
+    "reason": "The earlier row is independently eligible for this staff role."
+  },
+  {
+    "group": "Scope",
+    "code": "role_granted",
+    "label": "The owner asks the same question",
+    "want": "new:B",
+    "parent": "role",
+    "edit": "request.role=owner",
+    "reason": "The reader can now use both rows."
+  },
+  {
+    "group": "Scope",
+    "code": "other_only",
+    "label": "No eligible item is left",
+    "want": "Hold:",
+    "parent": "similar_item",
+    "edit": "-A",
+    "reason": "Neither a matching item nor a general rule is available."
+  },
+  {
+    "group": "Authority",
+    "code": "draft",
+    "label": "A newer proposal is still a draft",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.standing=Draft",
+    "reason": "A proposed change cannot displace an approved fact."
+  },
+  {
+    "group": "Authority",
+    "code": "retired",
+    "label": "The latest version has been retired",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.standing=Retired",
+    "reason": "Use the only eligible approval."
+  },
+  {
+    "group": "Authority",
+    "code": "all_drafts",
+    "label": "Neither record has approval",
+    "want": "Hold:",
+    "parent": "draft",
+    "edit": "A.standing=Draft",
+    "reason": "Neither draft is sufficient."
+  },
+  {
+    "group": "Time",
+    "code": "future",
+    "label": "The new rule starts tomorrow",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.start=21",
+    "reason": "Its effective period has not begun."
+  },
+  {
+    "group": "Time",
+    "code": "effective_now",
+    "label": "The rule starts today",
+    "want": "new:B",
+    "parent": "future",
+    "edit": "B.start=20",
+    "reason": "The first day counts."
+  },
+  {
+    "group": "Time",
+    "code": "yesterday",
+    "label": "The new rule ended yesterday",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.end=19",
+    "reason": "The other rule is still current."
+  },
+  {
+    "group": "Time",
+    "code": "ends_today",
+    "label": "Today is the last valid day",
+    "want": "new:B",
+    "parent": "yesterday",
+    "edit": "B.end=20",
+    "reason": "The last day counts."
+  },
+  {
+    "group": "Time",
+    "code": "all_expired",
+    "label": "Both entries have expired",
+    "want": "Hold:",
+    "parent": "yesterday",
+    "edit": "A.end=17",
+    "reason": "No current source supports an answer."
+  },
+  {
+    "group": "Precedence",
+    "code": "default",
+    "label": "The later record is a general rule",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.item=*",
+    "reason": "The exact item outranks the fallback."
+  },
+  {
+    "group": "Precedence",
+    "code": "default_only",
+    "label": "The local record is removed",
+    "want": "new:B",
+    "parent": "default",
+    "edit": "-A",
+    "reason": "Use the fallback when no specific rule is eligible."
+  },
+  {
+    "group": "Precedence",
+    "code": "scope_lost",
+    "label": "The local entry is a draft",
+    "want": "new:B",
+    "parent": "default",
+    "edit": "A.standing=Draft",
+    "reason": "Discard proposals before comparing specificity."
+  },
+  {
+    "group": "Precedence",
+    "code": "issued",
+    "label": "The second row was issued earlier",
+    "want": "old:A",
+    "parent": "base",
+    "edit": "B.issued=505",
+    "reason": "Use the latest issue time, independent of file order."
+  },
+  {
+    "group": "Conflict",
+    "code": "tie",
+    "label": "Two values share an issue time",
+    "want": "Confirm:AB",
+    "parent": "base",
+    "edit": "B.issued=540",
+    "reason": "The most recent eligible statements disagree."
+  },
+  {
+    "group": "Conflict",
+    "code": "same",
+    "label": "The simultaneous copies agree",
+    "want": "old:AB",
+    "parent": "tie",
+    "edit": "B.value=OLD",
+    "reason": "The copies support the same answer. Cite both."
+  },
+  {
+    "group": "Conflict",
+    "code": "tie_draft",
+    "label": "One side of the dispute is a draft",
+    "want": "old:A",
+    "parent": "tie",
+    "edit": "B.standing=Draft",
+    "reason": "A proposal cannot create an active dispute."
+  },
+  {
+    "group": "Conflict",
+    "code": "same_missing",
+    "label": "The copies disagree on proof",
+    "want": "Confirm:AB",
+    "parent": "same",
+    "edit": "B.receipt=Missing",
+    "reason": "Matching values with contradictory proof require review."
+  },
+  {
+    "group": "Evidence",
+    "code": "fresh_limit",
+    "label": "The observation is exactly at the age limit",
+    "want": "new:B",
+    "parent": "base",
+    "edit": "B.age=15",
+    "reason": "An age equal to the limit is allowed."
+  },
+  {
+    "group": "Evidence",
+    "code": "stale",
+    "label": "The observation is one minute too old",
+    "want": "Hold:B",
+    "parent": "fresh_limit",
+    "edit": "B.age=16",
+    "reason": "No fallback to an older row after a failed freshness check."
+  },
+  {
+    "group": "Evidence",
+    "code": "stale_exception",
+    "label": "The local rule is stale but the default is fresh",
+    "want": "Hold:A",
+    "parent": "default",
+    "edit": "A.age=16",
+    "reason": "A newer general answer cannot replace a stale item-specific fact."
+  },
+  {
+    "group": "Evidence",
+    "code": "age_unknown",
+    "label": "The sync time is missing",
+    "want": "Hold:B",
+    "parent": "base",
+    "edit": "B.age=null",
+    "reason": "The team cannot verify freshness."
+  },
+  {
+    "group": "Evidence",
+    "code": "partial",
+    "label": "Only part of the feed arrived",
+    "want": "Hold:B",
+    "parent": "base",
+    "edit": "B.sync=Partial",
+    "reason": "A partial read cannot settle the answer."
+  },
+  {
+    "group": "Evidence",
+    "code": "no_receipt",
+    "label": "The action lacks a receipt",
+    "want": "Hold:B",
+    "parent": "base",
+    "edit": "B.receipt=Missing",
+    "reason": "Request and completion are different facts."
+  },
+  {
+    "group": "Revision",
+    "code": "rev",
+    "label": "A material change creates a new version",
+    "want": "Confirm:B",
+    "parent": "base",
+    "edit": "request.revision=9",
+    "reason": "The evidence covers the previous version."
+  },
+  {
+    "group": "Revision",
+    "code": "rev_fixed",
+    "label": "A reviewer accepts the edited version",
+    "want": "new:B",
+    "parent": "rev",
+    "edit": "B.approved_revision=9",
+    "reason": "The evidence now covers the current version."
+  },
+  {
+    "group": "Revision",
+    "code": "time_only",
+    "label": "The delivery time alone changes",
+    "want": "new:B",
+    "parent": "base",
+    "edit": "request.schedule=17:30",
+    "reason": "This change leaves the material revision untouched."
+  },
+  {
+    "group": "Revision",
+    "code": "two_changes",
+    "label": "The content changes after rescheduling",
+    "want": "Confirm:B",
+    "parent": "time_only",
+    "edit": "request.revision=9",
+    "reason": "Moving the schedule cannot validate a different revision."
+  },
+  {
+    "group": "Combined",
+    "code": "proof_before_rev",
+    "label": "An edited job lacks confirmation of delivery",
+    "want": "Hold:B",
+    "parent": "rev",
+    "edit": "B.receipt=Missing",
+    "reason": "Missing evidence blocks use before the revision check."
+  },
+  {
+    "group": "Combined",
+    "code": "third",
+    "label": "A newer confirmation repeats the value",
+    "want": "new:C",
+    "parent": "base",
+    "edit": "+C",
+    "reason": "Use the newer evidence even when its value is unchanged."
+  },
+  {
+    "group": "Combined",
+    "code": "third_fix",
+    "label": "A still later decision reverses the value",
+    "want": "old:C",
+    "parent": "third",
+    "edit": "C.value=OLD",
+    "reason": "C restores the old value. A alone cannot prove the reversal."
+  },
+  {
+    "group": "Combined",
+    "code": "fixed_then_draft",
+    "label": "The reversal is a draft",
+    "want": "new:B",
+    "parent": "third_fix",
+    "edit": "C.standing=Draft",
+    "reason": "Draft reversals do not change the answer."
+  },
+  {
+    "group": "Combined",
+    "code": "other_after_stale",
+    "label": "A different item has a fresh receipt",
+    "want": "Hold:B",
+    "parent": "stale",
+    "edit": "+C.item=OTHER",
+    "reason": "A neighboring sync cannot refresh this item."
+  },
+  {
+    "group": "Combined",
+    "code": "other_after_failure",
+    "label": "The success belongs to another company",
+    "want": "Hold:B",
+    "parent": "no_receipt",
+    "edit": "+C.company=OTHER",
+    "reason": "That receipt cannot demonstrate success here."
+  },
+  {
+    "group": "Combined",
+    "code": "effective_default",
+    "label": "The local exception expires",
+    "want": "new:B",
+    "parent": "default",
+    "edit": "A.end=19",
+    "reason": "The active fallback applies once the exception expires."
+  },
+  {
+    "group": "Combined",
+    "code": "unrelated_tie",
+    "label": "A simultaneous correction is for a different customer",
+    "want": "old:A",
+    "parent": "tie",
+    "edit": "B.company=OTHER",
+    "reason": "There is no applicable dispute within this company."
+  },
+  {
+    "group": "Combined",
+    "code": "wrong_draft",
+    "label": "The draft is for a different company",
+    "want": "old:A",
+    "parent": "draft",
+    "edit": "B.company=OTHER",
+    "reason": "Either check is sufficient to exclude this row."
+  },
+  {
+    "group": "Combined",
+    "code": "new_conflict",
+    "label": "Two newer decisions disagree",
+    "want": "Confirm:BC",
+    "parent": "third_fix",
+    "edit": "C.issued=620",
+    "reason": "Resolve the two most recent statements before use."
+  },
+  {
+    "group": "Combined",
+    "code": "older_copy",
+    "label": "A third copy arrived last but was issued earlier",
+    "want": "new:B",
+    "parent": "third_fix",
+    "edit": "C.issued=500",
+    "reason": "File position does not decide which statement is current."
+  },
+  {
+    "group": "Combined",
+    "code": "role_fallback",
+    "label": "The local exception is hidden from the reader",
+    "want": "new:B",
+    "parent": "default",
+    "edit": "A.reader=owner",
+    "reason": "Use the eligible general rule without revealing the private one."
+  }
+]
