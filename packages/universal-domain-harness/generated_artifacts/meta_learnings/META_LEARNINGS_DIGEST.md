@@ -1,15 +1,15 @@
 # Grounded Meta-Learnings Digest
 
-- **Generated (UTC):** `2026-12-27T04:51:50Z`
+- **Generated (UTC):** `2026-12-27T05:23:13Z`
 - **Provenance:** `recorded`
 - **Total Extracted Meta-Learnings:** `12`
 - **Hybrid RAG Nodes / Edges Written (`meta_learning_memory`):** `13` / `13`
-- **SHA-256 Receipt:** `bea277afe56a826795c1d0cf07a90ea8bcdf998194e9fc254e10e9e1ceefab29`
+- **SHA-256 Receipt:** `e45d21ce1bed2cd4739aa4d3311224941bae2f9ccf92fa6055cef39553400007`
 
 ## Live Store Snapshots
-- **Spider Fleet (`spider_fleet.sqlite`):** tracked sources=`422`, live submissions=`230`, enrichments=`66`, states=`{'refused': 1, 'shown': 79, 'waiting': 150}`
-- **Durable Queue (`durable_queue.sqlite`):** status counts=`{'done': 24, 'queued': 88}`
-- **Hybrid RAG + Graph (`hybrid_rag_graph.sqlite`):** nodes=`392`, edges=`653`, scopes=`6`
+- **Spider Fleet (`spider_fleet.sqlite`):** tracked sources=`489`, live submissions=`273`, enrichments=`66`, states=`{'refused': 1, 'shown': 79, 'waiting': 193}`
+- **Durable Queue (`durable_queue.sqlite`):** status counts=`{'done': 36, 'queued': 100}`
+- **Hybrid RAG + Graph (`hybrid_rag_graph.sqlite`):** nodes=`410`, edges=`709`, scopes=`6`
 - **Continuous Improver Ledgers:** campaigns=`1`, kept passes=`4`, automatic rollbacks=`1`
 
 ## Extracted Empirical Rules & Meta-Learnings
@@ -44,7 +44,7 @@
 - **Evidence:** `packages/universal-intel-spiders/state/spider_fleet.sqlite, refusal_pattern:refusal_address_in_attribute`
 
 ### `ml_fleet_checked_acceptance_rate` (fleet_yield, confidence 99/100, `recorded`)
-- **Observation:** Live fleet recorded 230 submissions across 422 sources (79 shown, 1 refused, 66 enrichments).
+- **Observation:** Live fleet recorded 273 submissions across 489 sources (79 shown, 1 refused, 66 enrichments).
 - **Actionable Rule:** Prioritize primary-source documentation, raw SPDX repositories, and literal numeric pricing pages that consistently score above the lane floor.
 - **Evidence:** `packages/universal-intel-spiders/state/spider_fleet.sqlite, table:submission_history`
 
@@ -64,11 +64,11 @@
 - **Evidence:** `packages/opencode-continuous-improver/runs, track:pass_gameplay_ideas_and_storytelling`
 
 ### `ml_rag_graph_density_and_feedback` (knowledge_graph_memory, confidence 85/100, `recorded`)
-- **Observation:** Hybrid RAG + Graph holds 392 nodes and 653 typed edges across 6 isolated scopes (feedback events: 0).
+- **Observation:** Hybrid RAG + Graph holds 410 nodes and 709 typed edges across 6 isolated scopes (feedback events: 0).
 - **Actionable Rule:** Log retrieval_feedback outcomes after every agent lookup and connect new syntheses via derived_from and newer_than edges to enable bi-temporal lineage.
 - **Evidence:** `packages/universal-domain-harness/state/hybrid_rag_graph.sqlite, table:graph_nodes, table:graph_edges`
 
 ### `ml_durable_queue_graduation_backlog` (ecosystem_growth, confidence 85/100, `recorded`)
-- **Observation:** Durable queue holds 88 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.
+- **Observation:** Durable queue holds 100 queued discovery/integration items with 0 DLQ failures ready for pack or harness graduation.
 - **Actionable Rule:** Drain highest-priority queued discoveries into declarative target packs, Relation Atlas entries, or verified skill blueprints on each Stream 16 cycle.
 - **Evidence:** `packages/universal-intel-spiders/state/durable_queue.sqlite, table:durable_jobs`

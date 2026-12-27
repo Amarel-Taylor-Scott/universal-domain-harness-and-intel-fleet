@@ -1076,6 +1076,7 @@ def run_demand_and_freshness_stream(
 
 
 from .browser_investigator import run_browser_and_sitemap_stream
+from .continuous_release_and_backup_stream import run_continuous_release_and_backup_stream
 from .directory_catalog_spider import run_directory_and_catalog_stream
 from .federated_investigator import run_federated_search_stream
 from .fork_scout_stream import run_repository_fork_scout_stream
@@ -1102,4 +1103,5 @@ STREAM_HANDLERS = {
     "lateral_relation_explorer_stream": run_lateral_relation_explorer_stream,
     "meta_governance_auditor_stream": run_meta_governance_auditor_stream,
     "meta_learning_factory_stream": run_meta_learning_factory_stream,
+    "continuous_release_and_backup_stream": run_continuous_release_and_backup_stream,
 }

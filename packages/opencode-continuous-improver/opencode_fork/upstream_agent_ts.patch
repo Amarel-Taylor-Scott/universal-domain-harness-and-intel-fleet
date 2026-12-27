@@ -1,6 +1,6 @@
 --- a/packages/opencode/src/agent/agent.ts
 +++ b/packages/opencode/src/agent/agent.ts
-@@ -179,6 +179,116 @@
+@@ -179,6 +179,126 @@
              mode: "primary",
              native: true,
            },
@@ -110,6 +110,16 @@
 +              "Persistent stream-clipping, video-to-3D glTF/3DGS reconstruction, and video-to-Three.js interactive scene recreation agent with visual and mesh verification.",
 +            options: {},
 +            color: "#8B5CF6",
++            permission: Permission.merge(defaults, user),
++            mode: "primary",
++            native: true,
++          },
++          "audio-code-and-release-ops": {
++            name: "audio-code-and-release-ops",
++            description:
++              "Persistent procedural audio-as-code synthesizer and zero-PII GitHub release, Intel JSONL feed, and additive hot-SQLite cloud backup specialist.",
++            options: {},
++            color: "#06B6D4",
 +            permission: Permission.merge(defaults, user),
 +            mode: "primary",
 +            native: true,

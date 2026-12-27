@@ -103,8 +103,8 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.grid = NodeGrid.from_file(PKG_ROOT / "config" / "harness_kernel_grid.json")
         self.registry = ProfileRegistry.from_file(PKG_ROOT / "config" / "harness_profiles_grid.json")
 
-    def test_fiftythree_profiles_and_50880_variation_axes(self) -> None:
-        self.assertEqual(len(self.registry.profiles), 53)
+    def test_fiftyfive_profiles_and_52800_variation_axes(self) -> None:
+        self.assertEqual(len(self.registry.profiles), 55)
         self.assertNotIn("open-whistleblower", self.registry.alias_map)
         self.assertNotIn("open-foia-fraud", self.registry.alias_map)
         for alias in (
@@ -124,6 +124,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
             "open-meta-learner", "open-skill-synthesizer", "open-intel-and-text-forge",
             "open-jagged-frontier-pusher",
             "open-stream-clipper", "open-video-to-3d", "open-video-to-threejs", "open-spatial-splat-studio",
+            "open-audio-code-synth", "open-continuous-release-and-backup",
         ):
             pid, cfg = self.registry.resolve(alias)
             self.assertTrue(pid)
@@ -135,7 +136,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertEqual(len(axes.languages), 12)
         self.assertEqual(len(axes.styles), 10)
         self.assertEqual(len(axes.prompt_packs), 8)
-        self.assertEqual(axes.combination_count(len(self.registry.profiles)), 50880)
+        self.assertEqual(axes.combination_count(len(self.registry.profiles)), 52800)
         for lang in ("cpp17", "rust", "rattle", "sql_duckdb", "julia", "zig"):
             compiled = compile_variation("open-ple-workspace", lang, "brutalist_technical", "maker_checker_loop", self.registry, axes, self.grid)
             self.assertIn(lang, compiled["starter_code"])
@@ -278,7 +279,7 @@ class HarnessKernelUnitTests(unittest.TestCase):
         self.assertFalse(call_rep["result"]["isError"])
         with tempfile.TemporaryDirectory() as tmp:
             res = emit_profile_dropins(PKG_ROOT, self.grid, self.registry, Path(tmp))
-            self.assertEqual(len(res["profiles"]), 53)
+            self.assertEqual(len(res["profiles"]), 55)
             f_rep = Path(tmp) / "fork_report.json"
             f_rep.write_text(json.dumps({
                 "schema_id": "universal.repository_fork_report.v1",

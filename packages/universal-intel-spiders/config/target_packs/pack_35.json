@@ -1,0 +1,22 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_35",
+  "pack_label": "Procedural Audio-as-Code, Live-Coding Synthesizers, 3D Visualizers & Browser Computer-Use Agents",
+  "domains": ["audio", "music-code", "dsp", "3d-viewers", "browser-agents", "web"],
+  "browser_and_sitemap_urls": [
+    "https://github.com/Tonejs/Tone.js",
+    "https://github.com/tidalcycles/strudel",
+    "https://github.com/supercollider/supercollider",
+    "https://github.com/grame-cncm/faust",
+    "https://github.com/playcanvas/engine",
+    "https://github.com/PixarAnimationStudios/OpenUSD",
+    "https://github.com/rerun-io/rerun",
+    "https://github.com/nerfstudio-project/viser",
+    "https://github.com/browser-use/browser-use"
+  ],
+  "investigation_queries": [
+    "Tone.js Strudel SuperCollider Faust procedural music and SFX synthesis with code",
+    "PlayCanvas OpenUSD Rerun Viser browser 3D and multimodal visualization engines",
+    "Playwright browser-use open source computer use agent workflows"
+  ]
+}

@@ -2,9 +2,9 @@
 
 *Empirical lessons from live multi-stream polite crawling and strict grounding verification*
 
-- **Generated (UTC):** `2026-12-27T04:51:50Z`
+- **Generated (UTC):** `2026-12-27T05:23:13Z`
 - **Provenance:** `recorded`
-- **Source Telemetry SHA-256:** `bea277afe56a826795c1d0cf07a90ea8bcdf998194e9fc254e10e9e1ceefab29`
+- **Source Telemetry SHA-256:** `e45d21ce1bed2cd4739aa4d3311224941bae2f9ccf92fa6055cef39553400007`
 
 ## Core Operating Principles
 
@@ -15,10 +15,10 @@
 
 ## Recorded Local Evidence
 
-- Spider fleet tracked sources: `422` with `230` live verified submissions and `66` enrichments.
-- Hybrid RAG + Graph store: `392` nodes and `653` typed edges across `6` isolated scopes.
+- Spider fleet tracked sources: `489` with `273` live verified submissions and `66` enrichments.
+- Hybrid RAG + Graph store: `410` nodes and `709` typed edges across `6` isolated scopes.
 - Continuous improver runs: `4` kept passes and `1` automatic git rollbacks.
-- Durable discovery queue: `88` queued candidates ready for graduation.
+- Durable discovery queue: `100` queued candidates ready for graduation.
 
 ## Distilled Meta-Learning Rules Applied
 

@@ -1,36 +1,9 @@
 {
  "schema_id": "universal.queue_graduation_proposals.v1",
- "generated_at": "2026-12-27T04:51:50Z",
+ "generated_at": "2026-12-27T05:23:13Z",
  "provenance_tag": "recorded",
  "proposals_count": 12,
  "proposals": [
-  {
-   "job_id": 21,
-   "job_kind": "integrate_local_project",
-   "label": "canvas2d-loop-kit",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 22,
-   "job_kind": "integrate_local_project",
-   "label": "caption-geometry-engine",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
-  {
-   "job_id": 23,
-   "job_kind": "integrate_local_project",
-   "label": "case-binder-engine",
-   "recommended_action": "package_as_reusable_skill_or_harness_adapter",
-   "priority": 1.0,
-   "url": "",
-   "provenance_tag": "recorded"
-  },
   {
    "job_id": 24,
    "job_kind": "integrate_local_project",
@@ -110,6 +83,33 @@
    "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
    "priority": 1.0,
    "url": "https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 37,
+   "job_kind": "integrate_directory_entry",
+   "label": "Optimizing Scenes for Better WebGL Performance",
+   "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
+   "priority": 1.0,
+   "url": "https://www.soft8soft.com/docs/manual/en/introduction/Optimizing-WebGL-performance.html",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 38,
+   "job_kind": "integrate_directory_entry",
+   "label": "First steps in WebGL",
+   "recommended_action": "index_in_relation_atlas_and_submit_if_permissive_spdx",
+   "priority": 1.0,
+   "url": "https://dev.to/aralroca/first-steps-in-webgl-385c",
+   "provenance_tag": "recorded"
+  },
+  {
+   "job_id": 39,
+   "job_kind": "integrate_lateral_discovery",
+   "label": "lateral_repo:similar:furox-art/quantum-reasoning-skill",
+   "recommended_action": "promote_to_target_pack",
+   "priority": 1.0,
+   "url": "https://github.com/Furox-Art/quantum-reasoning-skill",
    "provenance_tag": "recorded"
   }
  ]

@@ -2,7 +2,7 @@
 
 Cataloged public search engines, APIs, registries, and directories.
 
-Total indexed entries: `210`
+Total indexed entries: `220`
 
 - **[Hacker News Algolia Search](https://hn.algolia.com/api/v1/search)** (engine, tech community, recorded, conf 85/100): Public tech community index (hn_algolia, json) covering software, cloud, ai, startups, tools, pricing.
 - **[npm Registry Search API](https://registry.npmjs.org/-/v1/search)** (engine, package registry, recorded, conf 85/100): Public package registry index (npm_search, json) covering software, 3d, webgl, games, web, motion, tools.
@@ -214,3 +214,13 @@ Total indexed entries: `210`
 - **[PySceneDetect Video Shot & Cut Boundary Detector](https://github.com/Breakthrough/PySceneDetect)** (engine, stream clipping, recorded, conf 85/100): Public stream clipping index (catalog_only, html) covering stream-clipping, video, ffmpeg.
 - **[SYSTRAN faster-whisper CTranslate2 Speech & Word Timestamps](https://github.com/SYSTRAN/faster-whisper)** (engine, stream clipping, recorded, conf 85/100): Public stream clipping index (catalog_only, html) covering stream-clipping, captions, audio.
 - **[Silero VAD Real-Time Voice Activity & Silence Detector](https://github.com/snakers4/silero-vad)** (engine, stream clipping, recorded, conf 85/100): Public stream clipping index (catalog_only, html) covering stream-clipping, audio, vad.
+- **[Tone.js Web Audio Interactive Music & SFX Framework](https://github.com/Tonejs/Tone.js)** (engine, audio synthesis, recorded, conf 85/100): Public audio synthesis index (catalog_only, html) covering audio, music-code, webaudio, web.
+- **[Strudel Browser Live-Coding Pattern Music Engine](https://github.com/tidalcycles/strudel)** (engine, audio synthesis, recorded, conf 85/100): Public audio synthesis index (catalog_only, html) covering audio, music-code, live-coding.
+- **[SuperCollider Real-Time Audio Synthesis & DSP Server](https://github.com/supercollider/supercollider)** (engine, audio synthesis, recorded, conf 85/100): Public audio synthesis index (catalog_only, html) covering audio, dsp, synthesis.
+- **[Faust Functional Audio DSP to C++/Rust/WASM Compiler](https://github.com/grame-cncm/faust)** (engine, audio synthesis, recorded, conf 85/100): Public audio synthesis index (catalog_only, html) covering audio, dsp, compilers, wasm.
+- **[Sonic Pi Live-Coding Music Synthesis Studio](https://github.com/sonic-pi-net/sonic-pi)** (engine, audio synthesis, recorded, conf 85/100): Public audio synthesis index (catalog_only, html) covering audio, music-code, education.
+- **[PlayCanvas MIT WebGL2 & WebGPU 3D Browser Engine](https://github.com/playcanvas/engine)** (engine, 3d engines, recorded, conf 85/100): Public 3d engines index (catalog_only, html) covering 3d, webgpu, games, gaussian-splatting.
+- **[Pixar OpenUSD Universal Scene Description 3D Standard](https://github.com/PixarAnimationStudios/OpenUSD)** (engine, video to 3d, recorded, conf 85/100): Public video to 3d index (catalog_only, html) covering 3d, usd, pipeline, graphics.
+- **[Rerun Rust High-Performance 3D Spatial & Vision Viewer](https://github.com/rerun-io/rerun)** (engine, video to 3d, recorded, conf 85/100): Public video to 3d index (catalog_only, html) covering 3d, robotics, vision, rust.
+- **[Viser Python Web-Based 3D & 3DGS Visualization Server](https://github.com/nerfstudio-project/viser)** (engine, video to 3d, recorded, conf 85/100): Public video to 3d index (catalog_only, html) covering 3d, gaussian-splatting, python.
+- **[Browser-Use Playwright Computer-Use Agent Framework](https://github.com/browser-use/browser-use)** (engine, computer use, recorded, conf 85/100): Public computer use index (catalog_only, html) covering agents, browser, playwright, automation.

@@ -2,7 +2,7 @@
  "schema_id": "universal.search_engine_catalog_grid.v1",
  "version": "1.0.0",
  "updated_at": "2026-12-27",
- "total_engines": 210,
+ "total_engines": 220,
  "live_executable_adapters": 48,
  "investigation_strategies": [
   {
@@ -3333,6 +3333,116 @@
    "needs_key": false,
    "response_type": "html",
    "domains": ["stream-clipping", "audio", "vad"]
+  },
+  {
+   "engine_id": "tonejs_webaudio_synth",
+   "name": "Tone.js Web Audio Interactive Music & SFX Framework",
+   "category": "audio_synthesis",
+   "endpoint": "https://github.com/Tonejs/Tone.js",
+   "query_template": "https://github.com/Tonejs/Tone.js",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["audio", "music-code", "webaudio", "web"]
+  },
+  {
+   "engine_id": "strudel_live_coding_synth",
+   "name": "Strudel Browser Live-Coding Pattern Music Engine",
+   "category": "audio_synthesis",
+   "endpoint": "https://github.com/tidalcycles/strudel",
+   "query_template": "https://github.com/tidalcycles/strudel",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["audio", "music-code", "live-coding"]
+  },
+  {
+   "engine_id": "supercollider_dsp_server",
+   "name": "SuperCollider Real-Time Audio Synthesis & DSP Server",
+   "category": "audio_synthesis",
+   "endpoint": "https://github.com/supercollider/supercollider",
+   "query_template": "https://github.com/supercollider/supercollider",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["audio", "dsp", "synthesis"]
+  },
+  {
+   "engine_id": "faust_functional_dsp_compiler",
+   "name": "Faust Functional Audio DSP to C++/Rust/WASM Compiler",
+   "category": "audio_synthesis",
+   "endpoint": "https://github.com/grame-cncm/faust",
+   "query_template": "https://github.com/grame-cncm/faust",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["audio", "dsp", "compilers", "wasm"]
+  },
+  {
+   "engine_id": "sonic_pi_code_music_studio",
+   "name": "Sonic Pi Live-Coding Music Synthesis Studio",
+   "category": "audio_synthesis",
+   "endpoint": "https://github.com/sonic-pi-net/sonic-pi",
+   "query_template": "https://github.com/sonic-pi-net/sonic-pi",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["audio", "music-code", "education"]
+  },
+  {
+   "engine_id": "playcanvas_webgpu_engine",
+   "name": "PlayCanvas MIT WebGL2 & WebGPU 3D Browser Engine",
+   "category": "3d_engines",
+   "endpoint": "https://github.com/playcanvas/engine",
+   "query_template": "https://github.com/playcanvas/engine",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["3d", "webgpu", "games", "gaussian-splatting"]
+  },
+  {
+   "engine_id": "pixar_openusd_scene_standard",
+   "name": "Pixar OpenUSD Universal Scene Description 3D Standard",
+   "category": "video_to_3d",
+   "endpoint": "https://github.com/PixarAnimationStudios/OpenUSD",
+   "query_template": "https://github.com/PixarAnimationStudios/OpenUSD",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["3d", "usd", "pipeline", "graphics"]
+  },
+  {
+   "engine_id": "rerun_multimodal_3d_viewer",
+   "name": "Rerun Rust High-Performance 3D Spatial & Vision Viewer",
+   "category": "video_to_3d",
+   "endpoint": "https://github.com/rerun-io/rerun",
+   "query_template": "https://github.com/rerun-io/rerun",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["3d", "robotics", "vision", "rust"]
+  },
+  {
+   "engine_id": "viser_nerfstudio_web_viewer",
+   "name": "Viser Python Web-Based 3D & 3DGS Visualization Server",
+   "category": "video_to_3d",
+   "endpoint": "https://github.com/nerfstudio-project/viser",
+   "query_template": "https://github.com/nerfstudio-project/viser",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["3d", "gaussian-splatting", "python"]
+  },
+  {
+   "engine_id": "browser_use_agent_automation",
+   "name": "Browser-Use Playwright Computer-Use Agent Framework",
+   "category": "computer_use",
+   "endpoint": "https://github.com/browser-use/browser-use",
+   "query_template": "https://github.com/browser-use/browser-use",
+   "adapter": "catalog_only",
+   "needs_key": false,
+   "response_type": "html",
+   "domains": ["agents", "browser", "playwright", "automation"]
   }
  ]
 }

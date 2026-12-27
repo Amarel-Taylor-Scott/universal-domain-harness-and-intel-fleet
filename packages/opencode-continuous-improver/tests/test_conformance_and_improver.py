@@ -93,10 +93,12 @@ class ContinuousImproverUnitTests(unittest.TestCase):
             self.assertTrue((ws / ".opencode" / "agent" / "meta-skill-synthesizer.md").exists())
             self.assertTrue((ws / ".opencode" / "agent" / "jagged-frontier-pusher.md").exists())
             self.assertTrue((ws / ".opencode" / "agent" / "media-to-3d-reconstructor.md").exists())
+            self.assertTrue((ws / ".opencode" / "agent" / "audio-code-and-release-ops.md").exists())
             self.assertTrue((ws / ".opencode" / "plugins" / "continuous-improver-guard.ts").exists())
             self.assertIn("continuous_meta_skill_factory", self.tracks["profiles"])
             self.assertIn("continuous_jagged_frontier_pusher", self.tracks["profiles"])
             self.assertIn("continuous_media_to_3d_reconstructor", self.tracks["profiles"])
+            self.assertIn("continuous_audio_and_release_ops", self.tracks["profiles"])
 
             tracks = [{"track_id": "stalled_track"}, {"track_id": "winning_track"}]
             yields = {

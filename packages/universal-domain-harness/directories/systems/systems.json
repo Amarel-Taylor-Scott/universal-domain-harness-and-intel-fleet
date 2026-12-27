@@ -1134,6 +1134,50 @@
   "confidence": 85
  },
  {
+  "id": "harness:open-audio-code-synth",
+  "profile_id": "profile_audio_code_synth",
+  "title": "OpenAudioCodeSynth Procedural Music, Foley & Clip-Safe PCM Synthesis Harness",
+  "alias": "open-audio-code-synth",
+  "kind": "harness",
+  "summary": "Synthesizes original copyright-free procedural music, sound effects, and adaptive Foley cues from code (NumPy PCM, Web Audio API, Tone.js, Strudel, SuperCollider, Faust) with soft-limiter peak safety (< -0.3 dBFS), FFmpeg spectrogram/waveform packaging, and media_stream_probe verification.",
+  "verifiers": [
+   "media_stream_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "procedural_audio_wav",
+   "audio_preview_mp4",
+   "synthesis_recipe_json"
+  ],
+  "topic": "audio-code-synthesis",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-audio-code-synth/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "harness:open-continuous-release-and-backup",
+  "profile_id": "profile_continuous_release_and_backup",
+  "title": "OpenContinuousReleaseAndBackup GitHub Feed, CI & Immutable Cloud Backup Harness",
+  "alias": "open-continuous-release-and-backup",
+  "kind": "harness",
+  "summary": "Automates zero-PII public GitHub monorepo packaging, graph/items.jsonl Intel feed updates, GitHub Actions CI checks, crash-consistent hot SQLite .backup snapshots, SHA256SUMS receipts, and strictly additive rclone cloud backups.",
+  "verifiers": [
+   "database_and_governance_probe",
+   "policy_and_code_probe"
+  ],
+  "deliverables": [
+   "backup_receipt_json",
+   "sha256sums_txt",
+   "graph_items_jsonl"
+  ],
+  "topic": "release-and-backup-ops",
+  "allow_public_intel": true,
+  "source_url": "file://packages/universal-domain-harness/exports/open-continuous-release-and-backup/AGENTS.md",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
   "id": "spider:stream_01_static_pricing_diff",
   "lane_id": "stream_01_static_pricing_diff",
   "title": "Stream 01 Static Pricing Diff",
@@ -1324,6 +1368,448 @@
   "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
   "provenance_tag": "recorded",
   "confidence": 85
+ },
+ {
+  "id": "spider:stream_17_continuous_github_and_drive_sync",
+  "lane_id": "stream_17_continuous_github_and_drive_sync",
+  "title": "Stream 17 Continuous Github And Drive Sync",
+  "kind": "spider",
+  "handler": "continuous_release_and_backup_stream",
+  "cadence": "00/12:40:00",
+  "summary": "Continuously exports verified zero-PII bits into graph/items.jsonl, syncs public GitHub repository for daily Intel feed ingestion, and uploads crash-consistent hot SQLite + SHA-256 verified backups to Google Drive.",
+  "source_url": "file://packages/universal-intel-spiders/config/spider_targets_grid.json",
+  "provenance_tag": "recorded",
+  "confidence": 85
+ },
+ {
+  "id": "bit:b_822394754d2b902e5cd2",
+  "title": "USGS seismic measurement 41586944 9 km WSW of Hermosa Beach, CA",
+  "kind": "fact",
+  "lane_id": "stream_05_cc0_assets_and_sim_reference",
+  "summary": "Verified fleet submission (waiting, score 80) via stream_05_cc0_assets_and_sim_reference.",
+  "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41586944.geojson",
+  "provenance_tag": "recorded",
+  "confidence": 80
+ },
+ {
+  "id": "bit:b_521c4c26c8c84c8d3604",
+  "title": "anthropics/anthropic-cookbook (MIT) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/anthropics/anthropic-cookbook/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_1f08af2023d4a98d1eaa",
+  "title": "microsoft/playwright (Apache-2.0) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/microsoft/playwright/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_158308d577164ce28d2e",
+  "title": "browser-use/browser-use (MIT) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/browser-use/browser-use/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_a8807c4a10265ec79c73",
+  "title": "nerfstudio-project/viser (Apache-2.0) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/nerfstudio-project/viser/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_73684623a381f70954dc",
+  "title": "rerun-io/rerun (Apache-2.0) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 72) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/rerun-io/rerun/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 72
+ },
+ {
+  "id": "bit:b_02c87e707bf46da35d27",
+  "title": "PixarAnimationStudios/OpenUSD (Open-Source) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 65) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/PixarAnimationStudios/OpenUSD/blob/dev/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 65
+ },
+ {
+  "id": "bit:b_ae1ed24ae0a062d8c000",
+  "title": "playcanvas/engine (MIT) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/playcanvas/engine/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_2495d7b3eb8c93f98b71",
+  "title": "grame-cncm/faust (Open-Source) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 67) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/grame-cncm/faust/blob/master-dev/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 67
+ },
+ {
+  "id": "bit:b_7a0f65277005f1b8a6f4",
+  "title": "supercollider/supercollider (GPL-3.0) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/supercollider/supercollider/blob/develop/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_795188e7e4ce45fe9f63",
+  "title": "Tonejs/Tone.js (MIT) implementation guide and API reference",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 71) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/Tonejs/Tone.js/blob/dev/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 71
+ },
+ {
+  "id": "bit:b_812d32584db184ed63d3",
+  "title": "Twilio SMS voice and programmable messaging API pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.twilio.com/en-us/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_f925370a0d995cb04d4a",
+  "title": "Clerk user authentication and organization billing pricing plans",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 90) via stream_01_static_pricing_diff.",
+  "source_url": "https://clerk.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 90
+ },
+ {
+  "id": "bit:b_abd022ad5d336579dda3",
+  "title": "Sentry application error tracking and performance monitoring pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 95) via stream_01_static_pricing_diff.",
+  "source_url": "https://sentry.io/pricing/",
+  "provenance_tag": "recorded",
+  "confidence": 95
+ },
+ {
+  "id": "bit:b_56cd9ab82f3bfc48afbc",
+  "title": "PostHog product analytics session replay and feature flag pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://posthog.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_db0a4bbe4a83f91cb146",
+  "title": "Boulevard salon spa and medspa booking software pricing plans",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 98) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.joinblvd.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 98
+ },
+ {
+  "id": "bit:b_6e9c241f7b59baa41f3c",
+  "title": "GlossGenius salon and beauty studio booking POS pricing plans",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 90) via stream_01_static_pricing_diff.",
+  "source_url": "https://glossgenius.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 90
+ },
+ {
+  "id": "bit:b_093d0571ed5cbfffb5a1",
+  "title": "FieldPulse trade contractor CRM estimating and dispatch pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 72) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.fieldpulse.com/pricing/",
+  "provenance_tag": "recorded",
+  "confidence": 72
+ },
+ {
+  "id": "bit:b_bbc823de0d4ae56f254d",
+  "title": "Whop digital product and paid community marketplace pricing fees",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 97) via stream_01_static_pricing_diff.",
+  "source_url": "https://whop.com/pricing/",
+  "provenance_tag": "recorded",
+  "confidence": 97
+ },
+ {
+  "id": "bit:b_1a7cac80f744f3abd072",
+  "title": "Patreon creator membership platform fee tiers and payout pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 76) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.patreon.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 76
+ },
+ {
+  "id": "bit:b_e2454f7e4eab60586ed4",
+  "title": "Podia courses community and digital downloads monthly pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 90) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.podia.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 90
+ },
+ {
+  "id": "bit:b_ab85d7706d73293ede92",
+  "title": "Teachable online course hosting and transaction fee pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 96) via stream_01_static_pricing_diff.",
+  "source_url": "https://teachable.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 96
+ },
+ {
+  "id": "bit:b_4c5e80e0794d60ebf717",
+  "title": "Kajabi online course and paid community platform pricing plans",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 95) via stream_01_static_pricing_diff.",
+  "source_url": "https://kajabi.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 95
+ },
+ {
+  "id": "bit:b_74260443355d21dfb5f1",
+  "title": "Mighty Networks community and course platform pricing plans",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.mightynetworks.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_f03dc076bea57c29a1cb",
+  "title": "Circle paid community and course platform monthly pricing plans",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 96) via stream_01_static_pricing_diff.",
+  "source_url": "https://circle.so/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 96
+ },
+ {
+  "id": "bit:b_c8de7a562c5d3f540270",
+  "title": "Executable SKILL.md: Iterative Visual Surface Polisher with Git Rollback",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/Amarel-Taylor-Scott/universal-domain-harness-and-intel-fleet/blob/main/packages/universal-domain-harness/generated_artifacts/skills/iterative-visual-surface-polisher/SKILL.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_8e6f4c87ded4a3c37b69",
+  "title": "Executable SKILL.md: Intel Grounded Submission Gate and Refusal Prevention",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 62) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/Amarel-Taylor-Scott/universal-domain-harness-and-intel-fleet/blob/main/packages/universal-domain-harness/generated_artifacts/skills/intel-grounded-submission-gate/SKILL.md",
+  "provenance_tag": "recorded",
+  "confidence": 62
+ },
+ {
+  "id": "bit:b_eb332b4b633be5f7680f",
+  "title": "Jagged Frontier 8-Axis Rubric, Live Intel Routines & Improvement Playbook",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/Amarel-Taylor-Scott/universal-domain-harness-and-intel-fleet/blob/main/packages/universal-domain-harness/generated_artifacts/jagged_frontier/jagged_frontier_execution_playbook.md",
+  "provenance_tag": "recorded",
+  "confidence": 61
+ },
+ {
+  "id": "bit:b_ae5b157202112b12e0bb",
+  "title": "Universal Domain Harness & Persistent Intel Fleet Architecture and Operations Manual",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 70) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/Amarel-Taylor-Scott/universal-domain-harness-and-intel-fleet/blob/main/docs/ARCHITECTURE_AND_OPERATIONS_MANUAL.md",
+  "provenance_tag": "recorded",
+  "confidence": 70
+ },
+ {
+  "id": "bit:b_df6d98881b04d6631739",
+  "title": "universal-domain-harness-and-intel-fleet (MIT): 53 domain harnesses, 16 Intel spider streams & 11",
+  "kind": "fact",
+  "lane_id": "stream_16_meta_learning_and_skill_factory",
+  "summary": "Verified fleet submission (waiting, score 61) via stream_16_meta_learning_and_skill_factory.",
+  "source_url": "https://github.com/Amarel-Taylor-Scott/universal-domain-harness-and-intel-fleet/blob/main/README.md",
+  "provenance_tag": "recorded",
+  "confidence": 61
+ },
+ {
+  "id": "bit:b_a918c5ce0c48aa6a939c",
+  "title": "AWS Activate startup cloud credits tiers and eligibility",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 94) via stream_01_static_pricing_diff.",
+  "source_url": "https://aws.amazon.com/startups/credits",
+  "provenance_tag": "recorded",
+  "confidence": 94
+ },
+ {
+  "id": "bit:b_28a253d4bac6d13e7399",
+  "title": "Cloudflare for Startups free cloud credits program eligibility",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.cloudflare.com/forstartups/",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_bd2d2f0b2b4462ed847c",
+  "title": "Brex corporate card spend management and accounting pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 95) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.brex.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 95
+ },
+ {
+  "id": "bit:b_127cecb78861b49ea1f1",
+  "title": "Ramp corporate card expense and receipt automation pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://ramp.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_c62f4b86380d20f8d9c8",
+  "title": "Paddle merchant of record SaaS billing fee pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 76) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.paddle.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 76
+ },
+ {
+  "id": "bit:b_f92dc624c044d3bbdea5",
+  "title": "Lemon Squeezy merchant of record digital sales fee pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.lemonsqueezy.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_e4860160dca04fe8f7cc",
+  "title": "Gumroad digital product marketplace transaction fee pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://gumroad.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_dec8853649f788fd3a5a",
+  "title": "Railway usage-based cloud deployment pricing and hobby plan",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 94) via stream_01_static_pricing_diff.",
+  "source_url": "https://railway.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 94
+ },
+ {
+  "id": "bit:b_48e77ecf07062ba25237",
+  "title": "Render cloud app database and cron job hosting pricing",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 94) via stream_01_static_pricing_diff.",
+  "source_url": "https://render.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 94
+ },
+ {
+  "id": "bit:b_66478882f9282a2da572",
+  "title": "Vercel frontend cloud hosting pricing bandwidth and seat limits",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 97) via stream_01_static_pricing_diff.",
+  "source_url": "https://vercel.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 97
+ },
+ {
+  "id": "bit:b_baeb913c131275c4b0fc",
+  "title": "Figma UI design and Dev Mode seat pricing plans",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 90) via stream_01_static_pricing_diff.",
+  "source_url": "https://www.figma.com/pricing/",
+  "provenance_tag": "recorded",
+  "confidence": 90
+ },
+ {
+  "id": "bit:b_f8555ffb95143a38486d",
+  "title": "Linear issue tracking and product workflow pricing per user",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://linear.app/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
+ },
+ {
+  "id": "bit:b_cf32fe948b3299eb0bb2",
+  "title": "Calendly appointment scheduling pricing per seat and free tier",
+  "kind": "fact",
+  "lane_id": "stream_01_static_pricing_diff",
+  "summary": "Verified fleet submission (waiting, score 93) via stream_01_static_pricing_diff.",
+  "source_url": "https://calendly.com/pricing",
+  "provenance_tag": "recorded",
+  "confidence": 93
  },
  {
   "id": "bit:b_ca2c98fd76c3008dbb61",
@@ -2894,435 +3380,5 @@
   "source_url": "https://github.com/NVIDIA-RTX/RTXNTC/blob/main/README.md",
   "provenance_tag": "recorded",
   "confidence": 69
- },
- {
-  "id": "bit:b_6bbf4e85378469230e68",
-  "title": "webgpu_baking_lightmap official MIT example in mrdoob/three.js",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 61) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_baking_lightmap.html",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_63dc12ef5399a2cce997",
-  "title": "webgpu_backdrop_water official MIT example in mrdoob/three.js",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 61) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_backdrop_water.html",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_13cc4eefc5b5c8ed07f2",
-  "title": "Babylon.js Forum: Massalia, 22,000 years of Marseille's history in WebGPU (beta)",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 72) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://forum.babylonjs.com/t/65078.json",
-  "provenance_tag": "recorded",
-  "confidence": 72
- },
- {
-  "id": "bit:b_dfe25f7d0f984a56a096",
-  "title": "Babylon.js Forum: Shirt config ( material quality )",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 61) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://forum.babylonjs.com/t/65097.json",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_7a153505eafc84fcb5da",
-  "title": "Three.js Forum: Hiroshima Archive: Visualizing the Mushroom Cloud and Black Rain on a 3D Map Built with Navara",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 69) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://discourse.threejs.org/t/98991.json",
-  "provenance_tag": "recorded",
-  "confidence": 69
- },
- {
-  "id": "bit:b_44e27ca231a36298ec56",
-  "title": "Three.js Forum: Remote Freelance Experienced Three.js / WebGL & 3D media developer",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 61) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://discourse.threejs.org/t/99406.json",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_eb816101c2681376b69e",
-  "title": "CPSC recall 27144 Guangdong Global Lihua Technology Group Recalls Anrli Youth All-Terrain Vehicles (ATVs) Due to Risk",
-  "kind": "fact",
-  "lane_id": "stream_02_public_regulatory_api",
-  "summary": "Verified fleet submission (shown, score 75) via stream_02_public_regulatory_api.",
-  "source_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27144",
-  "provenance_tag": "recorded",
-  "confidence": 75
- },
- {
-  "id": "bit:b_4cfcd8aef5dbb57f44c7",
-  "title": "U-Haul cargo van rental base rate and payload capacity",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 90) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.uhaul.com/Truck-Rentals/Cargo-Van/",
-  "provenance_tag": "recorded",
-  "confidence": 90
- },
- {
-  "id": "bit:b_c49b666cc82df8f6714a",
-  "title": "Deepgram speech-to-text and text-to-speech API pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 92) via stream_01_static_pricing_diff.",
-  "source_url": "https://deepgram.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 92
- },
- {
-  "id": "bit:b_2a1d4e4ff717b2c7e23f",
-  "title": "Resend transactional email API pricing and monthly limits",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 95) via stream_01_static_pricing_diff.",
-  "source_url": "https://resend.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 95
- },
- {
-  "id": "bit:b_643e43962483a8ddcc0b",
-  "title": "Supabase Postgres backend and auth plan pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 94) via stream_01_static_pricing_diff.",
-  "source_url": "https://supabase.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 94
- },
- {
-  "id": "bit:b_947d1bb110fa1aa860c3",
-  "title": "Fly.io container machine, volume, and egress pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 91) via stream_01_static_pricing_diff.",
-  "source_url": "https://fly.io/docs/about/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 91
- },
- {
-  "id": "bit:b_b02121289a90cd192d3c",
-  "title": "Cloudflare Vectorize vector database pricing and dimensions",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 92) via stream_01_static_pricing_diff.",
-  "source_url": "https://developers.cloudflare.com/vectorize/platform/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 92
- },
- {
-  "id": "bit:b_0ce32add6bc155cb2a79",
-  "title": "Cloudflare Queues message operations pricing and billing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 92) via stream_01_static_pricing_diff.",
-  "source_url": "https://developers.cloudflare.com/queues/platform/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 92
- },
- {
-  "id": "bit:b_68f4f40456acfad8ea9a",
-  "title": "Cloudflare R2 object storage pricing and zero egress terms",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 94) via stream_01_static_pricing_diff.",
-  "source_url": "https://developers.cloudflare.com/r2/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 94
- },
- {
-  "id": "bit:b_e2491c097ad2b596b143",
-  "title": "Cloudflare D1 SQLite database pricing and row read billing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 94) via stream_01_static_pricing_diff.",
-  "source_url": "https://developers.cloudflare.com/d1/platform/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 94
- },
- {
-  "id": "bit:b_4848291117e6b34149b5",
-  "title": "Cloudflare Workers compute pricing and included quotas",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 97) via stream_01_static_pricing_diff.",
-  "source_url": "https://developers.cloudflare.com/workers/platform/pricing/",
-  "provenance_tag": "recorded",
-  "confidence": 97
- },
- {
-  "id": "bit:b_0824d9e0c1aba95b9efc",
-  "title": "Shopify ecommerce store plan and transaction pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 95) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.shopify.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 95
- },
- {
-  "id": "bit:b_fb0c5e14f278ec3a285e",
-  "title": "Stripe payment processing card and ACH fee schedule",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 95) via stream_01_static_pricing_diff.",
-  "source_url": "https://stripe.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 95
- },
- {
-  "id": "bit:b_d884e01faf7418177b0c",
-  "title": "Wave small business accounting and invoicing pricing",
-  "kind": "fact",
-  "lane_id": "stream_01_static_pricing_diff",
-  "summary": "Verified fleet submission (shown, score 92) via stream_01_static_pricing_diff.",
-  "source_url": "https://www.waveapps.com/pricing",
-  "provenance_tag": "recorded",
-  "confidence": 92
- },
- {
-  "id": "bit:b_179fb7aafa46e8c2cb10",
-  "title": "Detailed Comparison Between Polars, DuckDB, Pandas, Modin, Ponder, Fugue, Daft",
-  "kind": "fact",
-  "lane_id": "stream_09_federated_search_investigator",
-  "summary": "Verified fleet submission (shown, score 71) via stream_09_federated_search_investigator.",
-  "source_url": "https://kestra.io/blogs/2023-08-11-dataframes",
-  "provenance_tag": "recorded",
-  "confidence": 71
- },
- {
-  "id": "bit:b_97cfd15c6931fc5a15a6",
-  "title": "Computer Vision for Fashion: A Systematic Review of Design Generation, Simulation, and Personalized Recommendations",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 60) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://api.openalex.org/works/W7116919341",
-  "provenance_tag": "recorded",
-  "confidence": 60
- },
- {
-  "id": "bit:b_9ac42d472187d6107633",
-  "title": "APEBench: A Benchmark for Autoregressive Neural Emulators of PDEs",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 65) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://api.openalex.org/works/W4415795423",
-  "provenance_tag": "recorded",
-  "confidence": 65
- },
- {
-  "id": "bit:b_338a7d897d2c91487353",
-  "title": "Cosmos 3: Omnimodal World Models for Physical AI",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 63) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://api.openalex.org/works/W7163380451",
-  "provenance_tag": "recorded",
-  "confidence": 63
- },
- {
-  "id": "bit:b_3d42c70edc1b4b861fda",
-  "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 60) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://api.openalex.org/works/W4415797693",
-  "provenance_tag": "recorded",
-  "confidence": 60
- },
- {
-  "id": "bit:b_7d493974483f18ed664e",
-  "title": "A survey on large language model based autonomous agents",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 60) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://api.openalex.org/works/W4393065402",
-  "provenance_tag": "recorded",
-  "confidence": 60
- },
- {
-  "id": "bit:b_c8336684e7d6c1bf0f02",
-  "title": "ApodexAI/AgentHarness (APACHE-2.0 measurements for agent evaluation harness)",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 66) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://github.com/ApodexAI/AgentHarness",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_0688f2ede89c3e04567c",
-  "title": "thetahealth/mirobody-eval (MIT measurements for agent evaluation harness)",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 66) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://github.com/thetahealth/mirobody-eval",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_7187630b0919a2066346",
-  "title": "suyoumo/ClawProBench (APACHE-2.0 measurements for agent evaluation harness)",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 73) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://github.com/suyoumo/ClawProBench",
-  "provenance_tag": "recorded",
-  "confidence": 73
- },
- {
-  "id": "bit:b_cdf2e604e55eed4f4516",
-  "title": "NVIDIA/SkillEvaluator (APACHE-2.0 measurements for agent evaluation harness)",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (refused, score 66) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://github.com/NVIDIA/SkillEvaluator",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_b651e4f5279506f67ef4",
-  "title": "Furox-Art/quantum-reasoning-skill (MIT similar for agent evaluation harness)",
-  "kind": "fact",
-  "lane_id": "stream_14_lateral_relation_explorer",
-  "summary": "Verified fleet submission (shown, score 66) via stream_14_lateral_relation_explorer.",
-  "source_url": "https://github.com/Furox-Art/quantum-reasoning-skill",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_8b832b7a7fdf21952118",
-  "title": "Three.js Forum: STOP THE SLOP! (a simple request)",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 66) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://discourse.threejs.org/t/98843.json",
-  "provenance_tag": "recorded",
-  "confidence": 66
- },
- {
-  "id": "bit:b_3777bacef3e7bc8198d7",
-  "title": "Khronos glTF 2.0 sample model AlphaBlendModeTest",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 61) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AlphaBlendModeTest/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_36bc446a66427da3d53c",
-  "title": "webgpu_animation_retargeting_readyplayer official MIT example in mrdoob/three.js",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 61) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_animation_retargeting_readyplayer.html",
-  "provenance_tag": "recorded",
-  "confidence": 61
- },
- {
-  "id": "bit:b_03e296ee10bb459888bd",
-  "title": "Babylon.js Forum: Screen-Space Reflections are now available in Babylon Lite",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 69) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://forum.babylonjs.com/t/65062.json",
-  "provenance_tag": "recorded",
-  "confidence": 69
- },
- {
-  "id": "bit:b_490e3cc5033dac70508c",
-  "title": "Babylon.js Forum: Lite Character Controller with Havok, Footsteps and Looting",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 63) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://forum.babylonjs.com/t/65171.json",
-  "provenance_tag": "recorded",
-  "confidence": 63
- },
- {
-  "id": "bit:b_d3def82320379209a134",
-  "title": "Babylon.js Forum: Happy Holidays to you all!",
-  "kind": "fact",
-  "lane_id": "stream_13_directory_and_catalog_spider",
-  "summary": "Verified fleet submission (shown, score 63) via stream_13_directory_and_catalog_spider.",
-  "source_url": "https://forum.babylonjs.com/t/65209.json",
-  "provenance_tag": "recorded",
-  "confidence": 63
- },
- {
-  "id": "bit:b_c1efb2059d98e2613549",
-  "title": "zaoshangduziteng/deer-flow active MIT fork of bytedance/deer-flow",
-  "kind": "fact",
-  "lane_id": "stream_12_harness_fork_scout",
-  "summary": "Verified fleet submission (shown, score 72) via stream_12_harness_fork_scout.",
-  "source_url": "https://github.com/zaoshangduziteng/deer-flow/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 72
- },
- {
-  "id": "bit:b_412ac821a0336ed2882a",
-  "title": "cyl6/deer-flow_2 active MIT fork of bytedance/deer-flow",
-  "kind": "fact",
-  "lane_id": "stream_12_harness_fork_scout",
-  "summary": "Verified fleet submission (shown, score 71) via stream_12_harness_fork_scout.",
-  "source_url": "https://github.com/cyl6/deer-flow_2/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 71
- },
- {
-  "id": "bit:b_bdeb5f7b1201006572b8",
-  "title": "mssnzxm/deer-flow2 active MIT fork of bytedance/deer-flow",
-  "kind": "fact",
-  "lane_id": "stream_12_harness_fork_scout",
-  "summary": "Verified fleet submission (shown, score 72) via stream_12_harness_fork_scout.",
-  "source_url": "https://github.com/mssnzxm/deer-flow2/blob/main/README.md",
-  "provenance_tag": "recorded",
-  "confidence": 72
- },
- {
-  "id": "bit:b_3d8f75024ba251a947a1",
-  "title": "Transparency in Property Broker Transactions (2026-25048)",
-  "kind": "fact",
-  "lane_id": "stream_09_federated_search_investigator",
-  "summary": "Verified fleet submission (shown, score 81) via stream_09_federated_search_investigator.",
-  "source_url": "https://www.federalregister.gov/api/v1/documents/2026-25048.json",
-  "provenance_tag": "recorded",
-  "confidence": 81
- },
- {
-  "id": "bit:b_46259b85d07a1c57a109",
-  "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
-  "kind": "fact",
-  "lane_id": "stream_09_federated_search_investigator",
-  "summary": "Verified fleet submission (shown, score 75) via stream_09_federated_search_investigator.",
-  "source_url": "https://www.federalregister.gov/api/v1/documents/2026-25225.json",
-  "provenance_tag": "recorded",
-  "confidence": 75
- },
- {
-  "id": "bit:b_5a2e2ecdf521e8ef6198",
-  "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major",
-  "kind": "fact",
-  "lane_id": "stream_09_federated_search_investigator",
-  "summary": "Verified fleet submission (shown, score 74) via stream_09_federated_search_investigator.",
-  "source_url": "https://www.federalregister.gov/api/v1/documents/2026-25395.json",
-  "provenance_tag": "recorded",
-  "confidence": 74
  }
 ]

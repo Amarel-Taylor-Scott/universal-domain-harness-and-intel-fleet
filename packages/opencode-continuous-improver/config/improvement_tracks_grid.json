@@ -267,6 +267,25 @@
           "focus": "Score stream motion/edge/contrast peaks, cut loudnorm 9:16 vertical clips, and verify draft-only rights and safe margins."
         }
       ]
+    },
+    "continuous_audio_and_release_ops": {
+      "display_name": "OpenCode Continuous Procedural Audio-as-Code & Zero-PII Release/Backup Ops",
+      "opencode_agent": "audio-code-and-release-ops",
+      "harness_profile": "open-continuous-release-and-backup",
+      "verifier_probe": "database_and_governance_probe",
+      "summary": "Synthesizes clip-safe original procedural audio/music from code and maintains continuous zero-PII GitHub releases, Intel JSONL feeds, and additive hot-SQLite Google Drive backups.",
+      "tracks": [
+        {
+          "track_id": "ops_procedural_audio_cue",
+          "label": "Clip-Safe Procedural Audio & Soundtrack Synthesis",
+          "focus": "Generate original multi-voice PCM/WebAudio cues verified below -0.3 dBFS by media_stream_probe."
+        },
+        {
+          "track_id": "ops_github_feed_and_drive_backup",
+          "label": "Zero-PII GitHub Feed Sync & Additive Hot-SQLite Cloud Backup",
+          "focus": "Verify zero secret/PII leaks, refresh graph/items.jsonl on GitHub, and run additive SHA-256 verified hot-SQLite backups."
+        }
+      ]
     }
   }
 }

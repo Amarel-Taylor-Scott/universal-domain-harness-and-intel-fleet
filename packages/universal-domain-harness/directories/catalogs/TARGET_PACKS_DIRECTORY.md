@@ -2,7 +2,7 @@
 
 Declarative source packs driving continuous multi-industry collection.
 
-Total indexed entries: `34`
+Total indexed entries: `36`
 
 - **[pack_01](file://packages/universal-intel-spiders/config/target_packs/pack_01.json)** (pack, recorded, conf 70/100): Declarative multi-source pack pack_01.json
 - **[pack_02](file://packages/universal-intel-spiders/config/target_packs/pack_02.json)** (pack, recorded, conf 70/100): Declarative multi-source pack pack_02.json
@@ -38,3 +38,5 @@ Total indexed entries: `34`
 - **[pack_32](file://packages/universal-intel-spiders/config/target_packs/pack_32.json)** (pack, recorded, conf 70/100): Declarative multi-source pack pack_32.json
 - **[pack_33](file://packages/universal-intel-spiders/config/target_packs/pack_33.json)** (pack, recorded, conf 70/100): Declarative multi-source pack pack_33.json
 - **[pack_34](file://packages/universal-intel-spiders/config/target_packs/pack_34.json)** (pack, recorded, conf 70/100): Declarative multi-source pack pack_34.json
+- **[pack_35](file://packages/universal-intel-spiders/config/target_packs/pack_35.json)** (pack, recorded, conf 70/100): Declarative multi-source pack pack_35.json
+- **[pack_36](file://packages/universal-intel-spiders/config/target_packs/pack_36.json)** (pack, recorded, conf 70/100): Declarative multi-source pack pack_36.json

@@ -436,6 +436,15 @@
       "randomized_delay_sec": 120,
       "ttl_tier": "slow",
       "description": "Periodically mines live spider fleet telemetry, refusal feedback, durable job queues, Hybrid RAG + Graph, and continuous improver rollback ledgers to distill meta-learnings, incrementally evolve verified SKILL.md packages, and forge primary-source field guides and Intel drafts."
+    },
+    "stream_17_continuous_github_and_drive_sync": {
+      "handler": "continuous_release_and_backup_stream",
+      "cadence_calendar": "00/12:40:00",
+      "randomized_delay_sec": 180,
+      "ttl_tier": "slow",
+      "github_repo_slug": "Amarel-Taylor-Scott/universal-domain-harness-and-intel-fleet",
+      "backup_remote_dir": "tamarel-fast:00_TELEION_MASTER_HUB/universal-harness-and-intel-backup-latest",
+      "description": "Continuously exports verified zero-PII bits into graph/items.jsonl, syncs public GitHub repository for daily Intel feed ingestion, and uploads crash-consistent hot SQLite + SHA-256 verified backups to Google Drive."
     }
   }
 }

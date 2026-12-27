@@ -1,0 +1,23 @@
+{
+  "schema_id": "universal.spider_target_pack.v1",
+  "pack_id": "pack_36",
+  "pack_label": "Vertical SMB SaaS Pricing: Paid Communities, Home Services, Salon/Clinic Booking & 3D Virtual Tours",
+  "domains": ["community", "home-services", "booking", "clinics", "3d-tours", "pricing"],
+  "browser_and_sitemap_urls": [
+    "https://circle.so/pricing",
+    "https://www.mightynetworks.com/pricing",
+    "https://www.skool.com/pricing",
+    "https://gorilladesk.com/pricing/",
+    "https://www.workiz.com/pricing/",
+    "https://glossgenius.com/pricing",
+    "https://jane.app/pricing",
+    "https://matterport.com/pricing",
+    "https://posthog.com/pricing"
+  ],
+  "investigation_queries": [
+    "Circle Mighty Networks Skool Kajabi Teachable paid community pricing 2026",
+    "GorillaDesk Workiz ZenMaid FieldPulse home service route scheduling pricing",
+    "GlossGenius Boulevard SimplePractice Jane App salon and clinic booking pricing",
+    "Matterport Kuula BoxBrownie 3D virtual tour software pricing"
+  ]
+}

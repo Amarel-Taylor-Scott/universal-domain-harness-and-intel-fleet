@@ -1299,6 +1299,52 @@
         "allow_private_tenant_leak": false,
         "default_topic": "gaussian-splatting-and-4d"
       }
+    },
+    "profile_audio_code_synth": {
+      "alias": "open-audio-code-synth",
+      "display_name": "OpenAudioCodeSynth Procedural Music, Foley & Clip-Safe PCM Synthesis Harness",
+      "summary": "Synthesizes original copyright-free procedural music, sound effects, and adaptive Foley cues from code (NumPy PCM, Web Audio API, Tone.js, Strudel, SuperCollider, Faust) with soft-limiter peak safety (< -0.3 dBFS), FFmpeg spectrogram/waveform packaging, and media_stream_probe verification.",
+      "preflight_queries": [
+        "Tone.js Strudel SuperCollider Faust music synthesis with code",
+        "procedural Web Audio SFX sound effects synthesizer",
+        "FFmpeg loudnorm clip-safe PCM stereo WAV audio mastering",
+        "copyright free synthetic soundtrack video reels"
+      ],
+      "ask_template": "synthesize original clip-safe procedural audio or soundtrack cue for {task} verifying duration loudness and zero clipping via media_stream_probe",
+      "verifiers": ["media_stream_probe", "policy_and_code_probe"],
+      "required_deliverables": ["procedural_audio_wav", "audio_preview_mp4", "synthesis_recipe_json"],
+      "synthesis_rules": [
+        "Apply deterministic soft-limiting and peak calibration so audio peaks never exceed max_audio_peak_dbfs (-0.3 dBFS).",
+        "Synthesize 100% original procedural waveforms from code so media rights provenance is cleanly Original-Owned."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "audio-code-synthesis"
+      }
+    },
+    "profile_continuous_release_and_backup": {
+      "alias": "open-continuous-release-and-backup",
+      "display_name": "OpenContinuousReleaseAndBackup GitHub Feed, CI & Immutable Cloud Backup Harness",
+      "summary": "Automates zero-PII public GitHub monorepo packaging, graph/items.jsonl Intel feed updates, GitHub Actions CI checks, crash-consistent hot SQLite .backup snapshots, SHA256SUMS receipts, and strictly additive rclone cloud backups.",
+      "preflight_queries": [
+        "SQLite online backup API WAL crash consistent snapshots",
+        "rclone additive cloud drive backup checksum verification",
+        "GitHub Actions CI Python conformance gate workflow",
+        "intel.teleionlabs.com graph items.jsonl public feed format"
+      ],
+      "ask_template": "publish zero-PII code and Intel JSONL feed updates for {task} with hot SQLite backups SHA-256 verification and additive cloud archive",
+      "verifiers": ["database_and_governance_probe", "policy_and_code_probe"],
+      "required_deliverables": ["backup_receipt_json", "sha256sums_txt", "graph_items_jsonl"],
+      "synthesis_rules": [
+        "Fail closed on any detected secret, email, or sender key before committing or uploading to public GitHub.",
+        "Always use SQLite Connection.backup() for crash-consistent WAL backups and strictly additive rclone copy (never destructive sync/delete)."
+      ],
+      "writeback_policy": {
+        "allow_public_intel": true,
+        "allow_private_tenant_leak": false,
+        "default_topic": "release-and-backup-ops"
+      }
     }
   }
 }
