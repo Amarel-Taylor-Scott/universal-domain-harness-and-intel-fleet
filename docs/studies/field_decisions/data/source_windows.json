@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ihzr-5x5n",
+    "dataset": "Inspections",
+    "page": "https://data.norfolk.gov/d/ihzr-5x5n",
+    "data_updated": "2026-12-27T12:12:38Z",
+    "where": "((completed_date >= '2026-09-01' and completed_date < '2026-12-27') or (requested_date >= '2026-09-01' and requested_date < '2026-12-27') or (scheduled_date >= '2026-09-01' and scheduled_date < '2026-12-27')) and permit_number is not null",
+    "observations": 9160,
+    "checked_at": "2026-12-27T14:41:52Z",
+    "count_query": "https://data.norfolk.gov/resource/ihzr-5x5n.json?%24select=count%28%2A%29+as+n&%24where=%28%28completed_date+%3E%3D+%272026-09-01%27+and+completed_date+%3C+%272026-12-27%27%29+or+%28requested_date+%3E%3D+%272026-09-01%27+and+requested_date+%3C+%272026-12-27%27%29+or+%28scheduled_date+%3E%3D+%272026-09-01%27+and+scheduled_date+%3C+%272026-12-27%27%29%29+and+permit_number+is+not+null"
+  },
+  {
+    "id": "fahm-yuh4",
+    "dataset": "Permits",
+    "page": "https://data.norfolk.gov/d/fahm-yuh4",
+    "data_updated": "2026-12-27T12:12:13Z",
+    "where": "issue_date >= '2026-09-01' and issue_date < '2026-12-01'",
+    "observations": 2874,
+    "checked_at": "2026-12-27T14:41:50Z",
+    "count_query": "https://data.norfolk.gov/resource/fahm-yuh4.json?%24select=count%28%2A%29+as+n&%24where=issue_date+%3E%3D+%272026-09-01%27+and+issue_date+%3C+%272026-12-01%27"
+  },
+  {
+    "id": "dhk3-hr4y",
+    "dataset": "Plan Reviews",
+    "page": "https://data.norfolk.gov/d/dhk3-hr4y",
+    "data_updated": "2026-12-27T12:12:00Z",
+    "where": "((completed_date >= '2026-01-01' and completed_date < '2026-12-27') or (due_date >= '2026-01-01' and due_date < '2026-12-27'))",
+    "observations": 12887,
+    "checked_at": "2026-12-27T14:42:28Z",
+    "count_query": "https://data.norfolk.gov/resource/dhk3-hr4y.json?%24select=count%28%2A%29+as+n&%24where=%28%28completed_date+%3E%3D+%272026-01-01%27+and+completed_date+%3C+%272026-12-27%27%29+or+%28due_date+%3E%3D+%272026-01-01%27+and+due_date+%3C+%272026-12-27%27%29%29"
+  }
+]

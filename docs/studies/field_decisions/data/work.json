@@ -1,0 +1,134 @@
+[
+  {
+    "code": "F01",
+    "domain": "Catalogues",
+    "scope": "Product A11",
+    "other": "Product A12",
+    "role": "catalog editor",
+    "ask": "which approved amount can appear",
+    "main": "USD 89",
+    "alt": "USD 95",
+    "note": "Prices are customer-facing. A draft or a price for another product must not leak into this listing."
+  },
+  {
+    "code": "F02",
+    "domain": "Orders",
+    "scope": "PO-17 / line 3",
+    "other": "PO-17 / line 4",
+    "role": "dispatcher",
+    "ask": "which requested delivery date applies",
+    "main": "2027-01-05",
+    "alt": "2027-01-08",
+    "note": "Both notices retain the same quantity of six. Compare the requested date independently of the quantity."
+  },
+  {
+    "code": "F03",
+    "domain": "Repairs",
+    "scope": "Unit 05",
+    "other": "Unit 50",
+    "role": "property manager",
+    "ask": "which spending limit applies",
+    "main": "USD 500",
+    "alt": "USD 0",
+    "note": "Return the documented limit only. Zero means that a separate owner decision is necessary even for small work."
+  },
+  {
+    "code": "F04",
+    "domain": "Supplier quotes",
+    "scope": "Job 411 / panel P",
+    "other": "Job 411 / panel Q",
+    "role": "estimator",
+    "ask": "which unit rate applies",
+    "main": "USD 92 per panel",
+    "alt": "USD 80 per panel",
+    "note": "A job-specific supplier rate may be different from the standard branch rate. No order is placed."
+  },
+  {
+    "code": "F05",
+    "domain": "Subscriptions",
+    "scope": "Workspace Alder",
+    "other": "Workspace Alder East",
+    "role": "account adviser",
+    "ask": "which plan is supported by the record",
+    "main": "Original plan",
+    "alt": "Current plan",
+    "note": "Different workspaces may belong to one subscriber. The customer name does not determine the plan."
+  },
+  {
+    "code": "F06",
+    "domain": "Invoicing",
+    "scope": "East site / inspection",
+    "other": "West site / inspection",
+    "role": "billing reviewer",
+    "ask": "which total applies to the stated two hours",
+    "main": "USD 200",
+    "alt": "USD 180",
+    "note": "This asks for the approved total for one service date. A matching purchase order is not independently sufficient."
+  },
+  {
+    "code": "F07",
+    "domain": "Reporting",
+    "scope": "Inbox A",
+    "other": "Inbox A archive",
+    "role": "campaign lead",
+    "ask": "which count is supported at the stated time",
+    "main": "0 replies",
+    "alt": "3 replies",
+    "note": "Count answers refer to this inbox alone. Zero is a real reported value. Silence and stale evidence are unknown."
+  },
+  {
+    "code": "F08",
+    "domain": "Social posts",
+    "scope": "Caption 51",
+    "other": "Caption 15",
+    "role": "campaign editor",
+    "ask": "which caption is approved",
+    "main": "Spring visits now open",
+    "alt": "Spring visits by appointment",
+    "note": "A copy change increments the material version. Moving a time slot alone does not change the material version under this practice policy."
+  },
+  {
+    "code": "F09",
+    "domain": "Field work",
+    "scope": "Kitchen 14 / finish",
+    "other": "Kitchen 41 / finish",
+    "role": "site supervisor",
+    "ask": "which approved finish should the team see",
+    "main": "White oak",
+    "alt": "Natural ash",
+    "note": "Proposals can change after the office first produces tasks. Check the exact client and job before showing the instruction."
+  },
+  {
+    "code": "F10",
+    "domain": "Property feeds",
+    "scope": "Listing 27",
+    "other": "Listing 72",
+    "role": "listing agent",
+    "ask": "which listing status is evidenced",
+    "main": "Active",
+    "alt": "Withdrawn",
+    "note": "A complete feed result may confirm withdrawal. A partial feed does not establish what happened to a missing property."
+  },
+  {
+    "code": "F11",
+    "domain": "Client handover",
+    "scope": "Account Iris",
+    "other": "Account Iris South",
+    "role": "client coordinator",
+    "ask": "which follow-up owner is supported",
+    "main": "Account lead",
+    "alt": "Support desk",
+    "note": "A handover request and a completed change are different records. Return only the assignment supported by the evidence."
+  },
+  {
+    "code": "F12",
+    "domain": "Buyer intelligence",
+    "scope": "Tender 041 / pack 2",
+    "other": "Tender 014 / pack 2",
+    "role": "bid manager",
+    "ask": "which route remains authorized for this bid",
+    "main": "Portal North",
+    "alt": "Portal South",
+    "note": "This is a fictional route check after an amendment. A live deadline alone cannot prove that a supplier is eligible."
+  }
+]

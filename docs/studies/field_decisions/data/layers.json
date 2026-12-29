@@ -1,0 +1,52 @@
+[
+  [
+    "company",
+    "Company",
+    "Only the exact company can supply an answer."
+  ],
+  [
+    "scope",
+    "Item",
+    "Allow records for the requested item and the company-wide fallback *."
+  ],
+  [
+    "reader",
+    "Role",
+    "Use only records for All or the requesting role."
+  ],
+  [
+    "standing",
+    "Approval",
+    "Exclude Draft and Retired records. Only Approved rows are eligible."
+  ],
+  [
+    "effective",
+    "Dates",
+    "The as-of day must be inside the inclusive period. A blank end is open."
+  ],
+  [
+    "priority",
+    "Local rule",
+    "An eligible item rule takes priority over the company default, even if the default was issued later."
+  ],
+  [
+    "conflict",
+    "Conflict",
+    "Take the newest issue time within the remaining group. If tied rows disagree on the value, approved revision, receipt or sync evidence, Confirm and cite all tied rows. Otherwise keep all identical winners."
+  ],
+  [
+    "source",
+    "Freshness",
+    "If the chosen row is partial, missing a sync time or older than the inclusive freshness limit, Hold. Do not use an earlier value instead."
+  ],
+  [
+    "receipt",
+    "Receipt",
+    "If a required completion receipt is missing, Hold. A request alone is insufficient."
+  ],
+  [
+    "revision",
+    "Revision",
+    "Confirm when the evidence covers another material revision. A schedule-only move does not by itself change that revision."
+  ]
+]
