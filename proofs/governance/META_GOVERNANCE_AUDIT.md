@@ -1,10 +1,10 @@
 # Continuous Meta-Governance, Database & Rule Audit
 
-- **Generated (UTC):** `2026-12-31T23:58:11Z`
+- **Generated (UTC):** `2027-01-01T11:59:55Z`
 - **Overall Healthy:** `True`
-- **Fleet Telemetry:** `1237` tracked sources, `487` submissions, `750` enrichments, states `{'refused': 97, 'shown': 181, 'waiting': 209}`
-- **Durable Queue:** `{'queued': 207, 'leased': 0, 'done': 264, 'dlq': 0}`
-- **Hybrid RAG + Graph SQLite:** integrity=`ok`, journal=`wal`, nodes=`483`, edges=`1058`
+- **Fleet Telemetry:** `1309` tracked sources, `496` submissions, `822` enrichments, states `{'refused': 98, 'shown': 188, 'waiting': 210}`
+- **Durable Queue:** `{'queued': 213, 'leased': 0, 'done': 288, 'dlq': 0}`
+- **Hybrid RAG + Graph SQLite:** integrity=`ok`, journal=`wal`, nodes=`485`, edges=`1082`
 - **Governance Hierarchy DAG:** passed=`True`, score=`100/100`, roles=`7`
 - **Constitutional Rule Enforcement (3 Packages):** passed=`True`, score=`100/100`, files=`80`, AST violations=`0`, naming violations=`0`, PII=`0`, em dashes=`0`
-- **Receipt SHA-256:** `fa1d37c50b6c864f7930c0e865b90d4d5a3a99419d84fd7610ebf4cd41632817`
+- **Receipt SHA-256:** `500bd5e8525cd15bb70b9c0c2d0a651b308eaa4d2e029e69e8998bf9b17a6b08`
